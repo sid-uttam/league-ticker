@@ -61072,6 +61072,41 @@
  },
  "stories": [
   {
+   "key": "d12:capflop:166",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "N.Jackson blanks. 21 armbands wasted",
+   "body": "21 of you captained him and got 4. The 92 who went elsewhere just gained ground.",
+   "stat": "21 captained him",
+   "score": 93,
+   "who": [
+    107315,
+    119259,
+    393940,
+    438967,
+    480904,
+    699330,
+    1325491,
+    1662734,
+    2119331,
+    2932096,
+    3086063,
+    3214478,
+    3350036,
+    3654448,
+    3794959,
+    3991082,
+    4616626,
+    4811914,
+    4905114,
+    5640988,
+    8779992
+   ],
+   "ts": "2026-11-28T19:32:40Z",
+   "gw": 12,
+   "img": "share/live/gw12-p166-e02811f780.png"
+  },
+  {
    "key": "l12:shuffle:2026-11-28T19",
    "kind": "live",
    "tag": "Table",
@@ -61869,8 +61904,7 @@
     6034028
    ],
    "ts": "2026-11-27T21:55:06Z",
-   "gw": 12,
-   "img": "share/live/gw12-p156-9fae0d2221.png"
+   "gw": 12
   },
   {
    "key": "d12:sold:480:2:0",
@@ -63757,21 +63791,6 @@
    ],
    "ts": "2026-11-21T16:20:44Z",
    "gw": 11
-  },
-  {
-   "key": "l11:ret:526:1:0",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Solanke scores. Only Vishva and Yash Gawai own him",
-   "body": "A differential return: nobody else gets these points.",
-   "stat": "2 of 113 own him",
-   "score": 66,
-   "who": [
-    11673,
-    383029
-   ],
-   "ts": "2026-11-21T16:20:44Z",
-   "gw": 11
   }
  ],
  "seen": [
@@ -63984,7 +64003,8 @@
   "d12:regret:591:0:1",
   "l12:ret:305:1:0:bench",
   "l12:climb:3389995:681",
-  "l12:shuffle:2026-11-28T19"
+  "l12:shuffle:2026-11-28T19",
+  "d12:capflop:166"
  ],
  "done": [
   "deadline:10",
@@ -65946,7 +65966,7 @@
    "9531391": null
   }
  },
- "updated": "2026-11-28T19:22:05Z",
+ "updated": "2026-11-28T19:32:40Z",
  "ai": {
   "briefings": {
    "5949580": "You top the table on 766, 21 clear of Neol, after a 32-point week. Neol is the main threat, so watch the Haaland armband and whether you hold your Free Hit for later.",
@@ -65976,7 +65996,7 @@
    "6034028": "You climbed to 32nd on 694 after a 50-point week, with Silva's armband worth 16. Watch Jackey and Eli around you."
   },
   "key": "12:live",
-  "ts": "2026-11-28T19:22:05Z",
+  "ts": "2026-11-28T19:32:40Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -65999,14 +66019,14 @@
     "plots": 5
    },
    "12": {
-    "in": 2398950,
-    "out": 365605,
-    "calls": 165,
-    "refreshes": 18,
-    "desks": 25,
-    "desk_in": 1779771,
-    "desk_out": 315770,
-    "plots": 1
+    "in": 2562173,
+    "out": 388218,
+    "calls": 177,
+    "refreshes": 19,
+    "desks": 26,
+    "desk_in": 1903067,
+    "desk_out": 333789,
+    "plots": 2
    }
   },
   "verdict_tries": {
@@ -66020,6 +66040,401 @@
    "11:t:a8473509bc99": 1
   },
   "desks": [
+   {
+    "headline": "N.Jackson blanks and 21 armbands go up in smoke",
+    "text": "**N.Jackson blanks** on 2 points, leaving 21 armbands on 4 points each while the 92 managers who went elsewhere gained ground. Neol keeps top spot, but Yash Bhatia is **5 points** back with Haaland and Calafiori still to play for him.",
+    "you": {
+     "305234": "You have passed Rajat Arora today, and **Vuskovic** and Wirtz are still to play for you.",
+     "13978": "You have passed Rajat Arora, Sukrut and Akshat today, and **Haaland** is still to play for you.",
+     "5949580": "Neol and Yash Bhatia have passed you today, and De Cuyper, your captain, is still to play.",
+     "3949616": "Biswadeep has passed you today, but your **Free Hit** still has Isak to play.",
+     "3991082": "Yash Bhatia, Biswadeep and Utkarsh have passed you today, and N.Jackson, your captain, managed 4 points.",
+     "1273065": "Biswadeep has passed you today, despite your 27 points this gameweek.",
+     "136653": "Your armband on Cunha has managed only 2 points, and the group chat will have a view.",
+     "2671682": "You have passed Adrian, Akshat and Cherag today, a climb into the Top prizes.",
+     "1312692": "You passed Kshiteesh and Karan Singh today, but Clawin has passed you, and Dubravka is still to play.",
+     "1325491": "Yash Bhatia, Biswadeep and Utkarsh have passed you today, and N.Jackson managed 4 points with your armband.",
+     "3219276": "You have passed Kshiteesh and Karan Singh today, but Clawin has passed you.",
+     "2429776": "You passed Karan Singh today, but Clawin and Adrian have passed you.",
+     "1902223": "Clawin, Adrian and Cherag have passed you today, but Isak is still to play for you.",
+     "780469": "You have passed Anurag, Sahilk and Quseem today, and nobody has passed you since.",
+     "1305406": "Your **Free Hit** has carried you past Nihal, Anurag and Mudit today.",
+     "393940": "Sahil and Tanmay have passed you today, and benching Manzambi stings after he set up a goal.",
+     "573491": "Your -4 hit has paid for itself, though Tanmay has passed you today.",
+     "5685525": "Tanmay has passed you today, though you have passed Sid and Arshad.",
+     "710718": "You passed Sid, Arshad and Soham today, but Tanmay has passed you.",
+     "42960": "You passed Arshad and Soham today, but Tanmay has passed you.",
+     "3323262": "Gibbs-White, whom you sold with Biswadeep and Ajay, has now scored.",
+     "18991": "You have passed Sahilk and Quseem today, but Tanmay and Mudit have passed you.",
+     "2554077": "You have passed Kaushik and Sahilk today, but Tanmay and Nishit have passed you.",
+     "3234577": "You have passed Quseem and Saeel today, but Tanmay, Mudit and Nishit have passed you.",
+     "3479732": "You have passed Saeel today, but Sahil, Tanmay and Nihal have passed you.",
+     "2557772": "Sahil, Tanmay and Nihal have passed you today, though you passed Saeel.",
+     "4558790": "You have passed Saeel, Sidharth and Sikander today, with players still to come.",
+     "257074": "You have passed Saeel, Nanik and Sidharth today, and your Wildcard is in play.",
+     "2985014": "Sahil, Tanmay and Nihal have passed you today, though Rúben is still to play for you.",
+     "1425044": "You passed Nanik, Sidharth and Sikander today, and your -4 hit has paid for itself.",
+     "1541394": "Shahaan and Manav have passed you today, though you did get past Sidharth and Sikander.",
+     "32831": "Rahul and Shahaan have passed you today, though you got past Sikander and Sahej.",
+     "1662734": "Tanmay and Rahul have passed you today, though you passed Sahej and Hitesh.",
+     "248721": "Shahaan and Manav have passed you today, though you passed Sahej and Hitesh. Isak is your armband and still to play.",
+     "249619": "Shahaan and Manav have passed you today, though you passed Aleston and Hitesh.",
+     "13951": "Shahaan, Manav and Vishva have passed you today, though you passed Aleston and Hitesh.",
+     "263779": "Shahaan and Manav have passed you today, though you passed Hitesh and Nehal.",
+     "119217": "Manav and Vishva have passed you today, though you passed Zorawar and Eli.",
+     "698784": "Shahaan and Manav have passed you today, though you passed Eli and Jackey.",
+     "119259": "Manav and Vishva have passed you today, though you passed Eli and Kabeerr.",
+     "4540238": "Manav and Vishva have passed you today, though you passed Eli and Kabeerr.",
+     "2569620": "Your gameweek haul is **42 points**, and Mykolenko is still to play for you.",
+     "6543092": "Shahaan, Manav and Vishva have passed you today, with Rogers your armband.",
+     "3239284": "Manav, Vishva and Kunaal have passed you today, though you passed Jackey and Aryan Apte.",
+     "3566356": "Shahaan, Manav and Vishva have passed you today, and Isak is your armband yet to play.",
+     "3654448": "Manav and Vishva have passed you today, though you passed Sandeepan and Kashish.",
+     "6034028": "Shahaan, Manav and Vishva have passed you today, and Silva is your armband yet to play.",
+     "5640988": "Manav and Vishva have passed you today, though you passed Sandeepan and Kashish.",
+     "3404613": "Calvert-Lewin's goal gave your armband **14 points**, and you have passed SHARAN, Sandeepan and Kashish.",
+     "4683090": "Zishan has passed you today, though you passed Kashish and Ram. Isak is your armband and still to play.",
+     "3560542": "Shahaan and Manav have passed you today, though you passed Kashish. Groß is your armband yet to play.",
+     "4151180": "Shahaan, Manav and Vishva have passed you today, and Haaland is your armband yet to play.",
+     "10821": "Shahaan, Manav and Vishva have passed you today, and De Cuyper is your armband yet to play.",
+     "3086063": "Your gameweek haul is **28 points**, and you have passed Ajay, Rishab and Amar today.",
+     "2119331": "Zishan and S.M. have passed you today, though you passed Amar and Kunal.",
+     "675013": "Vishva, Adit and Zishan passed you today, and Isak is still to play as your armband.",
+     "2932096": "N.Jackson blanked on your armband for 4 points, and Zishan, SHARAN and S.M. have passed you today.",
+     "57776": "Tavernier is still to play as your armband, with Affengruber the last player left on your side.",
+     "2922453": "Calvert-Lewin's goal put **14 points** on your armband, and you climbed to 65th with 21 points this gameweek.",
+     "10615": "Your -4 transfer has already paid for itself, and Calvert-Lewin's goal gave your armband **14 points**.",
+     "4314690": "Calvert-Lewin's armband is **14 points** for you, and S.M. and Maanas have passed you today.",
+     "3389995": "Stephen scored **42 points** and climbed to 68th, passing Suraj, Akash and Hardik today.",
+     "1443362": "Doku is the only player you still have to play, and Zishan, S.M. and Ajay are ahead of you today.",
+     "2868149": "Haaland is your armband and still to play, with Zishan, S.M. and Ajay having passed you.",
+     "48343": "De Cuyper is your armband and still to play, with Zishan, S.M. and Ajay ahead of you today.",
+     "6830291": "Your **23 points** this gameweek lift you to 72nd, with Haaland still to play as your armband.",
+     "1854010": "S.M., Abhishek Yerra and Maanas have passed you today, with Haaland still to play as your armband.",
+     "4632544": "Groß is your armband and still to play, with S.M. and Maanas having passed you today.",
+     "4592187": "Isak is your armband and still to play, with S.M. and Maanas ahead of you today.",
+     "26707": "S.M., Maanas and Manu passed you today, and Isak is still to play as your armband.",
+     "11673": "Bogle's armband has given you **10 points**, and you have passed Shantanu and Rajat Bhalla today.",
+     "44532": "You have passed Shantanu, Vidur and Abu today, with De Cuyper still to play as your armband.",
+     "2037953": "Calvert-Lewin's armband paid **14 points**, and you have passed Shantanu, Aniket and M today.",
+     "4372346": "Ødegaard is your armband and still to play, with S.M., Maanas and Stephen ahead of you.",
+     "8603432": "Kayode's assist is shared only with Tanish, and Haaland is still to play as your armband.",
+     "2723973": "Calvert-Lewin's armband is **14 points** for you, and Umang has passed you today.",
+     "5660348": "Groß is your armband and still to play, with Umang, Ketan and Aniket ahead of you.",
+     "3298199": "Pedro Porro is your armband and still to play, with Ketan and Umang ahead of you today.",
+     "907691": "Groß is your armband and still to play, with Ketan, Umang and Aniket ahead today.",
+     "1737924": "Stephen, Yash Gawai and Ketan passed you today, and Belloumi is still to play as your armband.",
+     "2680660": "You have passed Pranav today, but Umang and M have passed you.",
+     "1967440": "You have passed Apoorvo and Pranav today, and Calvert-Lewin's armband has put 14 points on your side.",
+     "2424472": "Haaland is still to play on your armband for 16 managers, so you could yet claw back ground on Umang and M.",
+     "3350036": "N.Jackson is only giving your armband 4 points, but Leno is the one player you alone still have to play.",
+     "686561": "Haaland is still to play on your armband, and Enciso, the player you benched, has set up a goal since.",
+     "174952": "King is the only player you still have to play, with Umang, M and Arnav ahead of you today.",
+     "699330": "N.Jackson is on your armband, but he has only given 2 points, and Umang, Swapnil and Avinash have all gone past you.",
+     "8779992": "You have passed Vivek, Sanket Khandekar and Chander today, with 19 points this gameweek.",
+     "5734029": "Kartik has gone past you today, and Evanilson is still to play on your armband, so you can chase back.",
+     "4616626": "Mitchell is the one player only you still have to play, and Kartik and Vivek have both passed you today.",
+     "3794959": "Kudus is your last player to come, and Kartik has passed you today, while N.Jackson gave your armband 4 points.",
+     "1497357": "Calvert-Lewin's armband has scored 14 points, and you have passed Anuj and Dinesh today, with Robinson still to come.",
+     "4905114": "You have passed Dinesh today, but Kartik and Monty have gone past you, and N.Jackson is on your armband.",
+     "1474501": "Davis, sold by Utkarsh, Adit and Dinesh this week, has scored, and O'Nien is the one player you still have to play.",
+     "3942185": "Calvert-Lewin has delivered 14 points as your armband, and you have passed Sourabh, Varun and Vinil today.",
+     "4800825": "Sanket Nahata has passed you today, though Rogers, your armband, has already scored 2 points.",
+     "1183002": "You have passed Vinil today, but Sanket Nahata has gone past you, with Haaland on your armband still to play.",
+     "4439544": "You have passed Vinil today, and Haaland is still to play on your armband for 16 managers.",
+     "358907": "Sanket Nahata, Varun and Neil have passed you today, though Rogers has already scored on your armband.",
+     "6571548": "Emersonn scored after you and Vivek benched him, and White is your only player left with Haaland on your armband still to come."
+    },
+    "ts": "2026-11-28T19:32:40Z",
+    "gw": 12,
+    "moment": "day_over",
+    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
+    "ranks": {
+     "305234": 1,
+     "13978": 2,
+     "5949580": 3,
+     "4722308": 4,
+     "3949616": 5,
+     "3991082": 6,
+     "1273065": 7,
+     "136653": 8,
+     "2671682": 9,
+     "1312692": 10,
+     "1325491": 10,
+     "3219276": 10,
+     "2429776": 13,
+     "1902223": 14,
+     "780469": 15,
+     "1305406": 15,
+     "393940": 17,
+     "573491": 17,
+     "5685525": 19,
+     "710718": 20,
+     "42960": 21,
+     "3323262": 21,
+     "2554077": 23,
+     "18991": 23,
+     "3479732": 25,
+     "3234577": 25,
+     "2557772": 27,
+     "4558790": 28,
+     "257074": 29,
+     "2985014": 30,
+     "1425044": 31,
+     "1541394": 32,
+     "32831": 33,
+     "383029": 34,
+     "1662734": 34,
+     "248721": 36,
+     "13951": 37,
+     "107315": 37,
+     "249619": 37,
+     "263779": 40,
+     "3214478": 41,
+     "119217": 41,
+     "480904": 41,
+     "698784": 44,
+     "119259": 45,
+     "4540238": 45,
+     "2569620": 47,
+     "6543092": 48,
+     "3239284": 49,
+     "3566356": 50,
+     "3404613": 51,
+     "3654448": 51,
+     "5640988": 51,
+     "6034028": 51,
+     "4683090": 55,
+     "3560542": 55,
+     "4151180": 57,
+     "10821": 58,
+     "3086063": 58,
+     "2119331": 60,
+     "4134138": 60,
+     "675013": 62,
+     "2932096": 62,
+     "57776": 64,
+     "2922453": 65,
+     "10615": 65,
+     "4314690": 67,
+     "3389995": 68,
+     "1443362": 69,
+     "2868149": 70,
+     "48343": 70,
+     "6830291": 72,
+     "1854010": 73,
+     "4592187": 74,
+     "4632544": 74,
+     "26707": 76,
+     "11673": 76,
+     "438967": 76,
+     "2037953": 79,
+     "44532": 79,
+     "4372346": 81,
+     "8603432": 82,
+     "4811914": 82,
+     "2723973": 84,
+     "5660348": 85,
+     "1737924": 86,
+     "907691": 86,
+     "3298199": 86,
+     "2680660": 89,
+     "1967440": 90,
+     "2424472": 91,
+     "686561": 92,
+     "3350036": 92,
+     "174952": 94,
+     "699330": 95,
+     "8779992": 96,
+     "5734029": 97,
+     "4616626": 98,
+     "3794959": 99,
+     "1497357": 99,
+     "4905114": 101,
+     "1474501": 102,
+     "3942185": 103,
+     "4800825": 104,
+     "1183002": 105,
+     "4439544": 106,
+     "358907": 107,
+     "7613031": 108,
+     "4527650": 109,
+     "6571548": 110,
+     "531033": 111,
+     "6598615": 112,
+     "9531391": 113
+    },
+    "totals": {
+     "305234": 773,
+     "13978": 768,
+     "5949580": 766,
+     "4722308": 765,
+     "3949616": 761,
+     "3991082": 758,
+     "1273065": 757,
+     "136653": 754,
+     "2671682": 752,
+     "1312692": 750,
+     "1325491": 750,
+     "3219276": 750,
+     "2429776": 749,
+     "1902223": 741,
+     "780469": 740,
+     "1305406": 740,
+     "393940": 736,
+     "573491": 736,
+     "5685525": 735,
+     "710718": 732,
+     "42960": 730,
+     "3323262": 730,
+     "2554077": 729,
+     "18991": 729,
+     "3479732": 728,
+     "3234577": 728,
+     "2557772": 727,
+     "4558790": 725,
+     "257074": 722,
+     "2985014": 721,
+     "1425044": 720,
+     "1541394": 719,
+     "32831": 718,
+     "383029": 717,
+     "1662734": 717,
+     "248721": 716,
+     "13951": 715,
+     "107315": 715,
+     "249619": 715,
+     "263779": 713,
+     "3214478": 712,
+     "119217": 712,
+     "480904": 712,
+     "698784": 711,
+     "119259": 709,
+     "4540238": 709,
+     "2569620": 708,
+     "6543092": 707,
+     "3239284": 705,
+     "3566356": 700,
+     "3404613": 698,
+     "3654448": 698,
+     "5640988": 698,
+     "6034028": 698,
+     "4683090": 697,
+     "3560542": 697,
+     "4151180": 694,
+     "10821": 692,
+     "3086063": 692,
+     "2119331": 690,
+     "4134138": 690,
+     "675013": 688,
+     "2932096": 688,
+     "57776": 687,
+     "2922453": 686,
+     "10615": 686,
+     "4314690": 684,
+     "3389995": 683,
+     "1443362": 682,
+     "2868149": 681,
+     "48343": 681,
+     "6830291": 679,
+     "1854010": 678,
+     "4592187": 676,
+     "4632544": 676,
+     "26707": 675,
+     "11673": 675,
+     "438967": 675,
+     "2037953": 671,
+     "44532": 671,
+     "4372346": 670,
+     "8603432": 668,
+     "4811914": 668,
+     "2723973": 666,
+     "5660348": 661,
+     "1737924": 660,
+     "907691": 660,
+     "3298199": 660,
+     "2680660": 657,
+     "1967440": 655,
+     "2424472": 653,
+     "686561": 652,
+     "3350036": 652,
+     "174952": 649,
+     "699330": 648,
+     "8779992": 646,
+     "5734029": 644,
+     "4616626": 641,
+     "3794959": 639,
+     "1497357": 639,
+     "4905114": 636,
+     "1474501": 635,
+     "3942185": 620,
+     "4800825": 618,
+     "1183002": 617,
+     "4439544": 614,
+     "358907": 613,
+     "7613031": 594,
+     "4527650": 593,
+     "6571548": 582,
+     "531033": 561,
+     "6598615": 550,
+     "9531391": 525
+    },
+    "ga": {
+     "52": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "591": [
+      0,
+      1
+     ],
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "201": [
+      0,
+      1
+     ],
+     "305": [
+      1,
+      0
+     ],
+     "316": [
+      1,
+      0
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "480": [
+      2,
+      0
+     ]
+    },
+    "you_full_ts": "2026-11-28T19:32:40Z",
+    "next": {
+     "ko": "2026-11-29T12:00:00Z",
+     "match": "EVE v LIV"
+    }
+   },
    {
     "headline": "Calvert-Lewin's armband pays off as Neol keeps the top",
     "text": "Calvert-Lewin's goal at LEE v COV has landed on **33 armbands**, with **14 points each** for those managers, and Neol still leads the top spot. Yash Bhatia is the chaser, but **Haaland** and Calafiori are still to play for him, so the top spot could tighten fast.",
@@ -67557,381 +67972,6 @@
      "ko": "2026-11-29T12:00:00Z",
      "match": "EVE v LIV"
     }
-   },
-   {
-    "headline": "Neol leads as Calvert-Lewin's armband hauls for 33 managers",
-    "text": "**Calvert-Lewin** scored at LEE v COV, and his armband is worth **14 points** to the 33 managers who captained him, Neol among them. Neol still leads the summit, but Rajat Arora's De Cuyper is yet to play, so Yash Bhatia could yet close in on the top spot.",
-    "you": {
-     "305234": "Calvert-Lewin's goal has turned your armband into 14 points.",
-     "13978": "You have passed Rajat Arora, Sukrut and Akshat today.",
-     "5949580": "Neol and Yash Bhatia have passed you today, so your -4 hit needs De Cuyper to pay off.",
-     "3949616": "You have passed Sukrut, Aryan Khamankar and Akshat today.",
-     "1273065": "You have passed Sukrut, Aryan Khamankar and Akshat today, with 6 players still to come.",
-     "4722308": "You have passed Aryan Khamankar and Akshat today, though Gibbs-White's goal stings after your sale.",
-     "3991082": "Yash Bhatia, Utkarsh and Prathap have passed you today, with N.Jackson, your captain, still to play.",
-     "136653": "You passed Akshat today, but Utkarsh and Prathap passed you.",
-     "2671682": "You have passed Adrian, Cherag and Akshat today, breaking into the Top prizes.",
-     "1312692": "You passed Akshat and Kshiteesh today, but Clawin has passed you back.",
-     "3219276": "You passed Akshat and Kshiteesh today, but Clawin passed you.",
-     "1325491": "Yash Bhatia, Utkarsh and Prathap have passed you today, with N.Jackson still to play.",
-     "2429776": "You passed Karan Singh today, but Clawin and Adrian passed you.",
-     "780469": "You have passed Karan Singh, Anurag and Quseem today.",
-     "1902223": "Clawin, Adrian and Cherag have passed you today, leaving you out of the Top prizes.",
-     "1305406": "You have passed Nihal, Mudit and Anurag today, with a Free Hit in play.",
-     "573491": "You passed Anurag and Quseem today, but Tanmay passed you.",
-     "5685525": "You passed Anurag and Arshad today, but Tanmay passed you.",
-     "393940": "Sahil, Tanmay and Nihal have passed you today.",
-     "710718": "You passed Arshad and Sid today, but Tanmay passed you.",
-     "18991": "You passed Quseem and Sahilk today, but Tanmay and Mudit passed you.",
-     "42960": "You passed Quseem and Kaushik today, but Tanmay passed you.",
-     "3323262": "You passed Quseem and Sahilk today, but Tanmay and Mudit passed you.",
-     "2557772": "You passed Saeel today, but Sahil and Tanmay passed you.",
-     "3234577": "You passed Sahilk and Saeel today, but Tanmay and Mudit passed you.",
-     "3479732": "You passed Saeel today, but Sahil and Tanmay passed you.",
-     "4558790": "You have passed Saeel, Sidharth and Soham today, with 7 players still to come.",
-     "2985014": "Sahil, Tanmay and Nihal passed you today, with Rúben your only pick still to play.",
-     "257074": "You have passed Sidharth, Soham and Nanik today, with your Wildcard in play.",
-     "32831": "You passed Sikander and Sahej today, but Rahul and Shahaan passed you.",
-     "2554077": "Isak is still to play as your armband, so your Small prizes berth depends on one late haul.",
-     "1541394": "Muharemović's 8 points have banked on your armband, and Shahaan is the one ahead of you today.",
-     "383029": "Muharemović has delivered 8 points on your armband, and your 47 points for the day have lifted you well up the table.",
-     "249619": "Calvert-Lewin's 7 points are banked on your armband, so you now need to hold off Shahaan and Vishva.",
-     "1662734": "N.Jackson is your armband and still to play at IPS v AVL, so your climb starts when that kicks off.",
-     "263779": "Calvert-Lewin's goal has paid off on your armband, and Gibbs-White's bench goal is the one that stings.",
-     "107315": "N.Jackson is still to come as your armband, so you can still climb past Tanmay, Nishit and Bhavin.",
-     "119217": "B.Fernandes has scored on your armband, and Vishva is the only manager ahead of you today.",
-     "4540238": "Calvert-Lewin's goal has banked on your armband, and Vishva is the only manager who has passed you today.",
-     "3214478": "N.Jackson is still to play as your armband at IPS v AVL, with Tanmay, Nishit and Bhavin all ahead of you.",
-     "480904": "N.Jackson is still to come as your armband, and Tanmay, Rahul and Shahaan have gone past you.",
-     "248721": "Isak is still to come as your armband at IPS v AVL, so Shahaan, Vishva and Mayuresh are the ones to chase.",
-     "2569620": "Calvert-Lewin's goal has paid off on your armband, and Mykolenko is the only player you still have to come.",
-     "6543092": "Rogers has scored 2 points on your armband, and Shahaan, Vishva and Mayuresh have all passed you.",
-     "3239284": "Calvert-Lewin's goal is doing the work on your armband, but Vishva and Kunaal have passed you.",
-     "698784": "Isak is still to come as your armband at IPS v AVL, and Shahaan and Vishva have gone past you.",
-     "3566356": "Isak is still to play as your armband at IPS v AVL, your chance to push back against Shahaan, Vishva and Mayuresh.",
-     "3560542": "Groß is still to come as your armband, and Shahaan and Vishva have passed you today.",
-     "6034028": "Silva is still to play as your armband, but Neto's assist went to your bench, so the finish matters.",
-     "119259": "N.Jackson is still to play as your armband, and Vishva and Kunaal have passed you today.",
-     "3404613": "Calvert-Lewin's goal is doing the work on your armband, and you have passed Abhimanyu, Sundar and Kashish today.",
-     "3654448": "Senesi is the only player you still have to play, and Vishva and Manav have passed you today.",
-     "5640988": "N.Jackson is still to come as your armband, and Vishva and Kunaal have passed you today.",
-     "4151180": "Haaland is still to play as your armband, and Shahaan, Vishva and Mayuresh have all passed you.",
-     "10821": "De Cuyper is still to play as your armband, and Shahaan, Vishva and Kunaal have passed you.",
-     "4683090": "Isak is your armband and still to play, and your Wildcard means your gameweek is still open.",
-     "57776": "Tavernier is your armband and still to play, and Affengruber is the only player left on your side.",
-     "4134138": "Isak is still to play as your captain, and Adit and Zishan have passed you today.",
-     "675013": "Vishva, Adit and Zishan have gone past you, and Isak is your last hope as armband when LEE v COV is already done.",
-     "3086063": "You have passed Abhishek Yerra, Kunal and Manu on a 21-point day, and your Coyle is the only player left for you alone.",
-     "2922453": "Calvert-Lewin's goal gave your armband 14 points, but S.M. has gone past you, so it's a close one.",
-     "10615": "Calvert-Lewin's goal is on your armband, and your -4 transfer has already paid for itself, which is a good sign.",
-     "4314690": "You've passed Akash and Suraj today on a 16-point day, but S.M. and Maanas have gone past you.",
-     "2868149": "Haaland is still to play as your armband, with Zishan, Adwait and Ajay past you today.",
-     "1443362": "Doku is the one player only you still have to come, and Haaland is your armband, with Zishan, Adwait and Ajay past you.",
-     "48343": "De Cuyper is still to play as your armband, and Zishan, Ajay and S.M. have all gone past you today.",
-     "1854010": "Haaland is still to play as your armband, and S.M., Abhishek Yerra and Maanas have passed you today.",
-     "6830291": "You have passed Krishnaji and Sajeet today on a 21-point day, but Maanas has gone past you.",
-     "26707": "Muñoz's assist is a point of pride from your side, with Isak still to play as your armband.",
-     "2037953": "Calvert-Lewin is on the pitch as your armband, and Strand Larsen is the one player only you still have to come, with a Free Hit on 33 points.",
-     "44532": "De Cuyper is still to play as your armband, and Umang has passed you today.",
-     "4592187": "Isak is still to play as your armband, and Maanas, Manu and S.M. have passed you today.",
-     "4372346": "Ødegaard is still to play as your armband, and Maanas, S.M. and Karan P Nanda have passed you today.",
-     "8603432": "Kayode's assist is yours alone to share with Tanish, and Haaland is still to play as your armband.",
-     "11673": "Bogle is on the pitch as your armband, but Umang and Ketan have passed you today.",
-     "2723973": "Calvert-Lewin is on the pitch as your armband, but Umang has passed you today.",
-     "907691": "Umang, Ketan and M have all passed you today, and Groß is still to play as your armband.",
-     "1737924": "Belloumi is still to play as your armband, and Stephen, Umang and Ketan have all passed you today.",
-     "5660348": "Groß is still to play as your armband, and you have passed Pranav while Umang and Ketan have passed you.",
-     "2680660": "Wirtz is still to play as your armband, and you have passed Pranav and Abu today.",
-     "1967440": "Calvert-Lewin is on the pitch as your armband, and Leeds v Coventry will decide your climb on a 27-point day.",
-     "686561": "Haaland is still to play as your armband, and Umang, Ketan and M have passed you today.",
-     "3298199": "Pedro Porro is your armband and still to play, with Umang, Ketan and M having passed you today, so there is plenty to chase.",
-     "2424472": "Haaland is your armband and still to play, and Umang, M and Arnav have all gone past you today.",
-     "174952": "Umang, M and Arnav have passed you today, but King is the one player only you still have to play.",
-     "3350036": "Your N.Jackson armband is still to play at IPS v AVL, and Leno is the one player only you have left.",
-     "8779992": "You have passed Sanket Khandekar, Chander and Vivek today, and N.Jackson on your armband is still to come.",
-     "699330": "Umang, Swapnil and Avinash have passed you today, and N.Jackson on your armband kicks off at IPS v AVL.",
-     "1497357": "Calvert-Lewin on your armband has scored 14 points with the armband, and Robinson is the one player only you still have to play.",
-     "4616626": "Kartik passed you today, and Mitchell is the one player only you still have to play.",
-     "3794959": "Kartik and Monty have passed you today, but N.Jackson on your armband is still to come, with Kudus your last player.",
-     "5734029": "Evanilson on your armband is still to play, and Monty and Kartik have passed you today, so every goal counts from here.",
-     "1474501": "Haaland on your armband is still to play, and Monty and Kartik have passed you today, with O'Nien your only player left.",
-     "4905114": "N.Jackson on your armband is still to play, and Monty and Kartik have passed you today, so the chase is on.",
-     "3942185": "Calvert-Lewin on your armband has scored and is worth 14 points, and you've passed Sourabh, Varun and Vinil today.",
-     "4800825": "Rogers on your armband has already scored, and Sanket Nahata has passed you today.",
-     "1183002": "You have passed Vinil today, but Sanket Nahata has passed you, and Haaland on your armband is still to play.",
-     "358907": "Sanket Nahata and Varun have passed you today, and Rogers has already scored on your armband.",
-     "4439544": "Your team was as high as 106th today and is now 107th, with Haaland on your armband still to play.",
-     "6571548": "White is your only player left, and Haaland on your armband is still to come, with Krishna just above you."
-    },
-    "ts": "2026-11-28T17:32:11Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:i:0-0|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "305234": 1,
-     "13978": 2,
-     "5949580": 3,
-     "3949616": 4,
-     "1273065": 5,
-     "3991082": 6,
-     "4722308": 6,
-     "136653": 8,
-     "2671682": 9,
-     "1312692": 10,
-     "3219276": 10,
-     "1325491": 12,
-     "2429776": 13,
-     "780469": 13,
-     "1902223": 15,
-     "1305406": 16,
-     "573491": 17,
-     "5685525": 18,
-     "393940": 19,
-     "710718": 20,
-     "18991": 21,
-     "42960": 22,
-     "3323262": 22,
-     "2557772": 24,
-     "3234577": 25,
-     "3479732": 26,
-     "4558790": 27,
-     "2985014": 28,
-     "257074": 29,
-     "2554077": 30,
-     "32831": 30,
-     "1541394": 32,
-     "383029": 33,
-     "13951": 34,
-     "1662734": 34,
-     "249619": 34,
-     "107315": 37,
-     "263779": 37,
-     "119217": 39,
-     "4540238": 40,
-     "1425044": 40,
-     "3214478": 42,
-     "480904": 42,
-     "248721": 44,
-     "2569620": 45,
-     "6543092": 46,
-     "3239284": 47,
-     "698784": 48,
-     "3566356": 49,
-     "3560542": 50,
-     "119259": 51,
-     "3404613": 51,
-     "6034028": 51,
-     "3654448": 54,
-     "5640988": 54,
-     "4151180": 56,
-     "10821": 57,
-     "4683090": 58,
-     "57776": 59,
-     "4134138": 59,
-     "2119331": 61,
-     "675013": 61,
-     "3086063": 63,
-     "2922453": 64,
-     "10615": 64,
-     "4314690": 66,
-     "2932096": 66,
-     "2868149": 68,
-     "1443362": 68,
-     "48343": 70,
-     "1854010": 71,
-     "6830291": 72,
-     "26707": 73,
-     "3389995": 74,
-     "4632544": 74,
-     "2037953": 76,
-     "438967": 76,
-     "4592187": 78,
-     "44532": 78,
-     "4372346": 80,
-     "8603432": 81,
-     "11673": 81,
-     "2723973": 83,
-     "1737924": 84,
-     "5660348": 84,
-     "907691": 84,
-     "4811914": 87,
-     "2680660": 87,
-     "1967440": 89,
-     "686561": 90,
-     "2424472": 91,
-     "3298199": 91,
-     "174952": 93,
-     "3350036": 93,
-     "8779992": 95,
-     "699330": 95,
-     "4616626": 97,
-     "1497357": 97,
-     "5734029": 99,
-     "3794959": 99,
-     "1474501": 101,
-     "4905114": 102,
-     "3942185": 103,
-     "4800825": 104,
-     "1183002": 105,
-     "358907": 106,
-     "4439544": 107,
-     "7613031": 108,
-     "4527650": 109,
-     "6571548": 110,
-     "531033": 111,
-     "6598615": 112,
-     "9531391": 113
-    },
-    "totals": {
-     "305234": 771,
-     "13978": 766,
-     "5949580": 764,
-     "3949616": 759,
-     "1273065": 757,
-     "3991082": 754,
-     "4722308": 754,
-     "136653": 752,
-     "2671682": 750,
-     "1312692": 748,
-     "3219276": 748,
-     "1325491": 746,
-     "2429776": 740,
-     "780469": 740,
-     "1902223": 739,
-     "1305406": 738,
-     "573491": 734,
-     "5685525": 733,
-     "393940": 732,
-     "710718": 730,
-     "18991": 729,
-     "42960": 728,
-     "3323262": 728,
-     "2557772": 727,
-     "3234577": 726,
-     "3479732": 725,
-     "4558790": 723,
-     "2985014": 721,
-     "257074": 720,
-     "2554077": 718,
-     "32831": 718,
-     "1541394": 717,
-     "383029": 715,
-     "13951": 713,
-     "1662734": 713,
-     "249619": 713,
-     "107315": 711,
-     "263779": 711,
-     "119217": 710,
-     "4540238": 709,
-     "1425044": 709,
-     "3214478": 708,
-     "480904": 708,
-     "248721": 707,
-     "2569620": 706,
-     "6543092": 705,
-     "3239284": 703,
-     "698784": 700,
-     "3566356": 698,
-     "3560542": 697,
-     "119259": 696,
-     "3404613": 696,
-     "6034028": 696,
-     "3654448": 694,
-     "5640988": 694,
-     "4151180": 692,
-     "10821": 690,
-     "4683090": 688,
-     "57776": 687,
-     "4134138": 687,
-     "2119331": 686,
-     "675013": 686,
-     "3086063": 685,
-     "2922453": 684,
-     "10615": 684,
-     "4314690": 682,
-     "2932096": 682,
-     "2868149": 680,
-     "1443362": 680,
-     "48343": 679,
-     "1854010": 678,
-     "6830291": 677,
-     "26707": 675,
-     "3389995": 674,
-     "4632544": 674,
-     "2037953": 671,
-     "438967": 671,
-     "4592187": 669,
-     "44532": 669,
-     "4372346": 668,
-     "8603432": 666,
-     "11673": 666,
-     "2723973": 664,
-     "1737924": 658,
-     "5660348": 658,
-     "907691": 658,
-     "4811914": 655,
-     "2680660": 655,
-     "1967440": 653,
-     "686561": 652,
-     "2424472": 651,
-     "3298199": 651,
-     "174952": 647,
-     "3350036": 647,
-     "8779992": 642,
-     "699330": 642,
-     "4616626": 637,
-     "1497357": 637,
-     "5734029": 635,
-     "3794959": 635,
-     "1474501": 633,
-     "4905114": 632,
-     "3942185": 619,
-     "4800825": 618,
-     "1183002": 617,
-     "358907": 613,
-     "4439544": 612,
-     "7613031": 594,
-     "4527650": 591,
-     "6571548": 580,
-     "531033": 559,
-     "6598615": 550,
-     "9531391": 525
-    },
-    "ga": {
-     "87": [
-      1,
-      0
-     ],
-     "88": [
-      0,
-      1
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "201": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "480": [
-      2,
-      0
-     ]
-    },
-    "you_full_ts": "2026-11-28T17:32:11Z",
-    "next": {
-     "ko": "2026-11-29T12:00:00Z",
-     "match": "EVE v LIV"
-    }
    }
   ],
   "desk_day": {
@@ -68052,7 +68092,7 @@
     "9531391": 113
    }
   },
-  "desk_last_ok": "2026-11-28T19:22:05Z",
+  "desk_last_ok": "2026-11-28T19:32:40Z",
   "plots_v_tries": {
    "6": 2,
    "7": 1,
@@ -68123,43 +68163,36 @@
   ],
   "plots": [
    {
-    "id": "underdog:4722308",
-    "title": "Climb Hits a Wall",
+    "id": "title",
+    "title": "Neol Seizes The Crown",
     "status": "Twist",
-    "text": "Biswadeep has dropped from 7th to 9th of 113 managers this week, after climbing from 85th in GW1. The top-5 push has stalled, and the 76 places gained so far are still the story.",
-    "next": "Does Biswadeep's climb resume next week?",
+    "text": "Neol has taken the lead for the first time in this run, 773 to 768 over Yash Bhatia. Rajat Arora, who led for 5 weeks, is now third, 7 points back.",
+    "next": "5 points. That's all.",
     "who": [
-     4722308
+     305234,
+     13978
     ],
-    "kind": "underdog",
-    "episode": 3,
+    "kind": "title race",
+    "episode": 2,
     "gw": 12,
-    "ts": "2026-11-27T22:05:13Z",
-    "question": "How high can Biswadeep go?",
+    "ts": "2026-11-28T19:32:40Z",
+    "question": "Who can hold the crown?",
     "line": [
      [
-      "GW3",
-      "18th"
-     ],
-     [
-      "GW5",
-      "39th"
-     ],
-     [
-      "GW7",
-      "16th"
-     ],
-     [
       "GW9",
-      "11th"
+      "Rajat"
+     ],
+     [
+      "GW10",
+      "Rajat"
      ],
      [
       "GW11",
-      "7th"
+      "Rajat"
      ],
      [
       "GW12",
-      "9th"
+      "Neol"
      ]
     ],
     "since": 10,
@@ -68167,17 +68200,17 @@
    },
    {
     "id": "slump:10615",
-    "title": "Stuck in the Slump",
+    "title": "Maanas Stuck Below Average",
     "status": "Building",
-    "text": "Maanas has now been below the league average for 7 weeks in a row. This week's 36 wiped out the recovery to 55 in GW10 and matched the GW5 total.",
-    "next": "Can Maanas finally break out of the slump?",
+    "text": "Maanas has now been below the league average for 7 weeks in a row. This week's 36 wiped out the recovery to 55 from GW10 and matched the GW5 total.",
+    "next": "",
     "who": [
      10615
     ],
     "kind": "slump",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-27T22:05:13Z",
+    "ts": "2026-11-28T19:32:40Z",
     "question": "Can Maanas snap out of it?",
     "line": [
      [
@@ -68205,73 +68238,36 @@
     "streak": 7
    },
    {
-    "id": "gold",
-    "title": "Level on the Last Spot",
+    "id": "chase:4558790",
+    "title": "Rahul Cuts The Gap",
     "status": "Heating up",
-    "text": "Karan Singh holds the 9th and final top-prize place, with Biswadeep first out and level on points. Utkarsh has just come into the zone this week, adding fresh pressure.",
-    "next": "",
+    "text": "Rahul has slashed the deficit to Quseem from 29 points last week to just 2 this gameweek. The chase has gone from distant to a single gameweek's swing away.",
+    "next": "2 points. That's all.",
     "who": [
-     1902223,
-     4722308,
-     3949616
-    ],
-    "kind": "zone line",
-    "episode": 3,
-    "gw": 12,
-    "ts": "2026-11-27T22:05:13Z",
-    "question": "Who holds the last big-prize place?",
-    "line": [
-     [
-      "GW9",
-      "Biswadeep +13"
-     ],
-     [
-      "GW10",
-      "Biswadeep +16"
-     ],
-     [
-      "GW11",
-      "level"
-     ],
-     [
-      "GW12",
-      "level"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
-    "id": "chase:780469",
-    "title": "Sahil Nearly There",
-    "status": "Heating up",
-    "text": "Sahil has cut Quseem's lead from 41 points in GW9 to just 1 point now. The chase has gone from a distant prospect to a single result away.",
-    "next": "1 point. That's all Sahil needs to overtake.",
-    "who": [
-     780469,
+     4558790,
      2557772
     ],
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-27T22:05:13Z",
-    "question": "Can Sahil catch Quseem?",
+    "ts": "2026-11-28T19:32:40Z",
+    "question": "Can Rahul catch Quseem?",
     "line": [
      [
       "GW9",
-      "Quseem +41"
+      "Quseem +40"
      ],
      [
       "GW10",
-      "Quseem +15"
+      "Quseem +36"
      ],
      [
       "GW11",
-      "Quseem +12"
+      "Quseem +29"
      ],
      [
       "GW12",
-      "Quseem +1"
+      "Quseem +2"
      ]
     ],
     "since": 12,
@@ -68279,10 +68275,10 @@
    },
    {
     "id": "ghosts",
-    "title": "Silence Continues",
+    "title": "4 Managers Still Silent",
     "status": "Building",
-    "text": "Aritra, Rohan, Janak and Janit remain inactive, and Aritra now sits 111th of 113 managers. That is far from his best of 62nd this season.",
-    "next": "If they return, Aritra could start to claw back ground.",
+    "text": "Aritra, Rohan, Janak and Janit have all gone inactive, with Aritra sliding to 111th. His best finish this season was 62nd, and the silence continues.",
+    "next": "",
     "who": [
      531033,
      6598615,
@@ -68292,17 +68288,59 @@
     "kind": "ghosts",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-27T22:05:13Z",
+    "ts": "2026-11-28T19:32:40Z",
     "question": "Will the ghosts ever wake up?",
     "line": [],
     "since": 11,
     "streak": null
+   },
+   {
+    "id": "champions",
+    "title": "Cherag Holds The Champions' Flag",
+    "status": "Building",
+    "text": "Cherag remains the best-placed former champion in 10th, ahead of Kunaal in 41st and Zorawar in 44th. Kunaal has the most titles of the group with 4.",
+    "next": "2 titles. Can Cherag add a third?",
+    "who": [
+     119217,
+     3219276,
+     698784,
+     42960
+    ],
+    "kind": "former champions",
+    "episode": 3,
+    "gw": 12,
+    "ts": "2026-11-28T19:32:40Z",
+    "question": "Can a former champion win it again?",
+    "line": [
+     [
+      "GW8",
+      "3rd"
+     ],
+     [
+      "GW9",
+      "4th"
+     ],
+     [
+      "GW10",
+      "10th"
+     ],
+     [
+      "GW11",
+      "12th"
+     ],
+     [
+      "GW12",
+      "10th"
+     ]
+    ],
+    "since": 10,
+    "streak": null
    }
   ],
-  "plots_ts": "",
+  "plots_ts": "2026-11-28T19:32:40Z",
   "plots_key": "12:live",
   "plots_v": 8,
-  "plots_sig": "86971c34c430",
+  "plots_sig": "683463cbbde4",
   "gaffer_draft": {
    "gw": 11,
    "v": 3,
@@ -75740,7 +75778,7 @@
   }
  },
  "checks": {
-  "ts": "2026-11-28T19:22:05Z",
+  "ts": "2026-11-28T19:32:40Z",
   "issues": [],
   "page": []
  },
@@ -75753,6 +75791,13 @@
     "title": "Arora Stretches Clear",
     "text": "Rajat Arora leads Neol 734 to 716, a gap of 18 after it grew from 16 last gameweek. Third-placed Aryan Khamankar sits 27 points off the top, and Arora has now led for 4 weeks running.",
     "next": "If Arora's lead keeps growing, the chasing pack may need a major swing to catch up."
+   },
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Neol Seizes The Crown",
+    "text": "Neol has taken the lead for the first time in this run, 773 to 768 over Yash Bhatia. Rajat Arora, who led for 5 weeks, is now third, 7 points back.",
+    "next": "5 points. That's all."
    }
   ],
   "underdog:4722308": [
@@ -75823,6 +75868,13 @@
     "title": "Cherag Leads The Champions",
     "text": "Cherag remains the best-placed former champion in 10th, with 2 titles. Kunaal, who has 4 titles, is 49th, while Zorawar sits 36th and Bhavin 34th.",
     "next": "Cherag could push further up the table, but the other former champions have a long way to climb."
+   },
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Cherag Holds The Champions' Flag",
+    "text": "Cherag remains the best-placed former champion in 10th, ahead of Kunaal in 41st and Zorawar in 44th. Kunaal has the most titles of the group with 4.",
+    "next": "2 titles. Can Cherag add a third?"
    }
   ],
   "chase:3991082": [
@@ -75851,10 +75903,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Stuck in the Slump",
-    "text": "Maanas has now been below the league average for 7 weeks in a row. This week's 36 wiped out the recovery to 55 in GW10 and matched the GW5 total.",
-    "next": "Can Maanas finally break out of the slump?"
+    "day": "2026-11-28",
+    "title": "Maanas Stuck Below Average",
+    "text": "Maanas has now been below the league average for 7 weeks in a row. This week's 36 wiped out the recovery to 55 from GW10 and matched the GW5 total.",
+    "next": ""
    }
   ],
   "rivalry:107315-780469": [
@@ -75912,10 +75964,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Silence Continues",
-    "text": "Aritra, Rohan, Janak and Janit remain inactive, and Aritra now sits 111th of 113 managers. That is far from his best of 62nd this season.",
-    "next": "If they return, Aritra could start to claw back ground."
+    "day": "2026-11-28",
+    "title": "4 Managers Still Silent",
+    "text": "Aritra, Rohan, Janak and Janit have all gone inactive, with Aritra sliding to 111th. His best finish this season was 62nd, and the silence continues.",
+    "next": ""
    }
   ],
   "chase:780469": [
@@ -75925,6 +75977,15 @@
     "title": "Sahil Nearly There",
     "text": "Sahil has cut Quseem's lead from 41 points in GW9 to just 1 point now. The chase has gone from a distant prospect to a single result away.",
     "next": "1 point. That's all Sahil needs to overtake."
+   }
+  ],
+  "chase:4558790": [
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Rahul Cuts The Gap",
+    "text": "Rahul has slashed the deficit to Quseem from 29 points last week to just 2 this gameweek. The chase has gone from distant to a single gameweek's swing away.",
+    "next": "2 points. That's all."
    }
   ]
  },
@@ -77742,11 +77803,6 @@
     "sig": "172442b1d4",
     "file": "share/live/gw12-p480-172442b1d4.png"
    },
-   "p156": {
-    "key": "d12:regret:156:0:2",
-    "sig": "9fae0d2221",
-    "file": "share/live/gw12-p156-9fae0d2221.png"
-   },
    "p40": {
     "key": "d12:capflop:40",
     "sig": "226d0b4d43",
@@ -77786,6 +77842,11 @@
     "key": "d12:regret:591:0:1",
     "sig": "5b62c5bf1c",
     "file": "share/live/gw12-p591-5b62c5bf1c.png"
+   },
+   "p166": {
+    "key": "d12:capflop:166",
+    "sig": "e02811f780",
+    "file": "share/live/gw12-p166-e02811f780.png"
    }
   }
  },
@@ -77931,9 +77992,9 @@
     "label": "Top prizes line",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    }
   ],
@@ -78056,9 +78117,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      }
     ]
@@ -78111,9 +78172,9 @@
       "player": "Raya"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      }
     ]
@@ -78263,9 +78324,9 @@
       "player": "Justin"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "McGinn"
      }
     ]
@@ -78996,9 +79057,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      },
      {
@@ -79128,9 +79189,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Suzuki"
      },
      {
@@ -79267,9 +79328,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      },
      {
@@ -79453,9 +79514,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Alysson"
      },
      {
@@ -79707,9 +79768,9 @@
       "player": "Bogle"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      }
     ]
@@ -79931,9 +79992,9 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Diop"
      }
     ]
@@ -79959,9 +80020,9 @@
       "player": "Pedro Porro"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      }
     ]
@@ -80499,9 +80560,9 @@
     "text": "Anurag's dream week: if their captain N.Jackson and Silva both haul, Anurag could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -80575,9 +80636,9 @@
     "text": "Sahilk's dream week: if N.Jackson hauls, Sahilk could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -80620,9 +80681,9 @@
     "text": "Adrian's dream week: if N.Jackson and Silva both haul, Adrian could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -80721,9 +80782,9 @@
     "text": "Sahej's dream week: if their captain N.Jackson and Verbruggen both haul, Sahej could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -80803,9 +80864,9 @@
     "text": "Sikander's dream week: if N.Jackson hauls, Sikander could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -80949,9 +81010,9 @@
     "text": "Nehal's dream week: if their captain N.Jackson hauls, Nehal could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81019,9 +81080,9 @@
     "text": "Kabeerr's dream week: if N.Jackson hauls, Kabeerr could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81104,9 +81165,9 @@
     "text": "Abhimanyu's dream week: if their captain N.Jackson hauls, Abhimanyu could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81194,9 +81255,9 @@
     "text": "Amar's dream week: if N.Jackson and Konsa both haul, Amar could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -81237,9 +81298,9 @@
     "text": "Rishab's dream week: if N.Jackson and their captain Isak both haul, Rishab could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -81335,9 +81396,9 @@
     "text": "Ajay's dream week: if N.Jackson hauls, Ajay could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81523,9 +81584,9 @@
     "text": "S.M.'s dream week: if N.Jackson hauls, S.M. could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81635,9 +81696,9 @@
       "player": "Wirtz"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81820,9 +81881,9 @@
     "text": "Pratik's dream week: if N.Jackson hauls, Pratik could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -81857,9 +81918,9 @@
     "text": "Avinash's dream week: if N.Jackson and Pedro Porro both haul, Avinash could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -81938,9 +81999,9 @@
     "text": "Chander's dream week: if N.Jackson hauls, Chander could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -82125,9 +82186,9 @@
     "text": "Krishna's dream week: if N.Jackson hauls, Krishna could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]

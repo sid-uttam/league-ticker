@@ -9425,6 +9425,26 @@
  ],
  "stories": [
   {
+   "key": "d12:capflop:166",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "N.Jackson blanks. 6 armbands wasted",
+   "body": "6 of you captained him and got 4 (6 on Triple Captain). The 18 who went elsewhere just gained ground.",
+   "stat": "6 captained him",
+   "score": 78,
+   "who": [
+    3234443,
+    3504829,
+    3991082,
+    4979869,
+    5703947,
+    8893621
+   ],
+   "ts": "2026-11-28T19:34:17Z",
+   "gw": 12,
+   "img": "share/live/gw12-p166-606b045170.png"
+  },
+  {
    "key": "d12:regret:53:0:1",
    "kind": "live",
    "tag": "Bench",
@@ -10084,7 +10104,8 @@
   "l12:lead:3991082:754",
   "d12:onpitch:53",
   "d12:onpitch:259",
-  "d12:regret:53:0:1"
+  "d12:regret:53:0:1",
+  "d12:capflop:166"
  ],
  "done": [
   "deadline:11",
@@ -11362,7 +11383,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-28T19:23:15Z",
+ "updated": "2026-11-28T19:34:17Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -11421,7 +11442,7 @@
    "1979363": "You are 14th on 629 after a 22 week, 3 behind Parth. Aarin sits 3 behind you, so a fightback is needed."
   },
   "key": "12:live",
-  "ts": "2026-11-28T17:54:04Z",
+  "ts": "2026-11-28T19:34:17Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -11431,14 +11452,14 @@
     "plots": 3
    },
    "12": {
-    "in": 750650,
-    "out": 150441,
-    "calls": 68,
-    "refreshes": 10,
-    "desks": 23,
-    "desk_in": 404979,
-    "desk_out": 123631,
-    "plots": 1
+    "in": 814016,
+    "out": 162010,
+    "calls": 74,
+    "refreshes": 11,
+    "desks": 24,
+    "desk_in": 429785,
+    "desk_out": 131101,
+    "plots": 2
    }
   },
   "plots_v_tries": {
@@ -11446,18 +11467,54 @@
   },
   "plots": [
    {
+    "id": "title",
+    "title": "Sukrut's lead on a knife-edge",
+    "status": "Heating up",
+    "text": "Sukrut leads Aditya Dalal 758 to 755, a gap of just 3 after being 24 ahead in GW11. Sukrut has been top before this run, and the lead has changed hands 5 times this season, with Prerana 28 back in third.",
+    "next": "3 points separate the top 2.",
+    "who": [
+     3991082,
+     6543415
+    ],
+    "kind": "title race",
+    "episode": 1,
+    "gw": 12,
+    "ts": "2026-11-28T19:34:17Z",
+    "question": "Can anyone stop Sukrut?",
+    "line": [
+     [
+      "GW9",
+      "Sukrut"
+     ],
+     [
+      "GW10",
+      "Sukrut"
+     ],
+     [
+      "GW11",
+      "Sukrut"
+     ],
+     [
+      "GW12",
+      "Sukrut"
+     ]
+    ],
+    "since": 12,
+    "streak": null
+   },
+   {
     "id": "bench:2784861",
-    "title": "Bench Points Keep Piling Up",
+    "title": "Team sheet trouble continues",
     "status": "Building",
-    "text": "Atharva Kshirsagar has left 216 points on the bench this season, more than double the league average of 84. The team sheet is still costing him more than almost anyone else in the league.",
-    "next": "Will the right 11 ever arrive?",
+    "text": "Atharva Kshirsagar has left 216 points on the bench this season, against a league average of 84. Every gameweek is another chance to pick the right 11, and so far none has been enough.",
+    "next": "Will the next team sheet finally be right?",
     "who": [
      2784861
     ],
     "kind": "bench curse",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-27T22:06:50Z",
+    "ts": "2026-11-28T19:34:17Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -11465,17 +11522,17 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Aryamann Climbs Into the Top 4",
-    "status": "Heating up",
-    "text": "Aryamann has risen from 20th in GW2 to 4th now, 16 places in total. He was 7th in GW10, so the climb has been picking up pace in recent weeks.",
-    "next": "Rank 4 of 24. Could the podium be next?",
+    "title": "Aryamann keeps on climbing",
+    "status": "Building",
+    "text": "Aryamann has risen from 20th in GW2 to 4th now, a climb of 16 places. He went from 7th in GW10 to 4th by GW12, and his path up the table is still going.",
+    "next": "",
     "who": [
      3504829
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-27T22:06:50Z",
+    "ts": "2026-11-28T19:34:17Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
@@ -11508,17 +11565,17 @@
    },
    {
     "id": "hot:6543415",
-    "title": "8 Weeks and Counting",
-    "status": "Building",
-    "text": "Aditya Dalal's streak of 8 weeks above the league average is still alive. The 37 points in GW11 was the lowest score of the run, and the next gameweek will show whether that was a blip.",
-    "next": "",
+    "title": "Streak survives a scare",
+    "status": "Heating up",
+    "text": "Aditya Dalal's run of 8 weeks above the league average is still alive, even after a low of 37 points in GW11. The streak now depends on whether that dip was a one-off.",
+    "next": "37 points is the number to beat.",
     "who": [
      6543415
     ],
     "kind": "hot streak",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-27T22:06:50Z",
+    "ts": "2026-11-28T19:34:17Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -11546,82 +11603,46 @@
     "streak": 8
    },
    {
-    "id": "title",
-    "title": "Sukrut's Lead Keeps Growing",
-    "status": "Building",
-    "text": "Sukrut leads Aditya Dalal by 26 points, up from 24 in GW11. The lead has changed hands 5 times this season, and Prerana sits 27 points behind the leader.",
-    "next": "Prerana is 27 behind. Anyone got an answer?",
-    "who": [
-     3991082,
-     6543415
-    ],
-    "kind": "title race",
-    "episode": 1,
-    "gw": 12,
-    "ts": "2026-11-27T22:06:50Z",
-    "question": "Can anyone stop Sukrut?",
-    "line": [
-     [
-      "GW9",
-      "Sukrut"
-     ],
-     [
-      "GW10",
-      "Sukrut"
-     ],
-     [
-      "GW11",
-      "Sukrut"
-     ],
-     [
-      "GW12",
-      "Sukrut"
-     ]
-    ],
-    "since": 12,
-    "streak": null
-   },
-   {
-    "id": "gold",
-    "title": "Fighting for the Last Gold",
+    "id": "chase:5703947",
+    "title": "Arya cuts the gap",
     "status": "Heating up",
-    "text": "Aryamann holds the last Gold spot, with Anuj first out and a gap of 4. Anuj has spent 3 of the last 5 weeks in the zone to Aryamann's 2, so the spot is up for grabs.",
-    "next": "If Anuj wins one more week, the spot could change hands.",
+    "text": "Arya has closed from 42 behind Aryan in GW9 to just 2 behind now. Each week the gap has shrunk, and the chase is now down to the wire.",
+    "next": "2 points. That's all.",
     "who": [
-     3504829,
-     2994764
+     5703947,
+     1310155
     ],
-    "kind": "zone line",
+    "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-27T22:06:50Z",
-    "question": "Who holds the last Gold spot?",
+    "ts": "2026-11-28T19:34:17Z",
+    "question": "Can Arya catch Aryan?",
     "line": [
      [
       "GW9",
-      "Anuj +13"
+      "Aryan +42"
      ],
      [
       "GW10",
-      "Anuj +18"
+      "Aryan +28"
      ],
      [
       "GW11",
-      "Aryamann +6"
+      "Aryan +11"
      ],
      [
       "GW12",
-      "Aryamann +4"
+      "Aryan +2"
      ]
     ],
     "since": 12,
     "streak": null
    }
   ],
-  "plots_ts": "2026-11-27T22:06:50Z",
+  "plots_ts": "2026-11-28T19:34:17Z",
   "plots_key": "12:live",
   "plots_v": 8,
-  "plots_sig": "f78cbdbfc977",
+  "plots_sig": "a0c8b89c414a",
   "gaffer_draft": {
    "gw": 11,
    "v": 3,
@@ -13735,6 +13756,12 @@
     "3188980": 23,
     "10320954": 24
    }
+  },
+  "desk_try": {
+   "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
+   "ts": "2026-11-28T19:34:17Z",
+   "draft": "N.Jackson blanks, leaving 6 armbands wasted at 4 points each | **N.Jackson blanked with just 2 points**, leaving 6 managers' armbands wasted at 4 points each. The 18 who went elsewhere gained ground, and Arya's Triple Captain on him was worth just 6. **Sukrut leads Aditya Dalal by 3 points**, with **Vuskovic and Silva** still to play for Sukrut alone.",
+   "why": "fact-check: ['headline', 'you:3504829']"
   }
  },
  "plot_log": {
@@ -13748,10 +13775,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "8 Weeks and Counting",
-    "text": "Aditya Dalal's streak of 8 weeks above the league average is still alive. The 37 points in GW11 was the lowest score of the run, and the next gameweek will show whether that was a blip.",
-    "next": ""
+    "day": "2026-11-28",
+    "title": "Streak survives a scare",
+    "text": "Aditya Dalal's run of 8 weeks above the league average is still alive, even after a low of 37 points in GW11. The streak now depends on whether that dip was a one-off.",
+    "next": "37 points is the number to beat."
    }
   ],
   "bench:2784861": [
@@ -13764,10 +13791,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Bench Points Keep Piling Up",
-    "text": "Atharva Kshirsagar has left 216 points on the bench this season, more than double the league average of 84. The team sheet is still costing him more than almost anyone else in the league.",
-    "next": "Will the right 11 ever arrive?"
+    "day": "2026-11-28",
+    "title": "Team sheet trouble continues",
+    "text": "Atharva Kshirsagar has left 216 points on the bench this season, against a league average of 84. Every gameweek is another chance to pick the right 11, and so far none has been enough.",
+    "next": "Will the next team sheet finally be right?"
    }
   ],
   "underdog:3504829": [
@@ -13780,10 +13807,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Aryamann Climbs Into the Top 4",
-    "text": "Aryamann has risen from 20th in GW2 to 4th now, 16 places in total. He was 7th in GW10, so the climb has been picking up pace in recent weeks.",
-    "next": "Rank 4 of 24. Could the podium be next?"
+    "day": "2026-11-28",
+    "title": "Aryamann keeps on climbing",
+    "text": "Aryamann has risen from 20th in GW2 to 4th now, a climb of 16 places. He went from 7th in GW10 to 4th by GW12, and his path up the table is still going.",
+    "next": ""
    }
   ],
   "chase:3234443": [
@@ -13798,10 +13825,10 @@
   "title": [
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Sukrut's Lead Keeps Growing",
-    "text": "Sukrut leads Aditya Dalal by 26 points, up from 24 in GW11. The lead has changed hands 5 times this season, and Prerana sits 27 points behind the leader.",
-    "next": "Prerana is 27 behind. Anyone got an answer?"
+    "day": "2026-11-28",
+    "title": "Sukrut's lead on a knife-edge",
+    "text": "Sukrut leads Aditya Dalal 758 to 755, a gap of just 3 after being 24 ahead in GW11. Sukrut has been top before this run, and the lead has changed hands 5 times this season, with Prerana 28 back in third.",
+    "next": "3 points separate the top 2."
    }
   ],
   "gold": [
@@ -13811,6 +13838,15 @@
     "title": "Fighting for the Last Gold",
     "text": "Aryamann holds the last Gold spot, with Anuj first out and a gap of 4. Anuj has spent 3 of the last 5 weeks in the zone to Aryamann's 2, so the spot is up for grabs.",
     "next": "If Anuj wins one more week, the spot could change hands."
+   }
+  ],
+  "chase:5703947": [
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Arya cuts the gap",
+    "text": "Arya has closed from 42 behind Aryan in GW9 to just 2 behind now. Each week the gap has shrunk, and the chase is now down to the wire.",
+    "next": "2 points. That's all."
    }
   ]
  },
@@ -13851,6 +13887,11 @@
     "key": "d12:regret:53:0:1",
     "sig": "b8100aa6a6",
     "file": "share/live/gw12-p53-b8100aa6a6.png"
+   },
+   "p166": {
+    "key": "d12:capflop:166",
+    "sig": "606b045170",
+    "file": "share/live/gw12-p166-606b045170.png"
    }
   }
  },
@@ -14529,7 +14570,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-11-28T19:23:15Z",
+  "ts": "2026-11-28T19:34:17Z",
   "issues": [],
   "page": []
  },
@@ -15024,9 +15065,9 @@
     "text": "Arya's dream week: if their captain N.Jackson hauls, Arya could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -15061,9 +15102,9 @@
     "text": "Sujal's dream week: if N.Jackson and Konsa both haul, Sujal could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      },
      {
@@ -15118,9 +15159,9 @@
     "text": "Sudev's dream week: if N.Jackson hauls, Sudev could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]

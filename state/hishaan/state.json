@@ -8482,6 +8482,26 @@
  },
  "stories": [
   {
+   "key": "d12:capflop:166",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "N.Jackson blanks. 6 armbands wasted",
+   "body": "6 of you captained him and got 4. The 20 who went elsewhere just gained ground.",
+   "stat": "6 captained him",
+   "score": 78,
+   "who": [
+    1921902,
+    2687116,
+    3506595,
+    4487775,
+    6159011,
+    6892917
+   ],
+   "ts": "2026-11-28T19:35:25Z",
+   "gw": 12,
+   "img": "share/live/gw12-p166-70ce87e6ab.png"
+  },
+  {
    "key": "d12:regret:305:1:0",
    "kind": "live",
    "tag": "Bench",
@@ -10891,7 +10911,8 @@
   "d12:bought:53:0:1",
   "d12:regret:305:1:0",
   "z12:6159011:tin",
-  "z12:865376:tin"
+  "z12:865376:tin",
+  "d12:capflop:166"
  ],
  "done": [
   "deadline:10",
@@ -11975,7 +11996,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-11-28T19:23:49Z",
+ "updated": "2026-11-28T19:35:25Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 774 after 52 this week, with Nikhil 17 behind. Keep an eye on Haaland's armband and Calafiori, who you don't own but many others do.",
@@ -12006,7 +12027,7 @@
    "6051923": "You are 26th on 613 after 29 this week, 4 behind Bella. Ice Cold is the tag hanging over you, so look for a comeback."
   },
   "key": "12:live",
-  "ts": "2026-11-28T18:54:41Z",
+  "ts": "2026-11-28T19:35:25Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -12029,17 +12050,139 @@
     "plots": 5
    },
    "12": {
-    "in": 900552,
-    "out": 170340,
-    "calls": 73,
-    "refreshes": 12,
-    "desks": 24,
-    "desk_in": 469814,
-    "desk_out": 138582,
-    "plots": 1
+    "in": 968420,
+    "out": 180564,
+    "calls": 79,
+    "refreshes": 13,
+    "desks": 25,
+    "desk_in": 497619,
+    "desk_out": 144643,
+    "plots": 2
    }
   },
   "desks": [
+   {
+    "headline": "N.Jackson blanks and 6 armbands are wasted",
+    "text": "N.Jackson blanked for IPS with **2 points**, wasting **6 armbands** for managers who captained him, while the 20 who went elsewhere gained ground. At the top, Matt leads Deepak by **13 points**, with Matt still to play 9 players including De Cuyper's armband, while Deepak has 7 left.",
+    "you": {
+     "3029346": "Benching Manzambi is the call that needs answering, as he has set up a goal for IPS.",
+     "2321301": "Deepak has passed you today. Davis scored 9 points after your bench call.",
+     "1921902": "Deepak has passed you today, and Chandru sits 9 points behind you in the table.",
+     "2687116": "You have passed Sunny today, but Deepak passed you. Your new signing Manzambi has 9 points including an assist.",
+     "3344797": "You have passed Amit and Sunny today. Calvert-Lewin's armband has banked 14 points for you.",
+     "1036311": "Only you own Gibbs-White, who has just scored. Rohan has passed you today.",
+     "1655993": "Deepak, Chandru and Rohan have passed you today. Groß's armband is still to come.",
+     "4487775": "You have passed Sahil today. Your N.Jackson armband gave you 4 points.",
+     "5474293": "Prem has passed you today. De Cuyper's armband is still to come.",
+     "3350483": "You were as high as 10th today and are now 11th. Barry is yours alone still to play.",
+     "75778": "You have passed Sunil today. Belloumi is yours alone still to play.",
+     "5682768": "You have passed Sunil and Naresh today. Ajayi is yours alone still to play.",
+     "3072827": "Marcel and Vanessa have passed you today. Isak's armband is your route back.",
+     "2465483": "You have passed Hishaan, Poonam and Naresh today. Hall is the only one you have still to play.",
+     "3506595": "Your Wildcard squad has passed Ravi Mahtani today. Inesh has passed you.",
+     "6892917": "You passed Naresh today. Manzambi's 9 points after you sold him sting.",
+     "2934546": "Vanessa, Inesh and Hishaan have passed you today. Isak's armband is still to come.",
+     "4922092": "Inesh and Hishaan have passed you today. Isak's armband is still to come for you.",
+     "6279027": "Neto set up a goal after your bench call. White is yours alone still to play.",
+     "6159011": "You have passed Lakshay, Rajiv and Ravi Bhojwani today. Climbing out of the Tin Pot is your story.",
+     "865376": "Vinesh has passed you today. Rayan and Barnes are yours alone still to play.",
+     "7043406": "Vinesh has passed you today. Evanilson's armband is still to come.",
+     "3314780": "Vinesh has passed you today. Pickford is yours alone still to play.",
+     "6476662": "Petrović and Anderson are yours alone still to play. Wirtz's armband is still to come.",
+     "6051923": "Benching Schade has backfired, as he has just scored for Man United."
+    },
+    "ts": "2026-11-28T19:35:25Z",
+    "gw": 12,
+    "moment": "day_over",
+    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "2321301": 3,
+     "1921902": 4,
+     "2687116": 5,
+     "3344797": 6,
+     "1036311": 7,
+     "1655993": 8,
+     "4487775": 9,
+     "5474293": 10,
+     "75778": 11,
+     "3350483": 11,
+     "5682768": 13,
+     "3072827": 14,
+     "2465483": 15,
+     "3506595": 16,
+     "6892917": 16,
+     "2934546": 18,
+     "4922092": 19,
+     "6279027": 20,
+     "6159011": 21,
+     "865376": 22,
+     "7043406": 23,
+     "3314780": 24,
+     "6476662": 25,
+     "6051923": 26
+    },
+    "totals": {
+     "3029346": 778,
+     "735721": 765,
+     "2321301": 763,
+     "1921902": 760,
+     "2687116": 751,
+     "3344797": 745,
+     "1036311": 738,
+     "1655993": 736,
+     "4487775": 718,
+     "5474293": 706,
+     "75778": 705,
+     "3350483": 705,
+     "5682768": 703,
+     "3072827": 690,
+     "2465483": 689,
+     "3506595": 683,
+     "6892917": 683,
+     "2934546": 682,
+     "4922092": 680,
+     "6279027": 670,
+     "6159011": 662,
+     "865376": 658,
+     "7043406": 655,
+     "3314780": 646,
+     "6476662": 629,
+     "6051923": 621
+    },
+    "ga": {
+     "305": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "480": [
+      2,
+      0
+     ]
+    },
+    "you_full_ts": "2026-11-28T19:35:25Z",
+    "next": {
+     "ko": "2026-11-29T12:00:00Z",
+     "match": "EVE v LIV"
+    }
+   },
    {
     "headline": "Davis's 9-point goal punishes Nikhil and Rohan's bench call",
     "text": "**Davis** has grabbed a goal and **9 points** for IPS after **Nikhil and Rohan** benched him, and IPS v AVL is still 2-2. Matt still leads the top spot, with De Cuyper's armband to come, while Deepak is closing in with Vuskovic the only player he has left.",
@@ -12520,125 +12663,6 @@
      "ko": "2026-11-29T12:00:00Z",
      "match": "EVE v LIV"
     }
-   },
-   {
-    "headline": "Manzambi sets up a goal after Matt benched him",
-    "text": "**Manzambi** has set up a goal for IPS, and Matt benched him while Poonam sold him this week. Chandru, Pishu, Vinesh and Bella all started him, and **Deepak** is closing in on Matt. De Cuyper's armband is still to come for Matt.",
-    "you": {
-     "3029346": "Only 2 managers share your De Cuyper armband, and it is still to play, so the gamble is live.",
-     "735721": "Calvert-Lewin's armband has banked **14 points** for your Free Hit squad, and you have passed Nikhil, Ravin and Chandru today.",
-     "2321301": "Deepak has passed you today, with Isak's armband still to come for you.",
-     "1655993": "Deepak, Rohan and Chandru have all passed you today, with Groß's armband still to come.",
-     "4487775": "Passing Sahil today is a good sign, with N.Jackson's armband still to play.",
-     "3350483": "You slipped down the table today before climbing back, and Barry is yours alone still to play.",
-     "75778": "You have passed Sunil today, and Belloumi is yours alone still to play.",
-     "5474293": "Prem has passed you today, and De Cuyper's armband is still to come.",
-     "5682768": "Sunil and Naresh are behind you today, with Ajayi yours alone still to play.",
-     "3072827": "Marcel and Vanessa have passed you today, so Isak's armband is your route back.",
-     "2465483": "Naresh, Poonam and Hishaan are behind you today, with Hall yours alone still to play.",
-     "2934546": "Vanessa and Inesh have passed you today, but Isak's armband is still to come.",
-     "6892917": "Inesh has passed you today, with N.Jackson's armband still to come for you.",
-     "3506595": "Your Wildcard squad is waiting on N.Jackson's armband, having passed Ravi Mahtani today.",
-     "1921902": "Deepak has passed you today. N.Jackson's armband is only worth 2 points so far.",
-     "2687116": "Your new signing Manzambi has set up a goal for IPS, the player you brought in this week.",
-     "3344797": "Calvert-Lewin's armband has banked **14 points** for you.",
-     "1036311": "Gibbs-White has just scored; nobody else in the league owns him.",
-     "4922092": "Inesh and Hishaan have passed you today, with Isak's armband still to come.",
-     "6279027": "Your day has wobbled and recovered, with White yours alone still to play.",
-     "865376": "Rayan and Barnes are yours alone still to play, so there is hope yet.",
-     "6159011": "You have passed Rajiv and Ravi Bhojwani today.",
-     "7043406": "Vinesh has passed you today; Evanilson's armband is still to come.",
-     "3314780": "Vinesh has passed you today, but Pickford is yours alone still to play.",
-     "6476662": "Petrović and Anderson are yours alone still to play, with Wirtz's armband still to come.",
-     "6051923": "Benching Schade has backfired, since he has just scored for Man United."
-    },
-    "ts": "2026-11-28T17:54:50Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:i:1-1|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "2321301": 3,
-     "1921902": 4,
-     "2687116": 5,
-     "3344797": 6,
-     "1036311": 7,
-     "1655993": 8,
-     "4487775": 9,
-     "75778": 10,
-     "3350483": 10,
-     "5474293": 10,
-     "5682768": 13,
-     "3072827": 14,
-     "2465483": 15,
-     "2934546": 16,
-     "6892917": 16,
-     "3506595": 18,
-     "4922092": 19,
-     "6279027": 20,
-     "865376": 21,
-     "6159011": 22,
-     "7043406": 23,
-     "3314780": 24,
-     "6476662": 25,
-     "6051923": 26
-    },
-    "totals": {
-     "3029346": 777,
-     "735721": 765,
-     "2321301": 762,
-     "1921902": 757,
-     "2687116": 745,
-     "3344797": 744,
-     "1036311": 737,
-     "1655993": 736,
-     "4487775": 716,
-     "75778": 705,
-     "3350483": 705,
-     "5474293": 705,
-     "5682768": 703,
-     "3072827": 690,
-     "2465483": 688,
-     "2934546": 681,
-     "6892917": 681,
-     "3506595": 680,
-     "4922092": 679,
-     "6279027": 665,
-     "865376": 658,
-     "6159011": 656,
-     "7043406": 654,
-     "3314780": 646,
-     "6476662": 624,
-     "6051923": 621
-    },
-    "ga": {
-     "53": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "480": [
-      2,
-      0
-     ]
-    },
-    "you_full_ts": "2026-11-28T17:34:28Z",
-    "next": {
-     "ko": "2026-11-29T12:00:00Z",
-     "match": "EVE v LIV"
-    }
    }
   ],
   "desk_day": {
@@ -12672,22 +12696,22 @@
     "6051923": 26
    }
   },
-  "desk_last_ok": "2026-11-28T19:23:49Z",
+  "desk_last_ok": "2026-11-28T19:35:25Z",
   "plots": [
    {
     "id": "title",
-    "title": "Matt's Grip Loosens",
+    "title": "Matt's Lead Shrinks",
     "status": "Heating up",
-    "text": "Matt still leads Nikhil, 776 to 761, but his advantage has trimmed from 17 to 15 this week. Ravin sits third, 37 points off the top, and the crown has changed hands 4 times this season.",
-    "next": "Can Matt's lead survive the rest of the week?",
+    "text": "Matt still leads Deepak 778 to 765, but the gap has dropped from 42 to 13 in a single gameweek. Nikhil sits third, 15 points off the top, so the crown is far from safe.",
+    "next": "Can Matt hold on to the top?",
     "who": [
      3029346,
-     2321301
+     735721
     ],
     "kind": "title race",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-27T22:07:56Z",
+    "ts": "2026-11-28T19:35:25Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -12711,79 +12735,118 @@
     "streak": null
    },
    {
-    "id": "rivalry:4922092-5682768",
-    "title": "Vanessa Holds Her Ground",
+    "id": "slump:6051923",
+    "title": "Alia's Streak Deepens",
     "status": "Building",
-    "text": "Vanessa's lead over Ravi Mahtani stayed at 3 points this week, after narrowing from 5. The pair have swapped places 7 times this season, so neither has ever held a clear grip.",
-    "next": "Does Ravi Mahtani finally find a way past her?",
+    "text": "Alia has now finished below the league average for 7 weeks in a row. Her 29 in GW11 was the lowest score of the whole run, and no recovery has shown yet.",
+    "next": "",
     "who": [
-     5682768,
-     4922092
+     6051923
     ],
-    "kind": "rivalry",
+    "kind": "slump",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-27T22:07:56Z",
-    "question": "Vanessa v Ravi Mahtani: who blinks first?",
+    "ts": "2026-11-28T19:35:25Z",
+    "question": "Can Alia snap out of it?",
     "line": [
      [
+      "GW7",
+      "60 pts"
+     ],
+     [
+      "GW8",
+      "35 pts"
+     ],
+     [
       "GW9",
-      "Ravi +7"
+      "42 pts"
      ],
      [
       "GW10",
-      "Vanessa +5"
+      "50 pts"
      ],
      [
       "GW11",
-      "Vanessa +3"
-     ],
-     [
-      "GW12",
-      "Vanessa +3"
+      "29 pts"
      ]
     ],
     "since": 10,
+    "streak": 7
+   },
+   {
+    "id": "rivalry:735721-1921902",
+    "title": "Deepak Flips the Rivalry",
+    "status": "Twist",
+    "text": "Deepak has moved 5 ahead of Ravin after trailing by 3 in GW11. The 2 have swapped places 6 times this season, so nothing between them is settled.",
+    "next": "Will Ravin reply, with 5 points to make up?",
+    "who": [
+     735721,
+     1921902
+    ],
+    "kind": "rivalry",
+    "episode": 1,
+    "gw": 12,
+    "ts": "2026-11-28T19:35:25Z",
+    "question": "Deepak v Ravin: who blinks first?",
+    "line": [
+     [
+      "GW9",
+      "Ravin +15"
+     ],
+     [
+      "GW10",
+      "Deepak +1"
+     ],
+     [
+      "GW11",
+      "Ravin +3"
+     ],
+     [
+      "GW12",
+      "Deepak +5"
+     ]
+    ],
+    "since": 12,
     "streak": null
    },
    {
-    "id": "gold",
-    "title": "Sunny Clings to Gold",
-    "status": "Building",
-    "text": "Sunny holds the last Gold spot, with Chandru first out 3 points behind. Each has spent 2 of the last 5 weeks in the zone, so the places remain wide open.",
-    "next": "3 points. That is all that separates them.",
+    "id": "chase:1036311",
+    "title": "Amit Keeps Closing",
+    "status": "Heating up",
+    "text": "Amit has cut Rohan's lead from 34 points in GW9 to 7 now, with the gap shrinking every week since. If the trend holds, Rohan's lead could soon be gone.",
+    "next": "Can Amit finish the job before Rohan responds?",
     "who": [
-     1655993,
-     2687116
+     1036311,
+     3344797
     ],
-    "kind": "zone line",
-    "episode": 3,
+    "kind": "chaser",
+    "episode": 1,
     "gw": 12,
-    "ts": "2026-11-27T22:07:56Z",
-    "question": "Who holds the last Gold spot?",
+    "ts": "2026-11-28T19:35:25Z",
+    "question": "Can Amit catch Rohan?",
     "line": [
      [
       "GW9",
-      "Chandru +25"
+      "Rohan +34"
      ],
      [
       "GW10",
-      "Chandru +29"
+      "Rohan +16"
      ],
      [
       "GW11",
-      "Sunny +3"
+      "Rohan +11"
      ],
      [
       "GW12",
-      "Sunny +3"
+      "Rohan +7"
      ]
     ],
-    "since": 10,
+    "since": 12,
     "streak": null
    }
   ],
-  "plots_ts": "2026-11-27T22:07:56Z",
+  "plots_ts": "2026-11-28T19:35:25Z",
   "plots_key": "12:live",
   "verdict_tries": {
    "10:2": 1,
@@ -12806,7 +12869,7 @@
    "8": 1
   },
   "plots_v": 8,
-  "plots_sig": "6beaf30df1a2",
+  "plots_sig": "d353259ddeeb",
   "group": {
    "text": "*Haaland blanks again as Sunny goes bonkers*\nSunny's Bench Boost hauled 67 and he's up to 4th.\nHaaland blanked for 22 of you, so 4 for each captain. Matt still leads, 17 clear of Nikhil.",
    "ts": "2026-11-27T18:42:27Z",
@@ -14643,10 +14706,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Matt's Grip Loosens",
-    "text": "Matt still leads Nikhil, 776 to 761, but his advantage has trimmed from 17 to 15 this week. Ravin sits third, 37 points off the top, and the crown has changed hands 4 times this season.",
-    "next": "Can Matt's lead survive the rest of the week?"
+    "day": "2026-11-28",
+    "title": "Matt's Lead Shrinks",
+    "text": "Matt still leads Deepak 778 to 765, but the gap has dropped from 42 to 13 in a single gameweek. Nikhil sits third, 15 points off the top, so the crown is far from safe.",
+    "next": "Can Matt hold on to the top?"
    }
   ],
   "rivalry:4922092-5682768": [
@@ -14725,6 +14788,13 @@
     "title": "Alia's Lowest Ebb",
     "text": "Alia scored 29 this week, her lowest figure of the run, extending her streak below the league average to 7 weeks in a row. The slump is deepening rather than easing.",
     "next": "Alia could snap out of it soon, or the streak could stretch further still."
+   },
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Alia's Streak Deepens",
+    "text": "Alia has now finished below the league average for 7 weeks in a row. Her 29 in GW11 was the lowest score of the whole run, and no recovery has shown yet.",
+    "next": ""
    }
   ],
   "award:captain:3344797": [
@@ -14743,6 +14813,24 @@
     "title": "Naresh Keeps Climbing",
     "text": "Naresh has risen from 25th in GW7 to 14th now, climbing in every week except GW10, when he held at 18. His jump to 14th this week was the biggest of his run.",
     "next": "If he keeps climbing, Naresh could push into the top 10 before the season ends."
+   }
+  ],
+  "rivalry:735721-1921902": [
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Deepak Flips the Rivalry",
+    "text": "Deepak has moved 5 ahead of Ravin after trailing by 3 in GW11. The 2 have swapped places 6 times this season, so nothing between them is settled.",
+    "next": "Will Ravin reply, with 5 points to make up?"
+   }
+  ],
+  "chase:1036311": [
+   {
+    "gw": 12,
+    "day": "2026-11-28",
+    "title": "Amit Keeps Closing",
+    "text": "Amit has cut Rohan's lead from 34 points in GW9 to 7 now, with the gap shrinking every week since. If the trend holds, Rohan's lead could soon be gone.",
+    "next": "Can Amit finish the job before Rohan responds?"
    }
   ]
  },
@@ -14805,9 +14893,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    },
    {
@@ -15416,9 +15504,9 @@
       "player": "Konsa"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Manzambi"
      }
     ]
@@ -15499,9 +15587,9 @@
     "text": "Chandru's dream week: if N.Jackson hauls, Chandru could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -15560,9 +15648,9 @@
     "text": "Prem's dream week: if their captain N.Jackson hauls, Prem could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -15672,9 +15760,9 @@
     "text": "Poonam's dream week: if N.Jackson hauls, Poonam could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -15759,9 +15847,9 @@
     "text": "Vinesh's dream week: if N.Jackson hauls, Vinesh could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "N.Jackson"
      }
     ]
@@ -15795,7 +15883,7 @@
   "ts": "2026-11-27T19:08:21Z"
  },
  "checks": {
-  "ts": "2026-11-28T19:23:49Z",
+  "ts": "2026-11-28T19:35:25Z",
   "issues": [],
   "page": []
  },
@@ -17136,6 +17224,11 @@
     "key": "d12:regret:305:1:0",
     "sig": "45b5b3d3d6",
     "file": "share/live/gw12-p305-45b5b3d3d6.png"
+   },
+   "p166": {
+    "key": "d12:capflop:166",
+    "sig": "70ce87e6ab",
+    "file": "share/live/gw12-p166-70ce87e6ab.png"
    }
   }
  },
