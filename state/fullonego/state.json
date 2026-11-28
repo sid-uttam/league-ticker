@@ -2315,22 +2315,22 @@
   "name": "Full on Ego Ego !!!",
   "managers": [
    {
-    "entry": 6543415,
-    "player_name": "Aditya Dalal",
-    "entry_name": "Skylark",
-    "rank": 1,
-    "last_rank": 2,
-    "total": 755,
-    "event_total": 37
-   },
-   {
     "entry": 3991082,
     "player_name": "Sukrut Thakur",
     "entry_name": "Brahmachari Sena",
-    "rank": 2,
+    "rank": 1,
     "last_rank": 1,
     "total": 754,
     "event_total": 12
+   },
+   {
+    "entry": 6543415,
+    "player_name": "Aditya Dalal",
+    "entry_name": "Skylark",
+    "rank": 2,
+    "last_rank": 2,
+    "total": 753,
+    "event_total": 35
    },
    {
     "entry": 8849458,
@@ -2365,8 +2365,8 @@
     "entry_name": "Dedsec",
     "rank": 6,
     "last_rank": 9,
-    "total": 683,
-    "event_total": 30
+    "total": 682,
+    "event_total": 29
    },
    {
     "entry": 1310155,
@@ -2419,8 +2419,8 @@
     "entry_name": "Ashvatthama",
     "rank": 12,
     "last_rank": 13,
-    "total": 651,
-    "event_total": 19
+    "total": 650,
+    "event_total": 18
    },
    {
     "entry": 2784861,
@@ -2482,8 +2482,8 @@
     "entry_name": "Raimon Eleven",
     "rank": 19,
     "last_rank": 19,
-    "total": 585,
-    "event_total": 10
+    "total": 584,
+    "event_total": 9
    },
    {
     "entry": 8824397,
@@ -2500,8 +2500,8 @@
     "entry_name": "sydfa",
     "rank": 21,
     "last_rank": 21,
-    "total": 559,
-    "event_total": 13
+    "total": 558,
+    "event_total": 12
    },
    {
     "entry": 9004622,
@@ -2518,8 +2518,8 @@
     "entry_name": "GP",
     "rank": 23,
     "last_rank": 23,
-    "total": 521,
-    "event_total": 16
+    "total": 520,
+    "event_total": 15
    },
    {
     "entry": 10320954,
@@ -9425,6 +9425,21 @@
  ],
  "stories": [
   {
+   "key": "l12:lead:3991082:754",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Sukrut takes top spot",
+   "body": "1 point clear of Aditya Dalal.",
+   "stat": "1st (live)",
+   "score": 93,
+   "who": [
+    3991082
+   ],
+   "ts": "2026-11-28T17:03:39Z",
+   "gw": 12,
+   "img": "share/live/gw12-lead-c75b1808b9.png"
+  },
+  {
    "key": "l12:lead:6543415:755",
    "kind": "live",
    "tag": "Live",
@@ -9436,8 +9451,7 @@
     6543415
    ],
    "ts": "2026-11-28T16:53:38Z",
-   "gw": 12,
-   "img": "share/live/gw12-lead-ab737ba7b4.png"
+   "gw": 12
   },
   {
    "key": "l12:ret:94:1:0",
@@ -10019,7 +10033,8 @@
   "l12:lead:6543415:755",
   "l12:ret:94:1:0",
   "d12:regret:94:1:0",
-  "d12:bought:87:1:0"
+  "d12:bought:87:1:0",
+  "l12:lead:3991082:754"
  ],
  "done": [
   "deadline:11",
@@ -10549,7 +10564,7 @@
    "346": [
     1,
     0,
-    8,
+    7,
     1,
     0,
     76,
@@ -11245,8 +11260,8 @@
    "_bench": {}
   },
   "ranks": {
-   "6543415": 1,
-   "3991082": 2,
+   "3991082": 1,
+   "6543415": 2,
    "8849458": 3,
    "3504829": 4,
    "2994764": 5,
@@ -11271,8 +11286,8 @@
    "10320954": 24
   },
   "zones": {
-   "6543415": "gold",
    "3991082": "gold",
+   "6543415": "gold",
    "8849458": "gold",
    "3504829": "gold",
    "2994764": "silver",
@@ -11297,7 +11312,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-28T16:53:38Z",
+ "updated": "2026-11-28T17:03:39Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -11356,7 +11371,7 @@
    "1979363": "You are 14th on 629 after a 22 week, 3 behind Parth. Aarin sits 3 behind you, so a fightback is needed."
   },
   "key": "12:live",
-  "ts": "2026-11-28T16:53:38Z",
+  "ts": "2026-11-28T17:03:39Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -11366,13 +11381,13 @@
     "plots": 3
    },
    "12": {
-    "in": 514364,
-    "out": 102680,
-    "calls": 48,
-    "refreshes": 7,
-    "desks": 16,
-    "desk_in": 271917,
-    "desk_out": 82085,
+    "in": 573469,
+    "out": 112034,
+    "calls": 52,
+    "refreshes": 8,
+    "desks": 17,
+    "desk_in": 296537,
+    "desk_out": 89523,
     "plots": 1
    }
   },
@@ -13096,6 +13111,113 @@
   },
   "desks": [
    {
+    "headline": "Sukrut takes top spot as Aditya Dalal's Free Hit waits",
+    "text": "**Sukrut has taken top spot**, with N.Jackson's armband still to play when IPS v AVL kicks off. Aditya Dalal's Free Hit captain Calvert-Lewin has already delivered **14 points** from his armband, but Sukrut has 8 players still to come against Aditya Dalal's 6.",
+    "you": {
+     "3991082": "Vuskovic is yours alone to come, so he could help you hold on to the top spot.",
+     "6543415": "You were at the top spot earlier today before Sukrut overtook you, with Calvert-Lewin's armband worth 14 points from your Free Hit.",
+     "8849458": "Manzambi is yours alone to come, so he could be the one to lift you up the table.",
+     "3504829": "Benching Schade looks costly now he has scored, with N.Jackson's armband still to play when IPS v AVL kicks off.",
+     "2994764": "Aryamann is ahead of you, with 9 players still to come to chase him.",
+     "8893621": "You have passed Aryan, Arya and Kalash today, with your Wildcard already paying off.",
+     "1310155": "Pruthviraj passed you today, so McGinn being yours alone to come could lift you back.",
+     "5703947": "Your Triple Captain on N.Jackson is still to play when IPS v AVL kicks off.",
+     "224457": "Ndiaye is yours alone to come, a chance to win back ground lost to Pruthviraj today.",
+     "3234443": "You have passed Atharva Kshirsagar today, with Jacquet yours alone still to come.",
+     "5772383": "You have passed Parth and Atharva Kshirsagar today.",
+     "2784861": "3 managers have passed you today, with 9 players still to come for you to fight back.",
+     "1979363": "Hall is yours alone to come, so he could be a useful boost after Schade's goal.",
+     "748886": "Your day has been up and down, with an early lift in the table before a slip back.",
+     "7244060": "Your van Ewijk bench call looks shaky now he has played, with a hit costing 8 points to recover.",
+     "5781412": "Solanke is yours alone to come, so he could be the player who lifts you.",
+     "4979869": "Hill is yours alone to come, so he could move your week.",
+     "4875847": "Tzolakis is yours alone to come, so he could lift you out of the Tin Pot spots.",
+     "9004622": "Diop is yours alone to come, with Sujal, Nihar and Omkar having him on their bench.",
+     "3188980": "Your Rogers armband has played, doubling his 2 points to 4 for you.",
+     "10320954": "Mbeumo has played after you benched him, a call 2 of you shared."
+    },
+    "ts": "2026-11-28T17:03:39Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:n:0-0|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "8893621": 6,
+     "1310155": 7,
+     "5703947": 8,
+     "224457": 9,
+     "3234443": 10,
+     "5772383": 11,
+     "6519111": 12,
+     "2784861": 13,
+     "1979363": 14,
+     "748886": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4979869": 18,
+     "4875847": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "9004622": 22,
+     "3188980": 23,
+     "10320954": 24
+    },
+    "totals": {
+     "3991082": 754,
+     "6543415": 753,
+     "8849458": 719,
+     "3504829": 692,
+     "2994764": 688,
+     "8893621": 682,
+     "1310155": 678,
+     "5703947": 671,
+     "224457": 670,
+     "3234443": 656,
+     "5772383": 652,
+     "6519111": 650,
+     "2784861": 647,
+     "1979363": 638,
+     "748886": 633,
+     "7244060": 612,
+     "5781412": 606,
+     "4979869": 593,
+     "4875847": 584,
+     "8824397": 572,
+     "5733897": 558,
+     "9004622": 536,
+     "3188980": 520,
+     "10320954": 504
+    },
+    "ga": {
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-11-28T17:03:39Z",
+    "next": {
+     "ko": "2026-11-28T17:30:00Z",
+     "match": "IPS v AVL"
+    },
+    "buildup_for": 116
+   },
+   {
     "headline": "Schade's goal haunts Aryamann's bench as Dalal takes top spot",
     "text": "**Schade has scored** in MUN v BRE, and Aryamann's bench call looks costly, as only he and Sujal own him. **Aditya Dalal now leads the top spot**, with Sukrut close behind and N.Jackson's armband still to come for him when IPS v AVL kicks off.",
     "you": {
@@ -13474,96 +13596,9 @@
      "ko": "2026-11-28T17:30:00Z",
      "match": "IPS v AVL"
     }
-   },
-   {
-    "headline": "Aditya Dalal's Free Hit chases Sukrut with Calvert-Lewin playing now",
-    "text": "Aditya Dalal's **Free Hit** rests on Calvert-Lewin, still goalless at LEE v COV. Sukrut still leads the top spot, with **Vuskovic and Silva** his alone to come, and N.Jackson's armband is still to play for him.",
-    "you": {
-     "3991082": "Vuskovic and Silva are yours alone to come, and N.Jackson's armband is still to play at IPS v AVL.",
-     "6543415": "Only one manager captained Calvert-Lewin, and he is playing now at LEE v COV for your Free Hit.",
-     "8849458": "Manzambi is yours alone to come, so he could be the player who chases the top spot for you.",
-     "3504829": "Prerana is ahead of you, and your N.Jackson armband only starts once IPS v AVL kicks off.",
-     "2994764": "Aryamann is ahead of you, and your remaining players are still to come to close the gap.",
-     "1310155": "McGinn is yours alone to come, so he could be the one to lift you up the table.",
-     "224457": "Ndiaye is yours alone to come, so he could be the player who moves your week.",
-     "5703947": "Your Triple Captain on N.Jackson is still to play at IPS v AVL, so the chip could decide your week.",
-     "8893621": "Gomez is yours alone to come, so your **Wildcard** could still pay off.",
-     "3234443": "Jacquet is yours alone to come, so he could help you chase Atharva Kshirsagar.",
-     "5772383": "Only one manager captained Muharemović, whose armband is worth 2 points for you so far.",
-     "1979363": "Hall is yours alone to come, so he could help you hold off Aarin.",
-     "748886": "Sujal is ahead of you, and your remaining players could bridge the gap.",
-     "7244060": "Your van Ewijk bench call looks shaky now he is on the pitch, with an 8-point hit to recover.",
-     "5781412": "Solanke is yours alone to come, so he could be the player who lifts you.",
-     "4979869": "Hill, Ayari and McBurnie are yours alone to come, so each one could move your week.",
-     "4875847": "Tzolakis and Mendy are yours alone to come, so they could lift you out of the Tin Pot spots.",
-     "9004622": "Diop is yours alone to come, so he could be the one to lift you.",
-     "3188980": "Your armband on Rogers doubled his 2 points into 4 for you."
-    },
-    "ts": "2026-11-28T15:18:22Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:n:0-0|117:i:0-0|118:i:0-0|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "1310155": 6,
-     "224457": 7,
-     "5703947": 8,
-     "8893621": 9,
-     "2784861": 10,
-     "3234443": 11,
-     "6519111": 12,
-     "5772383": 13,
-     "1979363": 14,
-     "748886": 15,
-     "7244060": 16,
-     "5781412": 17,
-     "4979869": 18,
-     "4875847": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "9004622": 22,
-     "3188980": 23,
-     "10320954": 24
-    },
-    "totals": {
-     "3991082": 747,
-     "6543415": 725,
-     "8849458": 719,
-     "3504829": 692,
-     "2994764": 688,
-     "1310155": 676,
-     "224457": 670,
-     "5703947": 664,
-     "8893621": 658,
-     "2784861": 647,
-     "3234443": 646,
-     "6519111": 641,
-     "5772383": 637,
-     "1979363": 631,
-     "748886": 629,
-     "7244060": 612,
-     "5781412": 605,
-     "4979869": 593,
-     "4875847": 578,
-     "8824397": 568,
-     "5733897": 551,
-     "9004622": 534,
-     "3188980": 511,
-     "10320954": 496
-    },
-    "ga": {},
-    "you_full_ts": "2026-11-28T15:18:22Z",
-    "next": {
-     "ko": "2026-11-28T17:30:00Z",
-     "match": "IPS v AVL"
-    }
    }
   ],
-  "desk_last_ok": "2026-11-28T16:53:38Z",
+  "desk_last_ok": "2026-11-28T17:03:39Z",
   "desk_day": {
    "date": "2026-11-28",
    "ranks": {
@@ -13695,9 +13730,9 @@
     "file": "share/live/gw12-p40-c97c032be4.png"
    },
    "lead": {
-    "key": "l12:lead:6543415:755",
-    "sig": "ab737ba7b4",
-    "file": "share/live/gw12-lead-ab737ba7b4.png"
+    "key": "l12:lead:3991082:754",
+    "sig": "c75b1808b9",
+    "file": "share/live/gw12-lead-c75b1808b9.png"
    },
    "p94": {
     "key": "d12:regret:94:1:0",
@@ -14374,7 +14409,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-11-28T16:53:38Z",
+  "ts": "2026-11-28T17:03:39Z",
   "issues": [],
   "page": []
  },
@@ -14628,9 +14663,9 @@
       "player": "Szoboszlai"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 12",
+      "state": "haul",
       "pts": 12,
+      "label": "Hauled · 12",
       "player": "Ajer"
      }
     ]
@@ -14822,9 +14857,9 @@
       "player": "Isak"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "M.Sangaré"
      }
     ]
