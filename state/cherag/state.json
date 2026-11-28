@@ -11899,22 +11899,22 @@
     "event_total": 4
    },
    {
-    "entry": 10821,
-    "player_name": "Ram Narayan",
-    "entry_name": "FPL Neutral",
-    "rank": 58,
-    "last_rank": 43,
-    "total": 692,
-    "event_total": 4
-   },
-   {
     "entry": 3086063,
     "player_name": "S.M. Shaligram",
     "entry_name": "Golden Jokers FC",
-    "rank": 59,
+    "rank": 58,
     "last_rank": 74,
+    "total": 694,
+    "event_total": 30
+   },
+   {
+    "entry": 10821,
+    "player_name": "Ram Narayan",
+    "entry_name": "FPL Neutral",
+    "rank": 59,
+    "last_rank": 43,
     "total": 692,
-    "event_total": 28
+    "event_total": 4
    },
    {
     "entry": 2119331,
@@ -12106,22 +12106,22 @@
     "event_total": 23
    },
    {
-    "entry": 4372346,
-    "player_name": "Shantanu Sharma",
-    "entry_name": "Carnage1x",
-    "rank": 81,
-    "last_rank": 73,
-    "total": 670,
-    "event_total": 6
-   },
-   {
     "entry": 8603432,
     "player_name": "M Abhishek Rao",
     "entry_name": "Panchavati FC",
-    "rank": 82,
+    "rank": 81,
     "last_rank": 88,
-    "total": 668,
-    "event_total": 27
+    "total": 670,
+    "event_total": 29
+   },
+   {
+    "entry": 4372346,
+    "player_name": "Shantanu Sharma",
+    "entry_name": "Carnage1x",
+    "rank": 82,
+    "last_rank": 73,
+    "total": 670,
+    "event_total": 6
    },
    {
     "entry": 4811914,
@@ -64481,7 +64481,7 @@
    "87": [
     1,
     0,
-    12,
+    14,
     1,
     0,
     90,
@@ -65793,8 +65793,8 @@
    "4683090": 55,
    "3560542": 55,
    "4151180": 57,
-   "10821": 58,
-   "3086063": 58,
+   "3086063": 57,
+   "10821": 59,
    "2119331": 60,
    "4134138": 60,
    "675013": 62,
@@ -65816,9 +65816,9 @@
    "438967": 76,
    "2037953": 79,
    "44532": 79,
+   "8603432": 81,
    "4372346": 81,
-   "8603432": 82,
-   "4811914": 82,
+   "4811914": 83,
    "2723973": 84,
    "5660348": 85,
    "1737924": 86,
@@ -65908,8 +65908,8 @@
    "4683090": null,
    "3560542": null,
    "4151180": null,
-   "10821": null,
    "3086063": null,
+   "10821": null,
    "2119331": null,
    "4134138": null,
    "675013": null,
@@ -65931,8 +65931,8 @@
    "438967": null,
    "2037953": null,
    "44532": null,
-   "4372346": null,
    "8603432": null,
+   "4372346": null,
    "4811914": null,
    "2723973": null,
    "5660348": null,
@@ -65966,7 +65966,7 @@
    "9531391": null
   }
  },
- "updated": "2026-11-28T21:11:47Z",
+ "updated": "2026-11-28T21:21:53Z",
  "ai": {
   "briefings": {
    "5949580": "You top the table on 766, 21 clear of Neol, after a 32-point week. Neol is the main threat, so watch the Haaland armband and whether you hold your Free Hit for later.",
@@ -75778,8 +75778,10 @@
   }
  },
  "checks": {
-  "ts": "2026-11-28T21:11:47Z",
-  "issues": [],
+  "ts": "2026-11-28T21:21:53Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -79583,8 +79585,8 @@
      },
      {
       "state": "haul",
-      "pts": 12,
-      "label": "Hauled · 12",
+      "pts": 14,
+      "label": "Hauled · 14",
       "player": "Ajer"
      }
     ]
@@ -79889,8 +79891,8 @@
      },
      {
       "state": "haul",
-      "pts": 12,
-      "label": "Hauled · 12",
+      "pts": 14,
+      "label": "Hauled · 14",
       "player": "Ajer"
      }
     ]
