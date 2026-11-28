@@ -2365,8 +2365,8 @@
     "entry_name": "Champion Arteta-tude",
     "rank": 6,
     "last_rank": 6,
-    "total": 675,
-    "event_total": 3
+    "total": 674,
+    "event_total": 2
    },
    {
     "entry": 224457,
@@ -2383,8 +2383,8 @@
     "entry_name": "Dedsec",
     "rank": 8,
     "last_rank": 9,
-    "total": 664,
-    "event_total": 11
+    "total": 665,
+    "event_total": 12
    },
    {
     "entry": 5703947,
@@ -2428,8 +2428,8 @@
     "entry_name": "Singh is King",
     "rank": 13,
     "last_rank": 12,
-    "total": 637,
-    "event_total": 4
+    "total": 638,
+    "event_total": 5
    },
    {
     "entry": 1979363,
@@ -2437,8 +2437,8 @@
     "entry_name": "Shriman Society",
     "rank": 14,
     "last_rank": 14,
-    "total": 631,
-    "event_total": 2
+    "total": 632,
+    "event_total": 3
    },
    {
     "entry": 748886,
@@ -2464,8 +2464,8 @@
     "entry_name": "Konsatistic",
     "rank": 17,
     "last_rank": 17,
-    "total": 605,
-    "event_total": 3
+    "total": 606,
+    "event_total": 4
    },
    {
     "entry": 4979869,
@@ -9425,6 +9425,21 @@
  ],
  "stories": [
   {
+   "key": "d12:onpitch:427",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Mbeumo is on the pitch. 2 of you benched him",
+   "body": "Parth and Rushikesh will be watching through their fingers.",
+   "stat": "4 started him",
+   "score": 48,
+   "who": [
+    6519111,
+    10320954
+   ],
+   "ts": "2026-11-28T16:08:22Z",
+   "gw": 12
+  },
+  {
    "key": "d12:bought:346:1:0",
    "kind": "live",
    "tag": "Transfers",
@@ -9923,7 +9938,8 @@
   "d12:capflop:40",
   "d12:onpitch:175",
   "d12:bought:346:1:0",
-  "l12:ret:346:1:0"
+  "l12:ret:346:1:0",
+  "d12:onpitch:427"
  ],
  "done": [
   "deadline:11",
@@ -10247,7 +10263,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -10346,7 +10362,7 @@
     1,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10376,10 +10392,10 @@
    "334": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10423,7 +10439,7 @@
     1,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10434,7 +10450,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -10445,7 +10461,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -10456,7 +10472,7 @@
     7,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10544,7 +10560,7 @@
     0,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10665,7 +10681,7 @@
     1,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10786,7 +10802,7 @@
     0,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -10838,10 +10854,10 @@
    "423": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -10863,7 +10879,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -10871,10 +10887,10 @@
    "427": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -10896,7 +10912,7 @@
     0,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10918,7 +10934,7 @@
     0,
     0,
     0,
-    45,
+    50,
     0,
     0,
     0
@@ -10926,10 +10942,10 @@
    "176": [
     0,
     0,
+    -1,
     0,
     0,
-    0,
-    45,
+    50,
     0,
     0,
     0
@@ -11201,7 +11217,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-28T15:58:28Z",
+ "updated": "2026-11-28T16:08:22Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -14239,8 +14255,10 @@
   ]
  },
  "checks": {
-  "ts": "2026-11-28T15:58:28Z",
-  "issues": [],
+  "ts": "2026-11-28T16:08:22Z",
+  "issues": [
+   "desk written from older totals (8 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -14464,8 +14482,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Muharemović"
      }
     ]
@@ -14546,8 +14564,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Muharemović"
      },
      {

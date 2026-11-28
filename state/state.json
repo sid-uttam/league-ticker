@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "d12:onpitch:427",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Mbeumo is on the pitch. 2 of you benched him",
+   "body": "Cherag and Omar will be watching through their fingers.",
+   "stat": "8 started him",
+   "score": 56,
+   "who": [
+    3219276,
+    5489583
+   ],
+   "ts": "2026-11-28T16:07:56Z",
+   "gw": 12
+  },
+  {
    "key": "l12:lead:3219276:741",
    "kind": "live",
    "tag": "Live",
@@ -2405,25 +2420,6 @@
    ],
    "ts": "2026-11-07T14:19:58Z",
    "gw": 10
-  },
-  {
-   "key": "z10:5028423:tinpot>None:517",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Isaiah sits 24th after a one-place slip",
-   "body": "Isaiah is 24th, down from 23rd before this gameweek. Tobi is also on 24th after climbing out of the Tin Pot from 25th.",
-   "stat": "24th (live)",
-   "score": 62,
-   "who": [
-    5028423
-   ],
-   "ts": "2026-11-07T13:06:46Z",
-   "gw": 10,
-   "plain": {
-    "head": "Isaiah climbs out of the Tin Pot",
-    "body": "Up to 24th."
-   },
-   "ai": true
   }
  ],
  "seen": [
@@ -2604,7 +2600,8 @@
   "d12:bought:346:1:0",
   "l12:top3:3323262:720",
   "l12:ret:346:1:0",
-  "d12:regret:346:1:0"
+  "d12:regret:346:1:0",
+  "d12:onpitch:427"
  ],
  "done": [
   "deadline:10",
@@ -2932,7 +2929,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -3075,7 +3072,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3086,7 +3083,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3097,7 +3094,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3119,7 +3116,7 @@
     2,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3141,7 +3138,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -3152,7 +3149,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -3163,7 +3160,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3174,7 +3171,7 @@
     7,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3394,7 +3391,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3548,7 +3545,7 @@
     0,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -3600,10 +3597,10 @@
    "423": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3614,7 +3611,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -3622,10 +3619,10 @@
    "427": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3647,7 +3644,7 @@
     0,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3658,7 +3655,7 @@
     0,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3669,7 +3666,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -3904,7 +3901,7 @@
    "3219276": 1,
    "1092588": 2,
    "3323262": 3,
-   "573491": 3,
+   "573491": 4,
    "1541394": 5,
    "7471754": 6,
    "5489583": 7,
@@ -3913,9 +3910,9 @@
    "1378937": 10,
    "363548": 11,
    "4125292": 12,
-   "7273369": 13,
-   "5873092": 14,
+   "7273369": 12,
    "962024": 14,
+   "5873092": 15,
    "4841175": 16,
    "1457736": 17,
    "6619523": 18,
@@ -3925,7 +3922,7 @@
    "3552160": 22,
    "1474501": 23,
    "383423": 24,
-   "5028423": 24,
+   "5028423": 25,
    "3375627": 26,
    "8316989": 27,
    "3591460": 28,
@@ -3945,8 +3942,8 @@
    "363548": null,
    "4125292": null,
    "7273369": null,
-   "5873092": null,
    "962024": null,
+   "5873092": null,
    "4841175": null,
    "1457736": null,
    "6619523": null,
@@ -3956,14 +3953,14 @@
    "3552160": null,
    "1474501": null,
    "383423": null,
-   "5028423": null,
+   "5028423": "tinpot",
    "3375627": "tinpot",
    "8316989": "tinpot",
    "3591460": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-28T15:57:57Z",
+ "updated": "2026-11-28T16:07:56Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -9771,8 +9768,8 @@
     "entry_name": "Ay",
     "rank": 2,
     "last_rank": 1,
-    "total": 736,
-    "event_total": 3
+    "total": 737,
+    "event_total": 4
    },
    {
     "entry": 3323262,
@@ -9780,8 +9777,8 @@
     "entry_name": "Choke City",
     "rank": 3,
     "last_rank": 4,
-    "total": 720,
-    "event_total": 10
+    "total": 721,
+    "event_total": 11
    },
    {
     "entry": 573491,
@@ -9807,8 +9804,8 @@
     "entry_name": "Tonnatus",
     "rank": 6,
     "last_rank": 6,
-    "total": 698,
-    "event_total": 2
+    "total": 699,
+    "event_total": 3
    },
    {
     "entry": 5489583,
@@ -9870,26 +9867,26 @@
     "entry_name": "eyezil",
     "rank": 13,
     "last_rank": 16,
-    "total": 670,
-    "event_total": 16
-   },
-   {
-    "entry": 5873092,
-    "player_name": "Justin Deniese",
-    "entry_name": "The Bench",
-    "rank": 14,
-    "last_rank": 15,
-    "total": 668,
-    "event_total": 9
+    "total": 671,
+    "event_total": 17
    },
    {
     "entry": 962024,
     "player_name": "Simon Morrison",
     "entry_name": "Kobbie Wan Kenobi",
-    "rank": 15,
+    "rank": 14,
     "last_rank": 13,
+    "total": 669,
+    "event_total": 3
+   },
+   {
+    "entry": 5873092,
+    "player_name": "Justin Deniese",
+    "entry_name": "The Bench",
+    "rank": 15,
+    "last_rank": 15,
     "total": 668,
-    "event_total": 2
+    "event_total": 9
    },
    {
     "entry": 4841175,
@@ -9924,8 +9921,8 @@
     "entry_name": "Raus' XV",
     "rank": 19,
     "last_rank": 17,
-    "total": 652,
-    "event_total": 5
+    "total": 653,
+    "event_total": 6
    },
    {
     "entry": 6341709,
@@ -9951,8 +9948,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 22,
     "last_rank": 22,
-    "total": 638,
-    "event_total": 15
+    "total": 639,
+    "event_total": 16
    },
    {
     "entry": 1474501,
@@ -9969,8 +9966,8 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 24,
     "last_rank": 25,
-    "total": 614,
-    "event_total": 2
+    "total": 615,
+    "event_total": 3
    },
    {
     "entry": 5028423,
@@ -17471,14 +17468,14 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-28T15:57:57Z",
-  "issues": [],
+  "ts": "2026-11-28T16:07:56Z",
+  "issues": [
+   "desk written from older totals (8 managers changed since)"
+  ],
   "page": [],
   "wording": [
-   "wording (1 points): ...ek · 7 to play   level    RA   Raushan  1 pts this week...",
-   "wording (1 points): ...9 to play   +1 to them    RA   Raushan  1 pts this week...",
-   "wording (1 points): ...k · 8 to play   you +11    IS   Isaiah  1 pts this week...",
-   "wording (1 points): ...ou vs your rivals today    IS   Isaiah  1 pts this week..."
+   "wording (1 points): ...9 to play   +12 to them    IS   Isaiah  1 pts this week...",
+   "wording (1 points): ...ek · 9 to play   you +6    IS   Isaiah  1 pts this week..."
   ]
  },
  "pwatch": {
