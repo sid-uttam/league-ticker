@@ -11312,7 +11312,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-28T17:03:39Z",
+ "updated": "2026-11-28T17:11:54Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -14034,7 +14034,8 @@
    "286": "11:up",
    "268": "11:down",
    "57": "11:up",
-   "565": "11:down"
+   "565": "11:down",
+   "40": "12:down"
   },
   "log": [
    {
@@ -14405,11 +14406,17 @@
     "status": "s",
     "chance": 0,
     "news": "Suspended until 5 Dec"
+   },
+   {
+    "ts": "2026-11-28T17:11:54Z",
+    "el": 40,
+    "kind": "surge",
+    "net": -25902
    }
   ]
  },
  "checks": {
-  "ts": "2026-11-28T17:03:39Z",
+  "ts": "2026-11-28T17:11:54Z",
   "issues": [],
   "page": []
  },
