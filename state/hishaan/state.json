@@ -2661,8 +2661,8 @@
     "entry_name": "Robby's Rebels",
     "rank": 4,
     "last_rank": 3,
-    "total": 759,
-    "event_total": 24
+    "total": 760,
+    "event_total": 25
    },
    {
     "entry": 2687116,
@@ -2764,22 +2764,22 @@
     "event_total": 18
    },
    {
-    "entry": 6892917,
-    "player_name": "Poonam Mahtani",
-    "entry_name": "Fifteen Fighters",
-    "rank": 16,
-    "last_rank": 16,
-    "total": 683,
-    "event_total": 8
-   },
-   {
     "entry": 3506595,
     "player_name": "Hishaan Mahtani",
     "entry_name": "Jacquet Potato",
-    "rank": 17,
+    "rank": 16,
     "last_rank": 18,
-    "total": 682,
-    "event_total": 9
+    "total": 683,
+    "event_total": 10
+   },
+   {
+    "entry": 6892917,
+    "player_name": "Poonam Mahtani",
+    "entry_name": "Fifteen Fighters",
+    "rank": 17,
+    "last_rank": 16,
+    "total": 683,
+    "event_total": 8
    },
    {
     "entry": 2934546,
@@ -10928,10 +10928,10 @@
    "259": [
     0,
     0,
-    3,
+    1,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -11104,10 +11104,10 @@
    "304": [
     0,
     0,
-    1,
+    3,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -11118,7 +11118,7 @@
     9,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -11129,7 +11129,7 @@
     9,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -11291,10 +11291,10 @@
    "597": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -11635,7 +11635,7 @@
     2,
     0,
     0,
-    83,
+    82,
     0,
     0,
     0
@@ -11934,9 +11934,9 @@
    "5682768": 13,
    "3072827": 14,
    "2465483": 15,
+   "3506595": 16,
    "6892917": 16,
-   "3506595": 17,
-   "2934546": 17,
+   "2934546": 18,
    "4922092": 19,
    "6279027": 20,
    "6159011": 21,
@@ -11962,8 +11962,8 @@
    "5682768": null,
    "3072827": null,
    "2465483": null,
-   "6892917": null,
    "3506595": null,
+   "6892917": null,
    "2934546": null,
    "4922092": null,
    "6279027": null,
@@ -11975,7 +11975,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-11-28T19:12:10Z",
+ "updated": "2026-11-28T19:23:49Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 774 after 52 this week, with Nikhil 17 behind. Keep an eye on Haaland's armband and Calafiori, who you don't own but many others do.",
@@ -12029,17 +12029,139 @@
     "plots": 5
    },
    "12": {
-    "in": 880576,
-    "out": 165000,
-    "calls": 71,
+    "in": 900552,
+    "out": 170340,
+    "calls": 73,
     "refreshes": 12,
-    "desks": 23,
-    "desk_in": 449838,
-    "desk_out": 133242,
+    "desks": 24,
+    "desk_in": 469814,
+    "desk_out": 138582,
     "plots": 1
    }
   },
   "desks": [
+   {
+    "headline": "Davis's 9-point goal punishes Nikhil and Rohan's bench call",
+    "text": "**Davis** has grabbed a goal and **9 points** for IPS after **Nikhil and Rohan** benched him, and IPS v AVL is still 2-2. Matt still leads the top spot, with De Cuyper's armband to come, while Deepak is closing in with Vuskovic the only player he has left.",
+    "you": {
+     "3029346": "Benching Manzambi looks shaky now, since he has set up a goal for IPS.",
+     "735721": "Passing Nikhil, Ravin and Chandru today is the Free Hit working, with **14 points** banked from Calvert-Lewin's armband.",
+     "1036311": "Only you own Gibbs-White, who has just scored, and you have passed Sunny today.",
+     "1655993": "Deepak, Chandru and Rohan have all passed you today. Groß's armband is still to come, so you can still climb.",
+     "5474293": "Prem has passed you today. De Cuyper's armband is still to come.",
+     "3350483": "Barry is yours alone still to play, which matters with Marcel level with you.",
+     "75778": "You have passed Sunil today. Belloumi is yours alone still to play.",
+     "5682768": "Passing Sunil and Naresh today is a boost. Ajayi is yours alone still to play.",
+     "3072827": "Marcel and Vanessa have passed you today. Isak's armband is your route back.",
+     "7043406": "Vinesh has passed you today. Evanilson's armband is still to come.",
+     "2321301": "Deepak has passed you today, and Davis's 9 points after your bench call is the sting.",
+     "1921902": "Deepak has passed you today, leaving Chandru's pressure from below to watch.",
+     "2687116": "Your new signing Manzambi has 9 points with an assist, which is good business.",
+     "3344797": "**Calvert-Lewin's armband** has banked 14 points for you, your biggest win so far today.",
+     "2465483": "You have passed Hishaan, Poonam and Naresh today, with Hall the only one you have still to play.",
+     "3506595": "Your Wildcard squad has passed Ravi Mahtani today, the best of your day so far.",
+     "6892917": "Passing Naresh today is your best news, with Manzambi's 9 points after you sold him stinging.",
+     "2934546": "Vanessa, Inesh and Hishaan have passed you today, and Isak's armband is still to come.",
+     "4922092": "Inesh and Hishaan have passed you today, with Isak's armband still to come for you.",
+     "6279027": "White is yours alone still to play, a hope beside Neto's assist after your bench call.",
+     "6159011": "Climbing out of the Tin Pot is your story, with Lakshay, Rajiv and Ravi Bhojwani behind you today.",
+     "865376": "Vinesh has passed you today, pushing you back into the Tin Pot fight.",
+     "3314780": "Vinesh has passed you today, but Pickford is yours alone still to play.",
+     "6476662": "Petrović is yours alone still to play, after your day dipped and then recovered.",
+     "6051923": "Benching Schade has backfired, as he has just scored for Man United."
+    },
+    "ts": "2026-11-28T19:23:49Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:i:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "2321301": 3,
+     "1921902": 4,
+     "2687116": 5,
+     "3344797": 6,
+     "1036311": 7,
+     "1655993": 8,
+     "4487775": 9,
+     "5474293": 10,
+     "75778": 11,
+     "3350483": 11,
+     "5682768": 13,
+     "3072827": 14,
+     "2465483": 15,
+     "3506595": 16,
+     "6892917": 16,
+     "2934546": 18,
+     "4922092": 19,
+     "6279027": 20,
+     "6159011": 21,
+     "865376": 22,
+     "7043406": 23,
+     "3314780": 24,
+     "6476662": 25,
+     "6051923": 26
+    },
+    "totals": {
+     "3029346": 778,
+     "735721": 765,
+     "2321301": 763,
+     "1921902": 760,
+     "2687116": 751,
+     "3344797": 745,
+     "1036311": 738,
+     "1655993": 736,
+     "4487775": 718,
+     "5474293": 706,
+     "75778": 705,
+     "3350483": 705,
+     "5682768": 703,
+     "3072827": 690,
+     "2465483": 689,
+     "3506595": 683,
+     "6892917": 683,
+     "2934546": 682,
+     "4922092": 680,
+     "6279027": 670,
+     "6159011": 662,
+     "865376": 658,
+     "7043406": 655,
+     "3314780": 646,
+     "6476662": 629,
+     "6051923": 621
+    },
+    "ga": {
+     "305": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "480": [
+      2,
+      0
+     ]
+    },
+    "you_full_ts": "2026-11-28T18:32:47Z",
+    "next": {
+     "ko": "2026-11-29T12:00:00Z",
+     "match": "EVE v LIV"
+    }
+   },
    {
     "headline": "Nikhil and Rohan's bench looks costly as Davis scores",
     "text": "**Davis** has scored **7 points** for IPS after Nikhil and Rohan benched him, so their bench is looking expensive. The fight at the top is between Matt and Deepak, with De Cuyper's armband still to play for Matt. Davis could keep costing them if IPS v AVL goes on.",
@@ -12517,121 +12639,6 @@
      "ko": "2026-11-29T12:00:00Z",
      "match": "EVE v LIV"
     }
-   },
-   {
-    "headline": "Calvert-Lewin's goal keeps Matt's top spot under Deepak's pressure",
-    "text": "**Calvert-Lewin** has scored for Leeds, and his armband has paid off for 6 managers, including **Deepak**, whose **Free Hit squad is flying**. Matt still leads, with De Cuyper's armband still to play when IPS v AVL kicks off, and Deepak is closing hard. Vuskovic is Deepak's only hope left to play.",
-    "you": {
-     "3029346": "Only 2 managers share your De Cuyper armband, and it is still to play, so the gamble is live.",
-     "735721": "Calvert-Lewin's armband has banked **14 points** for your Free Hit squad, and you have passed Nikhil, Ravin and Chandru today.",
-     "2321301": "Deepak has passed you today, with Isak's armband still to come for you.",
-     "1921902": "Deepak has passed you today, while Sunny remains close with N.Jackson's armband to come.",
-     "3344797": "Calvert-Lewin's armband banked **14 points** for you, and you have passed Chandru, Amit and Sunny today.",
-     "2687116": "Selling Schade has backfired, because he has just scored for Man United.",
-     "1036311": "Gibbs-White has scored, and he is yours alone.",
-     "1655993": "Deepak, Rohan and Chandru have all passed you today, with Groß's armband still to come.",
-     "4487775": "Passing Sahil today is a good sign, with N.Jackson's armband still to play.",
-     "3350483": "You slipped down the table today before climbing back, and Barry is yours alone still to play.",
-     "75778": "You have passed Sunil today, and Belloumi is yours alone still to play.",
-     "5474293": "Prem has passed you today, and De Cuyper's armband is still to come.",
-     "5682768": "Sunil and Naresh are behind you today, with Ajayi yours alone still to play.",
-     "3072827": "Marcel and Vanessa have passed you today, so Isak's armband is your route back.",
-     "2465483": "Naresh, Poonam and Hishaan are behind you today, with Hall yours alone still to play.",
-     "2934546": "Vanessa and Inesh have passed you today, but Isak's armband is still to come.",
-     "6892917": "Inesh has passed you today, with N.Jackson's armband still to come for you.",
-     "3506595": "Your Wildcard squad is waiting on N.Jackson's armband, having passed Ravi Mahtani today.",
-     "4922092": "Inesh and Hishaan have passed you today, with Isak's armband still to come.",
-     "6279027": "Neto, whom you benched, has set up a goal, and White is yours alone still to play.",
-     "865376": "Palmer's armband has flopped, banking just 4 points for you.",
-     "7043406": "Vinesh is right behind you, and Evanilson's armband is still to come.",
-     "6159011": "You have passed Ravi Bhojwani today, while Schade, whom you started, has scored.",
-     "3314780": "Vinesh has passed you today, but Pickford is yours alone still to play.",
-     "6051923": "You have passed Bella today, and Schade scored after you benched him.",
-     "6476662": "Alia has passed you today, but Petrović and Anderson are yours alone still to play."
-    },
-    "ts": "2026-11-28T17:34:28Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:i:0-0|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "2321301": 3,
-     "1921902": 4,
-     "3344797": 5,
-     "2687116": 6,
-     "1036311": 7,
-     "1655993": 8,
-     "4487775": 9,
-     "75778": 10,
-     "3350483": 10,
-     "5474293": 10,
-     "5682768": 13,
-     "3072827": 14,
-     "2465483": 15,
-     "2934546": 16,
-     "6892917": 16,
-     "3506595": 18,
-     "4922092": 19,
-     "6279027": 20,
-     "865376": 21,
-     "7043406": 22,
-     "6159011": 23,
-     "3314780": 24,
-     "6051923": 25,
-     "6476662": 26
-    },
-    "totals": {
-     "3029346": 777,
-     "735721": 765,
-     "2321301": 762,
-     "1921902": 757,
-     "3344797": 744,
-     "2687116": 741,
-     "1036311": 737,
-     "1655993": 736,
-     "4487775": 716,
-     "75778": 705,
-     "3350483": 705,
-     "5474293": 705,
-     "5682768": 703,
-     "3072827": 690,
-     "2465483": 688,
-     "2934546": 681,
-     "6892917": 681,
-     "3506595": 680,
-     "4922092": 679,
-     "6279027": 661,
-     "865376": 658,
-     "7043406": 654,
-     "6159011": 652,
-     "3314780": 646,
-     "6051923": 621,
-     "6476662": 620
-    },
-    "ga": {
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "480": [
-      2,
-      0
-     ]
-    },
-    "you_full_ts": "2026-11-28T17:34:28Z",
-    "next": {
-     "ko": "2026-11-29T12:00:00Z",
-     "match": "EVE v LIV"
-    }
    }
   ],
   "desk_day": {
@@ -12665,7 +12672,7 @@
     "6051923": 26
    }
   },
-  "desk_last_ok": "2026-11-28T18:54:41Z",
+  "desk_last_ok": "2026-11-28T19:23:49Z",
   "plots": [
    {
     "id": "title",
@@ -15788,10 +15795,8 @@
   "ts": "2026-11-27T19:08:21Z"
  },
  "checks": {
-  "ts": "2026-11-28T19:12:10Z",
-  "issues": [
-   "desk written from older totals (4 managers changed since)"
-  ],
+  "ts": "2026-11-28T19:23:49Z",
+  "issues": [],
   "page": []
  },
  "pwatch": {
