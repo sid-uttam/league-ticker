@@ -1,6 +1,79 @@
 {
  "stories": [
   {
+   "key": "l12:top3:573491:736",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Nihal moves into 3rd",
+   "body": "Up from 4th.",
+   "stat": "3rd (live)",
+   "score": 63,
+   "who": [
+    573491
+   ],
+   "ts": "2026-11-28T16:17:57Z",
+   "gw": 12
+  },
+  {
+   "key": "d12:hitpaid:573491",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Nihal's -4 has paid for itself",
+   "body": "Muharemović and Wirtz have already outscored the players sold.",
+   "stat": "-4 hit",
+   "score": 63,
+   "who": [
+    573491
+   ],
+   "ts": "2026-11-28T16:17:57Z",
+   "gw": 12
+  },
+  {
+   "key": "d12:onpitch:94",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Schade is on the pitch. 4 of you benched him",
+   "body": "4 managers will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    573491,
+    3591460,
+    4841175,
+    5489583
+   ],
+   "ts": "2026-11-28T16:17:57Z",
+   "gw": 12
+  },
+  {
+   "key": "d12:hitpaid:3359227",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Raushan's -4 has paid for itself",
+   "body": "Rogers, Isak, Trafford and Pau have already outscored the players sold.",
+   "stat": "-4 hit",
+   "score": 55,
+   "who": [
+    3359227
+   ],
+   "ts": "2026-11-28T16:17:57Z",
+   "gw": 12
+  },
+  {
+   "key": "l12:climb:1378937:682",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Edd climbs 3 places to 7th",
+   "body": "Up from 10th.",
+   "stat": "7th (live)",
+   "score": 40,
+   "who": [
+    1378937
+   ],
+   "ts": "2026-11-28T16:17:57Z",
+   "gw": 12
+  },
+  {
    "key": "d12:onpitch:427",
    "kind": "live",
    "tag": "Bench",
@@ -2331,95 +2404,6 @@
     "body": "Up to 24th. Dinesh goes down instead."
    },
    "ai": true
-  },
-  {
-   "key": "z10:1474501:None>tinpot:531",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Dinesh drops into the Tin Pot",
-   "body": "Down to 25th.",
-   "stat": "25th (live)",
-   "score": 60,
-   "who": [
-    1474501
-   ],
-   "ts": "2026-11-07T16:36:34Z",
-   "gw": 10
-  },
-  {
-   "key": "l10:climb:5489583:608",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Omar climbs to 6th on 609 points",
-   "body": "Omar moves up from 7th to 6th with 22 gameweek points. Omar sits 9 points behind Nanik.",
-   "stat": "6th (live)",
-   "score": 40,
-   "who": [
-    5489583
-   ],
-   "ts": "2026-11-07T16:26:11Z",
-   "gw": 10,
-   "plain": {
-    "head": "Live: Omar climbs 3 places to 6th",
-    "body": "Up from 9th."
-   },
-   "ai": true
-  },
-  {
-   "key": "z10:5028423:None>tinpot:519",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Isaiah drops into the Tin Pot at 25th",
-   "body": "Isaiah has slipped to 25th with 519 points. He is now in the bottom bracket of the table, and the next few gameweeks decide whether he climbs back out.",
-   "stat": "25th (live)",
-   "score": 60,
-   "who": [
-    5028423
-   ],
-   "ts": "2026-11-07T15:44:09Z",
-   "gw": 10,
-   "plain": {
-    "head": "Isaiah drops into the Tin Pot",
-    "body": "Down to 25th.."
-   },
-   "ai": true
-  },
-  {
-   "key": "z10:5028423:tinpot>None:521",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Isaiah climbs out of the Tin Pot",
-   "body": "Isaiah is up to 24th on 521 points. He is now level with Dinesh, with the live table still moving.",
-   "stat": "24th (live)",
-   "score": 62,
-   "who": [
-    5028423
-   ],
-   "ts": "2026-11-07T15:33:17Z",
-   "gw": 10,
-   "plain": {
-    "head": "Isaiah climbs out of the Tin Pot",
-    "body": "Up to 24th."
-   },
-   "ai": true
-  },
-  {
-   "key": "l10:cs-lost:TOT",
-   "kind": "live",
-   "tag": "Live",
-   "head": "TOT concede. 5 of you lose a clean sheet",
-   "body": "Bad luck for Bhavik, Hishaan, Sid, Simon and Tonna.",
-   "stat": "5 affected",
-   "score": 55,
-   "who": [
-    962024,
-    3323262,
-    3506595,
-    4125292,
-    7471754
-   ],
-   "ts": "2026-11-07T14:19:58Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -2601,7 +2585,12 @@
   "l12:top3:3323262:720",
   "l12:ret:346:1:0",
   "d12:regret:346:1:0",
-  "d12:onpitch:427"
+  "d12:onpitch:427",
+  "l12:top3:573491:736",
+  "d12:hitpaid:573491",
+  "d12:onpitch:94",
+  "d12:hitpaid:3359227",
+  "l12:climb:1378937:682"
  ],
  "done": [
   "deadline:10",
@@ -2929,7 +2918,7 @@
     1,
     0,
     0,
-    48,
+    58,
     0,
     0,
     0
@@ -3069,10 +3058,10 @@
    "330": [
     0,
     0,
+    5,
     1,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3080,10 +3069,10 @@
    "332": [
     0,
     0,
+    6,
     1,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3091,10 +3080,10 @@
    "334": [
     0,
     0,
+    9,
     1,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3113,10 +3102,10 @@
    "336": [
     0,
     0,
-    2,
+    3,
+    1,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3138,7 +3127,7 @@
     1,
     0,
     0,
-    48,
+    58,
     0,
     0,
     0
@@ -3149,7 +3138,7 @@
     1,
     0,
     0,
-    48,
+    58,
     0,
     0,
     0
@@ -3157,10 +3146,10 @@
    "599": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    46,
+    60,
     0,
     0,
     0
@@ -3168,10 +3157,10 @@
    "346": [
     1,
     0,
-    7,
+    8,
+    1,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3179,10 +3168,10 @@
    "94": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -3388,10 +3377,10 @@
    "385": [
     0,
     0,
+    6,
     1,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3545,7 +3534,7 @@
     0,
     0,
     0,
-    48,
+    58,
     0,
     0,
     0
@@ -3600,7 +3589,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -3611,7 +3600,7 @@
     1,
     0,
     0,
-    48,
+    58,
     0,
     0,
     0
@@ -3622,7 +3611,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -3641,10 +3630,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3652,10 +3641,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    46,
+    60,
     0,
     0,
     0
@@ -3663,10 +3652,10 @@
    "183": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    46,
+    60,
     0,
     0,
     0
@@ -3892,33 +3881,33 @@
     0
    ],
    "_hits": {
-    "573491": 1,
-    "3359227": 3
+    "573491": 9,
+    "3359227": 8
    },
    "_bench": {}
   },
   "ranks": {
    "3219276": 1,
    "1092588": 2,
-   "3323262": 3,
-   "573491": 4,
+   "3323262": 4,
+   "573491": 3,
    "1541394": 5,
    "7471754": 6,
-   "5489583": 7,
-   "4922092": 8,
-   "3506595": 9,
-   "1378937": 10,
-   "363548": 11,
-   "4125292": 12,
-   "7273369": 12,
+   "5489583": 8,
+   "4922092": 9,
+   "3506595": 10,
+   "1378937": 7,
+   "363548": 12,
+   "4125292": 13,
+   "7273369": 11,
    "962024": 14,
-   "5873092": 15,
+   "5873092": 14,
    "4841175": 16,
-   "1457736": 17,
+   "1457736": 16,
    "6619523": 18,
-   "3359227": 19,
-   "6341709": 20,
-   "75187": 21,
+   "3359227": 20,
+   "6341709": 21,
+   "75187": 19,
    "3552160": 22,
    "1474501": 23,
    "383423": 24,
@@ -3936,9 +3925,9 @@
    "1541394": "silver",
    "7471754": "silver",
    "5489583": "silver",
-   "4922092": "silver",
+   "4922092": null,
    "3506595": null,
-   "1378937": null,
+   "1378937": "silver",
    "363548": null,
    "4125292": null,
    "7273369": null,
@@ -3960,7 +3949,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-28T16:07:56Z",
+ "updated": "2026-11-28T16:17:57Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -6984,17 +6973,141 @@
     "plots": 6
    },
    "12": {
-    "in": 681627,
-    "out": 121314,
-    "calls": 50,
+    "in": 708843,
+    "out": 130691,
+    "calls": 52,
     "refreshes": 11,
-    "desks": 16,
-    "desk_in": 262105,
-    "desk_out": 88440,
+    "desks": 17,
+    "desk_in": 289321,
+    "desk_out": 97817,
     "plots": 1
    }
   },
   "desks": [
+   {
+    "headline": "Calvert-Lewin's goal keeps Cherag at the summit",
+    "text": "**Calvert-Lewin** has scored for LEE v COV, and his **16 points** on Cherag's armband keeps him at the top. Ayodele is the chaser with Wirtz, his captain, still to play, while Kinsky, Van Hecke and Rayan are Cherag's alone to come.",
+    "you": {
+     "3219276": "Mbeumo is on the pitch after you benched him, a call that could sting. Calvert-Lewin's armband is worth **16 points** with Rayan yours alone still to come.",
+     "1092588": "Cherag has gone past you today, so Wirtz, your captain, must deliver when he plays.",
+     "573491": "You have moved up live, with **Muharemović**, your captain, on 9 points and playing now.",
+     "3323262": "You were in the top 3 earlier today. Isak, your captain, is still to play.",
+     "1541394": "**Muharemović**, your differential captain, is playing now on 9 points.",
+     "7471754": "**B.Fernandes**, your captain alone in the league, is playing now with 1 point.",
+     "1378937": "Your climb is live. Hill and Manzambi are yours alone still to play.",
+     "5489583": "Mbeumo is on the pitch after you benched him, a call you may regret.",
+     "4922092": "Edd has gone past you today. Ngumoha is yours alone still to come.",
+     "3506595": "Edd has gone past you today. Your Wildcard is in play, with Suzuki and Jacquet yours alone to come.",
+     "7273369": "You have passed Ahmad, Bhavik and Justin today. Calvert-Lewin, your captain, is playing now.",
+     "363548": "Will has gone past you today. De Cuyper, your captain, is still to play.",
+     "4125292": "Will has gone past you today. Cunha, your captain, is playing now and yet to score.",
+     "5873092": "Will has gone past you today, though Pedro Porro is yours alone to come.",
+     "962024": "Will has gone past you today. Hall is yours alone still to play.",
+     "4841175": "Rogers, your captain, finished with 2 points, so his armband gives you 4 points.",
+     "1457736": "You have passed Raushan and Tomisin today. Calvert-Lewin's armband is worth **16 points** for you.",
+     "6619523": "Delap has set up a goal. Only you own him in the league.",
+     "75187": "Neto has set up a goal since you sold him this week.",
+     "3359227": "Your -4 hit has paid for itself. Pau and Barnes are yours alone to come.",
+     "6341709": "Naishadh, Lavesh and Dominic have passed you today. Araujo, Ajayi and Rice are yours alone to come.",
+     "1474501": "O'Nien is yours alone among players still to play, a bold pick that could pay off.",
+     "383423": "You have climbed out of the Tin Pot. Petrović is yours alone to come.",
+     "3375627": "Isaiah is well above you. Schade is yours alone still to play.",
+     "3591460": "Muñoz has set up a goal since you benched him, a costly call."
+    },
+    "ts": "2026-11-28T16:17:57Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:n:0-0|117:i:2-0|118:i:0-2|119:f:3-2|120:n:0-0",
+    "ranks": {
+     "3219276": 1,
+     "1092588": 2,
+     "3323262": 4,
+     "573491": 3,
+     "1541394": 5,
+     "7471754": 6,
+     "5489583": 8,
+     "4922092": 9,
+     "3506595": 10,
+     "1378937": 7,
+     "363548": 12,
+     "4125292": 13,
+     "7273369": 11,
+     "962024": 14,
+     "5873092": 14,
+     "4841175": 16,
+     "1457736": 16,
+     "6619523": 18,
+     "3359227": 20,
+     "6341709": 21,
+     "75187": 19,
+     "3552160": 22,
+     "1474501": 23,
+     "383423": 24,
+     "5028423": 25,
+     "3375627": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "3219276": 751,
+     "1092588": 741,
+     "3323262": 730,
+     "573491": 736,
+     "1541394": 719,
+     "7471754": 700,
+     "5489583": 680,
+     "4922092": 678,
+     "3506595": 677,
+     "1378937": 682,
+     "363548": 672,
+     "4125292": 671,
+     "7273369": 673,
+     "962024": 669,
+     "5873092": 669,
+     "4841175": 667,
+     "1457736": 667,
+     "6619523": 663,
+     "3359227": 658,
+     "6341709": 651,
+     "75187": 659,
+     "3552160": 639,
+     "1474501": 633,
+     "383423": 615,
+     "5028423": 614,
+     "3375627": 604,
+     "8316989": 594,
+     "3591460": 576,
+     "5706920": 506
+    },
+    "ga": {
+     "346": [
+      1,
+      0
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "167": [
+      0,
+      1
+     ],
+     "201": [
+      0,
+      1
+     ],
+     "480": [
+      2,
+      0
+     ]
+    },
+    "you_full_ts": "2026-11-28T16:17:57Z",
+    "next": {
+     "ko": "2026-11-28T17:30:00Z",
+     "match": "IPS v AVL"
+    }
+   },
    {
     "headline": "Calvert-Lewin scores and Cherag takes top spot",
     "text": "**Calvert-Lewin** has scored for LEE v COV, a **7 points** haul that lifts Cherag to the top, since he captained him. Ayodele is the chaser with Wirtz still to play, while Kinsky, Van Hecke and Rayan are Cherag's alone to come.",
@@ -7483,125 +7596,6 @@
      "match": "LEE v COV"
     },
     "buildup_for": 117
-   },
-   {
-    "headline": "Gibbs-White's 2 goals sting Sid and Edd",
-    "text": "Gibbs-White bagged 2 goals for NFO v CHE, finishing on **13 points**, a sting for Sid and Edd who sold him this week. Dinesh, who started him, is on 15 points, while Ayodele holds top spot by **9 points** over Cherag, with Wirtz still to play.",
-    "you": {
-     "1092588": "Gomez is yours alone among players still to play, so any haul from him is pure bonus for your top spot.",
-     "3219276": "**Rayan** is yours alone among players still to play, your private hope for the top spot.",
-     "3323262": "Gibbs-White's **13 points** came after you sold him, a painful blow for your Free Hit squad.",
-     "1541394": "Muharemović is your differential captain, still to play, with few rivals backing him.",
-     "7471754": "**B.Fernandes** is your captain alone, still to play, so the whole gamble waits on him.",
-     "5489583": "Evanilson is your differential captain, still to play, so his score decides your gameweek.",
-     "4922092": "Hishaan is just 1 point behind you, with Isak your captain still to play.",
-     "3506595": "Your Wildcard is tearing it up, with Ravi just 1 point above you.",
-     "1378937": "Gibbs-White's **13 points** came after you sold him, a sting you can't ignore.",
-     "363548": "Dropped to 12th then back to 11th, you have De Cuyper as captain still to play.",
-     "4125292": "Dipping to 12th from 11th, Cunha is yours alone among players still to play.",
-     "962024": "Bhavik is 3 points above you, with Hall yours alone among players still to play.",
-     "4841175": "Your armband on Rogers is worth 4 points, though he has only scored 2.",
-     "5873092": "Pedro Porro is yours alone among players still to play, so you're the one to watch.",
-     "7273369": "Justin is 5 points above you, with a Silva haul the one thing that could close it.",
-     "3359227": "Dropped to 18th after a 4-point hit, you now need hauls from Pau and Barnes to recover.",
-     "6341709": "Level with Raushan, you hold Araujo, Ajayi and Rice alone among players still to play.",
-     "1457736": "Dropped to 20th and back up to 19th, Okafor is yours alone among players still to play.",
-     "75187": "Neto's assist came after you sold him, a 9 points sting, with Alysson yours alone still to play.",
-     "1474501": "O'Nien is yours alone among players still to play, a bold pick that could pay off.",
-     "383423": "Dropped to 25th then up to 24th, Petrović is yours alone among players still to play.",
-     "5028423": "Dropped into the Tin Pot spots, you rest your hopes on Barcola, yours alone still to play.",
-     "3375627": "Schade is yours alone among players still to play, a pick that could make the difference.",
-     "3591460": "Muñoz has assisted after you benched him, a costly call."
-    },
-    "ts": "2026-11-27T22:34:15Z",
-    "gw": 12,
-    "moment": "day_over",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:n:0-0|117:n:0-0|118:n:0-0|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "1092588": 1,
-     "3219276": 2,
-     "573491": 3,
-     "3323262": 4,
-     "1541394": 5,
-     "7471754": 6,
-     "5489583": 7,
-     "4922092": 8,
-     "3506595": 9,
-     "1378937": 10,
-     "363548": 11,
-     "4125292": 12,
-     "962024": 13,
-     "4841175": 14,
-     "5873092": 15,
-     "7273369": 16,
-     "3359227": 17,
-     "6341709": 17,
-     "1457736": 19,
-     "6619523": 20,
-     "75187": 21,
-     "3552160": 22,
-     "1474501": 23,
-     "383423": 24,
-     "5028423": 25,
-     "3375627": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 735,
-     "3219276": 726,
-     "573491": 718,
-     "3323262": 712,
-     "1541394": 701,
-     "7471754": 696,
-     "5489583": 680,
-     "4922092": 676,
-     "3506595": 675,
-     "1378937": 673,
-     "363548": 672,
-     "4125292": 671,
-     "962024": 668,
-     "4841175": 667,
-     "5873092": 661,
-     "7273369": 656,
-     "3359227": 651,
-     "6341709": 651,
-     "1457736": 648,
-     "6619523": 647,
-     "75187": 644,
-     "3552160": 638,
-     "1474501": 633,
-     "383423": 614,
-     "5028423": 613,
-     "3375627": 595,
-     "8316989": 589,
-     "3591460": 561,
-     "5706920": 506
-    },
-    "ga": {
-     "156": [
-      0,
-      2
-     ],
-     "167": [
-      0,
-      1
-     ],
-     "201": [
-      0,
-      1
-     ],
-     "480": [
-      2,
-      0
-     ]
-    },
-    "you_full_ts": "2026-11-27T22:34:15Z",
-    "next": {
-     "ko": "2026-11-28T15:00:00Z",
-     "match": "LEE v COV"
-    }
    }
   ],
   "desk_day": {
@@ -7638,7 +7632,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-11-28T15:47:56Z",
+  "desk_last_ok": "2026-11-28T16:17:57Z",
   "plots": [
    {
     "id": "title",
@@ -9768,8 +9762,8 @@
     "entry_name": "Ay",
     "rank": 2,
     "last_rank": 1,
-    "total": 737,
-    "event_total": 4
+    "total": 736,
+    "event_total": 3
    },
    {
     "entry": 3323262,
@@ -9903,8 +9897,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 17,
     "last_rank": 19,
-    "total": 664,
-    "event_total": 20
+    "total": 663,
+    "event_total": 19
    },
    {
     "entry": 6619523,
@@ -9984,8 +9978,8 @@
     "entry_name": "Maximus",
     "rank": 26,
     "last_rank": 26,
-    "total": 602,
-    "event_total": 9
+    "total": 603,
+    "event_total": 10
    },
    {
     "entry": 8316989,
@@ -9993,8 +9987,8 @@
     "entry_name": "EA FC",
     "rank": 27,
     "last_rank": 27,
-    "total": 590,
-    "event_total": 3
+    "total": 589,
+    "event_total": 2
    },
    {
     "entry": 3591460,
@@ -16668,8 +16662,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "Muharemović"
      },
      {
@@ -16726,8 +16720,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Rudoni"
      },
      {
@@ -16761,8 +16755,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "Muharemović"
      }
     ]
@@ -16889,8 +16883,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Trafford"
      },
      {
@@ -16920,8 +16914,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 3",
+      "pts": 3,
       "player": "Okafor"
      },
      {
@@ -17348,8 +17342,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Calvert-Lewin"
      }
     ]
@@ -17468,14 +17462,12 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-28T16:07:56Z",
-  "issues": [
-   "desk written from older totals (8 managers changed since)"
-  ],
+  "ts": "2026-11-28T16:17:57Z",
+  "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...9 to play   +12 to them    IS   Isaiah  1 pts this week...",
-   "wording (1 points): ...ek · 9 to play   you +6    IS   Isaiah  1 pts this week..."
+   "wording (1 points): ...ek · 9 to play   you +8    IS   Isaiah  1 pts this week..."
   ]
  },
  "pwatch": {
