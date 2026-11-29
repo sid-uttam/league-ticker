@@ -2652,8 +2652,8 @@
     "entry_name": "RedArmy",
     "rank": 3,
     "last_rank": 4,
-    "total": 785,
-    "event_total": 51
+    "total": 784,
+    "event_total": 50
    },
    {
     "entry": 2321301,
@@ -2760,8 +2760,8 @@
     "entry_name": "Inu10",
     "rank": 15,
     "last_rank": 19,
-    "total": 721,
-    "event_total": 50
+    "total": 722,
+    "event_total": 51
    },
    {
     "entry": 2934546,
@@ -2778,8 +2778,8 @@
     "entry_name": "Fifteen Fighters",
     "rank": 17,
     "last_rank": 16,
-    "total": 710,
-    "event_total": 35
+    "total": 709,
+    "event_total": 34
    },
    {
     "entry": 6279027,
@@ -2814,8 +2814,8 @@
     "entry_name": "Rajiv's Team",
     "rank": 21,
     "last_rank": 22,
-    "total": 696,
-    "event_total": 51
+    "total": 695,
+    "event_total": 50
    },
    {
     "entry": 865376,
@@ -8482,6 +8482,21 @@
  },
  "stories": [
   {
+   "key": "d12:regret:290:1:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Ravin benched Slater. Slater scores",
+   "body": "The team sheet will be studied very carefully tonight.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    1921902
+   ],
+   "ts": "2026-11-29T15:53:00Z",
+   "gw": 12,
+   "img": "share/live/gw12-p290-56f1fdc4ad.png"
+  },
+  {
    "key": "l12:top3:1655993:785",
    "kind": "live",
    "tag": "Live",
@@ -8538,8 +8553,7 @@
     1921902
    ],
    "ts": "2026-11-29T14:53:25Z",
-   "gw": 12,
-   "img": "share/live/gw12-p290-176c5b4a55.png"
+   "gw": 12
   },
   {
    "key": "d12:sold:268:0:1",
@@ -10857,21 +10871,6 @@
    ],
    "ts": "2026-11-08T14:18:35Z",
    "gw": 10
-  },
-  {
-   "key": "l10:ret:79:1:0",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Evanilson scores for his 2 captains",
-   "body": "Good news for Sunil and Poonam.",
-   "stat": "8 of 26 own him",
-   "score": 50,
-   "who": [
-    3072827,
-    6892917
-   ],
-   "ts": "2026-11-08T14:18:35Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -11038,7 +11037,8 @@
   "d12:regret:290:0:1",
   "z12:2687116:gold",
   "l12:top3:1655993:785",
-  "l12:shuffle:2026-11-29T15"
+  "l12:shuffle:2026-11-29T15",
+  "d12:regret:290:1:1"
  ],
  "done": [
   "deadline:10",
@@ -11119,10 +11119,10 @@
    "268": [
     0,
     1,
-    5,
+    6,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11155,7 +11155,7 @@
     6,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -11166,7 +11166,7 @@
     6,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -11177,7 +11177,7 @@
     3,
     1,
     0,
-    76,
+    83,
     0,
     0,
     0
@@ -11196,21 +11196,21 @@
    "289": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
    ],
    "290": [
-    0,
     1,
-    6,
+    1,
+    13,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -11287,7 +11287,7 @@
     2,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11309,7 +11309,7 @@
     2,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11317,10 +11317,10 @@
    "572": [
     0,
     0,
-    8,
+    7,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -11331,7 +11331,7 @@
     4,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11364,7 +11364,7 @@
     10,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11375,7 +11375,7 @@
     2,
     0,
     0,
-    75,
+    76,
     0,
     0,
     0
@@ -11419,7 +11419,7 @@
     7,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11507,7 +11507,7 @@
     2,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -11540,7 +11540,7 @@
     7,
     1,
     0,
-    75,
+    87,
     0,
     0,
     0
@@ -11573,7 +11573,7 @@
     2,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -11606,7 +11606,7 @@
     2,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -11672,7 +11672,7 @@
     1,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -11683,7 +11683,7 @@
     1,
     0,
     0,
-    9,
+    20,
     0,
     0,
     0
@@ -11867,10 +11867,10 @@
    "449": [
     0,
     0,
-    8,
+    10,
     1,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -11881,7 +11881,7 @@
     9,
     1,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -12002,7 +12002,7 @@
     6,
     1,
     0,
-    75,
+    87,
     0,
     0,
     0
@@ -12024,7 +12024,7 @@
     5,
     1,
     0,
-    75,
+    87,
     0,
     0,
     0
@@ -12057,7 +12057,7 @@
     2,
     0,
     0,
-    75,
+    84,
     0,
     0,
     0
@@ -12122,7 +12122,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-11-29T15:42:16Z",
+ "updated": "2026-11-29T15:53:00Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 774 after 52 this week, with Nikhil 17 behind. Keep an eye on Haaland's armband and Calafiori, who you don't own but many others do.",
@@ -12176,17 +12176,167 @@
     "plots": 5
    },
    "12": {
-    "in": 1620711,
-    "out": 313163,
-    "calls": 123,
+    "in": 1642323,
+    "out": 318748,
+    "calls": 125,
     "refreshes": 20,
-    "desks": 40,
-    "desk_in": 902584,
-    "desk_out": 263452,
+    "desks": 41,
+    "desk_in": 924196,
+    "desk_out": 269037,
     "plots": 2
    }
   },
   "desks": [
+   {
+    "headline": "Ravin's benched Slater scores 13 points at CRY v HUL",
+    "text": "**Slater** has scored 13 points at CRY v HUL, with an assist too, after Ravin benched him, and Ravin has dropped out of the Gold spots. Chandru is closing on Nikhil for the last Gold place, with Haaland still to play for Chandru and Raya and Calafiori still to come for Nikhil.",
+    "you": {
+     "3029346": "**De Cuyper** is one of only 2 armbands like yours, and he is playing now at BHA v NEWC.",
+     "2687116": "You have passed Ravin today, but **Sunny has passed you** in return.",
+     "3344797": "Benching Davis backfired after he scored, a costly call that hurts your gameweek.",
+     "1921902": "**Sunny, Chandru and Rohan have all passed you today**. Benching Slater has cost you after he set up a goal.",
+     "1036311": "**Sunny has passed you today**. Dewsbury-Hall, benched by you, set up a goal.",
+     "5682768": "You have passed Aashiv, Marcel and Prem today. Your **Calvert-Lewin armband** has banked 14 points.",
+     "3350483": "You have passed Prem and Sahil today. **Vanessa has passed you**, with your Calvert-Lewin armband banking 14 points.",
+     "75778": "**Vanessa has gone past you today**. Your Calvert-Lewin armband has banked 14 points.",
+     "4487775": "**Vanessa, Aashiv and Marcel have all passed you today**. Van Ewijk, benched by 3 managers, is on the pitch.",
+     "5474293": "**Vanessa, Aashiv and Marcel have passed you today**. Your De Cuyper armband is playing now at BHA v NEWC.",
+     "3506595": "**Naresh and Pishu have passed you today**. Tavernier, sold by you this week, has scored 10 points for his new owners.",
+     "735721": "**Calvert-Lewin's armband** has banked 14 points for you this gameweek, with your Free Hit still in play.",
+     "2321301": "**Sunny has passed you today**, leaving Raya and Calafiori as your hopes still to play.",
+     "3072827": "**Konsa is yours alone still to come** when ARS v MCI kicks off, and your Isak armband has returned 4 points.",
+     "2465483": "**Naresh has gone past you today**, and 2 of your players are still to play.",
+     "2934546": "**You have passed Poonam and Hishaan today**, with one player still to come.",
+     "6892917": "**Manzambi, sold by you this week, has set up a goal** for his new owners.",
+     "6279027": "**You have passed Hishaan and Ravi Mahtani today**, with White yours alone still to come.",
+     "4922092": "**Pishu has passed you today**. Tavernier, sold by you this week, has scored for his new owners.",
+     "7043406": "**You have passed Lakshay and Vinesh today**. Evanilson's armband is playing now, worth 14 points.",
+     "865376": "**Rajiv has passed you today**. King set up a goal after you benched him.",
+     "6159011": "**Rajiv and Lakshay have passed you today**. 4 players are still to come for you.",
+     "3314780": "**Benching Barnes backfired after he scored**. Haaland, your captain, is still to play.",
+     "6051923": "**You have passed Bella today**. Gvardiol is yours alone still to come.",
+     "6476662": "**Alia has gone past you today**. Wirtz, your lone captain, has banked 14 points."
+    },
+    "ts": "2026-11-29T15:53:00Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:i:0-1|113:i:0-3|114:f:1-1|115:i:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-2",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "2321301": 4,
+     "2687116": 5,
+     "3344797": 6,
+     "1921902": 7,
+     "1036311": 8,
+     "5682768": 9,
+     "3350483": 10,
+     "75778": 11,
+     "5474293": 12,
+     "3072827": 12,
+     "4487775": 12,
+     "2465483": 15,
+     "2934546": 16,
+     "6892917": 17,
+     "6279027": 18,
+     "3506595": 19,
+     "4922092": 19,
+     "7043406": 21,
+     "865376": 22,
+     "6159011": 23,
+     "3314780": 24,
+     "6051923": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 816,
+     "735721": 789,
+     "1655993": 784,
+     "2321301": 782,
+     "2687116": 775,
+     "3344797": 768,
+     "1921902": 766,
+     "1036311": 758,
+     "5682768": 730,
+     "3350483": 729,
+     "75778": 725,
+     "5474293": 724,
+     "3072827": 724,
+     "4487775": 724,
+     "2465483": 722,
+     "2934546": 718,
+     "6892917": 709,
+     "6279027": 705,
+     "3506595": 704,
+     "4922092": 704,
+     "7043406": 695,
+     "865376": 682,
+     "6159011": 676,
+     "3314780": 664,
+     "6051923": 651,
+     "6476662": 650
+    },
+    "ga": {
+     "268": [
+      0,
+      1
+     ],
+     "290": [
+      1,
+      1
+     ],
+     "305": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "480": [
+      2,
+      0
+     ],
+     "236": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-11-29T15:23:52Z",
+    "next": {
+     "ko": "2026-11-29T16:30:00Z",
+     "match": "ARS v MCI"
+    }
+   },
    {
     "headline": "Matt holds top spot as Deepak's Free Hit roars",
     "text": "Matt leads, with **De Cuyper** still playing at BHA v NEWC, while Deepak's Free Hit has **Calvert-Lewin banking 14 points**. Deepak has one player left to play against Matt's 2, so the top spot could change hands if Matt's armband stalls.",
@@ -12762,136 +12912,6 @@
      "ko": "2026-11-29T16:30:00Z",
      "match": "ARS v MCI"
     }
-   },
-   {
-    "headline": "Matt leads, but Nikhil is closing in on top spot",
-    "text": "Matt still leads, but **Nikhil is closing in** after Isak blanked for 5 managers, Nikhil among them. Matt's **De Cuyper armband** is still to come when BHA v NEWC kicks off, with only 2 managers backing him, so the top spot could yet change hands.",
-    "you": {
-     "3029346": "Only 2 managers back your **De Cuyper armband**, which is playing now at BHA v NEWC.",
-     "2321301": "You have passed Deepak today. Raya and Calafiori are still to come for you.",
-     "735721": "Nikhil has passed you today. Your Free Hit has helped Calvert-Lewin bank 14 points.",
-     "1921902": "Deepak is ahead of you, with Chandru pressing from behind for the last Gold spot.",
-     "2687116": "Your new signing Manzambi has set up a goal, an early payoff from your transfer.",
-     "1655993": "Your solo captain Groß is playing now at BHA v NEWC after you passed Amit and Rohan today.",
-     "1036311": "Sunny has passed you today. Dewsbury-Hall set up a goal after you benched him.",
-     "3344797": "Sunny has passed you today. Davis scored after you and Nikhil benched him.",
-     "75778": "You have passed Sahil today. Belloumi is yours alone to come, a lifeline for you.",
-     "3350483": "You have passed Sahil today. Your Calvert-Lewin armband has banked 14 points.",
-     "5474293": "Hall is on the pitch after 2 of you benched him. De Cuyper's armband is still to come.",
-     "5682768": "Sahil is ahead of you. Ajayi is yours alone still to play, a lifeline.",
-     "2934546": "You have passed Hishaan, Sunil and Inesh today. Your Isak armband blanked for 4 points.",
-     "3506595": "You have passed Inesh today. Naresh has gone past you. Your Wildcard is powering your gameweek.",
-     "3072827": "Naresh has passed you today. Your Isak armband blanked, banking only 4 points for you.",
-     "2465483": "Naresh and Hishaan have passed you today. Hall is yours alone still to play, a lifeline.",
-     "4922092": "You have passed Poonam today. Your Isak armband blanked, one of 5 managers caught out.",
-     "6892917": "Naresh and Ravi Mahtani have passed you today. Manzambi, sold by you, set up a goal.",
-     "6279027": "Neto set up a goal after you benched him. White is yours alone still to come.",
-     "6159011": "You have climbed out of the Tin Pot. Raya and Calafiori are still to come, with Lakshay behind.",
-     "865376": "Hall is on the pitch after 2 managers benched him. Only you have Rayan left to play.",
-     "7043406": "Barnes is on the pitch after 2 of you benched him. Dewsbury-Hall set up a goal after you benched him.",
-     "3314780": "Barnes is on the pitch after 2 of you benched him. Guéhi is yours alone still to play.",
-     "6476662": "Anderson is yours alone still to play. Your lone captain Wirtz has banked 14 points.",
-     "6051923": "Gvardiol is yours alone still to come. Schade scored after you benched him."
-    },
-    "ts": "2026-11-29T14:08:46Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:i:0-0|113:i:0-0|114:f:1-1|115:i:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-0",
-    "ranks": {
-     "3029346": 1,
-     "2321301": 2,
-     "735721": 3,
-     "1921902": 4,
-     "2687116": 5,
-     "1655993": 6,
-     "3344797": 7,
-     "1036311": 7,
-     "4487775": 9,
-     "75778": 10,
-     "3350483": 11,
-     "5474293": 12,
-     "5682768": 13,
-     "2934546": 14,
-     "3506595": 15,
-     "3072827": 15,
-     "2465483": 17,
-     "4922092": 18,
-     "6892917": 19,
-     "6279027": 20,
-     "6159011": 21,
-     "865376": 22,
-     "7043406": 23,
-     "3314780": 24,
-     "6476662": 25,
-     "6051923": 26
-    },
-    "totals": {
-     "3029346": 790,
-     "2321301": 778,
-     "735721": 777,
-     "1921902": 764,
-     "2687116": 757,
-     "1655993": 750,
-     "3344797": 748,
-     "1036311": 748,
-     "4487775": 723,
-     "75778": 717,
-     "3350483": 710,
-     "5474293": 709,
-     "5682768": 705,
-     "2934546": 698,
-     "3506595": 696,
-     "3072827": 696,
-     "2465483": 695,
-     "4922092": 687,
-     "6892917": 686,
-     "6279027": 673,
-     "6159011": 664,
-     "865376": 661,
-     "7043406": 656,
-     "3314780": 650,
-     "6476662": 643,
-     "6051923": 631
-    },
-    "ga": {
-     "305": [
-      1,
-      0
-     ],
-     "53": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "366": [
-      0,
-      1
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "480": [
-      2,
-      0
-     ],
-     "236": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-11-29T14:08:46Z",
-    "next": {
-     "ko": "2026-11-29T16:30:00Z",
-     "match": "ARS v MCI"
-    }
    }
   ],
   "desk_day": {
@@ -12925,7 +12945,7 @@
     "6051923": 26
    }
   },
-  "desk_last_ok": "2026-11-29T15:33:26Z",
+  "desk_last_ok": "2026-11-29T15:53:00Z",
   "plots": [
    {
     "id": "title",
@@ -14907,13 +14927,7 @@
    "GW11 between: Matt holds top as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Matt holds the summit as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil now 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week of the season so far. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Haaland blanks again as Matt pulls clear. Lammo's Lads sit top after Matt collected 52, with Nikhil now 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over."
-  ],
-  "desk_try": {
-   "sig": "111:n:0-0|112:i:0-1|113:i:0-2|114:f:1-1|115:i:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-2",
-   "ts": "2026-11-29T15:42:16Z",
-   "draft": "Chandru closing on Nikhil as Haaland's kick-off looms | Chandru has broken into the Gold spots and is **behind Nikhil**, with Isak's armband still to come for Nikhil and Raya and Calafiori yet to play for him. Chandru's main hope is **Haaland**, who is still to play for Chandru's rivals as well as for him, so **ARS v MCI** could decide this fight.",
-   "why": "fact-check: ['headline']"
-  }
+  ]
  },
  "plot_log": {
   "gamble:3506595:10": [
@@ -15321,8 +15335,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Tzolakis"
      },
      {
@@ -15584,8 +15598,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Tzolakis"
      },
      {
@@ -15671,8 +15685,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Tzolakis"
      },
      {
@@ -15705,8 +15719,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Tzolakis"
      }
     ]
@@ -16153,10 +16167,8 @@
   "ts": "2026-11-27T19:08:21Z"
  },
  "checks": {
-  "ts": "2026-11-29T15:42:16Z",
-  "issues": [
-   "desk written from older totals (2 managers changed since)"
-  ],
+  "ts": "2026-11-29T15:53:00Z",
+  "issues": [],
   "page": []
  },
  "pwatch": {
@@ -17558,9 +17570,9 @@
     "file": "share/live/gw12-p268-fa186ee5ee.png"
    },
    "p290": {
-    "key": "d12:regret:290:0:1",
-    "sig": "176c5b4a55",
-    "file": "share/live/gw12-p290-176c5b4a55.png"
+    "key": "d12:regret:290:1:1",
+    "sig": "56f1fdc4ad",
+    "file": "share/live/gw12-p290-56f1fdc4ad.png"
    }
   }
  },
