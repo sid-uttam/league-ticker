@@ -12226,7 +12226,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-11-29T21:22:53Z",
+ "updated": "2026-11-29T21:32:41Z",
  "ai": {
   "briefings": {},
   "key": "12:live",
@@ -12253,14 +12253,14 @@
     "plots": 5
    },
    "12": {
-    "in": 2040194,
-    "out": 407950,
-    "calls": 157,
+    "in": 2044618,
+    "out": 411987,
+    "calls": 159,
     "refreshes": 23,
     "desks": 51,
     "desk_in": 1203027,
     "desk_out": 342787,
-    "plots": 5
+    "plots": 6
    }
   },
   "desks": [
@@ -13064,10 +13064,10 @@
   "plots": [
    {
     "id": "gold",
-    "title": "Nikhil's Streak Under Threat",
+    "title": "Level on the last spot",
     "status": "Twist",
-    "text": "Nikhil holds the last Gold spot, level on points with Chandru, who is first out. Deepak and Chandru moved into the zone this week while Ravin dropped out, and Nikhil has spent all of the last 5 weeks in it.",
-    "next": "Does Nikhil's 5-week streak survive another shake-up?",
+    "text": "Nikhil and Chandru are level for the last Gold spot. Nikhil has been in the zone for all 5 of the last 5 weeks, Chandru for 3. Deepak and Chandru moved in as Ravin dropped out.",
+    "next": "Does Nikhil or Chandru blink first?",
     "who": [
      2321301,
      2687116,
@@ -13077,7 +13077,7 @@
     "kind": "zone line",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-29T21:22:53Z",
+    "ts": "2026-11-29T21:32:41Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -13102,10 +13102,10 @@
    },
    {
     "id": "title",
-    "title": "Matt's Lead Narrows",
+    "title": "The lead shrinks",
     "status": "Heating up",
-    "text": "Matt leads Deepak 826 to 798, after the gap shrank from 42 to 28 this week. Matt has now held the top spot for 2 weeks in a row, and Sunny sits 37 points off the top.",
-    "next": "28 points. That is the gap Deepak has to chew through.",
+    "text": "Matt leads Deepak 826 to 798, a 28-point gap, down from 42 last gameweek. Sunny is third, 37 off the top, and the crown has changed hands 4 times this season.",
+    "next": "If Deepak cuts 28 further, the crown is in play.",
     "who": [
      3029346,
      735721
@@ -13113,7 +13113,7 @@
     "kind": "title race",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-29T21:22:53Z",
+    "ts": "2026-11-29T21:32:41Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -13142,13 +13142,14 @@
     "status": "Building",
     "text": "Rajiv has left 197 points on the bench this season, far above the league average of 111. The question is whether his team selection will finally catch up with his ambitions.",
     "next": "Will the bench finally stop costing him?",
+    "kept": true,
     "who": [
      7043406
     ],
     "kind": "bench curse",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T21:22:53Z",
+    "ts": "2026-11-29T21:32:41Z",
     "question": "Will Rajiv ever pick the right 11?",
     "line": [],
     "since": 12,
@@ -13160,13 +13161,14 @@
     "status": "Building",
     "text": "Rohan has won Captain of the Week 5 times this season, and the rest of the league is still chasing that record. 5 wins is the bar every captaincy pick is measured against.",
     "next": "",
+    "kept": true,
     "who": [
      3344797
     ],
     "kind": "repeat glory",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-29T21:22:53Z",
+    "ts": "2026-11-29T21:32:41Z",
     "question": "Can anyone match Rohan?",
     "line": [],
     "since": 10,
@@ -13174,10 +13176,10 @@
    },
    {
     "id": "chase:1036311",
-    "title": "Amit Closes on Rohan",
+    "title": "Amit cuts the gap",
     "status": "Heating up",
-    "text": "Amit trails Rohan by 10 points, down from 34 in GW9, as the gap has narrowed every week since. The chase is closer to an answer than it was at the start.",
-    "next": "10 points. That is the gap Amit must close.",
+    "text": "Amit has narrowed the gap to Rohan from 34 at GW9 to 10 at GW12. The chase has tightened over 4 gameweeks.",
+    "next": "10 points. Is Amit's chase about to bite?",
     "who": [
      1036311,
      3344797
@@ -13185,7 +13187,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T21:22:53Z",
+    "ts": "2026-11-29T21:32:41Z",
     "question": "Can Amit catch Rohan?",
     "line": [
      [
@@ -13209,7 +13211,7 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-11-29T21:22:53Z",
+  "plots_ts": "2026-11-29T21:32:41Z",
   "plots_key": "12:live",
   "verdict_tries": {
    "10:2": 1,
@@ -13275,7 +13277,7 @@
    "986334780213": 1,
    "29c0f610de38": 1,
    "acb84faef835": 1,
-   "12:n:acb84faef835": 1
+   "12:n:acb84faef835": 2
   },
   "gaffer_draft": {
    "gw": 11,
@@ -15046,8 +15048,7 @@
    "GW11 between: Matt holds top as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Matt holds the summit as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil now 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week of the season so far. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Haaland blanks again as Matt pulls clear. Lammo's Lads sit top after Matt collected 52, with Nikhil now 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over."
-  ],
-  "plots_recheck": "12:n:acb84faef835"
+  ]
  },
  "plot_log": {
   "gamble:3506595:10": [
@@ -15076,9 +15077,9 @@
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "Matt's Lead Narrows",
-    "text": "Matt leads Deepak 826 to 798, after the gap shrank from 42 to 28 this week. Matt has now held the top spot for 2 weeks in a row, and Sunny sits 37 points off the top.",
-    "next": "28 points. That is the gap Deepak has to chew through."
+    "title": "The lead shrinks",
+    "text": "Matt leads Deepak 826 to 798, a 28-point gap, down from 42 last gameweek. Sunny is third, 37 off the top, and the crown has changed hands 4 times this season.",
+    "next": "If Deepak cuts 28 further, the crown is in play."
    }
   ],
   "rivalry:4922092-5682768": [
@@ -15121,9 +15122,9 @@
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "Nikhil's Streak Under Threat",
-    "text": "Nikhil holds the last Gold spot, level on points with Chandru, who is first out. Deepak and Chandru moved into the zone this week while Ravin dropped out, and Nikhil has spent all of the last 5 weeks in it.",
-    "next": "Does Nikhil's 5-week streak survive another shake-up?"
+    "title": "Level on the last spot",
+    "text": "Nikhil and Chandru are level for the last Gold spot. Nikhil has been in the zone for all 5 of the last 5 weeks, Chandru for 3. Deepak and Chandru moved in as Ravin dropped out.",
+    "next": "Does Nikhil or Chandru blink first?"
    }
   ],
   "chase:4487775": [
@@ -15204,9 +15205,9 @@
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "Amit Closes on Rohan",
-    "text": "Amit trails Rohan by 10 points, down from 34 in GW9, as the gap has narrowed every week since. The chase is closer to an answer than it was at the start.",
-    "next": "10 points. That is the gap Amit must close."
+    "title": "Amit cuts the gap",
+    "text": "Amit has narrowed the gap to Rohan from 34 at GW9 to 10 at GW12. The chase has tightened over 4 gameweeks.",
+    "next": "10 points. Is Amit's chase about to bite?"
    }
   ],
   "bench:7043406": [
@@ -16592,11 +16593,9 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-11-29T21:22:53Z",
+  "ts": "2026-11-29T21:32:41Z",
   "issues": [],
-  "page": [
-   "storyline \"Who can hold the crown?\": \"Matt leads Deepak 826 to 798, after the gap shrank from 42 to 28 this week.\" has a week score of 28; Deepak / Matt scored 52, 66"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
