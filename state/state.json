@@ -2639,10 +2639,10 @@
    "1": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    48,
+    59,
     0,
     0,
     0
@@ -2664,7 +2664,7 @@
     0,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -2719,7 +2719,7 @@
     1,
     0,
     0,
-    48,
+    57,
     0,
     0,
     0
@@ -2760,10 +2760,10 @@
    "25": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -2807,7 +2807,7 @@
     0,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -2851,7 +2851,7 @@
     1,
     0,
     0,
-    48,
+    57,
     0,
     0,
     0
@@ -3233,7 +3233,7 @@
    "362": [
     0,
     0,
-    2,
+    4,
     0,
     0,
     90,
@@ -3376,10 +3376,10 @@
    "384": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3423,7 +3423,7 @@
     1,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3434,7 +3434,7 @@
     4,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3500,7 +3500,7 @@
     1,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3544,7 +3544,7 @@
     8,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3753,7 +3753,7 @@
     1,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3786,7 +3786,7 @@
     0,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -3917,22 +3917,22 @@
    "1378937": 7,
    "5489583": 8,
    "4841175": 9,
+   "3506595": 10,
    "4922092": 10,
-   "3506595": 11,
+   "363548": 12,
    "962024": 12,
-   "363548": 13,
-   "4125292": 13,
+   "4125292": 14,
    "5873092": 15,
    "7273369": 16,
    "6619523": 17,
    "75187": 18,
    "3359227": 19,
-   "1457736": 20,
-   "6341709": 20,
+   "6341709": 19,
+   "1457736": 21,
    "1474501": 22,
    "5028423": 23,
    "3552160": 24,
-   "383423": 24,
+   "383423": 25,
    "3375627": 26,
    "8316989": 27,
    "3591460": 28,
@@ -3948,29 +3948,29 @@
    "1378937": "silver",
    "5489583": "silver",
    "4841175": null,
-   "4922092": null,
    "3506595": null,
-   "962024": null,
+   "4922092": null,
    "363548": null,
+   "962024": null,
    "4125292": null,
    "5873092": null,
    "7273369": null,
    "6619523": null,
    "75187": null,
    "3359227": null,
-   "1457736": null,
    "6341709": null,
+   "1457736": null,
    "1474501": null,
    "5028423": null,
    "3552160": null,
-   "383423": null,
+   "383423": "tinpot",
    "3375627": "tinpot",
    "8316989": "tinpot",
    "3591460": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-29T17:40:18Z",
+ "updated": "2026-11-29T17:50:18Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -10205,40 +10205,40 @@
     "event_total": 55
    },
    {
+    "entry": 3506595,
+    "player_name": "Hishaan Mahtani",
+    "entry_name": "Jacquet Potato",
+    "rank": 10,
+    "last_rank": 9,
+    "total": 714,
+    "event_total": 41
+   },
+   {
     "entry": 4922092,
     "player_name": "Ravi Mahtani",
     "entry_name": "Ravi's Team",
-    "rank": 10,
+    "rank": 11,
     "last_rank": 8,
     "total": 714,
     "event_total": 40
    },
    {
-    "entry": 3506595,
-    "player_name": "Hishaan Mahtani",
-    "entry_name": "Jacquet Potato",
-    "rank": 11,
-    "last_rank": 9,
-    "total": 712,
-    "event_total": 39
+    "entry": 363548,
+    "player_name": "Ahmad Ali",
+    "entry_name": "Crème De La Prèm",
+    "rank": 12,
+    "last_rank": 12,
+    "total": 710,
+    "event_total": 42
    },
    {
     "entry": 962024,
     "player_name": "Simon Morrison",
     "entry_name": "Kobbie Wan Kenobi",
-    "rank": 12,
+    "rank": 13,
     "last_rank": 13,
     "total": 710,
     "event_total": 44
-   },
-   {
-    "entry": 363548,
-    "player_name": "Ahmad Ali",
-    "entry_name": "Crème De La Prèm",
-    "rank": 13,
-    "last_rank": 12,
-    "total": 709,
-    "event_total": 41
    },
    {
     "entry": 4125292,
@@ -10295,22 +10295,22 @@
     "event_total": 40
    },
    {
-    "entry": 1457736,
-    "player_name": "Naishadh Bhonsle",
-    "entry_name": "Sound of da Tzolis",
-    "rank": 20,
-    "last_rank": 19,
-    "total": 686,
-    "event_total": 42
-   },
-   {
     "entry": 6341709,
     "player_name": "Tomisin Adeshiyan",
     "entry_name": "Chalupa Batmen 3.0�",
-    "rank": 20,
+    "rank": 19,
     "last_rank": 18,
+    "total": 687,
+    "event_total": 38
+   },
+   {
+    "entry": 1457736,
+    "player_name": "Naishadh Bhonsle",
+    "entry_name": "Sound of da Tzolis",
+    "rank": 21,
+    "last_rank": 19,
     "total": 686,
-    "event_total": 37
+    "event_total": 42
    },
    {
     "entry": 1474501,
@@ -10336,8 +10336,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 24,
     "last_rank": 22,
-    "total": 654,
-    "event_total": 31
+    "total": 655,
+    "event_total": 32
    },
    {
     "entry": 383423,
@@ -10363,8 +10363,8 @@
     "entry_name": "EA FC",
     "rank": 27,
     "last_rank": 27,
-    "total": 614,
-    "event_total": 27
+    "total": 615,
+    "event_total": 28
    },
    {
     "entry": 3591460,
@@ -17927,8 +17927,10 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-29T17:40:18Z",
-  "issues": [],
+  "ts": "2026-11-29T17:50:18Z",
+  "issues": [
+   "desk written from older totals (5 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
