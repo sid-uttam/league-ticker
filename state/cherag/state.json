@@ -66160,7 +66160,7 @@
    "9531391": null
   }
  },
- "updated": "2026-11-29T19:52:13Z",
+ "updated": "2026-11-29T20:02:13Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -76280,7 +76280,7 @@
   }
  },
  "checks": {
-  "ts": "2026-11-29T19:52:13Z",
+  "ts": "2026-11-29T20:02:13Z",
   "issues": [],
   "page": []
  },
@@ -76613,7 +76613,7 @@
    "650": "a|100|",
    "110": "a|None|",
    "167": "a|None|",
-   "13": "d|75|Unspecified injury - 75% chance of playing",
+   "13": "d|75|Leg injury - 75% chance of playing",
    "280": "a|100|",
    "32": "i|0|Concussion - Expected back 28 Nov",
    "384": "a|None|",
@@ -76688,7 +76688,7 @@
    "330": "2026-11-28T16:32:16Z",
    "116": "2026-11-29T14:31:20Z",
    "504": "2026-11-29T18:00:37Z",
-   "13": "2026-11-29T16:30:53Z"
+   "13": "2026-11-29T20:02:13Z"
   },
   "price": {
    "1": 6.2,
@@ -76939,12 +76939,6 @@
    "57": "11:up"
   },
   "log": [
-   {
-    "ts": "2026-11-19T19:57:39Z",
-    "el": 412,
-    "kind": "surge",
-    "net": -25056
-   },
    {
     "ts": "2026-11-19T20:59:26Z",
     "el": 544,
@@ -78392,6 +78386,14 @@
     "status": "d",
     "chance": 75,
     "news": "Ankle injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-11-29T20:02:13Z",
+    "el": 13,
+    "kind": "news",
+    "status": "d",
+    "chance": 75,
+    "news": "Leg injury - 75% chance of playing"
    }
   ]
  },
