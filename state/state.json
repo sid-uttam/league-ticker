@@ -3970,7 +3970,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-29T21:11:53Z",
+ "updated": "2026-11-29T21:21:52Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -6980,14 +6980,14 @@
     "plots": 6
    },
    "12": {
-    "in": 2361224,
-    "out": 445801,
-    "calls": 170,
+    "in": 2365683,
+    "out": 448528,
+    "calls": 172,
     "refreshes": 29,
     "desks": 54,
     "desk_in": 1235964,
     "desk_out": 358871,
-    "plots": 5
+    "plots": 6
    }
   },
   "desks": [
@@ -7961,17 +7961,17 @@
   "plots": [
    {
     "id": "underdog:573491",
-    "title": "Third and Holding",
+    "title": "Third and Holding Firm",
     "status": "Building",
-    "text": "Nihal has held third place in GW12, having climbed from 26th of 29 in GW1, a rise of 23 places. His climb has paused this week, with him still 12 points behind Ayodele at the top.",
-    "next": "",
+    "text": "Nihal has held 3rd for a second week, having climbed 23 places from 26th of 29 in GW1. The climb has stalled at the podium, and the question is whether he can push on from here.",
+    "next": "Can Nihal break into the top 2 before the season ends?",
     "who": [
      573491
     ],
     "kind": "underdog",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-29T21:11:53Z",
+    "ts": "2026-11-29T21:21:52Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -8004,10 +8004,10 @@
    },
    {
     "id": "title",
-    "title": "Crown Under Pressure",
+    "title": "Crown Slips to 6",
     "status": "Heating up",
-    "text": "Ayodele leads on 784 to Cherag's 778, with the gap down to 6 from 11 last week. Cherag held the top spot for 6 weeks before losing it in GW10.",
-    "next": "6 points. That's all.",
+    "text": "Ayodele still leads on 784, but Cherag's 778 is only 6 back, down from 11 last week. Nihal sits 12 points further adrift in third.",
+    "next": "If Cherag takes the lead, it would be the 5th time the top spot has changed hands this season.",
     "who": [
      1092588,
      3219276
@@ -8015,7 +8015,7 @@
     "kind": "title race",
     "episode": 4,
     "gw": 12,
-    "ts": "2026-11-29T21:11:53Z",
+    "ts": "2026-11-29T21:21:52Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -8041,9 +8041,10 @@
    {
     "id": "chase:4841175",
     "title": "The Gap Keeps Shrinking",
-    "status": "Heating up",
+    "status": "Building",
     "text": "Maanav has cut Omar's lead from 56 in GW9 to 39, then 15, and now just 8 in GW12. Each week the gap has narrowed, and the chase is getting tighter.",
     "next": "Can Maanav finally get past Omar?",
+    "kept": true,
     "who": [
      4841175,
      5489583
@@ -8051,7 +8052,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T21:11:53Z",
+    "ts": "2026-11-29T21:21:52Z",
     "question": "Can Maanav catch Omar?",
     "line": [
      [
@@ -8076,17 +8077,17 @@
    },
    {
     "id": "rise:4841175",
-    "title": "Up the Table Again",
+    "title": "Maanav's Relentless Rise",
     "status": "Building",
-    "text": "Maanav has risen from 23rd in GW8 to 9th now, with the climb steady week after week. He has moved from 14th to 9th in GW12 alone.",
-    "next": "14 to 9 in one week. Who stops him?",
+    "text": "Maanav has climbed from 23rd at GW8 to 9th, gaining places in every week since. The climb has taken him into the top 10 for the first time in this run.",
+    "next": "",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T21:11:53Z",
+    "ts": "2026-11-29T21:21:52Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8115,17 +8116,17 @@
    },
    {
     "id": "slump:4125292",
-    "title": "6 Weeks Below Par",
+    "title": "Bhavik's 6-Week Slide",
     "status": "Building",
-    "text": "Bhavik has finished below the league average for 6 weeks in a row, and his GW12 score of 41 is the latest in that run. His lowest of the run was 35 in GW11.",
-    "next": "Can Bhavik's form turn before the slump gets worse?",
+    "text": "Bhavik has now finished below the league average for 6 weeks in a row, scoring 41 in GW12 after 35 in GW11. The slump shows no sign of ending yet.",
+    "next": "Does Bhavik finally climb out of the average?",
     "who": [
      4125292
     ],
     "kind": "slump",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T21:11:53Z",
+    "ts": "2026-11-29T21:21:52Z",
     "question": "Can Bhavik snap out of it?",
     "line": [
      [
@@ -8153,7 +8154,7 @@
     "streak": 6
    }
   ],
-  "plots_ts": "2026-11-29T21:11:53Z",
+  "plots_ts": "2026-11-29T21:21:52Z",
   "plots_key": "12:live",
   "verdict_tries": {
    "10:2": 1,
@@ -10115,10 +10116,10 @@
    "e2ebbaf51563": 1,
    "aa88f3d24981": 1,
    "64c523f0c22f": 1,
-   "45ad47c7def0": 1
+   "45ad47c7def0": 1,
+   "12:n:45ad47c7def0": 1
   },
-  "_replaced_ts": "2026-11-29T18:40:18Z",
-  "plots_recheck": "12:n:45ad47c7def0"
+  "_replaced_ts": "2026-11-29T18:40:18Z"
  },
  "league": {
   "gw": 12,
@@ -10292,8 +10293,8 @@
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 19,
     "last_rank": 18,
-    "total": 691,
-    "event_total": 42
+    "total": 693,
+    "event_total": 44
    },
    {
     "entry": 1457736,
@@ -16730,9 +16731,9 @@
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "Crown Under Pressure",
-    "text": "Ayodele leads on 784 to Cherag's 778, with the gap down to 6 from 11 last week. Cherag held the top spot for 6 weeks before losing it in GW10.",
-    "next": "6 points. That's all."
+    "title": "Crown Slips to 6",
+    "text": "Ayodele still leads on 784, but Cherag's 778 is only 6 back, down from 11 last week. Nihal sits 12 points further adrift in third.",
+    "next": "If Cherag takes the lead, it would be the 5th time the top spot has changed hands this season."
    }
   ],
   "gamble:3506595:10": [
@@ -16791,9 +16792,9 @@
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "Third and Holding",
-    "text": "Nihal has held third place in GW12, having climbed from 26th of 29 in GW1, a rise of 23 places. His climb has paused this week, with him still 12 points behind Ayodele at the top.",
-    "next": ""
+    "title": "Third and Holding Firm",
+    "text": "Nihal has held 3rd for a second week, having climbed 23 places from 26th of 29 in GW1. The climb has stalled at the podium, and the question is whether he can push on from here.",
+    "next": "Can Nihal break into the top 2 before the season ends?"
    }
   ],
   "chase:3506595": [
@@ -16909,18 +16910,18 @@
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "6 Weeks Below Par",
-    "text": "Bhavik has finished below the league average for 6 weeks in a row, and his GW12 score of 41 is the latest in that run. His lowest of the run was 35 in GW11.",
-    "next": "Can Bhavik's form turn before the slump gets worse?"
+    "title": "Bhavik's 6-Week Slide",
+    "text": "Bhavik has now finished below the league average for 6 weeks in a row, scoring 41 in GW12 after 35 in GW11. The slump shows no sign of ending yet.",
+    "next": "Does Bhavik finally climb out of the average?"
    }
   ],
   "rise:4841175": [
    {
     "gw": 12,
     "day": "2026-11-29",
-    "title": "Up the Table Again",
-    "text": "Maanav has risen from 23rd in GW8 to 9th now, with the climb steady week after week. He has moved from 14th to 9th in GW12 alone.",
-    "next": "14 to 9 in one week. Who stops him?"
+    "title": "Maanav's Relentless Rise",
+    "text": "Maanav has climbed from 23rd at GW8 to 9th, gaining places in every week since. The climb has taken him into the top 10 for the first time in this run.",
+    "next": ""
    }
   ],
   "chase:3323262": [
@@ -18295,11 +18296,9 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-11-29T21:11:53Z",
+  "ts": "2026-11-29T21:21:52Z",
   "issues": [],
-  "page": [
-   "storyline \"How high can Nihal go?\": \"His climb has paused this week, with him still 12 points behind Ayodele at the top.\" has a gap of 12; the gaps between Ayodele are "
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
