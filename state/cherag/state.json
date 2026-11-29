@@ -11782,6 +11782,15 @@
     "event_total": 20
    },
    {
+    "entry": 2569620,
+    "player_name": "Adit Reddy",
+    "entry_name": "me myself ndiaye",
+    "rank": 45,
+    "last_rank": 69,
+    "total": 711,
+    "event_total": 45
+   },
+   {
     "entry": 4540238,
     "player_name": "Shrivar Goenka",
     "entry_name": "SG XI",
@@ -11794,19 +11803,10 @@
     "entry": 3239284,
     "player_name": "Kabeerr Naayar",
     "entry_name": "KABS0507",
-    "rank": 46,
+    "rank": 47,
     "last_rank": 47,
     "total": 711,
     "event_total": 24
-   },
-   {
-    "entry": 2569620,
-    "player_name": "Adit Reddy",
-    "entry_name": "me myself ndiaye",
-    "rank": 47,
-    "last_rank": 69,
-    "total": 710,
-    "event_total": 44
    },
    {
     "entry": 119259,
@@ -64907,10 +64907,10 @@
    "233": [
     0,
     0,
-    2,
+    3,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -64921,7 +64921,7 @@
     6,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -64943,7 +64943,7 @@
     2,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65262,7 +65262,7 @@
     2,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65273,7 +65273,7 @@
     4,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65284,7 +65284,7 @@
     2,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65295,7 +65295,7 @@
     7,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65317,7 +65317,7 @@
     10,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65328,7 +65328,7 @@
     2,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -65777,9 +65777,9 @@
    "698784": 41,
    "249619": 41,
    "263779": 44,
+   "2569620": 45,
    "4540238": 45,
    "3239284": 45,
-   "2569620": 47,
    "119259": 48,
    "4683090": 49,
    "3654448": 49,
@@ -65892,9 +65892,9 @@
    "698784": null,
    "249619": null,
    "263779": null,
+   "2569620": null,
    "4540238": null,
    "3239284": null,
-   "2569620": null,
    "119259": null,
    "4683090": null,
    "3654448": null,
@@ -65963,7 +65963,7 @@
    "9531391": null
   }
  },
- "updated": "2026-11-29T13:36:23Z",
+ "updated": "2026-11-29T13:45:55Z",
  "ai": {
   "briefings": {
    "5949580": "You top the table on 766, 21 clear of Neol, after a 32-point week. Neol is the main threat, so watch the Haaland armband and whether you hold your Free Hit for later.",
@@ -75799,8 +75799,10 @@
   }
  },
  "checks": {
-  "ts": "2026-11-29T13:36:23Z",
-  "issues": [],
+  "ts": "2026-11-29T13:45:55Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -79529,8 +79531,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 3",
+      "pts": 3,
       "player": "Mykolenko"
      },
      {
