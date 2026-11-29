@@ -3235,7 +3235,7 @@
    "112": [
     0,
     0,
-    1,
+    2,
     0,
     0,
     45,
@@ -3466,7 +3466,7 @@
    "401": [
     0,
     0,
-    2,
+    1,
     0,
     0,
     45,
@@ -3876,10 +3876,10 @@
    "5489583": 8,
    "3506595": 9,
    "4841175": 10,
-   "4125292": 11,
    "4922092": 11,
-   "7273369": 11,
-   "363548": 14,
+   "363548": 12,
+   "7273369": 12,
+   "4125292": 14,
    "5873092": 15,
    "962024": 16,
    "3359227": 17,
@@ -3907,10 +3907,10 @@
    "5489583": "silver",
    "3506595": null,
    "4841175": null,
-   "4125292": null,
    "4922092": null,
-   "7273369": null,
    "363548": null,
+   "7273369": null,
+   "4125292": null,
    "5873092": null,
    "962024": null,
    "3359227": null,
@@ -3928,7 +3928,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-29T15:00:18Z",
+ "updated": "2026-11-29T15:10:18Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -9984,8 +9984,8 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 2,
     "last_rank": 2,
-    "total": 755,
-    "event_total": 33
+    "total": 756,
+    "event_total": 34
    },
    {
     "entry": 573491,
@@ -9993,8 +9993,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 3,
     "last_rank": 3,
-    "total": 754,
-    "event_total": 38
+    "total": 755,
+    "event_total": 39
    },
    {
     "entry": 3323262,
@@ -10002,8 +10002,8 @@
     "entry_name": "Choke City",
     "rank": 4,
     "last_rank": 4,
-    "total": 753,
-    "event_total": 43
+    "total": 754,
+    "event_total": 44
    },
    {
     "entry": 1541394,
@@ -10011,8 +10011,8 @@
     "entry_name": "Red Devils",
     "rank": 5,
     "last_rank": 5,
-    "total": 738,
-    "event_total": 39
+    "total": 739,
+    "event_total": 40
    },
    {
     "entry": 7471754,
@@ -10020,8 +10020,8 @@
     "entry_name": "Tonnatus",
     "rank": 6,
     "last_rank": 6,
-    "total": 733,
-    "event_total": 37
+    "total": 734,
+    "event_total": 38
    },
    {
     "entry": 1378937,
@@ -10038,8 +10038,8 @@
     "entry_name": "Boooooooca",
     "rank": 8,
     "last_rank": 7,
-    "total": 707,
-    "event_total": 29
+    "total": 708,
+    "event_total": 30
    },
    {
     "entry": 3506595,
@@ -10047,8 +10047,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 9,
     "last_rank": 9,
-    "total": 697,
-    "event_total": 24
+    "total": 698,
+    "event_total": 25
    },
    {
     "entry": 4841175,
@@ -10056,17 +10056,8 @@
     "entry_name": "Brewmore",
     "rank": 10,
     "last_rank": 14,
-    "total": 695,
-    "event_total": 32
-   },
-   {
-    "entry": 4125292,
-    "player_name": "Bhavik Desai",
-    "entry_name": "Shawshank Relegation",
-    "rank": 11,
-    "last_rank": 11,
-    "total": 690,
-    "event_total": 21
+    "total": 696,
+    "event_total": 33
    },
    {
     "entry": 4922092,
@@ -10074,8 +10065,17 @@
     "entry_name": "Ravi's Team",
     "rank": 11,
     "last_rank": 8,
+    "total": 691,
+    "event_total": 17
+   },
+   {
+    "entry": 363548,
+    "player_name": "Ahmad Ali",
+    "entry_name": "Crème De La Prèm",
+    "rank": 12,
+    "last_rank": 12,
     "total": 690,
-    "event_total": 16
+    "event_total": 22
    },
    {
     "entry": 7273369,
@@ -10087,13 +10087,13 @@
     "event_total": 36
    },
    {
-    "entry": 363548,
-    "player_name": "Ahmad Ali",
-    "entry_name": "Crème De La Prèm",
+    "entry": 4125292,
+    "player_name": "Bhavik Desai",
+    "entry_name": "Shawshank Relegation",
     "rank": 14,
-    "last_rank": 12,
+    "last_rank": 11,
     "total": 689,
-    "event_total": 21
+    "event_total": 20
    },
    {
     "entry": 5873092,
@@ -10146,8 +10146,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 20,
     "last_rank": 19,
-    "total": 670,
-    "event_total": 26
+    "total": 671,
+    "event_total": 27
    },
    {
     "entry": 6341709,
@@ -17509,8 +17509,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Van Hecke"
      }
     ]
@@ -17741,10 +17741,8 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-29T15:00:18Z",
-  "issues": [
-   "desk written from older totals (12 managers changed since)"
-  ],
+  "ts": "2026-11-29T15:10:18Z",
+  "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...e gained 9 on you.      De Cuyper BHA   1 pts so far..."
