@@ -61072,6 +61072,34 @@
  },
  "stories": [
   {
+   "key": "d12:capflop:286",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Rajat Bhalla's armband flops: Belloumi gets 3",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    1737924
+   ],
+   "ts": "2026-11-29T16:20:56Z",
+   "gw": 12
+  },
+  {
+   "key": "d12:capdnp:499",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Pedro Porro didn't play. The armband passes to the vice",
+   "body": "Abu now need their vice-captain to deliver.",
+   "stat": "1 captained him",
+   "score": 62,
+   "who": [
+    3298199
+   ],
+   "ts": "2026-11-29T16:20:56Z",
+   "gw": 12
+  },
+  {
    "key": "d12:capflop:115",
    "kind": "live",
    "tag": "Captains",
@@ -63767,34 +63795,6 @@
    ],
    "ts": "2026-11-22T18:05:10Z",
    "gw": 11
-  },
-  {
-   "key": "l11:ret:627:0:1",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Barcola sets one up for Yash Gawai, his only captain",
-   "body": "Good news for Yash Gawai.",
-   "stat": "3 of 113 own him",
-   "score": 50,
-   "who": [
-    11673
-   ],
-   "ts": "2026-11-22T18:05:10Z",
-   "gw": 11
-  },
-  {
-   "key": "l11:climb:2424472:648",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Apoorvo climbs 5 places to 81st",
-   "body": "Up from 86th.",
-   "stat": "81st (live)",
-   "score": 40,
-   "who": [
-    2424472
-   ],
-   "ts": "2026-11-22T17:53:08Z",
-   "gw": 11
   }
  ],
  "seen": [
@@ -64059,7 +64059,9 @@
   "l12:shuffle:2026-11-29T16",
   "d12:capflop:115",
   "d12:capflop:124",
-  "l12:climb:3298199:695"
+  "l12:climb:3298199:695",
+  "d12:capflop:286",
+  "d12:capdnp:499"
  ],
  "done": [
   "deadline:10",
@@ -66021,7 +66023,7 @@
    "9531391": null
   }
  },
- "updated": "2026-11-29T16:11:12Z",
+ "updated": "2026-11-29T16:20:56Z",
  "ai": {
   "briefings": {
    "5949580": "You top the table on 766, 21 clear of Neol, after a 32-point week. Neol is the main threat, so watch the Haaland armband and whether you hold your Free Hit for later.",
@@ -66051,7 +66053,7 @@
    "6034028": "You climbed to 32nd on 694 after a 50-point week, with Silva's armband worth 16. Watch Jackey and Eli around you."
   },
   "key": "12:live",
-  "ts": "2026-11-29T15:51:10Z",
+  "ts": "2026-11-29T16:20:56Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -66074,10 +66076,10 @@
     "plots": 5
    },
    "12": {
-    "in": 4811936,
-    "out": 739736,
-    "calls": 317,
-    "refreshes": 28,
+    "in": 4846685,
+    "out": 743101,
+    "calls": 319,
+    "refreshes": 29,
     "desks": 44,
     "desk_in": 3846379,
     "desk_out": 666509,
@@ -76055,7 +76057,7 @@
   }
  },
  "checks": {
-  "ts": "2026-11-29T16:11:12Z",
+  "ts": "2026-11-29T16:20:56Z",
   "issues": [],
   "page": []
  },
@@ -76704,18 +76706,6 @@
    "57": "11:up"
   },
   "log": [
-   {
-    "ts": "2026-11-19T16:20:06Z",
-    "el": 566,
-    "kind": "surge",
-    "net": 25041
-   },
-   {
-    "ts": "2026-11-19T16:20:06Z",
-    "el": 385,
-    "kind": "surge",
-    "net": 25012
-   },
    {
     "ts": "2026-11-19T19:57:39Z",
     "el": 412,
