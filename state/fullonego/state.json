@@ -2329,8 +2329,8 @@
     "entry_name": "Skylark",
     "rank": 2,
     "last_rank": 2,
-    "total": 769,
-    "event_total": 51
+    "total": 768,
+    "event_total": 50
    },
    {
     "entry": 8849458,
@@ -2338,8 +2338,8 @@
     "entry_name": "Pain in Dias",
     "rank": 3,
     "last_rank": 3,
-    "total": 742,
-    "event_total": 27
+    "total": 741,
+    "event_total": 26
    },
    {
     "entry": 3504829,
@@ -2347,8 +2347,8 @@
     "entry_name": "Recky RaGers",
     "rank": 4,
     "last_rank": 4,
-    "total": 723,
-    "event_total": 33
+    "total": 722,
+    "event_total": 32
    },
    {
     "entry": 8893621,
@@ -2410,8 +2410,8 @@
     "entry_name": "Singh is King",
     "rank": 11,
     "last_rank": 12,
-    "total": 668,
-    "event_total": 35
+    "total": 667,
+    "event_total": 34
    },
    {
     "entry": 2784861,
@@ -2459,22 +2459,22 @@
     "event_total": 13
    },
    {
-    "entry": 4875847,
-    "player_name": "Pradnyesh Patil",
-    "entry_name": "Raimon Eleven",
-    "rank": 17,
-    "last_rank": 19,
-    "total": 618,
-    "event_total": 43
-   },
-   {
     "entry": 4979869,
     "player_name": "Sudev Shahane",
     "entry_name": "MeMyselfNdiaye",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 18,
-    "total": 614,
-    "event_total": 23
+    "total": 620,
+    "event_total": 29
+   },
+   {
+    "entry": 4875847,
+    "player_name": "Pradnyesh Patil",
+    "entry_name": "Raimon Eleven",
+    "rank": 18,
+    "last_rank": 19,
+    "total": 617,
+    "event_total": 42
    },
    {
     "entry": 5781412,
@@ -2527,8 +2527,8 @@
     "entry_name": "Blackpearl",
     "rank": 24,
     "last_rank": 24,
-    "total": 518,
-    "event_total": 25
+    "total": 517,
+    "event_total": 24
    }
   ]
  },
@@ -9425,6 +9425,66 @@
  ],
  "stories": [
   {
+   "key": "d12:regret:290:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Prerana and Anuj benched Slater. Slater sets one up",
+   "body": "That's one for the receipts.",
+   "stat": "Benched by 2 managers",
+   "score": 76,
+   "who": [
+    2994764,
+    8849458
+   ],
+   "ts": "2026-11-29T14:52:35Z",
+   "gw": 12,
+   "img": "share/live/gw12-p290-5ac6fc462d.png"
+  },
+  {
+   "key": "l12:ret:295:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "McBurnie scores. Only Atharva Kshirsagar and Sudev own him",
+   "body": "That's the beauty of a differential.",
+   "stat": "2 of 24 own him",
+   "score": 75,
+   "who": [
+    2784861,
+    4979869
+   ],
+   "ts": "2026-11-29T14:52:35Z",
+   "gw": 12
+  },
+  {
+   "key": "d12:regret:295:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Atharva Kshirsagar benched McBurnie. McBurnie scores",
+   "body": "Right player, wrong side of the line.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    2784861
+   ],
+   "ts": "2026-11-29T14:52:35Z",
+   "gw": 12,
+   "img": "share/live/gw12-p295-fe34a78c04.png"
+  },
+  {
+   "key": "d12:bought:295:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Sudev's new signing McBurnie scores",
+   "body": "Money well spent, so far.",
+   "stat": "Bought by 1 manager",
+   "score": 58,
+   "who": [
+    4979869
+   ],
+   "ts": "2026-11-29T14:52:35Z",
+   "gw": 12
+  },
+  {
    "key": "d12:regret:268:0:1",
    "kind": "live",
    "tag": "Bench",
@@ -9848,8 +9908,7 @@
     3188980
    ],
    "ts": "2026-11-27T22:06:50Z",
-   "gw": 12,
-   "img": "share/live/gw12-p40-c97c032be4.png"
+   "gw": 12
   },
   {
    "key": "d12:hit:7244060",
@@ -10314,7 +10373,11 @@
   "d12:regret:68:1:0",
   "d12:bought:68:1:0",
   "l12:ret:79:0:1",
-  "d12:regret:268:0:1"
+  "d12:regret:268:0:1",
+  "d12:regret:290:0:1",
+  "l12:ret:295:1:0",
+  "d12:regret:295:1:0",
+  "d12:bought:295:1:0"
  ],
  "done": [
   "deadline:11",
@@ -10382,10 +10445,10 @@
    "268": [
     0,
     1,
-    4,
+    5,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10407,7 +10470,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -10440,7 +10503,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -10451,7 +10514,7 @@
     1,
     0,
     0,
-    33,
+    45,
     0,
     0,
     0
@@ -10462,7 +10525,7 @@
     1,
     0,
     0,
-    33,
+    45,
     0,
     0,
     0
@@ -10481,10 +10544,10 @@
    "542": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -10506,18 +10569,18 @@
     1,
     0,
     0,
-    33,
+    45,
     0,
     0,
     0
    ],
    "290": [
     0,
-    0,
     1,
+    6,
     0,
     0,
-    33,
+    45,
     0,
     0,
     0
@@ -10534,12 +10597,12 @@
     0
    ],
    "295": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    33,
+    0,
+    45,
     0,
     0,
     0
@@ -10627,7 +10690,7 @@
     1,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10649,7 +10712,7 @@
     1,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10671,7 +10734,7 @@
     1,
     0,
     0,
-    33,
+    45,
     0,
     0,
     0
@@ -10682,7 +10745,7 @@
     1,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10715,7 +10778,7 @@
     9,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10726,7 +10789,7 @@
     1,
     0,
     0,
-    33,
+    45,
     0,
     0,
     0
@@ -10748,7 +10811,7 @@
     1,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10759,7 +10822,7 @@
     6,
     0,
     0,
-    33,
+    44,
     0,
     0,
     0
@@ -10924,7 +10987,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -10954,10 +11017,10 @@
    "112": [
     0,
     0,
-    4,
+    2,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -10990,7 +11053,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11023,7 +11086,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11034,7 +11097,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11045,7 +11108,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11331,7 +11394,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11342,7 +11405,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11364,7 +11427,7 @@
     9,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11375,7 +11438,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11463,7 +11526,7 @@
     1,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11503,11 +11566,11 @@
    ],
    "502": [
     0,
-    0,
     1,
+    6,
     0,
     0,
-    34,
+    45,
     0,
     0,
     0
@@ -11518,7 +11581,7 @@
     1,
     0,
     0,
-    34,
+    43,
     0,
     0,
     0
@@ -11535,7 +11598,7 @@
     0
    ],
    "_hits": {
-    "7244060": 6
+    "7244060": 8
    },
    "_bench": {}
   },
@@ -11556,8 +11619,8 @@
    "748886": 14,
    "7244060": 15,
    "1979363": 16,
-   "4875847": 17,
-   "4979869": 18,
+   "4979869": 17,
+   "4875847": 18,
    "5781412": 19,
    "8824397": 20,
    "5733897": 21,
@@ -11582,8 +11645,8 @@
    "748886": null,
    "7244060": null,
    "1979363": null,
-   "4875847": null,
    "4979869": null,
+   "4875847": null,
    "5781412": null,
    "8824397": "tinpot",
    "5733897": "tinpot",
@@ -11592,7 +11655,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-29T14:42:05Z",
+ "updated": "2026-11-29T14:52:35Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -11651,7 +11714,7 @@
    "1979363": "You are 14th on 629 after a 22 week, 3 behind Parth. Aarin sits 3 behind you, so a fightback is needed."
   },
   "key": "12:live",
-  "ts": "2026-11-29T14:33:00Z",
+  "ts": "2026-11-29T14:52:35Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -11661,13 +11724,13 @@
     "plots": 3
    },
    "12": {
-    "in": 1253073,
-    "out": 258254,
-    "calls": 106,
-    "refreshes": 16,
-    "desks": 35,
-    "desk_in": 697388,
-    "desk_out": 217259,
+    "in": 1310763,
+    "out": 266408,
+    "calls": 110,
+    "refreshes": 17,
+    "desks": 36,
+    "desk_in": 720464,
+    "desk_out": 223630,
     "plots": 2
    }
   },
@@ -13391,6 +13454,152 @@
   },
   "desks": [
    {
+    "headline": "McBurnie scores, Atharva benched him while Sudev reaps the rewards",
+    "text": "**McBurnie** has scored in CRY v HUL, worth 8 points to Sudev, who started him, while Atharva Kshirsagar's bench call now stings. Prerana and Anuj both benched Slater, who has just set one up for 6 points, and Haaland's armband still to play for Prerana could decide how this ends for her.",
+    "you": {
+     "2994764": "Pruthviraj has passed you today. 5 of your players are still to play.",
+     "5703947": "Tavernier, your new signing, has just scored 9 points.",
+     "1310155": "Arya has passed you today, with 4 of your players still to play.",
+     "3234443": "You have passed Kalash today. Only one of your players is still to play.",
+     "748886": "You have passed Sujal today. 4 of your players are still to play.",
+     "9004622": "Tavernier, your new signing, has just scored 9 points.",
+     "3991082": "Aditya Dalal is breathing down your neck. His Free Hit armband on Calvert-Lewin is already worth 14 points.",
+     "6543415": "Benching Tavernier has backfired, as he has just scored 9 points while you watched from the bench.",
+     "8849458": "Slater, whom you and Anuj benched, has just set one up for 6 points. Haaland, your captain, is still to play.",
+     "3504829": "Hall, the player you benched, is on the pitch in BHA v NEWC. That call could still sting.",
+     "8893621": "Barnes, the player you sold this week, has just scored. Calafiori and Rice are still to play for you.",
+     "224457": "Aditya Dharap has passed you today. Ndiaye is yours alone still to play.",
+     "5772383": "Manzambi, whom you and Sudev benched, has set one up. Your Muharemović armband is already worth 16 points.",
+     "2784861": "McBurnie, whom you benched, has just scored. Only you and Sudev own him.",
+     "7244060": "Evanilson, your captain, has set one up, worth 12 points with the armband.",
+     "1979363": "Aarin and Sahil Phadnis have both passed you today. Hall is still to play for you alone.",
+     "4979869": "McBurnie, whom you started, has just scored. Only you and Atharva Kshirsagar own him.",
+     "4875847": "You have passed Nihar today. Wirtz, your only captain, has earned 7 points.",
+     "5781412": "Sudev and Pradnyesh have passed you today. Solanke is yours alone still to play.",
+     "3188980": "Rogers, your lone captain, is worth 4 points so far with the armband.",
+     "10320954": "Hall, whom you benched, is on the pitch. That call could still sting."
+    },
+    "ts": "2026-11-29T14:52:35Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:i:0-1|113:i:0-1|114:f:1-1|115:i:1-1|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-1",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "8893621": 5,
+     "2994764": 6,
+     "5703947": 7,
+     "1310155": 8,
+     "3234443": 9,
+     "224457": 10,
+     "5772383": 11,
+     "2784861": 12,
+     "6519111": 13,
+     "748886": 14,
+     "7244060": 15,
+     "1979363": 16,
+     "4979869": 17,
+     "4875847": 18,
+     "5781412": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "9004622": 22,
+     "3188980": 23,
+     "10320954": 24
+    },
+    "totals": {
+     "3991082": 778,
+     "6543415": 768,
+     "8849458": 741,
+     "3504829": 722,
+     "8893621": 699,
+     "2994764": 698,
+     "5703947": 695,
+     "1310155": 693,
+     "3234443": 686,
+     "224457": 674,
+     "5772383": 667,
+     "2784861": 661,
+     "6519111": 658,
+     "748886": 654,
+     "7244060": 645,
+     "1979363": 642,
+     "4979869": 620,
+     "4875847": 617,
+     "5781412": 611,
+     "8824397": 593,
+     "5733897": 560,
+     "9004622": 553,
+     "3188980": 534,
+     "10320954": 517
+    },
+    "ga": {
+     "268": [
+      0,
+      1
+     ],
+     "290": [
+      0,
+      1
+     ],
+     "295": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "368": [
+      1,
+      0
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "502": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-11-29T14:18:13Z",
+    "next": {
+     "ko": "2026-11-29T16:30:00Z",
+     "match": "ARS v MCI"
+    }
+   },
+   {
     "headline": "Aditya Dalal benched Tavernier. Tavernier just scored.",
     "text": "Aditya Dalal benched **Tavernier**, and he has just scored **9 points** in FUL v BOU, a call that could sting as Aditya Dalal chases **Sukrut** for top spot. Sukrut still leads, with Haaland still to play in ARS v MCI and the next fixtures to come.",
     "you": {
@@ -13877,124 +14086,9 @@
      "ko": "2026-11-29T14:05:00Z",
      "match": "BHA v NEWC"
     }
-   },
-   {
-    "headline": "Aditya Dalal's Free Hit closes in on Sukrut at the top",
-    "text": "Sukrut still leads, but **Aditya Dalal's Free Hit** armband on Calvert-Lewin has already delivered **14 points** and is closing. Sukrut still has Kinsky, Vuskovic and Silva to come, while **De Cuyper and Van Hecke** are still to play for Aditya Dalal as EVE v LIV is in play.",
-    "you": {
-     "3991082": "Aditya Dalal's Free Hit armband is already worth 14 points and sits right behind you.",
-     "6543415": "Your Calvert-Lewin armband is already worth 14 points. Sukrut is ahead of you, with Kinsky, Vuskovic and Silva still to come.",
-     "8849458": "Aditya Dalal is ahead of you. Verbruggen, whom you benched, starts when BHA v NEWC kicks off.",
-     "3504829": "Benching Schade is a call that could still sting, as he has just scored.",
-     "8893621": "You have passed Anuj today. Your new signing Szoboszlai has just scored, making your Wildcard look strong.",
-     "2994764": "Pruthviraj has passed you today, but plenty of your players are still to come.",
-     "1310155": "Anuj is just above you. 6 of your players are still to play.",
-     "5703947": "Your Triple Captain on N.Jackson is worth 6 points, a risky all-in call.",
-     "224457": "Ndiaye is yours alone still to play, a chance to climb.",
-     "5772383": "Parth has passed you today. Muharemović's armband is already worth 16 points.",
-     "2784861": "You have dropped places this gameweek. 8 players are still to play for you.",
-     "748886": "You have passed Sujal today. 6 players are still to play for you.",
-     "1979363": "Aarin has passed you today. Hall is yours alone still to play.",
-     "7244060": "Your transfer cost of 8 points has already paid for itself.",
-     "5781412": "Solanke is yours alone still to play when SUN v TOT kicks off.",
-     "4875847": "You have passed Sudev today. Wirtz, your armband, has already set up a goal.",
-     "4979869": "Pradnyesh has passed you today. Hill and Ayari are yours alone still to play.",
-     "10320954": "Mbeumo is on the pitch. 2 of you benched him, a call that could still sting."
-    },
-    "ts": "2026-11-29T13:07:45Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:i:1-1|115:n:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "8893621": 5,
-     "2994764": 6,
-     "1310155": 7,
-     "5703947": 8,
-     "224457": 9,
-     "3234443": 10,
-     "6519111": 11,
-     "5772383": 12,
-     "2784861": 13,
-     "748886": 14,
-     "1979363": 15,
-     "7244060": 16,
-     "5781412": 17,
-     "4875847": 18,
-     "4979869": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "9004622": 22,
-     "3188980": 23,
-     "10320954": 24
-    },
-    "totals": {
-     "3991082": 764,
-     "6543415": 762,
-     "8849458": 730,
-     "3504829": 702,
-     "8893621": 697,
-     "2994764": 690,
-     "1310155": 685,
-     "5703947": 679,
-     "224457": 672,
-     "3234443": 667,
-     "6519111": 656,
-     "5772383": 654,
-     "2784861": 649,
-     "748886": 642,
-     "1979363": 640,
-     "7244060": 620,
-     "5781412": 607,
-     "4875847": 599,
-     "4979869": 597,
-     "8824397": 582,
-     "5733897": 558,
-     "9004622": 541,
-     "3188980": 522,
-     "10320954": 506
-    },
-    "ga": {
-     "53": [
-      0,
-      1
-     ],
-     "87": [
-      1,
-      0
-     ],
-     "88": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "366": [
-      0,
-      1
-     ],
-     "368": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-11-29T13:07:45Z",
-    "next": {
-     "ko": "2026-11-29T14:05:00Z",
-     "match": "BHA v NEWC"
-    }
    }
   ],
-  "desk_last_ok": "2026-11-29T14:33:00Z",
+  "desk_last_ok": "2026-11-29T14:52:35Z",
   "desk_day": {
    "date": "2026-11-29",
    "ranks": {
@@ -14023,12 +14117,6 @@
     "3188980": 23,
     "10320954": 24
    }
-  },
-  "desk_try": {
-   "sig": "111:n:0-0|112:i:0-1|113:i:0-0|114:f:1-1|115:i:1-1|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-1",
-   "ts": "2026-11-29T14:42:05Z",
-   "draft": "King's assist benched by Atharva Kshirsagar, a call that could sting | King has just assisted, worth **4 points**, and Atharva Kshirsagar is the only manager who benched him. It is a sting that could grow if King keeps adding to his return. ARS v MCI is still to kick off, with **Haaland** the armband most managers are chasing for the top spot.",
-   "why": "fact-check: ['headline']"
   }
  },
  "plot_log": {
@@ -14135,11 +14223,6 @@
  "moment_imgs": {
   "gw": 12,
   "files": {
-   "p40": {
-    "key": "d12:capflop:40",
-    "sig": "c97c032be4",
-    "file": "share/live/gw12-p40-c97c032be4.png"
-   },
    "lead": {
     "key": "l12:lead:3991082:754",
     "sig": "c75b1808b9",
@@ -14179,6 +14262,16 @@
     "key": "d12:regret:268:0:1",
     "sig": "9095603b11",
     "file": "share/live/gw12-p268-9095603b11.png"
+   },
+   "p290": {
+    "key": "d12:regret:290:0:1",
+    "sig": "5ac6fc462d",
+    "file": "share/live/gw12-p290-5ac6fc462d.png"
+   },
+   "p295": {
+    "key": "d12:regret:295:1:0",
+    "sig": "fe34a78c04",
+    "file": "share/live/gw12-p295-fe34a78c04.png"
    }
   }
  },
@@ -14938,10 +15031,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-11-29T14:42:05Z",
-  "issues": [
-   "desk written from older totals (1 managers changed since)"
-  ],
+  "ts": "2026-11-29T14:52:35Z",
+  "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...t him gain on you.      De Cuyper BHA   1 pts so far..."
@@ -15335,8 +15426,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "McBurnie"
      },
      {
@@ -15586,8 +15677,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 4",
-      "pts": 4,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Van Hecke"
      },
      {
