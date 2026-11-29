@@ -2841,8 +2841,8 @@
     "entry_name": "Five Star XI",
     "rank": 24,
     "last_rank": 23,
-    "total": 685,
-    "event_total": 41
+    "total": 684,
+    "event_total": 40
    },
    {
     "entry": 6051923,
@@ -8478,6 +8478,73 @@
     "name": "Deepak",
     "stat": "24 pts"
    }
+  ],
+  "12": [
+   {
+    "key": "motw",
+    "title": "Manager of the Week",
+    "who": [
+     735721
+    ],
+    "name": "Deepak",
+    "stat": "66 pts"
+   },
+   {
+    "key": "captain",
+    "title": "Captain of the Week",
+    "who": [
+     3314780,
+     6051923
+    ],
+    "name": "Alia and Ravi Bhojwani",
+    "stat": "18 pts"
+   },
+   {
+    "key": "genius",
+    "title": "Transfer Genius",
+    "who": [
+     6051923
+    ],
+    "name": "Alia",
+    "stat": "+15 on the swap"
+   },
+   {
+    "key": "flop",
+    "title": "Transfer Flop",
+    "who": [
+     6892917
+    ],
+    "name": "Poonam",
+    "stat": "1 pt from the new signing"
+   },
+   {
+    "key": "gotaway",
+    "title": "The One That Got Away",
+    "who": [
+     4922092
+    ],
+    "name": "Ravi Mahtani",
+    "stat": "10 pts missed"
+   },
+   {
+    "key": "fall",
+    "title": "Free Fall",
+    "who": [
+     1921902,
+     6892917
+    ],
+    "name": "Ravin and Poonam",
+    "stat": "Down 3"
+   },
+   {
+    "key": "spoon",
+    "title": "The Doghouse",
+    "who": [
+     2321301
+    ],
+    "name": "Nikhil",
+    "stat": "29 pts"
+   }
   ]
  },
  "stories": [
@@ -11664,7 +11731,7 @@
    "388": [
     0,
     0,
-    3,
+    2,
     0,
     0,
     90,
@@ -12150,36 +12217,9 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-11-29T18:22:00Z",
+ "updated": "2026-11-29T18:35:41Z",
  "ai": {
-  "briefings": {
-   "3029346": "You sit top on 774 after 52 this week, with Nikhil 17 behind. Keep an eye on Haaland's armband and Calafiori, who you don't own but many others do.",
-   "2321301": "You are 2nd on 757, just 17 behind Matt after 34 this week. Matt's lead is the threat, so look for a big captain pick to close the gap.",
-   "1921902": "You are 3rd on 735 after 28 this week, 22 behind Nikhil and 1 ahead of Sunny. Watch Sunny's surge, as he is only 1 point behind you.",
-   "1655993": "You are 4th on 734 after a 67-point Bench Boost, just 1 behind Ravin. Keep your momentum going and watch Deepak, who is 2 behind you.",
-   "735721": "You are 5th on 732 after 24 this week, 2 behind Sunny. Sunny's surge is a real threat, so look for a bounce-back to protect your position.",
-   "2687116": "You are 6th on 731 after 35 this week, just 1 behind Deepak. Rohan is 13 behind you, so you are safe for now but keep an eye on Deepak.",
-   "3344797": "You are 7th on 718 after 44 this week, 13 behind Chandru. Amit is 11 behind you, so keep pushing to close the gap on Chandru.",
-   "1036311": "You are 8th on 707 after 49 this week, with 11 behind Rohan and 10 ahead of Sahil. Your Bench Boost worked well, so keep building on that.",
-   "5474293": "You are 9th on 697 after 45 this week, 10 behind Amit and 1 ahead of Prem. Sahil's rise is real, so look to hold this position.",
-   "4487775": "You are 10th on 696 after 27 this week, 1 behind Sahil and 9 ahead of Aashiv. Your chips are still loaded, so consider a big move before the deadline.",
-   "3072827": "You are 11th on 687 after 33 this week, level with Aashiv. Marcel is 6 behind you, so keep an eye on that gap.",
-   "3350483": "You are 11th on 687 after 34 this week, level with Sunil. Prem is 9 ahead of you, so look to climb back up.",
-   "75778": "You are 13th on 681 after 34 this week, 6 behind Sunil and 3 ahead of Naresh. Your Risk Taker style could pay off, so watch the numbers closely.",
-   "2934546": "You are 14th on 678 after a 50-point week, 3 behind Marcel. Your new signings are working, so keep building on that momentum.",
-   "5682768": "You are 15th on 677 after 43 this week, 1 behind Naresh. Poonam is 2 behind you, so keep an eye on the gap.",
-   "6892917": "You are 16th on 675 after 39 this week, 2 behind Vanessa. Ravi Mahtani is 1 behind you, so watch that closely.",
-   "4922092": "You are 17th on 674 after 45 this week, 1 behind Poonam. Hishaan is 1 behind you, so keep your lead tight.",
-   "3506595": "You are 18th on 673 after 39 this week, 1 behind Ravi Mahtani. Inesh is 2 behind you, so look to climb back.",
-   "2465483": "You are 19th on 671 after 43 this week, 2 behind Hishaan. Pishu is 22 behind you, so you're in a good spot.",
-   "6279027": "You are 20th on 649 after 30 this week, 22 behind Inesh. Lakshay is 4 behind you, so look to climb back up.",
-   "865376": "You are 21st on 645 after 27 this week, level with Rajiv. Pishu is 4 ahead of you, so look to close that gap.",
-   "7043406": "You are 21st on 645 after 32 this week, level with Lakshay. N.Jackson was your captain and he returned 4, so keep building on that.",
-   "3314780": "You are 23rd on 644 after 44 this week, 1 behind Rajiv. Vinesh is 3 behind you, so keep pushing up the table.",
-   "6159011": "You are 24th on 641 after 29 this week, 3 behind Ravi Bhojwani. Bella is 24 behind you, so you're safe for now.",
-   "6476662": "You are 25th on 617 after a 57-point week with the Triple Captain, 24 behind Vinesh. Alia is 4 behind you, so keep pushing up.",
-   "6051923": "You are 26th on 613 after 29 this week, 4 behind Bella. Ice Cold is the tag hanging over you, so look for a comeback."
-  },
+  "briefings": {},
   "key": "12:live",
   "ts": "2026-11-29T17:14:14Z",
   "usage": {
@@ -12204,17 +12244,173 @@
     "plots": 5
    },
    "12": {
-    "in": 1965532,
-    "out": 379302,
-    "calls": 147,
+    "in": 2000309,
+    "out": 392723,
+    "calls": 151,
     "refreshes": 23,
-    "desks": 49,
-    "desk_in": 1141703,
-    "desk_out": 322714,
-    "plots": 2
+    "desks": 50,
+    "desk_in": 1172011,
+    "desk_out": 333188,
+    "plots": 3
    }
   },
   "desks": [
+   {
+    "headline": "Deepak's Free Hit hauls 66 points and climbs to second",
+    "text": "Deepak's Free Hit was the week's story, as **66 points** made him Manager of the Week and lifted him from 5th to 2nd. Matt still leads, with **28 points** between them, up from 17 before the gameweek. Our Calafiori call held: **Deepak finished above Ravin**, who dropped to 6th.",
+    "you": {
+     "3029346": "Deepak outscored you by 14 points, but top spot stays yours, 28 points clear of him.",
+     "735721": "Manager of the Week with 66 points, your Free Hit carried you from 5th to 2nd.",
+     "1655993": "Chandru matched your 55 points, so the 3-point gap below you stayed exactly where it was.",
+     "2687116": "You gained 26 points on Nikhil this week, pulling level with him for the last Gold spot.",
+     "2321301": "You earned The Doghouse with the week's lowest score, and you are now level with Chandru.",
+     "1921902": "Benching Slater cost you 13 points, and Free Fall dropped you 3 places to 6th.",
+     "3344797": "Calvert-Lewin's 14-point armband helped you gain 17 points on Ravin, now level on total.",
+     "1036311": "Your Calvert-Lewin armband banked 14 points, lifting you to 60 and 2nd best score.",
+     "3350483": "Calvert-Lewin's 14-point armband pulled you 13 points clear of Sahil this week.",
+     "4487775": "Sahil matched your 40 points, leaving you 1 behind as Sunil gained 7 on you.",
+     "3072827": "You gained 7 points on Prem this week, but your Gvardiol bench call backfired.",
+     "5682768": "Calvert-Lewin's 14 points as captain helped you climb 3 places to 12th.",
+     "2934546": "You gained 5 points on Marcel this week, staying 2 points clear of him after 51 points.",
+     "75778": "Your Haaland bench call cost 9 points, with Inesh gaining 8 on you.",
+     "2465483": "You climbed 3 places to 16th, gaining 8 points on Marcel this week.",
+     "3506595": "Your Wildcard week produced 42 points, but selling Tavernier then cost you 10 points.",
+     "4922092": "Selling Tavernier earned you The One That Got Away, as he scored 10 points after the sale.",
+     "6892917": "Your Ngumoha signing scored just 1 point, the week's Transfer Flop, dropping you to 19th.",
+     "6279027": "Your Evanilson armband banked 14 points, giving you 19 points on Poonam this week.",
+     "7043406": "Your Evanilson armband banked 14 points, and you outscored Lakshay by 5 points.",
+     "865376": "Benching Hall cost you 10 points, and you now sit 5 points behind Rajiv.",
+     "6159011": "You outscored Ravi Bhojwani by 7 points, so the gap below you is now 4 points.",
+     "3314780": "Haaland's 18-point armband made you Captain of the Week, though Vinesh gained 7 on you.",
+     "6051923": "Haaland's 18-point armband made you Captain of the Week, lifting you 20 points past Ravi Bhojwani.",
+     "6476662": "Your Wirtz armband banked 14 points, but Alia outscored you by 16 this week."
+    },
+    "ts": "2026-11-29T18:35:41Z",
+    "gw": 12,
+    "moment": "gameweek_over",
+    "sig": "111:f:2-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "2321301": 4,
+     "2687116": 4,
+     "1921902": 6,
+     "3344797": 6,
+     "1036311": 8,
+     "3350483": 9,
+     "5474293": 10,
+     "4487775": 11,
+     "3072827": 12,
+     "5682768": 12,
+     "2934546": 14,
+     "75778": 15,
+     "2465483": 16,
+     "3506595": 17,
+     "4922092": 17,
+     "6892917": 19,
+     "6279027": 20,
+     "7043406": 21,
+     "865376": 22,
+     "6159011": 23,
+     "3314780": 24,
+     "6051923": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 826,
+     "735721": 798,
+     "1655993": 789,
+     "2321301": 786,
+     "2687116": 786,
+     "1921902": 777,
+     "3344797": 777,
+     "1036311": 767,
+     "3350483": 740,
+     "5474293": 737,
+     "4487775": 736,
+     "3072827": 734,
+     "5682768": 734,
+     "2934546": 729,
+     "75778": 727,
+     "2465483": 725,
+     "3506595": 715,
+     "4922092": 715,
+     "6892917": 712,
+     "6279027": 705,
+     "7043406": 699,
+     "865376": 694,
+     "6159011": 688,
+     "3314780": 684,
+     "6051923": 673,
+     "6476662": 661
+    },
+    "ga": {
+     "268": [
+      0,
+      1
+     ],
+     "290": [
+      1,
+      1
+     ],
+     "305": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "480": [
+      2,
+      0
+     ],
+     "236": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-11-29T18:35:41Z",
+    "v": 6,
+    "deadline": "2026-12-01T18:30:00Z"
+   },
    {
     "headline": "Haaland scores as Deepak, Nikhil and Pishu's sale stings",
     "text": "**Haaland** scores in ARS v MCI and banks **9 points**, a sting for Deepak, Nikhil and Pishu who sold him, and Marcel's bench call looks costly. Ravi Bhojwani and Alia captained him, and Chandru and Nikhil remain locked together for the last Gold spot while the match is still level.",
@@ -12817,156 +13013,6 @@
      "ko": "2026-11-29T16:30:00Z",
      "match": "ARS v MCI"
     }
-   },
-   {
-    "headline": "Ravin's benched Slater scores 13 points at CRY v HUL",
-    "text": "**Slater** has scored 13 points at CRY v HUL, with an assist too, after Ravin benched him, and Ravin has dropped out of the Gold spots. Chandru is closing on Nikhil for the last Gold place, with Haaland still to play for Chandru and Raya and Calafiori still to come for Nikhil.",
-    "you": {
-     "3029346": "**De Cuyper** is one of only 2 armbands like yours, and he is playing now at BHA v NEWC.",
-     "2687116": "You have passed Ravin today, but **Sunny has passed you** in return.",
-     "3344797": "Benching Davis backfired after he scored, a costly call that hurts your gameweek.",
-     "1921902": "**Sunny, Chandru and Rohan have all passed you today**. Benching Slater has cost you after he set up a goal.",
-     "1036311": "**Sunny has passed you today**. Dewsbury-Hall, benched by you, set up a goal.",
-     "5682768": "You have passed Aashiv, Marcel and Prem today. Your **Calvert-Lewin armband** has banked 14 points.",
-     "3350483": "You have passed Prem and Sahil today. **Vanessa has passed you**, with your Calvert-Lewin armband banking 14 points.",
-     "75778": "**Vanessa has gone past you today**. Your Calvert-Lewin armband has banked 14 points.",
-     "4487775": "**Vanessa, Aashiv and Marcel have all passed you today**. Van Ewijk, benched by 3 managers, is on the pitch.",
-     "5474293": "**Vanessa, Aashiv and Marcel have passed you today**. Your De Cuyper armband is playing now at BHA v NEWC.",
-     "3506595": "**Naresh and Pishu have passed you today**. Tavernier, sold by you this week, has scored 10 points for his new owners.",
-     "735721": "**Calvert-Lewin's armband** has banked 14 points for you this gameweek, with your Free Hit still in play.",
-     "2321301": "**Sunny has passed you today**, leaving Raya and Calafiori as your hopes still to play.",
-     "3072827": "**Konsa is yours alone still to come** when ARS v MCI kicks off, and your Isak armband has returned 4 points.",
-     "2465483": "**Naresh has gone past you today**, and 2 of your players are still to play.",
-     "2934546": "**You have passed Poonam and Hishaan today**, with one player still to come.",
-     "6892917": "**Manzambi, sold by you this week, has set up a goal** for his new owners.",
-     "6279027": "**You have passed Hishaan and Ravi Mahtani today**, with White yours alone still to come.",
-     "4922092": "**Pishu has passed you today**. Tavernier, sold by you this week, has scored for his new owners.",
-     "7043406": "**You have passed Lakshay and Vinesh today**. Evanilson's armband is playing now, worth 14 points.",
-     "865376": "**Rajiv has passed you today**. King set up a goal after you benched him.",
-     "6159011": "**Rajiv and Lakshay have passed you today**. 4 players are still to come for you.",
-     "3314780": "**Benching Barnes backfired after he scored**. Haaland, your captain, is still to play.",
-     "6051923": "**You have passed Bella today**. Gvardiol is yours alone still to come.",
-     "6476662": "**Alia has gone past you today**. Wirtz, your lone captain, has banked 14 points."
-    },
-    "ts": "2026-11-29T15:53:00Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:i:0-1|113:i:0-3|114:f:1-1|115:i:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-2",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "1655993": 3,
-     "2321301": 4,
-     "2687116": 5,
-     "3344797": 6,
-     "1921902": 7,
-     "1036311": 8,
-     "5682768": 9,
-     "3350483": 10,
-     "75778": 11,
-     "5474293": 12,
-     "3072827": 12,
-     "4487775": 12,
-     "2465483": 15,
-     "2934546": 16,
-     "6892917": 17,
-     "6279027": 18,
-     "3506595": 19,
-     "4922092": 19,
-     "7043406": 21,
-     "865376": 22,
-     "6159011": 23,
-     "3314780": 24,
-     "6051923": 25,
-     "6476662": 26
-    },
-    "totals": {
-     "3029346": 816,
-     "735721": 789,
-     "1655993": 784,
-     "2321301": 782,
-     "2687116": 775,
-     "3344797": 768,
-     "1921902": 766,
-     "1036311": 758,
-     "5682768": 730,
-     "3350483": 729,
-     "75778": 725,
-     "5474293": 724,
-     "3072827": 724,
-     "4487775": 724,
-     "2465483": 722,
-     "2934546": 718,
-     "6892917": 709,
-     "6279027": 705,
-     "3506595": 704,
-     "4922092": 704,
-     "7043406": 695,
-     "865376": 682,
-     "6159011": 676,
-     "3314780": 664,
-     "6051923": 651,
-     "6476662": 650
-    },
-    "ga": {
-     "268": [
-      0,
-      1
-     ],
-     "290": [
-      1,
-      1
-     ],
-     "305": [
-      1,
-      0
-     ],
-     "53": [
-      0,
-      1
-     ],
-     "68": [
-      1,
-      0
-     ],
-     "79": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "366": [
-      0,
-      1
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "453": [
-      1,
-      0
-     ],
-     "480": [
-      2,
-      0
-     ],
-     "236": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-11-29T15:23:52Z",
-    "next": {
-     "ko": "2026-11-29T16:30:00Z",
-     "match": "ARS v MCI"
-    }
    }
   ],
   "desk_day": {
@@ -13000,125 +13046,52 @@
     "6051923": 26
    }
   },
-  "desk_last_ok": "2026-11-29T18:22:00Z",
+  "desk_last_ok": "2026-11-29T18:35:41Z",
   "plots": [
    {
-    "id": "title",
-    "title": "Matt's Lead Shrinks",
-    "status": "Heating up",
-    "text": "Matt still leads Deepak 778 to 765, but the gap has dropped from 42 to 13 in a single gameweek. Nikhil sits third, 15 points off the top, so the crown is far from safe.",
-    "next": "Can Matt hold on to the top?",
+    "id": "gold",
+    "title": "Nikhil Clings On",
+    "status": "Twist",
+    "text": "Nikhil holds the last Gold spot, level on points with Chandru just outside it. Deepak and Chandru moved into the zone this week while Ravin dropped out, and Nikhil has been there for all 5 of the last 5 weeks.",
+    "next": "Who blinks first at the line?",
     "who": [
-     3029346,
+     2321301,
+     2687116,
+     1921902,
      735721
     ],
-    "kind": "title race",
+    "kind": "zone line",
     "episode": 3,
     "gw": 12,
-    "ts": "2026-11-28T19:35:25Z",
-    "question": "Who can hold the crown?",
+    "ts": "2026-11-29T18:35:41Z",
+    "question": "Who holds the last Gold spot?",
     "line": [
      [
       "GW9",
-      "Nikhil"
+      "Nikhil +21"
      ],
      [
       "GW10",
-      "Nikhil"
+      "Nikhil +27"
      ],
      [
       "GW11",
-      "Matt"
+      "Nikhil +26"
      ],
      [
       "GW12",
-      "Matt"
+      "level"
      ]
     ],
     "since": 10,
-    "streak": null
-   },
-   {
-    "id": "slump:6051923",
-    "title": "Alia's Streak Deepens",
-    "status": "Building",
-    "text": "Alia has now finished below the league average for 7 weeks in a row. Her 29 in GW11 was the lowest score of the whole run, and no recovery has shown yet.",
-    "next": "",
-    "who": [
-     6051923
-    ],
-    "kind": "slump",
-    "episode": 3,
-    "gw": 12,
-    "ts": "2026-11-28T19:35:25Z",
-    "question": "Can Alia snap out of it?",
-    "line": [
-     [
-      "GW7",
-      "60 pts"
-     ],
-     [
-      "GW8",
-      "35 pts"
-     ],
-     [
-      "GW9",
-      "42 pts"
-     ],
-     [
-      "GW10",
-      "50 pts"
-     ],
-     [
-      "GW11",
-      "29 pts"
-     ]
-    ],
-    "since": 10,
-    "streak": 7
-   },
-   {
-    "id": "rivalry:735721-1921902",
-    "title": "Deepak Flips the Rivalry",
-    "status": "Twist",
-    "text": "Deepak has moved 5 ahead of Ravin after trailing by 3 in GW11. The 2 have swapped places 6 times this season, so nothing between them is settled.",
-    "next": "Will Ravin reply, with 5 points to make up?",
-    "who": [
-     735721,
-     1921902
-    ],
-    "kind": "rivalry",
-    "episode": 1,
-    "gw": 12,
-    "ts": "2026-11-28T19:35:25Z",
-    "question": "Deepak v Ravin: who blinks first?",
-    "line": [
-     [
-      "GW9",
-      "Ravin +15"
-     ],
-     [
-      "GW10",
-      "Deepak +1"
-     ],
-     [
-      "GW11",
-      "Ravin +3"
-     ],
-     [
-      "GW12",
-      "Deepak +5"
-     ]
-    ],
-    "since": 12,
     "streak": null
    },
    {
     "id": "chase:1036311",
-    "title": "Amit Keeps Closing",
-    "status": "Heating up",
-    "text": "Amit has cut Rohan's lead from 34 points in GW9 to 7 now, with the gap shrinking every week since. If the trend holds, Rohan's lead could soon be gone.",
-    "next": "Can Amit finish the job before Rohan responds?",
+    "title": "Amit Keeps Squeezing",
+    "status": "Building",
+    "text": "Amit trails Rohan by 10 points after a steady squeeze from 34 at GW9. The gap has narrowed every week, falling from 16 to 11 to 10 over the last 3 gameweeks.",
+    "next": "10 points. That's all.",
     "who": [
      1036311,
      3344797
@@ -13126,7 +13099,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-28T19:35:25Z",
+    "ts": "2026-11-29T18:35:41Z",
     "question": "Can Amit catch Rohan?",
     "line": [
      [
@@ -13143,14 +13116,32 @@
      ],
      [
       "GW12",
-      "Rohan +7"
+      "Rohan +10"
      ]
     ],
     "since": 12,
     "streak": null
+   },
+   {
+    "id": "bench:7043406",
+    "title": "Rajiv's Bench Bleeds",
+    "status": "Building",
+    "text": "Rajiv has left 197 points on the bench this season, well above the league average of 111. Every week the same question hangs over his team sheet: is the right 11 finally going to start?",
+    "next": "",
+    "who": [
+     7043406
+    ],
+    "kind": "bench curse",
+    "episode": 1,
+    "gw": 12,
+    "ts": "2026-11-29T18:35:41Z",
+    "question": "Will Rajiv ever pick the right 11?",
+    "line": [],
+    "since": 12,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-11-28T19:35:25Z",
+  "plots_ts": "2026-11-29T18:35:41Z",
   "plots_key": "12:live",
   "verdict_tries": {
    "10:2": 1,
@@ -13161,7 +13152,8 @@
    "10:5": 1,
    "10:6": 2,
    "11:6": 2,
-   "11:t:986334780213": 1
+   "11:t:986334780213": 1,
+   "12:6": 1
   },
   "plots_v_tries": {
    "2": 1,
@@ -13173,7 +13165,7 @@
    "8": 1
   },
   "plots_v": 8,
-  "plots_sig": "d353259ddeeb",
+  "plots_sig": "29c0f610de38",
   "group": {
    "text": "*Haaland blanks again as Sunny goes bonkers*\nSunny's Bench Boost hauled 67 and he's up to 4th.\nHaaland blanked for 22 of you, so 4 for each captain. Matt still leads, 17 clear of Nikhil.",
    "ts": "2026-11-27T18:42:27Z",
@@ -13211,7 +13203,8 @@
    "427e172f7adf": 1,
    "ee851c74a979": 1,
    "8f1885237a8a": 1,
-   "986334780213": 1
+   "986334780213": 1,
+   "29c0f610de38": 1
   },
   "gaffer_draft": {
    "gw": 11,
@@ -14982,8 +14975,7 @@
    "GW11 between: Matt holds top as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Matt holds the summit as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil now 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week of the season so far. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Haaland blanks again as Matt pulls clear. Lammo's Lads sit top after Matt collected 52, with Nikhil now 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over."
-  ],
-  "_replaced_ts": "2026-11-29T18:13:34Z"
+  ]
  },
  "plot_log": {
   "gamble:3506595:10": [
@@ -15056,10 +15048,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-27",
-    "title": "Sunny Clings to Gold",
-    "text": "Sunny holds the last Gold spot, with Chandru first out 3 points behind. Each has spent 2 of the last 5 weeks in the zone, so the places remain wide open.",
-    "next": "3 points. That is all that separates them."
+    "day": "2026-11-29",
+    "title": "Nikhil Clings On",
+    "text": "Nikhil holds the last Gold spot, level on points with Chandru just outside it. Deepak and Chandru moved into the zone this week while Ravin dropped out, and Nikhil has been there for all 5 of the last 5 weeks.",
+    "next": "Who blinks first at the line?"
    }
   ],
   "chase:4487775": [
@@ -15132,26 +15124,34 @@
   "chase:1036311": [
    {
     "gw": 12,
-    "day": "2026-11-28",
-    "title": "Amit Keeps Closing",
-    "text": "Amit has cut Rohan's lead from 34 points in GW9 to 7 now, with the gap shrinking every week since. If the trend holds, Rohan's lead could soon be gone.",
-    "next": "Can Amit finish the job before Rohan responds?"
+    "day": "2026-11-29",
+    "title": "Amit Keeps Squeezing",
+    "text": "Amit trails Rohan by 10 points after a steady squeeze from 34 at GW9. The gap has narrowed every week, falling from 16 to 11 to 10 over the last 3 gameweeks.",
+    "next": "10 points. That's all."
+   }
+  ],
+  "bench:7043406": [
+   {
+    "gw": 12,
+    "day": "2026-11-29",
+    "title": "Rajiv's Bench Bleeds",
+    "text": "Rajiv has left 197 points on the bench this season, well above the league average of 111. Every week the same question hangs over his team sheet: is the right 11 finally going to start?",
+    "next": ""
    }
   ]
  },
  "share": {
-  "key": "387cce393821",
-  "gw": 11,
+  "key": "dcd41d5d7fb4",
+  "gw": 12,
   "files": {
-   "week": "share/gw11-387cce393821-week.png",
-   "motw": "share/gw11-387cce393821-motw.png",
-   "genius": "share/gw11-387cce393821-genius.png",
-   "rocket": "share/gw11-387cce393821-rocket.png",
-   "bench": "share/gw11-387cce393821-bench.png",
-   "flop": "share/gw11-387cce393821-flop.png",
-   "gotaway": "share/gw11-387cce393821-gotaway.png",
-   "fall": "share/gw11-387cce393821-fall.png",
-   "spoon": "share/gw11-387cce393821-spoon.png"
+   "week": "share/gw12-dcd41d5d7fb4-week.png",
+   "motw": "share/gw12-dcd41d5d7fb4-motw.png",
+   "captain": "share/gw12-dcd41d5d7fb4-captain.png",
+   "genius": "share/gw12-dcd41d5d7fb4-genius.png",
+   "flop": "share/gw12-dcd41d5d7fb4-flop.png",
+   "gotaway": "share/gw12-dcd41d5d7fb4-gotaway.png",
+   "fall": "share/gw12-dcd41d5d7fb4-fall.png",
+   "spoon": "share/gw12-dcd41d5d7fb4-spoon.png"
   }
  },
  "phase": "live",
@@ -15201,6 +15201,11 @@
      "state": "blank",
      "pts": 2,
      "label": "Blanked · 2"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 2,
+     "what": "N.Jackson got 2. Aashiv finished ahead of Poonam."
     }
    },
    {
@@ -15232,6 +15237,11 @@
      "state": "blank",
      "pts": 2,
      "label": "Blanked · 2"
+    },
+    "grade": {
+     "result": "half right",
+     "pts": 2,
+     "what": "Isak got 2. Naresh still finished ahead of Marcel."
     }
    },
    {
@@ -15263,6 +15273,11 @@
      "state": "neither",
      "pts": 7,
      "label": "Returned · 7"
+    },
+    "grade": {
+     "result": "didn't happen",
+     "pts": 7,
+     "what": "Calvert-Lewin got 7."
     }
    },
    {
@@ -15299,9 +15314,14 @@
     "label": "Gold line",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "state": "blank",
+     "pts": 0,
+     "label": "Blanked · 0"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 0,
+     "what": "Calafiori got 0."
     }
    },
    {
@@ -15343,6 +15363,11 @@
      "state": "blank",
      "pts": 2,
      "label": "Blanked · 2"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 2,
+     "what": "Palmer got 2."
     }
    }
   ],
@@ -15363,9 +15388,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Gabriel"
      },
      {
@@ -15374,7 +15399,15 @@
       "label": "Returned · 6",
       "player": "Kinsky"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gabriel": 1,
+      "Kinsky": 6
+     },
+     "rank": 1
+    }
    },
    "1655993": {
     "els": [
@@ -15403,7 +15436,15 @@
       "label": "Quiet · 4",
       "player": "Jacquet"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Tzolakis": 1,
+      "Jacquet": 4
+     },
+     "rank": 3
+    }
    },
    "735721": {
     "els": [
@@ -15432,7 +15473,15 @@
       "label": "Returned · 8",
       "player": "Muharemović"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Vuskovic": 1,
+      "Muharemović": 8
+     },
+     "rank": 2
+    }
    },
    "2687116": {
     "els": [
@@ -15461,7 +15510,15 @@
       "label": "Returned · 6",
       "player": "Kinsky"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gomez": 2,
+      "Kinsky": 6
+     },
+     "rank": 4
+    }
    },
    "1036311": {
     "els": [
@@ -15492,7 +15549,15 @@
       "label": "Hauled · 13",
       "player": "Gibbs-White"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Verbruggen": 2,
+      "Gibbs-White": 13
+     },
+     "rank": 8
+    }
    },
    "4487775": {
     "els": [
@@ -15510,9 +15575,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Konsa"
      },
      {
@@ -15521,7 +15586,15 @@
       "label": "Returned · 8",
       "player": "Muharemović"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Konsa": 1,
+      "Muharemović": 8
+     },
+     "rank": 11
+    }
    },
    "3072827": {
     "els": [
@@ -15539,9 +15612,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Konsa"
      },
      {
@@ -15550,7 +15623,15 @@
       "label": "Blanked · 2",
       "player": "Leno"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Konsa": 1,
+      "Leno": 2
+     },
+     "rank": 12
+    }
    },
    "3350483": {
     "els": [
@@ -15581,7 +15662,15 @@
       "label": "Blanked · 1",
       "player": "Vuskovic"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Barry": 2,
+      "Vuskovic": 1
+     },
+     "rank": 9
+    }
    },
    "75778": {
     "els": [
@@ -15610,7 +15699,15 @@
       "label": "Blanked · 2",
       "player": "Verbruggen"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Silva": 4,
+      "Verbruggen": 2
+     },
+     "rank": 15
+    }
    },
    "2934546": {
     "els": [
@@ -15639,7 +15736,15 @@
       "label": "Quiet · 4",
       "player": "Jacquet"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Verbruggen": 2,
+      "Jacquet": 4
+     },
+     "rank": 14
+    }
    },
    "6892917": {
     "els": [
@@ -15668,7 +15773,15 @@
       "label": "Blanked · 1",
       "player": "Ngumoha"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Tzolakis": 1,
+      "Ngumoha": 1
+     },
+     "rank": 19
+    }
    },
    "4922092": {
     "els": [
@@ -15697,7 +15810,15 @@
       "label": "Quiet · 4",
       "player": "Silva"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Rudoni": 2,
+      "Silva": 4
+     },
+     "rank": 17
+    }
    },
    "3506595": {
     "els": [
@@ -15726,7 +15847,15 @@
       "label": "Blanked · 1",
       "player": "Vuskovic"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Rudoni": 2,
+      "Vuskovic": 1
+     },
+     "rank": 17
+    }
    },
    "2465483": {
     "els": [
@@ -15755,7 +15884,15 @@
       "label": "Blanked · 2",
       "player": "Gomez"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Tzolakis": 1,
+      "Gomez": 2
+     },
+     "rank": 16
+    }
    },
    "7043406": {
     "els": [
@@ -15773,9 +15910,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Konsa"
      },
      {
@@ -15784,7 +15921,15 @@
       "label": "Blanked · 1",
       "player": "Tzolakis"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Konsa": 1,
+      "Tzolakis": 1
+     },
+     "rank": 21
+    }
    },
    "3314780": {
     "els": [
@@ -15810,12 +15955,20 @@
       "player": "Hill"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Ødegaard"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Hill": 4,
+      "Ødegaard": 1
+     },
+     "rank": 24
+    }
    },
    "6159011": {
     "els": [
@@ -15833,9 +15986,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Konsa"
      },
      {
@@ -15844,7 +15997,15 @@
       "label": "Returned · 9",
       "player": "Manzambi"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Konsa": 1,
+      "Manzambi": 9
+     },
+     "rank": 23
+    }
    },
    "6051923": {
     "els": [
@@ -15873,7 +16034,15 @@
       "label": "Blanked · 2",
       "player": "Leno"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Justin": 6,
+      "Leno": 2
+     },
+     "rank": 25
+    }
    }
   },
   "rivals": {
@@ -15893,7 +16062,13 @@
       "label": "Returned · 7",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Wirtz": 7
+     }
+    }
    },
    "1655993": {
     "rival": 735721,
@@ -15911,7 +16086,13 @@
       "label": "Returned · 7",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Calvert-Lewin": 7
+     }
+    }
    },
    "735721": {
     "rival": 2687116,
@@ -15929,7 +16110,13 @@
       "label": "Blanked · 2",
       "player": "N.Jackson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "N.Jackson": 2
+     }
+    }
    },
    "2687116": {
     "rival": 3344797,
@@ -15947,7 +16134,13 @@
       "label": "Returned · 7",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Calvert-Lewin": 7
+     }
+    }
    },
    "3344797": {
     "rival": 1036311,
@@ -15973,7 +16166,14 @@
       "label": "Blanked · 2",
       "player": "Rogers"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Wirtz": 7,
+      "Rogers": 2
+     }
+    }
    },
    "5474293": {
     "rival": 4487775,
@@ -15991,7 +16191,13 @@
       "label": "Blanked · 2",
       "player": "N.Jackson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "N.Jackson": 2
+     }
+    }
    },
    "4487775": {
     "rival": 3350483,
@@ -16017,7 +16223,14 @@
       "label": "Returned · 7",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Barry": 2,
+      "Calvert-Lewin": 7
+     }
+    }
    },
    "3350483": {
     "rival": 3072827,
@@ -16035,7 +16248,13 @@
       "label": "Blanked · 2",
       "player": "Isak"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Isak": 2
+     }
+    }
    },
    "3072827": {
     "rival": 75778,
@@ -16053,7 +16272,13 @@
       "label": "Returned · 7",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Wirtz": 7
+     }
+    }
    },
    "75778": {
     "rival": 2934546,
@@ -16071,7 +16296,13 @@
       "label": "Returned · 7",
       "player": "Van Hecke"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Van Hecke": 7
+     }
+    }
    },
    "2934546": {
     "rival": 5682768,
@@ -16089,7 +16320,13 @@
       "label": "Returned · 7",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Calvert-Lewin": 7
+     }
+    }
    },
    "5682768": {
     "rival": 6892917,
@@ -16107,7 +16344,13 @@
       "label": "Blanked · 2",
       "player": "N.Jackson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "N.Jackson": 2
+     }
+    }
    },
    "6892917": {
     "rival": 4922092,
@@ -16125,7 +16368,13 @@
       "label": "Blanked · 2",
       "player": "Isak"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Isak": 2
+     }
+    }
    },
    "4922092": {
     "rival": 3506595,
@@ -16143,7 +16392,13 @@
       "label": "Returned · 7",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Wirtz": 7
+     }
+    }
    },
    "6279027": {
     "rival": 865376,
@@ -16161,7 +16416,13 @@
       "label": "Blanked · 2",
       "player": "Palmer"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Palmer": 2
+     }
+    }
    },
    "865376": {
     "rival": 7043406,
@@ -16179,7 +16440,13 @@
       "label": "Returned · 7",
       "player": "Van Hecke"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Van Hecke": 7
+     }
+    }
    },
    "3314780": {
     "rival": 6159011,
@@ -16197,7 +16464,13 @@
       "label": "Blanked · 2",
       "player": "N.Jackson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "N.Jackson": 2
+     }
+    }
    },
    "6476662": {
     "rival": 6051923,
@@ -16223,16 +16496,56 @@
       "label": "Blanked · 2",
       "player": "Groß"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Evanilson": 7,
+      "Groß": 2
+     }
+    }
    }
   },
   "midweek": false,
-  "ts": "2026-11-27T19:08:21Z"
+  "ts": "2026-11-27T19:08:21Z",
+  "called": 3,
+  "graded": 5
  },
  "checks": {
-  "ts": "2026-11-29T18:22:00Z",
+  "ts": "2026-11-29T18:35:41Z",
   "issues": [],
-  "page": []
+  "page": [
+   "line for Sahil: \"Benching Hall cost you 10 points, and Aashiv moved 13 points clear of you.\" has a gap of 13; the gaps between Aashiv / Sahil are 3",
+   "briefing for Matt: \"You sit top on 774 after 52 this week, with Nikhil 17 behind.\" has a total of 774; Matt / Nikhil are on 786, 826",
+   "briefing for Nikhil: \"You are 2nd on 757, just 17 behind Matt after 34 this week.\" has a total of 757; Matt / Nikhil are on 786, 826",
+   "briefing for Nikhil: \"You are 2nd on 757, just 17 behind Matt after 34 this week.\" has a gap of 17; the gaps between Matt / Nikhil are 23, 40",
+   "briefing for Nikhil: \"You are 2nd on 757, just 17 behind Matt after 34 this week.\" has a week score of 34; Matt / Nikhil scored 29, 52",
+   "briefing for Ravin: \"You are 3rd on 735 after 28 this week, 22 behind Nikhil and 1 ahead of Sunny.\" has a total of 735; Nikhil / Ravin / Sunny are on 777, 786, 789",
+   "briefing for Ravin: \"You are 3rd on 735 after 28 this week, 22 behind Nikhil and 1 ahead of Sunny.\" has a gap of 22; the gaps between Nikhil / Ravin / Sunny are 3, 9, 12, 13, 26",
+   "briefing for Ravin: \"You are 3rd on 735 after 28 this week, 22 behind Nikhil and 1 ahead of Sunny.\" has a gap of 1; the gaps between Nikhil / Ravin / Sunny are 3, 9, 12, 13, 26",
+   "briefing for Ravin: \"You are 3rd on 735 after 28 this week, 22 behind Nikhil and 1 ahead of Sunny.\" has a week score of 28; Nikhil / Ravin / Sunny scored 29, 42, 55",
+   "briefing for Ravin: \"Watch Sunny's surge, as he is only 1 point behind you.\" has a gap of 1; the gaps between Ravin / Sunny are 12",
+   "briefing for Sunny: \"You are 4th on 734 after a 67-point Bench Boost, just 1 behind Ravin.\" has a total of 734; Ravin / Sunny are on 777, 789",
+   "briefing for Sunny: \"You are 4th on 734 after a 67-point Bench Boost, just 1 behind Ravin.\" has a gap of 1; the gaps between Ravin / Sunny are 12",
+   "briefing for Sunny: \"Keep your momentum going and watch Deepak, who is 2 behind you.\" has a gap of 2; the gaps between Deepak / Sunny are 9",
+   "briefing for Deepak: \"You are 5th on 732 after 24 this week, 2 behind Sunny.\" has a total of 732; Deepak / Sunny are on 789, 798",
+   "briefing for Deepak: \"You are 5th on 732 after 24 this week, 2 behind Sunny.\" has a gap of 2; the gaps between Deepak / Sunny are 9, 11",
+   "briefing for Deepak: \"You are 5th on 732 after 24 this week, 2 behind Sunny.\" has a week score of 24; Deepak / Sunny scored 55, 66",
+   "briefing for Chandru: \"You are 6th on 731 after 35 this week, just 1 behind Deepak.\" has a total of 731; Chandru / Deepak are on 786, 798",
+   "briefing for Chandru: \"You are 6th on 731 after 35 this week, just 1 behind Deepak.\" has a gap of 1; the gaps between Chandru / Deepak are 11, 12",
+   "briefing for Chandru: \"You are 6th on 731 after 35 this week, just 1 behind Deepak.\" has a week score of 35; Chandru / Deepak scored 55, 66",
+   "briefing for Chandru: \"Rohan is 13 behind you, so you are safe for now but keep an eye on Deepak.\" has a gap of 13; the gaps between Chandru / Deepak / Rohan are 9, 12, 21",
+   "briefing for Rohan: \"You are 7th on 718 after 44 this week, 13 behind Chandru.\" has a total of 718; Chandru / Rohan are on 777, 786",
+   "briefing for Rohan: \"You are 7th on 718 after 44 this week, 13 behind Chandru.\" has a gap of 13; the gaps between Chandru / Rohan are 4, 9",
+   "briefing for Rohan: \"You are 7th on 718 after 44 this week, 13 behind Chandru.\" has a week score of 44; Chandru / Rohan scored 55, 59",
+   "briefing for Rohan: \"Amit is 11 behind you, so keep pushing to close the gap on Chandru.\" has a gap of 11; the gaps between Amit / Chandru / Rohan are 9, 10, 19",
+   "briefing for Amit: \"You are 8th on 707 after 49 this week, with 11 behind Rohan and 10 ahead of Sahil.\" has a total of 707; Amit / Rohan / Sahil are on 737, 767, 777",
+   "briefing for Amit: \"You are 8th on 707 after 49 this week, with 11 behind Rohan and 10 ahead of Sahil.\" has a gap of 11; the gaps between Amit / Rohan / Sahil are 1, 10, 19, 20, 30, 40",
+   "briefing for Amit: \"You are 8th on 707 after 49 this week, with 11 behind Rohan and 10 ahead of Sahil.\" has a week score of 49; Amit / Rohan / Sahil scored 40, 59, 60",
+   "briefing for Sahil: \"You are 9th on 697 after 45 this week, 10 behind Amit and 1 ahead of Prem.\" has a total of 697; Amit / Prem / Sahil are on 736, 737, 767",
+   "briefing for Sahil: \"You are 9th on 697 after 45 this week, 10 behind Amit and 1 ahead of Prem.\" has a gap of 10; the gaps between Amit / Prem / Sahil are 0, 1, 20, 30, 31",
+   "briefing for Sahil: \"You are 9th on 697 after 45 this week, 10 behind Amit and 1 ahead of Prem.\" has a week score of 45; Amit / Prem / Sahil scored 40, 60"
+  ]
  },
  "pwatch": {
   "seen": {
@@ -17628,7 +17941,8 @@
   7,
   8,
   9,
-  10
+  10,
+  11
  ],
  "moment_imgs": {
   "gw": 12,
