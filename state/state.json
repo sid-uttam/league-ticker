@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "key": "d12:capflop:115",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Ahmad's armband flops: De Cuyper gets 2",
+   "body": "That captaincy call will be discussed in the group chat.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    363548
+   ],
+   "ts": "2026-11-29T16:10:18Z",
+   "gw": 12
+  },
+  {
    "key": "l12:cs-lost:Hull City",
    "kind": "live",
    "tag": "Live",
@@ -2333,21 +2347,6 @@
    ],
    "ts": "2026-11-08T15:39:07Z",
    "gw": 10
-  },
-  {
-   "key": "z10:3552160:tinpot>None:562",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Saurabh climbs out of the Tin Pot",
-   "body": "Up to 24th. Tobi goes down instead.",
-   "stat": "24th (live)",
-   "score": 62,
-   "who": [
-    383423,
-    3552160
-   ],
-   "ts": "2026-11-08T15:39:07Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -2572,7 +2571,8 @@
   "d12:regret:290:0:1",
   "l12:shuffle:2026-11-29T15",
   "d12:regret:290:1:1",
-  "l12:cs-lost:Hull City"
+  "l12:cs-lost:Hull City",
+  "d12:capflop:115"
  ],
  "done": [
   "deadline:10",
@@ -2699,7 +2699,7 @@
    "277": [
     0,
     0,
-    1,
+    0,
     0,
     0,
     90,
@@ -2710,7 +2710,7 @@
    "279": [
     0,
     0,
-    2,
+    1,
     0,
     0,
     90,
@@ -2732,7 +2732,7 @@
    "282": [
     0,
     0,
-    1,
+    0,
     0,
     0,
     13,
@@ -2743,7 +2743,7 @@
    "539": [
     0,
     0,
-    1,
+    3,
     0,
     0,
     90,
@@ -2941,7 +2941,7 @@
    "572": [
     0,
     0,
-    2,
+    1,
     0,
     0,
     90,
@@ -3029,7 +3029,7 @@
    "586": [
     0,
     0,
-    1,
+    0,
     0,
     0,
     90,
@@ -3931,7 +3931,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-29T16:00:17Z",
+ "updated": "2026-11-29T16:10:18Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -6955,17 +6955,202 @@
     "plots": 6
    },
    "12": {
-    "in": 1979543,
-    "out": 355953,
-    "calls": 140,
+    "in": 2009023,
+    "out": 365088,
+    "calls": 142,
     "refreshes": 26,
-    "desks": 45,
-    "desk_in": 980741,
-    "desk_out": 287350,
+    "desks": 46,
+    "desk_in": 1010221,
+    "desk_out": 296485,
     "plots": 2
    }
   },
   "desks": [
+   {
+    "headline": "Haaland decides whether Ayodele's top spot survives ARS v MCI",
+    "text": "Ayodele still leads, with **Wirtz's 7 points** already banked, but Nihal is right behind him with **Konsa** the only player left for him when ARS v MCI kicks off. Cherag can only close in through **Haaland**, captained by 5 managers, who is still to play.",
+    "you": {
+     "1092588": "You have passed Cherag today, with Wirtz's armband already worth 14 points for you.",
+     "573491": "Passing Cherag today is your reply, with Konsa the only player still to come for you.",
+     "3219276": "Ayodele and Nihal have both passed you today, leaving Haaland as your route back.",
+     "3323262": "Selling Barnes looks costly now that he has scored, during your Free Hit gameweek.",
+     "1541394": "You and Bhavik benched Barnes, and he has scored since you left him out.",
+     "7471754": "Your lone armband on **B.Fernandes** is already worth 8 points for you.",
+     "1378937": "You have dipped and recovered today, leaving N.Jackson's 2 points as your armband.",
+     "5489583": "You have passed Hishaan today, with your Evanilson armband already on 14 points.",
+     "4841175": "You have passed Ravi, Hishaan and Ahmad today, your best sign this gameweek so far.",
+     "4922092": "You have passed Hishaan today, but Maanav has passed you after Tavernier scored following your sale.",
+     "363548": "Your De Cuyper armband flopped with just 2 points, leaving Raya still to come for you.",
+     "4125292": "Maanav's pass is the only overtake against you so far today.",
+     "962024": "You have passed Will and Justin today, your best move so far.",
+     "7273369": "Benching Slater has backfired, with 13 points scored after you left him out.",
+     "6619523": "You have passed Justin, Raushan and Dominic today, with nothing passing you since.",
+     "5873092": "3 managers have passed you today, while N.Jackson's armband has returned only 4 points.",
+     "3359227": "Lavesh has passed you today, though you have gone past Dominic.",
+     "75187": "The chase is on, with Maanav, Simon and Lavesh all having passed you today.",
+     "1457736": "Lavesh's pass is the sting today, so you need a boost from elsewhere.",
+     "6341709": "Rice is the only player still to come for you, so your gameweek hangs on him.",
+     "1474501": "Passing Saurabh today is your gameweek's best sign so far.",
+     "5028423": "Saurabh is the rival just above you, and benching Tavernier has backfired.",
+     "383423": "Haaland, your captain, is still to come when ARS v MCI kicks off, with Isaiah above you.",
+     "3375627": "Benching Kayode looks costly, as he has set up a goal for someone else.",
+     "3591460": "You have passed Elvin today, with Evanilson's assist keeping your battle alive."
+    },
+    "ts": "2026-11-29T16:10:18Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
+    "ranks": {
+     "1092588": 1,
+     "573491": 2,
+     "3219276": 3,
+     "3323262": 4,
+     "1541394": 5,
+     "7471754": 6,
+     "1378937": 7,
+     "5489583": 8,
+     "4841175": 9,
+     "4922092": 10,
+     "3506595": 11,
+     "363548": 12,
+     "4125292": 12,
+     "962024": 12,
+     "7273369": 15,
+     "6619523": 16,
+     "5873092": 17,
+     "3359227": 18,
+     "75187": 19,
+     "1457736": 20,
+     "6341709": 21,
+     "1474501": 22,
+     "3552160": 23,
+     "5028423": 24,
+     "383423": 25,
+     "3375627": 26,
+     "3591460": 27,
+     "8316989": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 784,
+     "573491": 771,
+     "3219276": 769,
+     "3323262": 761,
+     "1541394": 753,
+     "7471754": 742,
+     "1378937": 720,
+     "5489583": 718,
+     "4841175": 710,
+     "4922092": 706,
+     "3506595": 704,
+     "363548": 701,
+     "4125292": 701,
+     "962024": 701,
+     "7273369": 697,
+     "6619523": 693,
+     "5873092": 690,
+     "3359227": 687,
+     "75187": 683,
+     "1457736": 678,
+     "6341709": 670,
+     "1474501": 656,
+     "3552160": 653,
+     "5028423": 651,
+     "383423": 633,
+     "3375627": 619,
+     "3591460": 609,
+     "8316989": 606,
+     "5706920": 521
+    },
+    "ga": {
+     "268": [
+      0,
+      1
+     ],
+     "34": [
+      0,
+      1
+     ],
+     "290": [
+      1,
+      1
+     ],
+     "305": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "368": [
+      1,
+      0
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "167": [
+      0,
+      1
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "201": [
+      0,
+      1
+     ],
+     "480": [
+      2,
+      0
+     ],
+     "502": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-11-29T16:10:18Z",
+    "next": {
+     "ko": "2026-11-29T16:30:00Z",
+     "match": "ARS v MCI"
+    },
+    "buildup_for": 111
+   },
    {
     "headline": "Ayodele leads as Konsa decides Nihal's top-spot hopes",
     "text": "**Ayodele** still leads, with Wirtz's 7 points already banked, and Nihal's hopes rest on **Konsa**, the only player left for him when ARS v MCI kicks off. Haaland, captained by 5 managers, is still to play and could reshape the top if Cherag's chase comes alive.",
@@ -7700,191 +7885,6 @@
      "ko": "2026-11-29T16:30:00Z",
      "match": "ARS v MCI"
     }
-   },
-   {
-    "headline": "Haaland decides top spot as ARS v MCI kicks off",
-    "text": "**Ayodele** holds the top spot with Wirtz's 7 points already banked, and Cherag can only close in through **Haaland**, still to play when ARS v MCI kicks off. 5 managers have captained Haaland, so one goal could reshape the top of the table.",
-    "you": {
-     "1092588": "Wirtz, your only captain, has already returned 7 points, which keeps your passing of Cherag on track.",
-     "3219276": "Your armband Calvert-Lewin has returned 14 points, so Haaland's game now decides your chase.",
-     "573491": "Cherag is just above you in a battle that Haaland could settle.",
-     "3323262": "Isak has returned only 2 points as your Free Hit armband, a blank that hurts.",
-     "1541394": "Benching Barnes has cost you 6 points, and the decision is now biting.",
-     "7471754": "Fernandes, a captain only you chose, has returned 4 points, with one player still to come.",
-     "1378937": "Omar is just behind you, with Evanilson's 6 points still ticking for him.",
-     "5489583": "You have passed Hishaan today, with Evanilson, your captain, already on 6 points.",
-     "3506595": "Omar has passed you today, so your Wildcard squad needs strong finishes.",
-     "4841175": "Passing Ravi, Ahmad and Will today is your best sign, despite Rogers' armband flopping.",
-     "4922092": "Maanav passing you today leaves your Tavernier sale, now 9 points for someone else, looking costly.",
-     "363548": "Your close battle with Will is level, with Raya and Haaland still to come.",
-     "7273369": "Calvert-Lewin, your captain, has returned 14 points, which keeps your close battle with Ahmad alive.",
-     "4125292": "Your 3-place climb has been the most eye-catching move of your gameweek so far.",
-     "5873092": "N.Jackson has returned 2 points as your armband, with 3 of your players still to come.",
-     "962024": "Evanilson, your captain, is on 12 points with the armband, with 3 of your players to come.",
-     "6619523": "Delap's assist came from a player only you own, which is a rare boost.",
-     "3359227": "You have passed Dominic today, with a single player still to come for you.",
-     "75187": "Benching Wirtz has backfired, with his assist helping someone else.",
-     "1457736": "Lavesh passing you today leaves your Calvert-Lewin armband, on 14 points, as your main hope.",
-     "6341709": "Rice, the only one of your players still to come, decides how your gameweek ends.",
-     "1474501": "Benching Ajer has backfired, as he has scored for someone else.",
-     "5028423": "Your Tavernier bench call has backfired, with 9 points landing for someone else.",
-     "383423": "Isaiah sits above you, with Haaland, your captain, still to play when ARS v MCI kicks off.",
-     "3375627": "Benching Kayode has cost you, since he has set up a goal for someone else.",
-     "3591460": "Your new signing Evanilson has set up a goal, keeping your battle with Elvin alive."
-    },
-    "ts": "2026-11-29T15:20:18Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:i:0-1|113:i:0-2|114:f:1-1|115:i:1-1|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:i:0-1",
-    "ranks": {
-     "1092588": 1,
-     "3219276": 2,
-     "573491": 3,
-     "3323262": 4,
-     "1541394": 5,
-     "7471754": 6,
-     "1378937": 7,
-     "5489583": 8,
-     "3506595": 9,
-     "4841175": 10,
-     "4922092": 11,
-     "363548": 12,
-     "7273369": 12,
-     "4125292": 14,
-     "5873092": 15,
-     "962024": 16,
-     "3359227": 17,
-     "6619523": 17,
-     "75187": 19,
-     "1457736": 20,
-     "6341709": 21,
-     "3552160": 22,
-     "1474501": 23,
-     "5028423": 24,
-     "383423": 25,
-     "3375627": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 776,
-     "3219276": 756,
-     "573491": 755,
-     "3323262": 754,
-     "1541394": 739,
-     "7471754": 734,
-     "1378937": 710,
-     "5489583": 708,
-     "3506595": 698,
-     "4841175": 696,
-     "4922092": 691,
-     "363548": 690,
-     "7273369": 690,
-     "4125292": 689,
-     "5873092": 688,
-     "962024": 687,
-     "3359227": 685,
-     "6619523": 685,
-     "75187": 682,
-     "1457736": 671,
-     "6341709": 666,
-     "3552160": 653,
-     "1474501": 650,
-     "5028423": 647,
-     "383423": 629,
-     "3375627": 617,
-     "8316989": 605,
-     "3591460": 603,
-     "5706920": 521
-    },
-    "ga": {
-     "268": [
-      0,
-      1
-     ],
-     "34": [
-      0,
-      1
-     ],
-     "290": [
-      0,
-      1
-     ],
-     "305": [
-      1,
-      0
-     ],
-     "52": [
-      1,
-      0
-     ],
-     "53": [
-      0,
-      1
-     ],
-     "68": [
-      1,
-      0
-     ],
-     "79": [
-      0,
-      1
-     ],
-     "87": [
-      1,
-      0
-     ],
-     "88": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "366": [
-      0,
-      1
-     ],
-     "368": [
-      1,
-      0
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "167": [
-      0,
-      1
-     ],
-     "453": [
-      1,
-      0
-     ],
-     "201": [
-      0,
-      1
-     ],
-     "480": [
-      2,
-      0
-     ],
-     "502": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-11-29T15:20:18Z",
-    "next": {
-     "ko": "2026-11-29T16:30:00Z",
-     "match": "ARS v MCI"
-    }
    }
   ],
   "desk_day": {
@@ -7921,7 +7921,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-11-29T16:00:17Z",
+  "desk_last_ok": "2026-11-29T16:10:18Z",
   "plots": [
    {
     "id": "title",
@@ -10072,8 +10072,8 @@
     "entry_name": "Choke City",
     "rank": 4,
     "last_rank": 4,
-    "total": 762,
-    "event_total": 52
+    "total": 761,
+    "event_total": 51
    },
    {
     "entry": 1541394,
@@ -10108,8 +10108,8 @@
     "entry_name": "Boooooooca",
     "rank": 8,
     "last_rank": 7,
-    "total": 719,
-    "event_total": 41
+    "total": 718,
+    "event_total": 40
    },
    {
     "entry": 4841175,
@@ -10225,8 +10225,8 @@
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 21,
     "last_rank": 18,
-    "total": 671,
-    "event_total": 22
+    "total": 670,
+    "event_total": 21
    },
    {
     "entry": 1474501,
@@ -10234,8 +10234,8 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 22,
     "last_rank": 23,
-    "total": 654,
-    "event_total": 36
+    "total": 656,
+    "event_total": 38
    },
    {
     "entry": 3552160,
@@ -16810,9 +16810,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "playing",
-     "label": "Playing · 7",
-     "pts": 7
+     "state": "neither",
+     "pts": 7,
+     "label": "Returned · 7"
     }
    },
    {
@@ -16946,15 +16946,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Silva"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gomez"
      }
     ]
@@ -16981,9 +16981,9 @@
       "player": "Muharemović"
      },
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Silva"
      }
     ]
@@ -17012,9 +17012,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Vuskovic"
      }
     ]
@@ -17041,9 +17041,9 @@
       "player": "Rudoni"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Vuskovic"
      }
     ]
@@ -17066,9 +17066,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Hill"
      },
      {
@@ -17095,15 +17095,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Vuskovic"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Belloumi"
      }
     ]
@@ -17131,9 +17131,9 @@
       "player": "Ødegaard"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 10",
+      "state": "haul",
       "pts": 10,
+      "label": "Hauled · 10",
       "player": "Hall"
      }
     ]
@@ -17161,9 +17161,9 @@
       "player": "Ødegaard"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Pedro Porro"
      }
     ]
@@ -17182,9 +17182,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Silva"
      }
     ]
@@ -17273,9 +17273,9 @@
       "player": "Alysson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Vuskovic"
      }
     ]
@@ -17328,9 +17328,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "O'Nien"
      },
      {
@@ -17395,9 +17395,9 @@
       "player": "Ødegaard"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Petrović"
      }
     ]
@@ -17452,9 +17452,9 @@
       "player": "Ajer"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Ayari"
      }
     ]
@@ -17554,15 +17554,15 @@
     "text": "Edd's dream week: if Evanilson and Hill both haul, Edd could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Evanilson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Hill"
      }
     ]
@@ -17578,9 +17578,9 @@
     "text": "Ahmad's dream week: if Van Hecke hauls, Ahmad could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Van Hecke"
      }
     ]
@@ -17598,15 +17598,15 @@
     "text": "Simon's dream week: if Evanilson and Verbruggen both haul, Simon could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Evanilson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Verbruggen"
      }
     ]
@@ -17648,9 +17648,9 @@
       "player": "Wirtz"
      },
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Evanilson"
      }
     ]
@@ -17811,7 +17811,7 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-29T16:00:17Z",
+  "ts": "2026-11-29T16:10:18Z",
   "issues": [],
   "page": []
  },
@@ -18080,7 +18080,7 @@
    "31": "11:down",
    "115": "11:up",
    "40": "12:down",
-   "68": "11:up",
+   "68": "12:up",
    "79": "12:up",
    "166": "11:up",
    "109": "11:up",
@@ -18122,7 +18122,7 @@
    "566": "11:up",
    "385": "11:up",
    "412": "10:down",
-   "399": "11:down",
+   "399": "12:down",
    "305": "11:down",
    "316": "10:down",
    "384": "11:down",
@@ -19278,6 +19278,18 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-11-29T16:10:18Z",
+    "el": 68,
+    "kind": "surge",
+    "net": 26699
+   },
+   {
+    "ts": "2026-11-29T16:10:18Z",
+    "el": 399,
+    "kind": "surge",
+    "net": -26208
    }
   ]
  },
