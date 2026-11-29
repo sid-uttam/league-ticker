@@ -2642,7 +2642,7 @@
     2,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -2664,7 +2664,7 @@
     1,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -2763,7 +2763,7 @@
     1,
     0,
     0,
-    21,
+    31,
     0,
     0,
     0
@@ -2807,7 +2807,7 @@
     1,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -3376,10 +3376,10 @@
    "384": [
     0,
     0,
-    3,
+    1,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -3412,7 +3412,7 @@
     1,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
@@ -3420,10 +3420,10 @@
    "388": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -3431,10 +3431,10 @@
    "391": [
     0,
     1,
-    5,
+    4,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -3544,7 +3544,7 @@
     9,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -3753,7 +3753,7 @@
     2,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -3932,7 +3932,7 @@
    "1474501": 22,
    "5028423": 23,
    "3552160": 24,
-   "383423": 24,
+   "383423": 25,
    "3375627": 26,
    "8316989": 27,
    "3591460": 28,
@@ -3963,14 +3963,14 @@
    "1474501": null,
    "5028423": null,
    "3552160": null,
-   "383423": null,
+   "383423": "tinpot",
    "3375627": "tinpot",
    "8316989": "tinpot",
    "3591460": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-29T18:10:18Z",
+ "updated": "2026-11-29T18:20:18Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -6994,20 +6994,20 @@
     "plots": 6
    },
    "12": {
-    "in": 2276798,
-    "out": 417606,
-    "calls": 160,
+    "in": 2290307,
+    "out": 421024,
+    "calls": 162,
     "refreshes": 29,
-    "desks": 51,
-    "desk_in": 1160448,
-    "desk_out": 335862,
+    "desks": 52,
+    "desk_in": 1173957,
+    "desk_out": 339280,
     "plots": 3
    }
   },
   "desks": [
    {
-    "headline": "Haaland's goal lands on 3 benches at the top",
-    "text": "**Haaland** has scored in ARS v MCI, and his **9 points** have landed on the benches of Ayodele, Nihal and Nanik, after Sid, Will, Lavesh, Raushan and Iain sold him this week. Ayodele still leads, with Cherag's chase hanging on Haaland, who is still in play while ARS v MCI continues.",
+    "headline": "Haaland's goal lands on the benches at the top",
+    "text": "**Haaland** scored in ARS v MCI, and his **9 points** have landed on the benches of Ayodele, Nihal and Nanik, who all left him out. 5 managers sold him this week, so Sid, Will, Lavesh, Raushan and Iain will be wincing.",
     "you": {
      "1092588": "Haaland's 9 points landed on your bench, though your Wirtz armband is already banked at the top.",
      "3219276": "Haaland is your route back to the front, with your Calvert-Lewin armband already banked.",
@@ -7032,14 +7032,13 @@
      "3359227": "Lavesh and Tomisin passed you today, the only setback in your gameweek so far.",
      "1474501": "You have passed Saurabh today, your best sign of the gameweek so far.",
      "5028423": "You have passed Saurabh today, with Haaland, your captain, still in play.",
-     "383423": "You have climbed out of the Tin Pot today, despite dipping deep into it earlier.",
-     "3375627": "Benching Kayode looks costly now, as he has set up a goal for someone else.",
-     "3591460": "Evanilson's assist is keeping your battle alive, with Isak blanking for you."
+     "3375627": "Kayode, the player you benched, has set up a goal for someone else.",
+     "3591460": "You have been higher than this today, but Isak, your captain, has only managed 2 points."
     },
-    "ts": "2026-11-29T18:10:18Z",
+    "ts": "2026-11-29T18:20:18Z",
     "gw": 12,
     "moment": "matches_on",
-    "sig": "111:i:1-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
+    "sig": "111:i:2-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
     "ranks": {
      "1092588": 1,
      "3219276": 2,
@@ -7065,7 +7064,7 @@
      "1474501": 22,
      "5028423": 23,
      "3552160": 24,
-     "383423": 24,
+     "383423": 25,
      "3375627": 26,
      "8316989": 27,
      "3591460": 28,
@@ -7096,11 +7095,11 @@
      "1474501": 675,
      "5028423": 669,
      "3552160": 657,
-     "383423": 657,
-     "3375627": 645,
+     "383423": 656,
+     "3375627": 644,
      "8316989": 617,
      "3591460": 609,
-     "5706920": 525
+     "5706920": 524
     },
     "ga": {
      "268": [
@@ -7963,7 +7962,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-11-29T18:10:18Z",
+  "desk_last_ok": "2026-11-29T18:20:18Z",
   "plots": [
    {
     "id": "title",
@@ -10119,7 +10118,7 @@
    "e2ebbaf51563": 1,
    "aa88f3d24981": 1
   },
-  "_replaced_ts": "2026-11-29T17:40:18Z"
+  "_replaced_ts": "2026-11-29T18:10:18Z"
  },
  "league": {
   "gw": 12,
@@ -10347,8 +10346,8 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 25,
     "last_rank": 25,
-    "total": 657,
-    "event_total": 45
+    "total": 656,
+    "event_total": 44
    },
    {
     "entry": 3375627,
@@ -10356,8 +10355,8 @@
     "entry_name": "Maximus",
     "rank": 26,
     "last_rank": 26,
-    "total": 645,
-    "event_total": 52
+    "total": 644,
+    "event_total": 51
    },
    {
     "entry": 8316989,
@@ -10383,8 +10382,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 523,
-    "event_total": 32
+    "total": 522,
+    "event_total": 31
    }
   ]
  },
@@ -17929,7 +17928,7 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-29T18:10:18Z",
+  "ts": "2026-11-29T18:20:18Z",
   "issues": [],
   "page": []
  },
