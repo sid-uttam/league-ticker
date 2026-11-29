@@ -3161,10 +3161,10 @@
    "356": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3194,10 +3194,10 @@
    "362": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3216,10 +3216,10 @@
    "366": [
     0,
     1,
-    6,
+    7,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3249,10 +3249,10 @@
    "368": [
     1,
     0,
-    9,
+    10,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3263,7 +3263,7 @@
     1,
     0,
     0,
-    56,
+    58,
     0,
     0,
     0
@@ -3282,10 +3282,10 @@
    "627": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3304,10 +3304,10 @@
    "379": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3722,10 +3722,10 @@
    "226": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3755,10 +3755,10 @@
    "239": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3832,10 +3832,10 @@
    "249": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    66,
     0,
     0,
     0
@@ -3863,8 +3863,8 @@
     0
    ],
    "_hits": {
-    "573491": 14,
-    "3359227": 5
+    "573491": 15,
+    "3359227": 6
    },
    "_bench": {}
   },
@@ -3879,20 +3879,20 @@
    "3506595": 8,
    "4922092": 9,
    "5873092": 10,
-   "5489583": 10,
+   "5489583": 11,
    "7273369": 12,
-   "4125292": 13,
-   "363548": 14,
-   "4841175": 14,
+   "4841175": 13,
+   "4125292": 14,
+   "363548": 15,
    "75187": 16,
    "962024": 17,
    "3359227": 18,
-   "1457736": 19,
    "6619523": 19,
+   "1457736": 20,
+   "3552160": 21,
    "6341709": 21,
-   "3552160": 22,
-   "1474501": 23,
    "5028423": 23,
+   "1474501": 24,
    "383423": 25,
    "3375627": 26,
    "8316989": 27,
@@ -3912,18 +3912,18 @@
    "5873092": null,
    "5489583": null,
    "7273369": null,
+   "4841175": null,
    "4125292": null,
    "363548": null,
-   "4841175": null,
    "75187": null,
    "962024": null,
    "3359227": null,
-   "1457736": null,
    "6619523": null,
-   "6341709": null,
+   "1457736": null,
    "3552160": null,
-   "1474501": null,
+   "6341709": null,
    "5028423": null,
+   "1474501": null,
    "383423": "tinpot",
    "3375627": "tinpot",
    "8316989": "tinpot",
@@ -3931,7 +3931,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-11-29T13:15:38Z",
+ "updated": "2026-11-29T13:25:37Z",
  "hist": {
   "key": "12:live",
   "data": {
@@ -9913,8 +9913,8 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 755,
-    "event_total": 22
+    "total": 757,
+    "event_total": 24
    },
    {
     "entry": 3219276,
@@ -9931,8 +9931,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 3,
     "last_rank": 3,
-    "total": 742,
-    "event_total": 26
+    "total": 743,
+    "event_total": 27
    },
    {
     "entry": 3323262,
@@ -9940,8 +9940,8 @@
     "entry_name": "Choke City",
     "rank": 4,
     "last_rank": 4,
-    "total": 738,
-    "event_total": 28
+    "total": 741,
+    "event_total": 31
    },
    {
     "entry": 1541394,
@@ -9958,8 +9958,8 @@
     "entry_name": "Tonnatus",
     "rank": 6,
     "last_rank": 6,
-    "total": 714,
-    "event_total": 18
+    "total": 715,
+    "event_total": 19
    },
    {
     "entry": 1378937,
@@ -9967,8 +9967,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 7,
     "last_rank": 10,
-    "total": 700,
-    "event_total": 29
+    "total": 701,
+    "event_total": 30
    },
    {
     "entry": 3506595,
@@ -9976,8 +9976,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 8,
     "last_rank": 9,
-    "total": 691,
-    "event_total": 18
+    "total": 694,
+    "event_total": 21
    },
    {
     "entry": 4922092,
@@ -9985,8 +9985,8 @@
     "entry_name": "Ravi's Team",
     "rank": 9,
     "last_rank": 8,
-    "total": 683,
-    "event_total": 9
+    "total": 685,
+    "event_total": 11
    },
    {
     "entry": 5873092,
@@ -9994,8 +9994,8 @@
     "entry_name": "The Bench",
     "rank": 10,
     "last_rank": 15,
-    "total": 682,
-    "event_total": 23
+    "total": 684,
+    "event_total": 25
    },
    {
     "entry": 5489583,
@@ -10012,14 +10012,23 @@
     "entry_name": "eyezil",
     "rank": 12,
     "last_rank": 16,
-    "total": 679,
-    "event_total": 25
+    "total": 680,
+    "event_total": 26
+   },
+   {
+    "entry": 4841175,
+    "player_name": "Maanav Sagar",
+    "entry_name": "Brewmore",
+    "rank": 13,
+    "last_rank": 14,
+    "total": 676,
+    "event_total": 13
    },
    {
     "entry": 4125292,
     "player_name": "Bhavik Desai",
     "entry_name": "Shawshank Relegation",
-    "rank": 13,
+    "rank": 14,
     "last_rank": 11,
     "total": 675,
     "event_total": 6
@@ -10028,19 +10037,10 @@
     "entry": 363548,
     "player_name": "Ahmad Ali",
     "entry_name": "Crème De La Prèm",
-    "rank": 14,
+    "rank": 15,
     "last_rank": 12,
     "total": 674,
     "event_total": 6
-   },
-   {
-    "entry": 4841175,
-    "player_name": "Maanav Sagar",
-    "entry_name": "Brewmore",
-    "rank": 15,
-    "last_rank": 14,
-    "total": 674,
-    "event_total": 11
    },
    {
     "entry": 75187,
@@ -10048,8 +10048,8 @@
     "entry_name": "Enzo in the City",
     "rank": 16,
     "last_rank": 20,
-    "total": 671,
-    "event_total": 29
+    "total": 672,
+    "event_total": 30
    },
    {
     "entry": 962024,
@@ -10057,8 +10057,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 17,
     "last_rank": 13,
-    "total": 670,
-    "event_total": 4
+    "total": 671,
+    "event_total": 5
    },
    {
     "entry": 3359227,
@@ -10066,17 +10066,8 @@
     "entry_name": "Raus' XV",
     "rank": 18,
     "last_rank": 17,
-    "total": 668,
-    "event_total": 21
-   },
-   {
-    "entry": 1457736,
-    "player_name": "Naishadh Bhonsle",
-    "entry_name": "Sound of da Tzolis",
-    "rank": 19,
-    "last_rank": 19,
-    "total": 667,
-    "event_total": 23
+    "total": 669,
+    "event_total": 22
    },
    {
     "entry": 6619523,
@@ -10084,35 +10075,35 @@
     "entry_name": "Lav's Elite",
     "rank": 19,
     "last_rank": 21,
-    "total": 667,
-    "event_total": 26
+    "total": 668,
+    "event_total": 27
    },
    {
-    "entry": 6341709,
-    "player_name": "Tomisin Adeshiyan",
-    "entry_name": "Chalupa Batmen 3.0�",
-    "rank": 21,
-    "last_rank": 18,
-    "total": 652,
-    "event_total": 3
+    "entry": 1457736,
+    "player_name": "Naishadh Bhonsle",
+    "entry_name": "Sound of da Tzolis",
+    "rank": 20,
+    "last_rank": 19,
+    "total": 667,
+    "event_total": 23
    },
    {
     "entry": 3552160,
     "player_name": "Saurabh Tiku",
     "entry_name": "LET'S RUMBLE!!!",
-    "rank": 22,
+    "rank": 21,
     "last_rank": 22,
-    "total": 650,
-    "event_total": 27
+    "total": 653,
+    "event_total": 30
    },
    {
-    "entry": 1474501,
-    "player_name": "Dinesh Relwani",
-    "entry_name": "Lovdenya Bhojyam",
-    "rank": 23,
-    "last_rank": 23,
-    "total": 636,
-    "event_total": 18
+    "entry": 6341709,
+    "player_name": "Tomisin Adeshiyan",
+    "entry_name": "Chalupa Batmen 3.0�",
+    "rank": 22,
+    "last_rank": 18,
+    "total": 653,
+    "event_total": 4
    },
    {
     "entry": 5028423,
@@ -10120,8 +10111,17 @@
     "entry_name": "Kolo's sidepiece",
     "rank": 23,
     "last_rank": 24,
-    "total": 636,
-    "event_total": 23
+    "total": 638,
+    "event_total": 25
+   },
+   {
+    "entry": 1474501,
+    "player_name": "Dinesh Relwani",
+    "entry_name": "Lovdenya Bhojyam",
+    "rank": 24,
+    "last_rank": 23,
+    "total": 637,
+    "event_total": 19
    },
    {
     "entry": 383423,
@@ -10138,8 +10138,8 @@
     "entry_name": "Maximus",
     "rank": 26,
     "last_rank": 26,
-    "total": 609,
-    "event_total": 16
+    "total": 610,
+    "event_total": 17
    },
    {
     "entry": 8316989,
@@ -10147,8 +10147,8 @@
     "entry_name": "EA FC",
     "rank": 27,
     "last_rank": 27,
-    "total": 603,
-    "event_total": 16
+    "total": 604,
+    "event_total": 17
    },
    {
     "entry": 3591460,
@@ -10156,8 +10156,8 @@
     "entry_name": "GoonerVision",
     "rank": 28,
     "last_rank": 28,
-    "total": 591,
-    "event_total": 32
+    "total": 593,
+    "event_total": 34
    },
    {
     "entry": 5706920,
@@ -10165,8 +10165,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 514,
-    "event_total": 23
+    "total": 517,
+    "event_total": 26
    }
   ]
  },
@@ -16714,8 +16714,8 @@
     "branch": "blank",
     "status": {
      "state": "playing",
-     "label": "Playing · 1",
-     "pts": 1
+     "label": "Playing · 2",
+     "pts": 2
     }
    },
    {
@@ -16755,8 +16755,8 @@
     "branch": "both",
     "status": {
      "state": "playing",
-     "label": "Playing · 6",
-     "pts": 6
+     "label": "Playing · 7",
+     "pts": 7
     }
    },
    {
@@ -17220,8 +17220,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barcola"
      }
     ]
@@ -17276,9 +17276,9 @@
       "player": "Cherki"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
-      "pts": 9,
+      "state": "happening",
+      "label": "Hauling · 10",
+      "pts": 10,
       "player": "Szoboszlai"
      }
     ]
@@ -17325,8 +17325,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      }
     ]
@@ -17345,8 +17345,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      },
      {
@@ -17369,8 +17369,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Isak"
      }
     ]
@@ -17387,8 +17387,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      }
     ]
@@ -17470,8 +17470,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      }
     ]
@@ -17490,8 +17490,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      },
      {
@@ -17567,8 +17567,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      }
     ]
@@ -17603,8 +17603,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "Wirtz"
      }
     ]
@@ -17627,9 +17627,9 @@
       "player": "Cherki"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
-      "pts": 9,
+      "state": "happening",
+      "label": "Hauling · 10",
+      "pts": 10,
       "player": "Szoboszlai"
      }
     ]
@@ -17646,8 +17646,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Isak"
      }
     ]
@@ -17657,12 +17657,11 @@
   "ts": "2026-11-27T19:04:16Z"
  },
  "checks": {
-  "ts": "2026-11-29T13:15:38Z",
-  "issues": [],
-  "page": [],
-  "wording": [
-   "wording (1 points): ...start him gain on you.      Isak LIV   1 pts so far..."
-  ]
+  "ts": "2026-11-29T13:25:37Z",
+  "issues": [
+   "desk written from older totals (22 managers changed since)"
+  ],
+  "page": []
  },
  "pwatch": {
   "seen": {
