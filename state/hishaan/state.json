@@ -8482,6 +8482,25 @@
  },
  "stories": [
   {
+   "key": "d12:capflop:379",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Isak blanks. 5 armbands wasted",
+   "body": "5 of you captained him and got 4. The 21 who went elsewhere just gained ground.",
+   "stat": "5 captained him",
+   "score": 77,
+   "who": [
+    2321301,
+    2465483,
+    2934546,
+    3072827,
+    4922092
+   ],
+   "ts": "2026-11-29T13:59:01Z",
+   "gw": 12,
+   "img": "share/live/gw12-p379-0b655a5f40.png"
+  },
+  {
    "key": "d12:regret:236:0:1",
    "kind": "live",
    "tag": "Bench",
@@ -10981,7 +11000,8 @@
   "d12:bought:366:0:1",
   "l12:ret:366:0:1",
   "l12:shuffle:2026-11-29T12",
-  "d12:regret:236:0:1"
+  "d12:regret:236:0:1",
+  "d12:capflop:379"
  ],
  "done": [
   "deadline:10",
@@ -11296,7 +11316,7 @@
     1,
     0,
     0,
-    13,
+    16,
     0,
     0,
     0
@@ -11425,10 +11445,10 @@
    "350": [
     0,
     0,
-    2,
+    3,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -11439,7 +11459,7 @@
     2,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -11461,7 +11481,7 @@
     7,
     0,
     0,
-    87,
+    88,
     0,
     0,
     0
@@ -11538,7 +11558,7 @@
     2,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -11879,7 +11899,7 @@
     2,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -11901,7 +11921,7 @@
     4,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -11912,7 +11932,7 @@
     3,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -11923,7 +11943,7 @@
     6,
     0,
     0,
-    87,
+    88,
     0,
     0,
     0
@@ -11989,7 +12009,7 @@
     2,
     0,
     0,
-    87,
+    90,
     0,
     0,
     0
@@ -12065,7 +12085,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-11-29T13:46:15Z",
+ "updated": "2026-11-29T13:59:01Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 774 after 52 this week, with Nikhil 17 behind. Keep an eye on Haaland's armband and Calafiori, who you don't own but many others do.",
@@ -12096,7 +12116,7 @@
    "6051923": "You are 26th on 613 after 29 this week, 4 behind Bella. Ice Cold is the tag hanging over you, so look for a comeback."
   },
   "key": "12:live",
-  "ts": "2026-11-29T12:38:48Z",
+  "ts": "2026-11-29T13:59:01Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -12119,17 +12139,148 @@
     "plots": 5
    },
    "12": {
-    "in": 1169930,
-    "out": 220849,
-    "calls": 93,
-    "refreshes": 15,
-    "desks": 30,
-    "desk_in": 628073,
-    "desk_out": 182327,
+    "in": 1233387,
+    "out": 229214,
+    "calls": 97,
+    "refreshes": 16,
+    "desks": 31,
+    "desk_in": 656262,
+    "desk_out": 189763,
     "plots": 2
    }
   },
   "desks": [
+   {
+    "headline": "Isak blanks, wasting 5 armbands as Matt's De Cuyper waits",
+    "text": "**Isak blanked** for the 5 managers who captained him, managing just 2 points as EVE v LIV finished 1-1, and Nikhil was one of them. Matt still leads, with his **De Cuyper armband** to come when BHA v NEWC kicks off.",
+    "you": {
+     "3029346": "Only 2 managers back your **De Cuyper armband**, which is still to come when BHA v NEWC kicks off.",
+     "2321301": "Your Isak armband banked only 4 points, a blank that hurts your top-spot chase.",
+     "735721": "Nikhil has passed you today, so the chase for the top spots is still wide open.",
+     "1921902": "Chandru is pressing from behind you for the last Gold spot.",
+     "2687116": "Your new signing Manzambi has set up a goal, an early payoff from your transfer.",
+     "1655993": "You have passed Amit and Rohan today, with Groß, your captain, still to come.",
+     "1036311": "Sunny has passed you today, though your Calvert-Lewin armband has banked 14 points.",
+     "3344797": "Sunny has passed you today, with Calvert-Lewin's armband already banked at 14 points.",
+     "4487775": "You benched van Ewijk, one of 3 managers who did the same.",
+     "75778": "Belloumi is yours alone to come, a lifeline after you passed Sahil today.",
+     "5474293": "Marcel and Aashiv have passed you today, with De Cuyper's armband still to come.",
+     "5682768": "Ajayi is yours alone still to play, a lifeline for your gameweek.",
+     "2934546": "You have passed Hishaan, Sunil and Inesh today, with your Isak armband blanking.",
+     "3506595": "Your Wildcard is powering your gameweek after Naresh passed you today.",
+     "3072827": "Your Isak armband blanked, banking only 4 points for you.",
+     "2465483": "Hall is yours alone still to play, a lifeline for your week.",
+     "4922092": "Your Isak armband blanked, one of 5 managers caught out today.",
+     "6892917": "Manzambi, sold by you this week, has set up a goal for someone else.",
+     "6279027": "White is yours alone still to come, a lifeline for your gameweek.",
+     "6159011": "You have climbed out of the Tin Pot this gameweek, with Lakshay still close behind.",
+     "865376": "Only you have Rayan left to play, a chance to climb out of the Tin Pot.",
+     "7043406": "Dewsbury-Hall set up a goal after you benched him, a costly moment.",
+     "3314780": "Guéhi is yours alone still to play, a lifeline for your gameweek.",
+     "6476662": "Your lone captain Wirtz banked 14 points on his armband, with Petrović and Anderson yours alone to come.",
+     "6051923": "Gvardiol is yours alone still to come, a lifeline for your gameweek."
+    },
+    "ts": "2026-11-29T13:59:01Z",
+    "gw": 12,
+    "moment": "matches_on",
+    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:f:1-1|115:n:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "2321301": 2,
+     "735721": 3,
+     "1921902": 4,
+     "2687116": 5,
+     "1655993": 6,
+     "3344797": 7,
+     "1036311": 7,
+     "4487775": 9,
+     "75778": 10,
+     "3350483": 11,
+     "5474293": 12,
+     "5682768": 13,
+     "2934546": 14,
+     "3506595": 15,
+     "3072827": 15,
+     "2465483": 17,
+     "4922092": 18,
+     "6892917": 19,
+     "6279027": 20,
+     "6159011": 21,
+     "865376": 22,
+     "7043406": 23,
+     "3314780": 24,
+     "6476662": 25,
+     "6051923": 26
+    },
+    "totals": {
+     "3029346": 787,
+     "2321301": 776,
+     "735721": 774,
+     "1921902": 762,
+     "2687116": 755,
+     "1655993": 747,
+     "3344797": 745,
+     "1036311": 745,
+     "4487775": 722,
+     "75778": 714,
+     "3350483": 707,
+     "5474293": 706,
+     "5682768": 703,
+     "2934546": 695,
+     "3506595": 694,
+     "3072827": 694,
+     "2465483": 693,
+     "4922092": 685,
+     "6892917": 684,
+     "6279027": 672,
+     "6159011": 662,
+     "865376": 658,
+     "7043406": 655,
+     "3314780": 648,
+     "6476662": 643,
+     "6051923": 630
+    },
+    "ga": {
+     "305": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      2
+     ],
+     "480": [
+      2,
+      0
+     ],
+     "236": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-11-29T13:59:01Z",
+    "next": {
+     "ko": "2026-11-29T14:05:00Z",
+     "match": "BHA v NEWC"
+    },
+    "buildup_for": 112
+   },
    {
     "headline": "Matt leads, but De Cuyper's armband is still to come",
     "text": "Matt leads the table, but **Nikhil is closing in** with Isak's armband already playing at Everton. Matt's **De Cuyper armband** is still to come, and only 2 managers are backing him, so the top spot could yet change hands.",
@@ -12646,130 +12797,6 @@
      "ko": "2026-11-29T14:05:00Z",
      "match": "BHA v NEWC"
     }
-   },
-   {
-    "headline": "Matt holds top spot as De Cuyper's armband awaits",
-    "text": "Matt leads the top spot, but **Deepak is closing in** after Calvert-Lewin's armband banked **14 points** for him. Matt's **De Cuyper armband** is still to come, with Kinsky, Van Hecke and Gabriel his only players left to play, so the lead is still in his hands.",
-    "you": {
-     "3029346": "**De Cuyper** is your captain and still to play, with only 2 of you backing him.",
-     "735721": "Nikhil is close behind you, with Vuskovic your only player left to play.",
-     "2321301": "Only you have Barcola left to play, so a big match could help you close on Deepak.",
-     "1921902": "Nikhil is ahead of you, with 5 of your players still to play.",
-     "2687116": "Your new signing Manzambi has 9 points including an assist, a strong return from your deadline move.",
-     "3344797": "Davis has scored after you and Nikhil benched him, a costly call.",
-     "1036311": "Gibbs-White has scored, and you are the only manager who owns him.",
-     "1655993": "Groß's armband is still to come, and it could lift you in the chase.",
-     "4487775": "N.Jackson's armband has already paid off for you, with 6 players still to come.",
-     "5474293": "**De Cuyper's armband** is still to come for you, with Aashiv right on your heels.",
-     "3350483": "Only you have Barry left to play, and he could lift you back up the table.",
-     "75778": "Level with Aashiv, your Belloumi is the only player you have left to play.",
-     "5682768": "Only you have Ajayi left to play, and he could help you chase Marcel.",
-     "3072827": "Isak's armband is your route back, and Inesh is close behind.",
-     "2465483": "Hall is the only player you have left to play, with Sunil just ahead.",
-     "3506595": "Your Wildcard squad is level with Poonam, and 7 of your players are still to play.",
-     "6892917": "Level with Hishaan, the Manzambi sale still stings after he set up a goal.",
-     "2934546": "Poonam is just ahead of you, and Isak's armband is still to come.",
-     "4922092": "Naresh is ahead of you, and your Isak armband is yet to come.",
-     "6279027": "Only you have White left to play, after Neto set up a goal you benched.",
-     "6159011": "Climbing out of the Tin Pot is your story, with Lakshay right behind you.",
-     "865376": "Rayan and Barnes are yours alone still to play, with Rajiv close behind.",
-     "7043406": "Lakshay is just ahead, with Evanilson's armband still to come for you.",
-     "3314780": "Pickford is yours alone still to play, with Guéhi too.",
-     "6476662": "Petrović and Anderson are yours alone still to play.",
-     "6051923": "Gvardiol is the only player you have left to play, a lifeline in the Tin Pot."
-    },
-    "ts": "2026-11-29T09:08:27Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:n:0-0|112:n:0-0|113:n:0-0|114:n:0-0|115:n:0-0|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "2321301": 3,
-     "1921902": 4,
-     "2687116": 5,
-     "3344797": 6,
-     "1036311": 7,
-     "1655993": 8,
-     "4487775": 9,
-     "5474293": 10,
-     "75778": 11,
-     "3350483": 11,
-     "5682768": 13,
-     "3072827": 14,
-     "2465483": 15,
-     "3506595": 16,
-     "6892917": 16,
-     "2934546": 18,
-     "4922092": 19,
-     "6279027": 20,
-     "6159011": 21,
-     "865376": 22,
-     "7043406": 23,
-     "3314780": 24,
-     "6476662": 25,
-     "6051923": 26
-    },
-    "totals": {
-     "3029346": 778,
-     "735721": 765,
-     "2321301": 763,
-     "1921902": 760,
-     "2687116": 751,
-     "3344797": 745,
-     "1036311": 738,
-     "1655993": 736,
-     "4487775": 718,
-     "5474293": 706,
-     "75778": 705,
-     "3350483": 705,
-     "5682768": 703,
-     "3072827": 690,
-     "2465483": 689,
-     "3506595": 683,
-     "6892917": 683,
-     "2934546": 682,
-     "4922092": 680,
-     "6279027": 670,
-     "6159011": 662,
-     "865376": 658,
-     "7043406": 655,
-     "3314780": 646,
-     "6476662": 629,
-     "6051923": 621
-    },
-    "ga": {
-     "305": [
-      1,
-      0
-     ],
-     "53": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "156": [
-      0,
-      2
-     ],
-     "480": [
-      2,
-      0
-     ]
-    },
-    "you_full_ts": "2026-11-29T09:08:27Z",
-    "next": {
-     "ko": "2026-11-29T12:00:00Z",
-     "match": "EVE v LIV"
-    },
-    "buildup_for": 114
    }
   ],
   "desk_day": {
@@ -12803,7 +12830,7 @@
     "6051923": 26
    }
   },
-  "desk_last_ok": "2026-11-29T13:38:31Z",
+  "desk_last_ok": "2026-11-29T13:59:01Z",
   "plots": [
    {
     "id": "title",
@@ -15031,9 +15058,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    },
    {
@@ -15196,9 +15223,9 @@
       "player": "Tzolakis"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Jacquet"
      }
     ]
@@ -15361,9 +15388,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Barry"
      },
      {
@@ -15421,9 +15448,9 @@
       "player": "Verbruggen"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Jacquet"
      }
     ]
@@ -15449,9 +15476,9 @@
       "player": "Tzolakis"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Ngumoha"
      }
     ]
@@ -15664,9 +15691,9 @@
     "text": "Sunny's dream week: if Wirtz hauls, Sunny could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Wirtz"
      }
     ]
@@ -15738,9 +15765,9 @@
     "text": "Amit's dream week: if Wirtz and Rogers both haul, Amit could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Wirtz"
      },
      {
@@ -15782,9 +15809,9 @@
     "text": "Aashiv's dream week: if Barry and Calvert-Lewin both haul, Aashiv could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Barry"
      },
      {
@@ -15806,9 +15833,9 @@
     "text": "Sunil's dream week: if Isak hauls, Sunil could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Isak"
      }
     ]
@@ -15824,9 +15851,9 @@
     "text": "Marcel's dream week: if Wirtz hauls, Marcel could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Wirtz"
      }
     ]
@@ -15895,9 +15922,9 @@
     "text": "Ravi Mahtani's dream week: if Isak hauls, Ravi Mahtani could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Isak"
      }
     ]
@@ -15913,9 +15940,9 @@
     "text": "Hishaan's dream week: if Wirtz hauls, Hishaan could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 7",
+      "state": "neither",
       "pts": 7,
+      "label": "Returned · 7",
       "player": "Wirtz"
      }
     ]
@@ -16002,7 +16029,7 @@
   "ts": "2026-11-27T19:08:21Z"
  },
  "checks": {
-  "ts": "2026-11-29T13:46:15Z",
+  "ts": "2026-11-29T13:59:01Z",
   "issues": [],
   "page": []
  },
@@ -17386,6 +17413,11 @@
     "key": "d12:regret:236:0:1",
     "sig": "ce296ff313",
     "file": "share/live/gw12-p236-ce296ff313.png"
+   },
+   "p379": {
+    "key": "d12:capflop:379",
+    "sig": "0b655a5f40",
+    "file": "share/live/gw12-p379-0b655a5f40.png"
    }
   }
  },
