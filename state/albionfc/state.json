@@ -10903,7 +10903,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-11-30T16:57:12Z",
+ "updated": "2026-11-30T17:27:11Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd on 796 points, just 1 behind Jack, after a 50-point week. Your main threat is Jack, while Tom Preston sits 5 points behind you. Watch your Free Hit chip, which you still have left.",
@@ -13370,7 +13370,9 @@
    "124": "12:down",
    "449": "12:up",
    "115": "12:up",
-   "496": "12:up"
+   "496": "12:up",
+   "53": "12:up",
+   "542": "12:down"
   },
   "log": [
    {
@@ -13404,11 +13406,23 @@
     "status": "i",
     "chance": 0,
     "news": "Knee injury - Expected back 13 Dec"
+   },
+   {
+    "ts": "2026-11-30T17:27:11Z",
+    "el": 53,
+    "kind": "surge",
+    "net": 25233
+   },
+   {
+    "ts": "2026-11-30T17:27:11Z",
+    "el": 542,
+    "kind": "surge",
+    "net": -25456
    }
   ]
  },
  "checks": {
-  "ts": "2026-11-30T16:57:12Z",
+  "ts": "2026-11-30T17:27:11Z",
   "issues": [],
   "page": []
  },

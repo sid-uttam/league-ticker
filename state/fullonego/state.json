@@ -12628,7 +12628,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-30T16:57:41Z",
+ "updated": "2026-11-30T17:27:39Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Aditya Dalal closes in",
@@ -15656,7 +15656,9 @@
    "57": "11:up",
    "565": "11:down",
    "40": "12:down",
-   "87": "12:up"
+   "87": "12:up",
+   "53": "12:up",
+   "542": "12:down"
   },
   "log": [
    {
@@ -16333,11 +16335,23 @@
     "status": "i",
     "chance": 0,
     "news": "Knee injury - Expected back 13 Dec"
+   },
+   {
+    "ts": "2026-11-30T17:27:39Z",
+    "el": 53,
+    "kind": "surge",
+    "net": 25233
+   },
+   {
+    "ts": "2026-11-30T17:27:39Z",
+    "el": 542,
+    "kind": "surge",
+    "net": -25456
    }
   ]
  },
  "checks": {
-  "ts": "2026-11-30T16:57:41Z",
+  "ts": "2026-11-30T17:27:39Z",
   "issues": [],
   "page": [
    "storyline \"Can anyone stop Sukrut?\": \"Sukrut still leads Aditya Dalal by 22, but his lead shrank from 24 this week.\" has a week score of 24; Aditya Dalal / Sukrut scored 55, 57"
