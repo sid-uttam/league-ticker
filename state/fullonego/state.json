@@ -12001,7 +12001,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-30T10:46:27Z",
+ "updated": "2026-11-30T10:55:26Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -12046,14 +12046,14 @@
     "plots": 3
    },
    "12": {
-    "in": 1897451,
-    "out": 394749,
-    "calls": 156,
+    "in": 1901595,
+    "out": 398142,
+    "calls": 158,
     "refreshes": 23,
     "desks": 51,
     "desk_in": 1095948,
     "desk_out": 329904,
-    "plots": 4
+    "plots": 5
    }
   },
   "plots_v_tries": {
@@ -12062,17 +12062,17 @@
   "plots": [
    {
     "id": "bench:2784861",
-    "title": "Team Sheet Trouble Deepens",
+    "title": "Bench Blunders Deepen",
     "status": "Building",
-    "text": "Atharva Kshirsagar has now left 244 points on the bench this season, against a league average of 94. That is up from 216 at GW11, and the bench is still costing him badly.",
-    "next": "",
+    "text": "Atharva Kshirsagar has now left 244 points on the bench this season, against a league average of 94. Last time it was 216, so the gap has widened again.",
+    "next": "If the bench keeps costing him, the average gets further away.",
     "who": [
      2784861
     ],
     "kind": "bench curse",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-30T10:46:27Z",
+    "ts": "2026-11-30T10:55:26Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -12080,17 +12080,17 @@
    },
    {
     "id": "hot:6543415",
-    "title": "9 Weeks Above Average",
+    "title": "Streak Survives a Dip",
     "status": "Building",
-    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row, after a low of 37 in GW11. A 57 in GW12 keeps the streak alive.",
-    "next": "9 weeks so far. How many more?",
+    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row after 57 points in GW12. The 37 in GW11 was the low point, and the streak came through it.",
+    "next": "Can the run survive another week?",
     "who": [
      6543415
     ],
     "kind": "hot streak",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-30T10:46:27Z",
+    "ts": "2026-11-30T10:55:26Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -12121,15 +12121,15 @@
     "id": "underdog:3504829",
     "title": "Aryamann Keeps Climbing",
     "status": "Heating up",
-    "text": "Aryamann has climbed from 20th in GW2 to 4th, 16 places in total, and was 7th in GW10. The climb is still going, with the top 3 now within reach.",
-    "next": "If he keeps climbing, a top-3 finish is on the table.",
+    "text": "Aryamann is up to 4th after climbing 16 places from a worst of 20th in GW2. The climb has been steady since GW8, moving from 8th to 4th.",
+    "next": "Can Aryamann climb any higher than 4th?",
     "who": [
      3504829
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-30T10:46:27Z",
+    "ts": "2026-11-30T10:55:26Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
@@ -12163,9 +12163,10 @@
    {
     "id": "title",
     "title": "Sukrut's Lead Narrows",
-    "status": "Heating up",
+    "status": "Building",
     "text": "Sukrut leads Aditya Dalal 797 to 775, a gap of 22 points after it shrank from 24 this week. Prerana is third, 25 points off the top, and the lead has changed hands 5 times this season.",
     "next": "22 points. That is the margin to watch.",
+    "kept": true,
     "who": [
      3991082,
      6543415
@@ -12173,7 +12174,7 @@
     "kind": "title race",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T10:46:27Z",
+    "ts": "2026-11-30T10:55:26Z",
     "question": "Can anyone stop Sukrut?",
     "line": [
      [
@@ -12198,10 +12199,10 @@
    },
    {
     "id": "chase:5703947",
-    "title": "Arya Closes the Gap",
+    "title": "Aryan Holds Off Arya",
     "status": "Heating up",
-    "text": "Arya trailed Aryan by 42 points in GW9, and that gap has fallen to 6 in GW12. Every week the deficit has shrunk, and the chase is getting tighter.",
-    "next": "Can Arya close the last 6 points?",
+    "text": "Aryan leads Arya by 6 points, down from 42 at GW9. Arya has cut the gap every week since then.",
+    "next": "6 points. Can Arya close the final gap?",
     "who": [
      5703947,
      1310155
@@ -12209,7 +12210,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T10:46:27Z",
+    "ts": "2026-11-30T10:55:26Z",
     "question": "Can Arya catch Aryan?",
     "line": [
      [
@@ -12233,7 +12234,7 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-11-30T10:46:27Z",
+  "plots_ts": "2026-11-30T10:55:26Z",
   "plots_key": "12:live",
   "plots_v": 8,
   "plots_sig": "3988d915093d",
@@ -12992,7 +12993,8 @@
    "11:n:7233dbac4912": 1,
    "c27a006d358c": 1,
    "16e8795e3e88": 1,
-   "3988d915093d": 1
+   "3988d915093d": 1,
+   "12:n:3988d915093d": 1
   },
   "gaffer_candidate": {
    "gw": 11,
@@ -14593,9 +14595,9 @@
    {
     "gw": 12,
     "day": "2026-11-30",
-    "title": "9 Weeks Above Average",
-    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row, after a low of 37 in GW11. A 57 in GW12 keeps the streak alive.",
-    "next": "9 weeks so far. How many more?"
+    "title": "Streak Survives a Dip",
+    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row after 57 points in GW12. The 37 in GW11 was the low point, and the streak came through it.",
+    "next": "Can the run survive another week?"
    }
   ],
   "bench:2784861": [
@@ -14609,9 +14611,9 @@
    {
     "gw": 12,
     "day": "2026-11-30",
-    "title": "Team Sheet Trouble Deepens",
-    "text": "Atharva Kshirsagar has now left 244 points on the bench this season, against a league average of 94. That is up from 216 at GW11, and the bench is still costing him badly.",
-    "next": ""
+    "title": "Bench Blunders Deepen",
+    "text": "Atharva Kshirsagar has now left 244 points on the bench this season, against a league average of 94. Last time it was 216, so the gap has widened again.",
+    "next": "If the bench keeps costing him, the average gets further away."
    }
   ],
   "underdog:3504829": [
@@ -14626,8 +14628,8 @@
     "gw": 12,
     "day": "2026-11-30",
     "title": "Aryamann Keeps Climbing",
-    "text": "Aryamann has climbed from 20th in GW2 to 4th, 16 places in total, and was 7th in GW10. The climb is still going, with the top 3 now within reach.",
-    "next": "If he keeps climbing, a top-3 finish is on the table."
+    "text": "Aryamann is up to 4th after climbing 16 places from a worst of 20th in GW2. The climb has been steady since GW8, moving from 8th to 4th.",
+    "next": "Can Aryamann climb any higher than 4th?"
    }
   ],
   "chase:3234443": [
@@ -14661,9 +14663,9 @@
    {
     "gw": 12,
     "day": "2026-11-30",
-    "title": "Arya Closes the Gap",
-    "text": "Arya trailed Aryan by 42 points in GW9, and that gap has fallen to 6 in GW12. Every week the deficit has shrunk, and the chase is getting tighter.",
-    "next": "Can Arya close the last 6 points?"
+    "title": "Aryan Holds Off Arya",
+    "text": "Aryan leads Arya by 6 points, down from 42 at GW9. Arya has cut the gap every week since then.",
+    "next": "6 points. Can Arya close the final gap?"
    }
   ]
  },
@@ -15685,11 +15687,9 @@
   ]
  },
  "checks": {
-  "ts": "2026-11-30T10:46:27Z",
+  "ts": "2026-11-30T10:55:26Z",
   "issues": [],
   "page": [
-   "line for Anuj: \"Your 30 bench points were the real cost, as Aryamann edged 1 point clear of you.\" has a gap of 1; the gaps between Anuj / Aryamann are 7",
-   "line for Pruthviraj: \"Your Wildcard lifted you a place, and you pulled 19 points clear of Kalash.\" has a gap of 19; the gaps between Kalash / Pruthviraj are 7",
    "storyline \"Can anyone stop Sukrut?\": \"Sukrut leads Aditya Dalal 797 to 775, a gap of 22 points after it shrank from 24 this week.\" has a week score of 24; Aditya Dalal / Sukrut scored 55, 57"
   ]
  },
