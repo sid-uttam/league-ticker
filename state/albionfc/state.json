@@ -10903,7 +10903,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-11-30T17:28:55Z",
+ "updated": "2026-11-30T17:58:55Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd on 796 points, just 1 behind Jack, after a 50-point week. Your main threat is Jack, while Tom Preston sits 5 points behind you. Watch your Free Hit chip, which you still have left.",
@@ -13372,7 +13372,8 @@
    "115": "12:up",
    "496": "12:up",
    "53": "12:up",
-   "542": "12:down"
+   "542": "12:down",
+   "15": "12:down"
   },
   "log": [
    {
@@ -13418,11 +13419,17 @@
     "el": 542,
     "kind": "surge",
     "net": -25456
+   },
+   {
+    "ts": "2026-11-30T17:58:55Z",
+    "el": 15,
+    "kind": "surge",
+    "net": -25212
    }
   ]
  },
  "checks": {
-  "ts": "2026-11-30T17:28:55Z",
+  "ts": "2026-11-30T17:58:55Z",
   "issues": [],
   "page": []
  },
