@@ -12628,7 +12628,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-30T20:59:29Z",
+ "updated": "2026-11-30T21:29:29Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Aditya Dalal closes in",
@@ -15637,7 +15637,7 @@
    "464": "11:down",
    "237": "11:down",
    "499": "11:up",
-   "4": "11:up",
+   "4": "12:up",
    "356": "12:up",
    "8": "12:down",
    "566": "11:up",
@@ -15659,7 +15659,8 @@
    "87": "12:up",
    "53": "12:up",
    "542": "12:down",
-   "15": "12:down"
+   "15": "12:down",
+   "45": "12:down"
   },
   "log": [
    {
@@ -16360,11 +16361,23 @@
     "el": 411,
     "kind": "surge",
     "net": 25050
+   },
+   {
+    "ts": "2026-11-30T21:29:29Z",
+    "el": 45,
+    "kind": "surge",
+    "net": -25201
+   },
+   {
+    "ts": "2026-11-30T21:29:29Z",
+    "el": 4,
+    "kind": "surge",
+    "net": 25315
    }
   ]
  },
  "checks": {
-  "ts": "2026-11-30T20:59:29Z",
+  "ts": "2026-11-30T21:29:29Z",
   "issues": [],
   "page": [
    "storyline \"Can anyone stop Sukrut?\": \"Sukrut still leads Aditya Dalal by 22, but his lead shrank from 24 this week.\" has a week score of 24; Aditya Dalal / Sukrut scored 55, 57"
