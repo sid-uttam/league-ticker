@@ -9448,22 +9448,13 @@
     "stat": "+16 on the swap"
    },
    {
-    "key": "rocket",
-    "title": "Rocket",
-    "who": [
-     748886
-    ],
-    "name": "Aarin",
-    "stat": "Up 2"
-   },
-   {
     "key": "bench",
     "title": "Bench Disaster",
     "who": [
-     2994764
+     2784861
     ],
-    "name": "Anuj",
-    "stat": "30 pts on the bench"
+    "name": "Atharva Kshirsagar",
+    "stat": "28 pts on the bench"
    },
    {
     "key": "flop",
@@ -9497,10 +9488,10 @@
     "key": "spoon",
     "title": "The Doghouse",
     "who": [
-     5781412
+     224457
     ],
-    "name": "Nihar",
-    "stat": "32 pts"
+    "name": "Kalash",
+    "stat": "33 pts"
    }
   ]
  },
@@ -11971,7 +11962,7 @@
    "2784861": 11,
    "5772383": 12,
    "1979363": 13,
-   "748886": 13,
+   "748886": 14,
    "6519111": 15,
    "7244060": 16,
    "4979869": 17,
@@ -11980,8 +11971,8 @@
    "8824397": 20,
    "5733897": 21,
    "9004622": 22,
-   "3188980": 24,
-   "10320954": 23
+   "3188980": 23,
+   "10320954": 24
   },
   "zones": {
    "3991082": "gold",
@@ -12010,7 +12001,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-11-30T10:35:22Z",
+ "updated": "2026-11-30T10:46:27Z",
  "ai": {
   "column": {
    "headline": "Shantanu storms up as Haaland armband backfires",
@@ -12055,14 +12046,14 @@
     "plots": 3
    },
    "12": {
-    "in": 1866645,
-    "out": 383805,
-    "calls": 152,
+    "in": 1897451,
+    "out": 394749,
+    "calls": 156,
     "refreshes": 23,
-    "desks": 50,
-    "desk_in": 1069298,
-    "desk_out": 321260,
-    "plots": 3
+    "desks": 51,
+    "desk_in": 1095948,
+    "desk_out": 329904,
+    "plots": 4
    }
   },
   "plots_v_tries": {
@@ -12071,17 +12062,17 @@
   "plots": [
    {
     "id": "bench:2784861",
-    "title": "Bench Points Keep Piling Up",
+    "title": "Team Sheet Trouble Deepens",
     "status": "Building",
-    "text": "Atharva Kshirsagar has now left 244 points on the bench, up from 216 at GW11, against a league average of 95. The team sheet is still costing him points every week.",
-    "next": "Will the team sheet ever get it right?",
+    "text": "Atharva Kshirsagar has now left 244 points on the bench this season, against a league average of 94. That is up from 216 at GW11, and the bench is still costing him badly.",
+    "next": "",
     "who": [
      2784861
     ],
     "kind": "bench curse",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-29T18:34:15Z",
+    "ts": "2026-11-30T10:46:27Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -12089,17 +12080,17 @@
    },
    {
     "id": "hot:6543415",
-    "title": "9 Weeks and Counting",
+    "title": "9 Weeks Above Average",
     "status": "Building",
-    "text": "Aditya Dalal's streak reached 9 weeks above the league average after 57 points in GW12, a recovery from GW11's low of 37. The run is still alive.",
-    "next": "",
+    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row, after a low of 37 in GW11. A 57 in GW12 keeps the streak alive.",
+    "next": "9 weeks so far. How many more?",
     "who": [
      6543415
     ],
     "kind": "hot streak",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-29T18:34:15Z",
+    "ts": "2026-11-30T10:46:27Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -12128,17 +12119,17 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Aryamann's Rise Continues",
+    "title": "Aryamann Keeps Climbing",
     "status": "Heating up",
-    "text": "Aryamann is up to 4th of 24, climbing 16 places from a worst of 20th in GW2. The rise has been steady, with 3 places gained since GW10.",
-    "next": "If Aryamann keeps climbing, the top 3 is within reach.",
+    "text": "Aryamann has climbed from 20th in GW2 to 4th, 16 places in total, and was 7th in GW10. The climb is still going, with the top 3 now within reach.",
+    "next": "If he keeps climbing, a top-3 finish is on the table.",
     "who": [
      3504829
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-29T18:34:15Z",
+    "ts": "2026-11-30T10:46:27Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
@@ -12173,8 +12164,8 @@
     "id": "title",
     "title": "Sukrut's Lead Narrows",
     "status": "Heating up",
-    "text": "Sukrut leads on 797, with Aditya Dalal on 775, a gap of 22 after shrinking from 24. The lead has changed hands 5 times this season, so nothing is settled.",
-    "next": "Does Aditya Dalal's gap keep shrinking, or does Sukrut pull away?",
+    "text": "Sukrut leads Aditya Dalal 797 to 775, a gap of 22 points after it shrank from 24 this week. Prerana is third, 25 points off the top, and the lead has changed hands 5 times this season.",
+    "next": "22 points. That is the margin to watch.",
     "who": [
      3991082,
      6543415
@@ -12182,7 +12173,7 @@
     "kind": "title race",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T18:34:15Z",
+    "ts": "2026-11-30T10:46:27Z",
     "question": "Can anyone stop Sukrut?",
     "line": [
      [
@@ -12209,8 +12200,8 @@
     "id": "chase:5703947",
     "title": "Arya Closes the Gap",
     "status": "Heating up",
-    "text": "Arya is 6 points behind Aryan after GW12, down from 11 in GW11 and 42 in GW9. The gap has shrunk every week since GW9.",
-    "next": "6 points. That's the whole gap.",
+    "text": "Arya trailed Aryan by 42 points in GW9, and that gap has fallen to 6 in GW12. Every week the deficit has shrunk, and the chase is getting tighter.",
+    "next": "Can Arya close the last 6 points?",
     "who": [
      5703947,
      1310155
@@ -12218,7 +12209,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-29T18:34:15Z",
+    "ts": "2026-11-30T10:46:27Z",
     "question": "Can Arya catch Aryan?",
     "line": [
      [
@@ -12242,10 +12233,10 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-11-29T18:34:15Z",
+  "plots_ts": "2026-11-30T10:46:27Z",
   "plots_key": "12:live",
   "plots_v": 8,
-  "plots_sig": "16e8795e3e88",
+  "plots_sig": "3988d915093d",
   "gaffer_draft": {
    "gw": 11,
    "v": 3,
@@ -13000,7 +12991,8 @@
   "plots_sig_tries": {
    "11:n:7233dbac4912": 1,
    "c27a006d358c": 1,
-   "16e8795e3e88": 1
+   "16e8795e3e88": 1,
+   "3988d915093d": 1
   },
   "gaffer_candidate": {
    "gw": 11,
@@ -13786,6 +13778,160 @@
   },
   "desks": [
    {
+    "headline": "Free Hit ties top score; Sukrut's lead shrinks to 22",
+    "text": "Aditya Dalal's **Free Hit** banked a joint-top 57 points, but Sukrut still leads, now **22 points** clear, down from 24. Sukrut's 55 was the third-best score, and Aditya Dalal's climb is the story at the top. We said Palmer blanking would let Aarin pass Parth, and Aarin did.",
+    "you": {
+     "3991082": "Selling Enzo looked clever until he scored 6 for someone else, but you still hold the top spot.",
+     "6543415": "Your **Free Hit** hauled 57, matching Prerana, so the 3-point gap to them stayed put.",
+     "8849458": "Your 57 matched Aditya Dalal's, so the 3 points between you didn't move this week.",
+     "3504829": "Prerana outscored you by 4 this week, and benching Hall for 10 points made it worse.",
+     "1310155": "Anuj outscored you by 10 this week, and 22 points now separates you.",
+     "5703947": "Your Triple Captain returned just 6, but it still lifted you a place to 7th.",
+     "224457": "Your 33 points were the week's lowest, and you slipped to 9th.",
+     "3234443": "You outscored Kalash by 18 points this week, climbing to 10th place.",
+     "2784861": "Atharva Singh closed 9 points on you, and your 28 bench points made it easy.",
+     "5772383": "Your Muharemović armband returned 16 points, and you're now just 1 behind Atharva Kshirsagar.",
+     "1979363": "Aarin is just 1 point behind you now, so this little fight is far from over.",
+     "748886": "You climbed to 13th and now sit just 1 point behind Sujal.",
+     "7244060": "Konsa, signed for a -8, returned just 1 point, your week's Transfer Flop.",
+     "4979869": "Your Hill and McBurnie swap gained 16 points, the week's best transfer.",
+     "5781412": "Sudev outscored you by 19 points this week, while Pradnyesh gained 14 on you.",
+     "4875847": "Selling Hall backfired, costing you 10 points, the week's One That Got Away.",
+     "9004622": "Aary outscored you by 6 this week, though you're still 20 points ahead of them.",
+     "3188980": "Rushikesh outscored you by 9 points, and only 3 separates you now.",
+     "10320954": "Your 53 points were the 6th-best score, and Aary is only 3 ahead of you."
+    },
+    "ts": "2026-11-30T10:46:27Z",
+    "gw": 12,
+    "moment": "gameweek_over",
+    "sig": "111:f:2-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "5703947": 7,
+     "8893621": 8,
+     "224457": 9,
+     "3234443": 10,
+     "2784861": 11,
+     "5772383": 12,
+     "1979363": 13,
+     "748886": 14,
+     "6519111": 15,
+     "7244060": 16,
+     "4979869": 17,
+     "5781412": 18,
+     "4875847": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "9004622": 22,
+     "3188980": 23,
+     "10320954": 24
+    },
+    "totals": {
+     "3991082": 797,
+     "6543415": 775,
+     "8849458": 772,
+     "3504829": 743,
+     "2994764": 736,
+     "1310155": 714,
+     "5703947": 708,
+     "8893621": 705,
+     "224457": 698,
+     "3234443": 693,
+     "2784861": 688,
+     "5772383": 687,
+     "1979363": 678,
+     "748886": 677,
+     "6519111": 665,
+     "7244060": 652,
+     "4979869": 645,
+     "5781412": 637,
+     "4875847": 624,
+     "8824397": 610,
+     "5733897": 587,
+     "9004622": 569,
+     "3188980": 549,
+     "10320954": 546
+    },
+    "ga": {
+     "268": [
+      0,
+      1
+     ],
+     "290": [
+      1,
+      1
+     ],
+     "295": [
+      1,
+      1
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "368": [
+      1,
+      0
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "155": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "502": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-11-30T10:46:27Z",
+    "v": 6,
+    "deadline": "2026-12-01T18:30:00Z"
+   },
+   {
     "headline": "Free Hit lifts Aditya Dalal to a 57-point week",
     "text": "Aditya Dalal's **Free Hit** and Prerana both banked the week's top score of **57 points**. Sukrut still leads, but his lead fell from 24 to **22** as Aditya Dalal closed in. Our preview said Palmer blanking would let Aarin pass Parth, and Aarin did.",
     "you": {
@@ -14397,180 +14543,30 @@
      ]
     },
     "you_full_ts": "2026-11-29T17:42:58Z"
-   },
-   {
-    "headline": "Haaland scores as Aditya Dalal's sale backfires badly",
-    "text": "**Haaland** has scored 8 points at ARS v MCI, the striker Aditya Dalal and Pradnyesh sold this week, and he was benched by 3 managers. **Sukrut** still leads, with Aditya Dalal's Free Hit chasing hard, and **Haaland**, captained by 10 managers, could settle top spot if he keeps producing.",
-    "you": {
-     "3991082": "Your bench call on Konsa is now on the pitch, and Haaland still decides your top spot.",
-     "6543415": "You sold Haaland this week, and his 8 points at ARS v MCI now sting.",
-     "8849458": "Slater, whom you and Anuj left on the bench, has scored 13 points for CRY v HUL.",
-     "3504829": "You benched Hall, who has since scored 10 points for BHA v NEWC, a call that may cost you.",
-     "2994764": "Slater, whom you and Prerana left on the bench, has scored 13 points for CRY v HUL.",
-     "1310155": "You have passed Pruthviraj today, a welcome step up while ARS v MCI is still on.",
-     "5703947": "Passing Pruthviraj today is a lift, with your Triple Captain on N.Jackson already paying off.",
-     "8893621": "You benched Gvardiol, who has just set up a goal worth 6 points.",
-     "224457": "Aditya Dharap passed you today, but 5 of your players are still in play.",
-     "3234443": "Haaland scored 8 points on your bench, a painful miss.",
-     "2784861": "You have passed Atharva Singh today, though McBurnie's 12 points landed on your bench.",
-     "5772383": "Atharva Kshirsagar has passed you today, a sting on a day of autosubs.",
-     "1979363": "You have passed Parth today, with Schade's goal shared only with Aryamann.",
-     "748886": "Passing Parth today is a good sign, with Sujal still ahead of you.",
-     "7244060": "Haaland scored 8 points on your bench, a costly call.",
-     "4979869": "Your new signing McBurnie has scored 12 points for CRY v HUL.",
-     "5781412": "Sudev has passed you today, while 4 of your players are still in play.",
-     "4875847": "Selling Haaland this week stings now, with his 8 points landing at ARS v MCI.",
-     "9004622": "Dubravka didn't play, so autosubs are coming in for your side.",
-     "3188980": "You are level with Rushikesh in a tight fight for the Tin Pot.",
-     "10320954": "Hall, whom you left on the bench, has scored 10 points for BHA v NEWC."
-    },
-    "ts": "2026-11-29T17:13:15Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:i:1-1|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "1310155": 6,
-     "5703947": 7,
-     "8893621": 8,
-     "224457": 9,
-     "3234443": 10,
-     "2784861": 11,
-     "5772383": 12,
-     "1979363": 13,
-     "748886": 14,
-     "6519111": 15,
-     "7244060": 16,
-     "4979869": 17,
-     "5781412": 18,
-     "4875847": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "9004622": 22,
-     "10320954": 23,
-     "3188980": 23
-    },
-    "totals": {
-     "3991082": 796,
-     "6543415": 775,
-     "8849458": 770,
-     "3504829": 741,
-     "2994764": 724,
-     "1310155": 711,
-     "5703947": 707,
-     "8893621": 701,
-     "224457": 694,
-     "3234443": 691,
-     "2784861": 688,
-     "5772383": 684,
-     "1979363": 676,
-     "748886": 674,
-     "6519111": 663,
-     "7244060": 652,
-     "4979869": 644,
-     "5781412": 634,
-     "4875847": 624,
-     "8824397": 595,
-     "5733897": 581,
-     "9004622": 565,
-     "10320954": 543,
-     "3188980": 543
-    },
-    "ga": {
-     "268": [
-      0,
-      1
-     ],
-     "290": [
-      1,
-      1
-     ],
-     "295": [
-      1,
-      1
-     ],
-     "53": [
-      0,
-      1
-     ],
-     "68": [
-      1,
-      0
-     ],
-     "79": [
-      0,
-      1
-     ],
-     "87": [
-      1,
-      0
-     ],
-     "88": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "366": [
-      0,
-      1
-     ],
-     "368": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "453": [
-      1,
-      0
-     ],
-     "502": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-11-29T16:32:28Z"
    }
   ],
-  "desk_last_ok": "2026-11-29T18:50:50Z",
+  "desk_last_ok": "2026-11-30T10:46:27Z",
   "desk_day": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "ranks": {
     "3991082": 1,
     "6543415": 2,
     "8849458": 3,
     "3504829": 4,
     "2994764": 5,
-    "8893621": 6,
-    "1310155": 7,
-    "5703947": 8,
+    "1310155": 6,
+    "5703947": 7,
+    "8893621": 8,
     "224457": 9,
     "3234443": 10,
-    "5772383": 11,
-    "6519111": 12,
-    "2784861": 13,
-    "1979363": 14,
-    "748886": 15,
+    "2784861": 11,
+    "5772383": 12,
+    "1979363": 13,
+    "748886": 14,
+    "6519111": 15,
     "7244060": 16,
-    "5781412": 17,
-    "4979869": 18,
+    "4979869": 17,
+    "5781412": 18,
     "4875847": 19,
     "8824397": 20,
     "5733897": 21,
@@ -14580,8 +14576,10 @@
    }
   },
   "verdict_tries": {
-   "12:6": 2
-  }
+   "12:6": 3,
+   "12:t:3988d915093d": 1
+  },
+  "plots_recheck": "12:n:3988d915093d"
  },
  "plot_log": {
   "hot:6543415": [
@@ -14594,10 +14592,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-29",
-    "title": "9 Weeks and Counting",
-    "text": "Aditya Dalal's streak reached 9 weeks above the league average after 57 points in GW12, a recovery from GW11's low of 37. The run is still alive.",
-    "next": ""
+    "day": "2026-11-30",
+    "title": "9 Weeks Above Average",
+    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row, after a low of 37 in GW11. A 57 in GW12 keeps the streak alive.",
+    "next": "9 weeks so far. How many more?"
    }
   ],
   "bench:2784861": [
@@ -14610,10 +14608,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-29",
-    "title": "Bench Points Keep Piling Up",
-    "text": "Atharva Kshirsagar has now left 244 points on the bench, up from 216 at GW11, against a league average of 95. The team sheet is still costing him points every week.",
-    "next": "Will the team sheet ever get it right?"
+    "day": "2026-11-30",
+    "title": "Team Sheet Trouble Deepens",
+    "text": "Atharva Kshirsagar has now left 244 points on the bench this season, against a league average of 94. That is up from 216 at GW11, and the bench is still costing him badly.",
+    "next": ""
    }
   ],
   "underdog:3504829": [
@@ -14626,10 +14624,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-29",
-    "title": "Aryamann's Rise Continues",
-    "text": "Aryamann is up to 4th of 24, climbing 16 places from a worst of 20th in GW2. The rise has been steady, with 3 places gained since GW10.",
-    "next": "If Aryamann keeps climbing, the top 3 is within reach."
+    "day": "2026-11-30",
+    "title": "Aryamann Keeps Climbing",
+    "text": "Aryamann has climbed from 20th in GW2 to 4th, 16 places in total, and was 7th in GW10. The climb is still going, with the top 3 now within reach.",
+    "next": "If he keeps climbing, a top-3 finish is on the table."
    }
   ],
   "chase:3234443": [
@@ -14644,10 +14642,10 @@
   "title": [
    {
     "gw": 12,
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "title": "Sukrut's Lead Narrows",
-    "text": "Sukrut leads on 797, with Aditya Dalal on 775, a gap of 22 after shrinking from 24. The lead has changed hands 5 times this season, so nothing is settled.",
-    "next": "Does Aditya Dalal's gap keep shrinking, or does Sukrut pull away?"
+    "text": "Sukrut leads Aditya Dalal 797 to 775, a gap of 22 points after it shrank from 24 this week. Prerana is third, 25 points off the top, and the lead has changed hands 5 times this season.",
+    "next": "22 points. That is the margin to watch."
    }
   ],
   "gold": [
@@ -14662,27 +14660,26 @@
   "chase:5703947": [
    {
     "gw": 12,
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "title": "Arya Closes the Gap",
-    "text": "Arya is 6 points behind Aryan after GW12, down from 11 in GW11 and 42 in GW9. The gap has shrunk every week since GW9.",
-    "next": "6 points. That's the whole gap."
+    "text": "Arya trailed Aryan by 42 points in GW9, and that gap has fallen to 6 in GW12. Every week the deficit has shrunk, and the chase is getting tighter.",
+    "next": "Can Arya close the last 6 points?"
    }
   ]
  },
  "share": {
-  "key": "f3ea5ec534fb",
+  "key": "1557e3f05aaa",
   "gw": 12,
   "files": {
-   "week": "share/gw12-f3ea5ec534fb-week.png",
-   "motw": "share/gw12-f3ea5ec534fb-motw.png",
-   "captain": "share/gw12-f3ea5ec534fb-captain.png",
-   "genius": "share/gw12-f3ea5ec534fb-genius.png",
-   "rocket": "share/gw12-f3ea5ec534fb-rocket.png",
-   "bench": "share/gw12-f3ea5ec534fb-bench.png",
-   "flop": "share/gw12-f3ea5ec534fb-flop.png",
-   "gotaway": "share/gw12-f3ea5ec534fb-gotaway.png",
-   "fall": "share/gw12-f3ea5ec534fb-fall.png",
-   "spoon": "share/gw12-f3ea5ec534fb-spoon.png"
+   "week": "share/gw12-1557e3f05aaa-week.png",
+   "motw": "share/gw12-1557e3f05aaa-motw.png",
+   "captain": "share/gw12-1557e3f05aaa-captain.png",
+   "genius": "share/gw12-1557e3f05aaa-genius.png",
+   "bench": "share/gw12-1557e3f05aaa-bench.png",
+   "flop": "share/gw12-1557e3f05aaa-flop.png",
+   "gotaway": "share/gw12-1557e3f05aaa-gotaway.png",
+   "fall": "share/gw12-1557e3f05aaa-fall.png",
+   "spoon": "share/gw12-1557e3f05aaa-spoon.png"
   }
  },
  "moment_imgs": {
@@ -15688,9 +15685,13 @@
   ]
  },
  "checks": {
-  "ts": "2026-11-30T10:35:22Z",
+  "ts": "2026-11-30T10:46:27Z",
   "issues": [],
-  "page": []
+  "page": [
+   "line for Anuj: \"Your 30 bench points were the real cost, as Aryamann edged 1 point clear of you.\" has a gap of 1; the gaps between Anuj / Aryamann are 7",
+   "line for Pruthviraj: \"Your Wildcard lifted you a place, and you pulled 19 points clear of Kalash.\" has a gap of 19; the gaps between Kalash / Pruthviraj are 7",
+   "storyline \"Can anyone stop Sukrut?\": \"Sukrut leads Aditya Dalal 797 to 775, a gap of 22 points after it shrank from 24 this week.\" has a week score of 24; Aditya Dalal / Sukrut scored 55, 57"
+  ]
  },
  "phase": "live",
  "next_deadline": "2026-12-01T18:30:00Z",
@@ -16102,7 +16103,7 @@
       "Isak": 2,
       "Bogle": 5
      },
-     "rank": 13
+     "rank": 14
     }
    },
    "7244060": {
@@ -16285,7 +16286,7 @@
       "Verbruggen": 2,
       "Ødegaard": 1
      },
-     "rank": 23
+     "rank": 24
     }
    }
   },
