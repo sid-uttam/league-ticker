@@ -2677,8 +2677,8 @@
     "entry_name": "thook",
     "rank": 22,
     "last_rank": 22,
-    "total": 573,
-    "event_total": 4
+    "total": 572,
+    "event_total": 3
    },
    {
     "entry": 3188980,
@@ -10230,6 +10230,21 @@
  ],
  "stories": [
   {
+   "key": "d13:regret:194:2:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Aryan benched Thomas-Asante. Thomas-Asante scores",
+   "body": "The team sheet will be studied very carefully tonight.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    1310155
+   ],
+   "ts": "2026-12-01T21:56:06Z",
+   "gw": 13,
+   "img": "share/live/gw13-p194-9a6863ebf0.png"
+  },
+  {
    "key": "d13:regret:194:1:0",
    "kind": "live",
    "tag": "Bench",
@@ -10241,8 +10256,7 @@
     1310155
    ],
    "ts": "2026-12-01T20:45:16Z",
-   "gw": 13,
-   "img": "share/live/gw13-p194-8d81c1d362.png"
+   "gw": 13
   },
   {
    "key": "d13:onpitch:259",
@@ -11701,7 +11715,8 @@
   "d13:hit:10320954",
   "d13:onpitch:259",
   "d13:onpitch:175",
-  "d13:regret:194:1:0"
+  "d13:regret:194:1:0",
+  "d13:regret:194:2:0"
  ],
  "done": [
   "deadline:11",
@@ -11727,10 +11742,10 @@
    "259": [
     0,
     0,
-    4,
+    3,
     0,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12189,10 +12204,10 @@
    "599": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12313,7 +12328,7 @@
     6,
     1,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12632,7 +12647,7 @@
     8,
     1,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12643,7 +12658,7 @@
     8,
     1,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12682,12 +12697,12 @@
     0
    ],
    "194": [
+    2,
+    0,
+    13,
     1,
     0,
-    8,
-    1,
-    0,
-    86,
+    90,
     0,
     0,
     0
@@ -12927,7 +12942,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-12-01T21:45:36Z",
+ "updated": "2026-12-01T21:56:06Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -12987,7 +13002,7 @@
    "4979869": "Sudev, you are 17th on 641 after a -4 hit, with N.Jackson as captain. Sahil Phadnis is 11 ahead."
   },
   "key": "13:live",
-  "ts": "2026-12-01T20:45:16Z",
+  "ts": "2026-12-01T21:56:06Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -13007,13 +13022,13 @@
     "plots": 8
    },
    "13": {
-    "in": 207994,
-    "out": 39392,
-    "calls": 20,
-    "refreshes": 4,
-    "desks": 6,
-    "desk_in": 71599,
-    "desk_out": 26357
+    "in": 247531,
+    "out": 42265,
+    "calls": 23,
+    "refreshes": 5,
+    "desks": 7,
+    "desk_in": 77091,
+    "desk_out": 27930
    }
   },
   "plots_v_tries": {
@@ -15070,6 +15085,12 @@
    "12:t:3988d915093d": 1,
    "12:7": 2,
    "12:t:05f27c746ebb": 1
+  },
+  "desk_try": {
+   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+   "ts": "2026-12-01T21:56:06Z",
+   "draft": "Aryan benched Thomas-Asante, who has scored 2 for Coventry | Aryan's bench call is backfiring as **Thomas-Asante** scores twice for Coventry, bringing **13 points** that Aryan left on the sidelines. Coventry lead Ipswich 2-0, and every rival in the Tin Pot scrap will be counting. Pradnyesh, Sahil Gore and Aary all still have players to come as the fight for escape continues.",
+   "why": "numbers: [] words: ['twice'] empty: False keys: ['headline', 'text', 'you']"
   }
  },
  "plot_log": {
@@ -15169,9 +15190,9 @@
   "gw": 13,
   "files": {
    "p194": {
-    "key": "d13:regret:194:1:0",
-    "sig": "8d81c1d362",
-    "file": "share/live/gw13-p194-8d81c1d362.png"
+    "key": "d13:regret:194:2:0",
+    "sig": "9a6863ebf0",
+    "file": "share/live/gw13-p194-9a6863ebf0.png"
    }
   }
  },
@@ -16329,7 +16350,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T21:45:36Z",
+  "ts": "2026-12-01T21:56:06Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],

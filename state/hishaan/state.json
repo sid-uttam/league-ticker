@@ -2936,22 +2936,22 @@
     "event_total": 0
    },
    {
-    "entry": 2934546,
-    "player_name": "Naresh Chugh",
-    "entry_name": "Legends FC",
-    "rank": 14,
-    "last_rank": 14,
-    "total": 729,
-    "event_total": 0
-   },
-   {
     "entry": 3506595,
     "player_name": "Hishaan Mahtani",
     "entry_name": "Jacquet Potato",
-    "rank": 15,
+    "rank": 14,
     "last_rank": 17,
-    "total": 728,
-    "event_total": 13
+    "total": 732,
+    "event_total": 17
+   },
+   {
+    "entry": 2934546,
+    "player_name": "Naresh Chugh",
+    "entry_name": "Legends FC",
+    "rank": 15,
+    "last_rank": 14,
+    "total": 729,
+    "event_total": 0
    },
    {
     "entry": 75778,
@@ -2977,8 +2977,8 @@
     "entry_name": "Ravi's Team",
     "rank": 18,
     "last_rank": 18,
-    "total": 720,
-    "event_total": 5
+    "total": 724,
+    "event_total": 9
    },
    {
     "entry": 6892917,
@@ -9348,6 +9348,21 @@
  },
  "stories": [
   {
+   "key": "l13:ret:183:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Rudoni sets one up. Only Hishaan and Ravi Mahtani own him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "2 of 26 own him",
+   "score": 75,
+   "who": [
+    3506595,
+    4922092
+   ],
+   "ts": "2026-12-01T21:56:40Z",
+   "gw": 13
+  },
+  {
    "key": "d13:onpitch:173",
    "kind": "live",
    "tag": "Bench",
@@ -11734,21 +11749,6 @@
    ],
    "ts": "2026-11-08T16:48:38Z",
    "gw": 10
-  },
-  {
-   "key": "z10:6279027:tinpot>None:605",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Pishu climbs out of the Tin Pot",
-   "body": "Up to 21st. Ravi Bhojwani goes down instead.",
-   "stat": "21st (live)",
-   "score": 62,
-   "who": [
-    3314780,
-    6279027
-   ],
-   "ts": "2026-11-08T16:48:38Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -11942,7 +11942,8 @@
   "d13:bandwagon:362",
   "d13:bandwagon:366",
   "d13:onpitch:173",
-  "d13:onpitch:175"
+  "d13:onpitch:175",
+  "l13:ret:183:0:1"
  ],
  "done": [
   "deadline:10",
@@ -11981,10 +11982,10 @@
    "259": [
     0,
     0,
-    4,
+    3,
     0,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12157,10 +12158,10 @@
    "304": [
     0,
     0,
-    4,
+    3,
     0,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12168,10 +12169,10 @@
    "305": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12732,7 +12733,7 @@
     8,
     1,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12743,7 +12744,7 @@
     8,
     1,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12761,11 +12762,11 @@
    ],
    "183": [
     0,
-    0,
-    5,
+    1,
+    9,
     1,
     0,
-    86,
+    90,
     0,
     0,
     0
@@ -12977,8 +12978,8 @@
    "5474293": 11,
    "4487775": 12,
    "3072827": 13,
-   "2934546": 14,
-   "3506595": 15,
+   "3506595": 14,
+   "2934546": 15,
    "75778": 16,
    "2465483": 17,
    "4922092": 18,
@@ -13005,8 +13006,8 @@
    "5474293": null,
    "4487775": null,
    "3072827": null,
-   "2934546": null,
    "3506595": null,
+   "2934546": null,
    "75778": null,
    "2465483": null,
    "4922092": null,
@@ -13020,7 +13021,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-01T21:45:54Z",
+ "updated": "2026-12-01T21:56:40Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -13051,7 +13052,7 @@
    "6279027": "You climbed to 20th on 708 after a 59-point week, with Evanilson's armband paying 14. You have Bench Boost and Free Hit still available, so keep building."
   },
   "key": "13:live",
-  "ts": "2026-12-01T20:15:47Z",
+  "ts": "2026-12-01T21:56:40Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -13084,16 +13085,118 @@
     "plots": 8
    },
    "13": {
-    "in": 186403,
-    "out": 46355,
-    "calls": 18,
-    "refreshes": 3,
-    "desks": 6,
-    "desk_in": 82385,
-    "desk_out": 33283
+    "in": 232803,
+    "out": 53421,
+    "calls": 22,
+    "refreshes": 4,
+    "desks": 7,
+    "desk_in": 94756,
+    "desk_out": 37554
    }
   },
   "desks": [
+   {
+    "headline": "Rudoni's assist hands Hishaan and Ravi Mahtani a private haul",
+    "text": "Rudoni has assisted in COV v IPS, and **9 points** land only for Hishaan and Ravi Mahtani. **Hishaan's Bench Boost** is live, and that could decide the close battle between Inesh and Ravi Mahtani. **Isak** is still to play for both, so the next goals could settle it.",
+    "you": {
+     "3029346": "Deepak is hunting you down, with Haaland, your armband, still to play for both of you.",
+     "735721": "Thomas is on the pitch after you benched him, one of 2 managers to do so.",
+     "1655993": "Chandru is close behind you, with Belloumi still to come for your side.",
+     "2687116": "Sunny is just ahead of you, with Palmer, your armband, still to play.",
+     "2321301": "Level with Chandru, and Barcola is yours alone still to play.",
+     "1921902": "Level with Rohan, N.Jackson is still to come on your armband.",
+     "3344797": "Ravin is level with you, and Kinsky could be the player who splits you.",
+     "4487775": "Van Ewijk is on the pitch after you benched him, a call that could cost you.",
+     "6279027": "Evanilson, your solo captain, is still to play, with Kelleher yours alone to come.",
+     "7043406": "Van Ewijk is on the pitch after you benched him, with Justin yours alone to come.",
+     "865376": "Rayan is yours alone still to play, with the Tin Pot close enough to fear.",
+     "6159011": "N.Jackson is your differential captain, still to play.",
+     "1036311": "Van Ewijk has 8 points on the pitch after your bench call, so that decision is now live.",
+     "5682768": "Van Ewijk, who only you started, has 8 points on the board.",
+     "3350483": "Vanessa has passed you today, so Virgil, Szoboszlai and Barry are your chance to hit back.",
+     "5474293": "Raya, Calafiori and Silva are still to come, and your day has slipped from its earlier high.",
+     "3314780": "Pickford is yours alone still to come, a chance to protect your Tin Pot spot.",
+     "6051923": "Tzolakis and Gvardiol are still to come for you as you chase Ravi Bhojwani.",
+     "6476662": "Your solo Wirtz captaincy is the league's lone bet on him, a bold call.",
+     "3072827": "Prem is just ahead of you, with your Bench Boost live and Leno still to come.",
+     "2934546": "Hishaan has passed you today, but McGinn is yours alone and still to come.",
+     "75778": "Hishaan has passed you today, so Ødegaard and Silva are your route back.",
+     "2465483": "Hishaan has passed you today, but Muharemović and Gomez are yours alone still to play.",
+     "4922092": "Rudoni's assist has given you **9 points** that only Hishaan shares, with Araujo and Ngumoha still to come.",
+     "6892917": "Only you have A.Becker and Kudus still to play, so their goals could change your week."
+    },
+    "ts": "2026-12-01T21:56:40Z",
+    "gw": 13,
+    "moment": "matches_on",
+    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "2687116": 4,
+     "2321301": 4,
+     "1921902": 6,
+     "3344797": 6,
+     "1036311": 8,
+     "5682768": 9,
+     "3350483": 10,
+     "5474293": 11,
+     "4487775": 12,
+     "3072827": 13,
+     "3506595": 14,
+     "2934546": 15,
+     "75778": 16,
+     "2465483": 17,
+     "4922092": 18,
+     "6892917": 19,
+     "6279027": 20,
+     "7043406": 21,
+     "865376": 22,
+     "6159011": 23,
+     "3314780": 24,
+     "6051923": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 826,
+     "735721": 798,
+     "1655993": 789,
+     "2687116": 786,
+     "2321301": 786,
+     "1921902": 777,
+     "3344797": 777,
+     "1036311": 767,
+     "5682768": 744,
+     "3350483": 740,
+     "5474293": 737,
+     "4487775": 736,
+     "3072827": 734,
+     "3506595": 732,
+     "2934546": 729,
+     "75778": 727,
+     "2465483": 725,
+     "4922092": 724,
+     "6892917": 712,
+     "6279027": 708,
+     "7043406": 699,
+     "865376": 694,
+     "6159011": 688,
+     "3314780": 684,
+     "6051923": 681,
+     "6476662": 661
+    },
+    "ga": {
+     "183": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-01T21:16:09Z",
+    "next": {
+     "ko": "2026-12-02T19:30:00Z",
+     "match": "CHE v CRY"
+    }
+   },
    {
     "headline": "Matt leads Deepak as Haaland armbands decide top spot",
     "text": "**Matt leads Deepak** with Haaland armbands on both, while COV v IPS is 1-0 up with **Thomas on the pitch**, benched by Deepak. Matt has Kinsky, Van Hecke and Gabriel to come, while Deepak has Raya, Konsa and Calafiori, so the **top spot is wide open**.",
@@ -13485,94 +13588,6 @@
      "ko": "2026-12-02T19:30:00Z",
      "match": "CHE v CRY"
     }
-   },
-   {
-    "headline": "GW13: what could happen",
-    "text": "Every team is locked in. These are the results that could shake up the table this week.",
-    "you": {
-     "3029346": "If Kinsky and Gabriel both haul, you could stay top.",
-     "1655993": "If Belloumi hauls, you could climb from 3rd to 2nd.",
-     "2321301": "If Silva and Barcola both haul, you could climb from 4th to 2nd.",
-     "3344797": "If Kinsky hauls, you could climb from 6th to 4th.",
-     "1036311": "If Gibbs-White and Dewsbury-Hall both haul, you could climb from 8th to 5th.",
-     "4487775": "If Trafford and Mbeumo both haul, you could climb from 11th to 9th.",
-     "5682768": "If Calvert-Lewin and Ajayi both haul, you could climb from 11th to 9th.",
-     "3072827": "If Belloumi and Leno both haul, you could climb from 13th to 9th.",
-     "2934546": "If Kinsky and McGinn both haul, you could climb from 14th to 9th.",
-     "75778": "If Ødegaard and Silva both haul, you could climb from 15th to 10th.",
-     "2465483": "If Muharemović and Tzolakis both haul, you could climb from 16th to 15th.",
-     "3506595": "If Tzolakis and Silva both haul, you could climb from 17th to 10th.",
-     "6892917": "If A.Becker and Kudus both haul, you could climb from 19th to 18th.",
-     "6279027": "If Kelleher and Manzambi both haul, you could climb from 20th to 18th.",
-     "7043406": "If Gibbs-White and Justin both haul, you could climb from 21st to 18th.",
-     "6159011": "If Calvert-Lewin and Tzolakis both haul, you could climb from 23rd to 22nd.",
-     "3314780": "If Hill and Ødegaard both haul, you could climb from 24th to 23rd.",
-     "6051923": "If Tzolakis and Gvardiol both haul, you could climb from 25th to 23rd."
-    },
-    "lines": {},
-    "ts": "2026-12-01T19:06:30Z",
-    "gw": 13,
-    "moment": "preview",
-    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:n:0-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
-    "plain": true,
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "1655993": 3,
-     "2321301": 4,
-     "2687116": 4,
-     "1921902": 6,
-     "3344797": 6,
-     "1036311": 8,
-     "3350483": 9,
-     "5474293": 10,
-     "4487775": 11,
-     "5682768": 11,
-     "3072827": 13,
-     "2934546": 14,
-     "75778": 15,
-     "2465483": 16,
-     "3506595": 17,
-     "4922092": 17,
-     "6892917": 19,
-     "6279027": 20,
-     "7043406": 21,
-     "865376": 22,
-     "6159011": 23,
-     "3314780": 24,
-     "6051923": 25,
-     "6476662": 26
-    },
-    "totals": {
-     "3029346": 826,
-     "735721": 798,
-     "1655993": 789,
-     "2321301": 786,
-     "2687116": 786,
-     "1921902": 777,
-     "3344797": 777,
-     "1036311": 767,
-     "3350483": 740,
-     "5474293": 737,
-     "4487775": 736,
-     "5682768": 736,
-     "3072827": 734,
-     "2934546": 729,
-     "75778": 727,
-     "2465483": 725,
-     "3506595": 715,
-     "4922092": 715,
-     "6892917": 712,
-     "6279027": 708,
-     "7043406": 699,
-     "865376": 694,
-     "6159011": 688,
-     "3314780": 684,
-     "6051923": 673,
-     "6476662": 661
-    },
-    "ga": {},
-    "you_full_ts": "2026-12-01T19:06:30Z"
    }
   ],
   "desk_day": {
@@ -13606,7 +13621,7 @@
     "6476662": 26
    }
   },
-  "desk_last_ok": "2026-12-01T21:45:54Z",
+  "desk_last_ok": "2026-12-01T21:56:40Z",
   "plots": [
    {
     "id": "gold",
@@ -16992,7 +17007,7 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-01T21:45:54Z",
+  "ts": "2026-12-01T21:56:40Z",
   "issues": [],
   "page": []
  },
