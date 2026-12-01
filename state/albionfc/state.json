@@ -10903,7 +10903,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-01T06:33:22Z",
+ "updated": "2026-12-01T07:03:01Z",
  "ai": {
   "briefings": {
    "1697954": "You sit 2nd on 796, just 1 point behind Jack, and your Isak armband blanked too. A Free Hit remains in your chip set, so watch for a move that could recapture the top.",
@@ -13386,7 +13386,8 @@
    "15": "12:down",
    "411": "12:up",
    "4": "12:up",
-   "45": "12:down"
+   "45": "12:down",
+   "249": "12:down"
   },
   "log": [
    {
@@ -13512,11 +13513,17 @@
     "kind": "price",
     "change": -0.1,
     "price": 5.6
+   },
+   {
+    "ts": "2026-12-01T07:03:01Z",
+    "el": 249,
+    "kind": "surge",
+    "net": -25049
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-01T06:33:22Z",
+  "ts": "2026-12-01T07:03:01Z",
   "issues": [],
   "page": []
  },
