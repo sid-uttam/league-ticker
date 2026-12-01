@@ -12628,7 +12628,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-12-01T15:39:54Z",
+ "updated": "2026-12-01T16:09:27Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -15612,13 +15612,13 @@
    "399": "12:down",
    "572": "11:up",
    "330": "12:down",
-   "350": "11:up",
+   "350": "12:up",
    "385": "11:up",
    "138": "11:down",
    "60": "12:up",
    "295": "12:up",
    "346": "11:up",
-   "106": "11:down",
+   "106": "12:down",
    "379": "12:up",
    "229": "12:down",
    "597": "11:up",
@@ -15643,7 +15643,7 @@
    "426": "12:down",
    "155": "11:down",
    "13": "12:down",
-   "286": "11:up",
+   "286": "12:down",
    "268": "11:down",
    "57": "11:up",
    "565": "11:down",
@@ -15653,7 +15653,8 @@
    "542": "12:down",
    "15": "12:down",
    "45": "12:down",
-   "502": "12:up"
+   "502": "12:up",
+   "412": "12:down"
   },
   "log": [
    {
@@ -16445,11 +16446,35 @@
     "el": 605,
     "kind": "surge",
     "net": -25251
+   },
+   {
+    "ts": "2026-12-01T16:09:27Z",
+    "el": 350,
+    "kind": "surge",
+    "net": 25569
+   },
+   {
+    "ts": "2026-12-01T16:09:27Z",
+    "el": 412,
+    "kind": "surge",
+    "net": -25312
+   },
+   {
+    "ts": "2026-12-01T16:09:27Z",
+    "el": 106,
+    "kind": "surge",
+    "net": -25426
+   },
+   {
+    "ts": "2026-12-01T16:09:27Z",
+    "el": 286,
+    "kind": "surge",
+    "net": -25187
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-01T15:39:54Z",
+  "ts": "2026-12-01T16:09:27Z",
   "issues": [],
   "page": [
    "storyline \"Can anyone stop Sukrut?\": \"Sukrut still leads Aditya Dalal by 22, but his lead shrank from 24 this week.\" has a week score of 24; Aditya Dalal / Sukrut scored 55, 57"
