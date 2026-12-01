@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "key": "z13:3323262:gold",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Sid drops out of the Gold spots",
+   "body": "Down to 5th.",
+   "stat": "5th (live)",
+   "score": 66,
+   "who": [
+    3323262
+   ],
+   "ts": "2026-12-01T21:33:51Z",
+   "gw": 13
+  },
+  {
    "key": "z13:7471754:gold",
    "kind": "live",
    "tag": "Table",
@@ -2356,20 +2370,6 @@
    ],
    "ts": "2026-11-09T15:02:45Z",
    "gw": 10
-  },
-  {
-   "key": "w10:cap-blank:40",
-   "kind": "wrap",
-   "tag": "Captains",
-   "head": "Armband agony: Lavesh's Rogers returns 2",
-   "body": "The captain didn't turn up this week.",
-   "stat": "2 pts",
-   "score": 45,
-   "who": [
-    6619523
-   ],
-   "ts": "2026-11-09T15:02:45Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -2617,7 +2617,8 @@
   "d13:onpitch:175",
   "d13:onpitch:173",
   "z13:7471754:gold",
-  "l13:shuffle:2026-12-01T21"
+  "l13:shuffle:2026-12-01T21",
+  "z13:3323262:gold"
  ],
  "done": [
   "deadline:10",
@@ -2658,10 +2659,10 @@
    "259": [
     0,
     0,
-    2,
+    4,
     0,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -2892,7 +2893,7 @@
     2,
     0,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -2903,7 +2904,7 @@
     2,
     0,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -3615,10 +3616,10 @@
    "173": [
     0,
     0,
-    8,
+    10,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -3626,10 +3627,10 @@
    "175": [
     0,
     0,
-    9,
+    8,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -3640,7 +3641,7 @@
     3,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -3824,14 +3825,14 @@
    "1092588": 1,
    "3219276": 2,
    "573491": 3,
-   "3323262": 4,
    "7471754": 4,
+   "3323262": 5,
    "1541394": 6,
    "1378937": 7,
+   "3506595": 8,
    "5489583": 8,
-   "3506595": 9,
    "363548": 10,
-   "4841175": 10,
+   "4841175": 11,
    "4922092": 12,
    "962024": 13,
    "4125292": 14,
@@ -3855,12 +3856,12 @@
    "1092588": "gold",
    "3219276": "gold",
    "573491": "gold",
-   "3323262": "gold",
    "7471754": "gold",
+   "3323262": "silver",
    "1541394": "silver",
    "1378937": "silver",
+   "3506595": "silver",
    "5489583": "silver",
-   "3506595": null,
    "363548": null,
    "4841175": null,
    "4922092": null,
@@ -3883,7 +3884,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-01T21:23:51Z",
+ "updated": "2026-12-01T21:33:51Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -9985,22 +9986,22 @@
     "event_total": 0
    },
    {
-    "entry": 3323262,
-    "player_name": "Sid Uttam",
-    "entry_name": "Choke City",
-    "rank": 4,
-    "last_rank": 4,
-    "total": 761,
-    "event_total": 0
-   },
-   {
     "entry": 7471754,
     "player_name": "Tonna Egbuchunam",
     "entry_name": "Tonnatus",
-    "rank": 5,
+    "rank": 4,
     "last_rank": 6,
+    "total": 763,
+    "event_total": 12
+   },
+   {
+    "entry": 3323262,
+    "player_name": "Sid Uttam",
+    "entry_name": "Choke City",
+    "rank": 5,
+    "last_rank": 4,
     "total": 761,
-    "event_total": 10
+    "event_total": 0
    },
    {
     "entry": 1541394,
@@ -10021,22 +10022,22 @@
     "event_total": 0
    },
    {
-    "entry": 5489583,
-    "player_name": "Omar Penagos",
-    "entry_name": "Boooooooca",
-    "rank": 8,
-    "last_rank": 8,
-    "total": 728,
-    "event_total": 0
-   },
-   {
     "entry": 3506595,
     "player_name": "Hishaan Mahtani",
     "entry_name": "Jacquet Potato",
-    "rank": 9,
+    "rank": 8,
     "last_rank": 10,
-    "total": 726,
-    "event_total": 11
+    "total": 728,
+    "event_total": 13
+   },
+   {
+    "entry": 5489583,
+    "player_name": "Omar Penagos",
+    "entry_name": "Boooooooca",
+    "rank": 9,
+    "last_rank": 8,
+    "total": 728,
+    "event_total": 0
    },
    {
     "entry": 363548,
@@ -10044,14 +10045,14 @@
     "entry_name": "Crème De La Prèm",
     "rank": 10,
     "last_rank": 12,
-    "total": 720,
-    "event_total": 8
+    "total": 722,
+    "event_total": 10
    },
    {
     "entry": 4841175,
     "player_name": "Maanav Sagar",
     "entry_name": "Brewmore",
-    "rank": 10,
+    "rank": 11,
     "last_rank": 9,
     "total": 720,
     "event_total": 0
@@ -10089,8 +10090,8 @@
     "entry_name": "eyezil",
     "rank": 15,
     "last_rank": 16,
-    "total": 708,
-    "event_total": 11
+    "total": 707,
+    "event_total": 10
    },
    {
     "entry": 5873092,
@@ -10107,8 +10108,8 @@
     "entry_name": "Raus' XV",
     "rank": 17,
     "last_rank": 20,
-    "total": 696,
-    "event_total": 8
+    "total": 698,
+    "event_total": 10
    },
    {
     "entry": 75187,
@@ -17803,9 +17804,9 @@
       "player": "Palmer"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "state": "happening",
+      "label": "Hauling · 10",
+      "pts": 10,
       "player": "Thomas"
      }
     ]
@@ -18483,8 +18484,10 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-01T21:23:51Z",
-  "issues": [],
+  "ts": "2026-12-01T21:33:51Z",
+  "issues": [
+   "desk written from older totals (5 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
