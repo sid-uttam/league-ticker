@@ -12591,8 +12591,8 @@
    "1979363": 13,
    "748886": 14,
    "6519111": 15,
-   "7244060": 16,
-   "4979869": 17,
+   "7244060": 17,
+   "4979869": 16,
    "5781412": 18,
    "4875847": 19,
    "8824397": 20,
@@ -12628,7 +12628,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-12-01T18:09:06Z",
+ "updated": "2026-12-01T18:36:50Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -12676,8 +12676,6 @@
    "1979363": "You are 13th on 678 after 49 points, 9 behind Atharva Singh. Your chips are all still available.",
    "748886": "You are 14th on 677 after 51 points, 1 behind Sujal. Your 3xc is your last chip, so use it wisely.",
    "6519111": "You are 15th on 665 after 33 points, 12 behind Aarin. Your wildcard is your only chip left.",
-   "7244060": "You are 16th on 652 after 36 points, with an 8-point hit taken. Watch your bboost and 3xc.",
-   "4979869": "You are 17th on 645 after 54 points, 7 behind Sahil Phadnis. Your bboost and 3xc are still live.",
    "5781412": "You are 18th on 637 after 35 points, 8 behind Sudev. Your chips are largely unused, so use them to climb.",
    "4875847": "You are 19th on 624 after 49 points, with Wirtz as your armband. Your bboost and freehit are waiting.",
    "8824397": "You are 20th on 610 after 43 points. Your chips are all unused, which is a clear opportunity.",
@@ -12698,14 +12696,14 @@
     "plots": 3
    },
    "12": {
-    "in": 2112999,
-    "out": 436692,
-    "calls": 176,
+    "in": 2142473,
+    "out": 445446,
+    "calls": 180,
     "refreshes": 29,
-    "desks": 52,
-    "desk_in": 1122750,
-    "desk_out": 336782,
-    "plots": 7
+    "desks": 53,
+    "desk_in": 1148051,
+    "desk_out": 343066,
+    "plots": 8
    }
   },
   "plots_v_tries": {
@@ -12714,17 +12712,17 @@
   "plots": [
    {
     "id": "bench:2784861",
-    "title": "Bench Losses Keep Piling Up",
+    "title": "Bench Bleeds On",
     "status": "Building",
-    "text": "Atharva Kshirsagar has now left 244 points on the bench, against a league average of 93. Since GW11's 216, the bench has cost him another 28 points, and the team sheet still hasn't caught up.",
-    "next": "Will the bench ever stop costing him?",
+    "text": "Atharva Kshirsagar's bench losses have climbed from 216 to 244 points, against a league average of 93. The team sheet is still costing him, and the bench keeps filling up.",
+    "next": "Will the next team sheet finally be the right one?",
     "who": [
      2784861
     ],
     "kind": "bench curse",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-30T15:12:43Z",
+    "ts": "2026-12-01T18:36:50Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -12732,17 +12730,17 @@
    },
    {
     "id": "hot:6543415",
-    "title": "9 Weeks and Counting",
+    "title": "Streak Survives Another Dip",
     "status": "Building",
-    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row. A 57 in GW12 bounced back from the 37 in GW11, the lowest score of the streak.",
-    "next": "9 weeks down. How many more?",
+    "text": "Aditya Dalal's run above the league average now stands at 9 weeks, after 57 points in GW12 followed the 37 low of GW11. The streak is alive, but it has been bumpy.",
+    "next": "Can the streak reach 10 weeks?",
     "who": [
      6543415
     ],
     "kind": "hot streak",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-30T15:12:43Z",
+    "ts": "2026-12-01T18:36:50Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -12771,17 +12769,17 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Aryamann Climbs to 4th",
+    "title": "Aryamann Keeps Rising",
     "status": "Heating up",
-    "text": "Aryamann is now 4th, 16 places above where he sat in 20th in GW2. He was 7th in GW10, so the climb has kept coming in the last 2 gameweeks.",
-    "next": "Can he reach the top 3?",
+    "text": "Aryamann has climbed from 20th in GW2 to 4th of 24, and has moved up from 7th to 4th since GW10. The top 3 are now within reach if the climb continues.",
+    "next": "Can Aryamann break into the top 3?",
     "who": [
      3504829
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 12,
-    "ts": "2026-11-30T15:12:43Z",
+    "ts": "2026-12-01T18:36:50Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
@@ -12814,10 +12812,10 @@
    },
    {
     "id": "title",
-    "title": "Sukrut's Lead Narrows",
-    "status": "Heating up",
-    "text": "Sukrut still leads Aditya Dalal by 22, but his lead shrank from 24 this week. He has been top for 4 weeks in this run, and the lead has changed hands 5 times this season.",
-    "next": "Will the 22-point cushion keep shrinking?",
+    "title": "Sukrut Reclaims The Lead",
+    "status": "Building",
+    "text": "Sukrut is back on top, 22 points clear of Aditya Dalal, though the gap has shrunk from 24. Prerana sits third, 25 points off the leader, and the lead has changed hands 5 times this season.",
+    "next": "Sukrut has led for 4 weeks running. Can the run last?",
     "who": [
      3991082,
      6543415
@@ -12825,7 +12823,7 @@
     "kind": "title race",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T15:12:43Z",
+    "ts": "2026-12-01T18:36:50Z",
     "question": "Can anyone stop Sukrut?",
     "line": [
      [
@@ -12850,10 +12848,10 @@
    },
    {
     "id": "chase:5703947",
-    "title": "Arya Closes In",
+    "title": "Arya Keeps Gaining",
     "status": "Heating up",
-    "text": "Arya is now 6 behind Aryan, down from 42 in GW9. The gap has shrunk every gameweek since, and the chase is getting tighter.",
-    "next": "If the gap keeps shrinking, Arya could go past Aryan.",
+    "text": "Arya trails Aryan by 6 points, down from 42 in GW9, 28 in GW10 and 11 in GW11. The chase has tightened every week.",
+    "next": "6 points. Will Arya finish the job?",
     "who": [
      5703947,
      1310155
@@ -12861,7 +12859,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T15:12:43Z",
+    "ts": "2026-12-01T18:36:50Z",
     "question": "Can Arya catch Aryan?",
     "line": [
      [
@@ -12885,10 +12883,10 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-11-30T15:12:43Z",
+  "plots_ts": "2026-12-01T18:36:50Z",
   "plots_key": "12:between",
   "plots_v": 8,
-  "plots_sig": "3988d915093d",
+  "plots_sig": "05f27c746ebb",
   "gaffer_draft": {
    "gw": 12,
    "v": 4,
@@ -12896,37 +12894,37 @@
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "SUKRUT HOLDS ON AS DALAL CHIPS AWAY",
-    "standfirst": "Aditya Dalal's Free Hit landed a share of the week's best score. Sukrut is still on top, but the gap to second is 22 now.",
-    "big_picture": "Sukrut has been alone on top for 4 weeks in a row, since GW9. This week the gap to Aditya Dalal shrank from 24 to 22. Dalal's Free Hit bought the week's best score, yet Sukrut still has a cushion. It is a lead that stays safe only if the chip keeps coming from the other side. Sukrut captained N.Jackson and still scored above average, which is hard to argue with.",
-    "decision_of_the_week": "Atharva Kshirsagar left 28 points on the bench. Haaland's armband won him Captain of the Week, so the wrong 11 wasted a gift.",
-    "one_to_watch": "Aryamann and Anuj are only 7 apart on the Gold spots line. Both are still climbing. If Aryamann keeps his above-average run going, Anuj could be dragged out of the money.",
+    "headline": "THIN ICE FOR SUKRUT AS A FREE HIT SHARES THE WEEK",
+    "standfirst": "Free Hit gave Aditya Dalal the week's top score, but Sukrut still leads by 22 with 4 weeks on top.",
+    "big_picture": "Sukrut has been alone at the top for 4 weeks in a row, and this week the chasers finally nibbled. Aditya Dalal played the Free Hit, shared the week's best score and trimmed the lead to 22. Sukrut captained N.Jackson while 10 managers cashed in on Haaland. The cushion is still there. It is just thinner.",
+    "decision_of_the_week": "Atharva Kshirsagar won Captain of the Week and still lost the week on the bench. 28 points sat out while the armband delivered. Right captain, wrong 11.",
+    "one_to_watch": "The Gold spots line is the fight to watch. Aryamann sits 7 points ahead of Anuj. If Aryamann slips, Anuj could be right on his heels.",
     "winners": [
      {
       "name": "Atharva Singh",
-      "verdict": "Last week the Jackson move came with a hit and looked pricey. This week Muharemović paid it back. Sometimes the tinkering works."
+      "verdict": "Last week's Jackson hit looked like pricey tinkering. This week Muharemović helped pay it back, and the climb sits one point behind Atharva Kshirsagar. Judgement, with a dash of luck."
      },
      {
       "name": "Aarin",
-      "verdict": "4 weeks below average, then Wirtz and the Haaland armband. A real answer at last, though one week is only a start."
+      "verdict": "3 drops in 4 weeks, then Wirtz and the Haaland armband arrived together. Aarin went past Parth. One good week is a pause, not yet a recovery."
      },
      {
       "name": "Rushikesh",
-      "verdict": "Kayode was a private punt nobody else here made, and it landed again. 3 good weeks running, yet 24th has not moved. The climb needs a longer run."
+      "verdict": "Kayode, owned by nobody else here, paid 9. A third week above average, though 24th is still home."
      }
     ],
     "losers": [
      {
       "name": "Nihar",
-      "verdict": "Nihar owned the week's best armband and still finished with the week's lowest score. That is a rare double. Sudev went past on the way up."
+      "verdict": "Won Captain of the Week and still collected the week's lowest score. Sudev went past on the way down. 6 weeks below average is now a pattern, not bad luck."
      },
      {
       "name": "Sahil Phadnis",
-      "verdict": "Konsa cost a -8 and scored 1. A run of good weeks ended on that one decision."
+      "verdict": "Konsa cost a -8 and returned 1 point. 3 weeks above average ended on one reshuffle that backfired."
      },
      {
       "name": "Sahil Gore",
-      "verdict": "Isak at the armband, picked by nobody else, returned 4. The league average was 47, and this week was well short of it."
+      "verdict": "Isak at the armband was a lone pick, and it did not pay. 3 signings in one week could not lift a tough run. Plenty of season left to turn it."
      }
     ]
    },
@@ -12935,7 +12933,7 @@
      "name": "Atharva Singh",
      "rating": 9,
      "points": 54,
-     "line": "3 weeks parked on 12th, then a week that finally moves things.",
+     "line": "Muharemović made last week's hit worth it. Stuck on 12th for 3 weeks, and one point behind the next place up.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -12961,7 +12959,7 @@
      "name": "Aarin",
      "rating": 8,
      "points": 51,
-     "line": "4 weeks below average, then Wirtz. The slump has a crack in it.",
+     "line": "4 weeks below average ended here. Wirtz did the work, and the season's slump finally paused.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -12995,7 +12993,7 @@
      "name": "Rushikesh",
      "rating": 7,
      "points": 53,
-     "line": "Stuck on 24th, yet the private Kayode punt keeps paying. Smug mode engaged.",
+     "line": "3 weeks above average and still 24th. Good form, awful starting position.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13021,7 +13019,7 @@
      "name": "Sujal",
      "rating": 7,
      "points": 49,
-     "line": "Hall, picked by nobody else, scored 10. Hard to argue with that swagger.",
+     "line": "Hall scored for Sujal alone. 3 weeks below average ended with a private winner.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13047,7 +13045,7 @@
      "name": "Aryan",
      "rating": 7,
      "points": 42,
-     "line": "6th place again, and Arya is closing in from behind.",
+     "line": "Haaland's armband paid, yet the week landed below average. Arya sits just 6 behind.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13073,7 +13071,7 @@
      "name": "Aditya Dalal",
      "rating": 6,
      "points": 57,
-     "line": "Free Hit played, a share of the week's best score, and still no ground made on Sukrut.",
+     "line": "9 weeks above average, but the bench left 21 behind. Free Hit deserved better.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13099,7 +13097,7 @@
      "name": "Sukrut",
      "rating": 6,
      "points": 55,
-     "line": "Jackson at the armband was the quiet call. Still top, and still hearing footsteps.",
+     "line": "Jackson at the armband gave less than Haaland. 5 weeks above average keeps the lead alive.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13121,8 +13119,8 @@
      "name": "Anuj",
      "rating": 6,
      "points": 52,
-     "line": "19 points left on the bench.",
-     "plain": true,
+     "line": "Robertson was a solo pick that paid. The bench then undid some of the good work.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -13147,7 +13145,7 @@
      "name": "Pradnyesh",
      "rating": 6,
      "points": 49,
-     "line": "Sold Hall, who then scored for someone else. Stings.",
+     "line": "Sold Hall, who then scored. Still parked in 19th with a sore memory.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13169,7 +13167,7 @@
      "name": "Sudev",
      "rating": 5,
      "points": 54,
-     "line": "Hill and McBurnie rescued a 4th week below average. The bench gave plenty back.",
+     "line": "Hill and McBurnie lifted the week, but 21 benched points took back a lot. Nihar went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13203,8 +13201,8 @@
      "name": "Arya",
      "rating": 5,
      "points": 47,
-     "line": "7th is the highest place of the season so far.",
-     "plain": true,
+     "line": "Triple Captain added just 2. Still, 7th is the season's highest place, and Kalash was passed on the way.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -13233,7 +13231,7 @@
      "name": "Atharva Kshirsagar",
      "rating": 5,
      "points": 45,
-     "line": "Won Captain of the Week and Bench Disaster. Same manager, same week, same story.",
+     "line": "Right captain, wrong 11. 28 benched points is the sting.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13263,7 +13261,7 @@
      "name": "Aryamann",
      "rating": 4,
      "points": 53,
-     "line": "6 weeks above average and a climb to 4th. The Gold spots are the next target.",
+     "line": "6 weeks above average and 4th place, yet the bench cost real points.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13289,7 +13287,7 @@
      "name": "Pruthviraj",
      "rating": 4,
      "points": 52,
-     "line": "Wildcard played, and Ajer, picked by nobody else, scored 14. A neat reward.",
+     "line": "Wildcard week, with Ajer the one nobody else owned. Kalash went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13319,7 +13317,7 @@
      "name": "Aditya Dharap",
      "rating": 4,
      "points": 51,
-     "line": "From 17th to 10th, with 4 good weeks in a row. The comeback is real.",
+     "line": "From 17th in GW9 back to 10th. The comeback has now passed Atharva Kshirsagar.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13349,7 +13347,7 @@
      "name": "Aary",
      "rating": 4,
      "points": 44,
-     "line": "Thiaw, a lone pick again, scored 8. 7 weeks below average, but good taste in a defender.",
+     "line": "Thiaw, owned by Aary alone, scored again. A lone bright spot in a long slide.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13371,7 +13369,7 @@
      "name": "Sahil Gore",
      "rating": 4,
      "points": 38,
-     "line": "4 weeks below average, and a busy transfer week did not fix it.",
+     "line": "4th week running below average, but the climb from 22nd is still there to be made.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13397,7 +13395,7 @@
      "name": "Sahil Phadnis",
      "rating": 4,
      "points": 36,
-     "line": "Konsa cost a -8 and scored 1. A good run ended there.",
+     "line": "A -8 hit bought Konsa. Konsa returned 1. Costly tinkering.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13427,7 +13425,7 @@
      "name": "Nihar",
      "rating": 4,
      "points": 35,
-     "line": "Won Captain of the Week and still got The Doghouse. Sudev went past.",
+     "line": "6 weeks below average and counting. The Haaland armband won a Captain award and still could not rescue it.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -13452,131 +13450,141 @@
    ],
    "editor": [
     {
-     "item": "standfirst",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "Aditya Dalal played the Free Hit and took the week's best score. Sukrut still leads, but only just less comfortably.",
-     "after": "Aditya Dalal's Free Hit landed a share of the week's best score. Sukrut is still on top, but the gap to second is 22 now."
+     "item": "big_picture",
+     "reason": "true: Sukrut's time on top was 2 weeks, not 4 weeks",
+     "before": "Sukrut has been alone at the top for 4 weeks running, and this was the first week the chasers made a dent. Aditya Dalal played a Free Hit, shared the week's best score and took only 2 points off the lead. Sukrut captained N.Jackson for 4 points while Haaland paid 18 to the crowd. The lead is still healthy, but it is no longer comfortable.",
+     "after": "Sukrut has been alone at the top for 4 weeks in a row, and this week the chasers finally nibbled. Aditya Dalal played the Free Hit, shared the week's best score and trimmed the lead to 22. Sukrut captained N.Jackson while 10 managers cashed in on Haaland. The cushion is still there. It is just thinner."
     },
     {
      "item": "decision_of_the_week",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "Atharva Kshirsagar picked the wrong 11 and left 28 points on the bench. That is more than most managers scored in a quiet week. Haaland's armband won Captain of the Week, so the bench threw away a gift.",
-     "after": "Atharva Kshirsagar left 28 points on the bench. Haaland's armband won him Captain of the Week, so the wrong 11 wasted a gift."
+     "before": "Atharva Kshirsagar picked the wrong 11 and left 28 points on the bench, the biggest swing of the week. Even with Haaland captained, the team sheet cost dearly. The armband was right. The selection was not.",
+     "after": "Atharva Kshirsagar won Captain of the Week and still lost the week on the bench. 28 points sat out while the armband delivered. Right captain, wrong 11."
     },
     {
      "item": "winners:1",
-     "reason": "true: 9th to 14th isn't a real move (it was 15th to 14th)",
-     "before": "A slump from 9th to 14th had been the story. Wirtz and the Haaland armband gave the first real answer. One good week is a start, not a recovery.",
-     "after": "4 weeks below average, then Wirtz and the Haaland armband. A real answer at last, though one week is only a start."
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Down in 3 of the last 4 weeks, then Wirtz and the armband arrived together. Aarin went past Parth, and the slump got an interruption. Skill, not yet a recovery.",
+     "after": "3 drops in 4 weeks, then Wirtz and the Haaland armband arrived together. Aarin went past Parth. One good week is a pause, not yet a recovery."
     },
     {
-     "item": "rating:Aditya Dalal",
+     "item": "losers:1",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "9 weeks above average, and the Free Hit did the rest. Still 22 short.",
+     "before": "Konsa came in on a hit and delivered 1 point. A 3-week run above average ended in one expensive reshuffle. The bench held another 14.",
      "after": null,
-     "still": "fresh: copies an example or an earlier line"
+     "still": "numbers: 4 numbers, at most 3; fresh: copies an example or an earlier line"
     },
     {
      "item": "rating:Pradnyesh",
      "reason": "true: numbers not in the sheet ['10']",
-     "before": "Sold Hall, who then scored 10. The one that got away, and it stings.",
-     "after": "Sold Hall, who then scored for someone else. Stings."
+     "before": "Sold Hall, who scored 10. Another week stuck in 19th with a sore memory.",
+     "after": "Sold Hall, who then scored. Still parked in 19th with a sore memory."
     },
     {
      "item": "rating:Arya",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "Highest place of the season, and Triple Captain barely helped. Aryan is now within reach.",
-     "after": null,
-     "still": "fresh: copies an example or an earlier line"
+     "reason": "fresh: copies an example or an earlier line; clear: \"Kalash passed\" reads as if they passed Arya; say \"Passed Kalash\"",
+     "before": "Highest place of the season is 7th. Kalash passed, and Aryan is within reach.",
+     "after": "Triple Captain added just 2. Still, 7th is the season's highest place, and Kalash was passed on the way."
     },
     {
-     "item": "rating:Sahil Gore",
-     "reason": "true: numbers not in the sheet ['3']",
-     "before": "4th week below average. 3 signings in, and still no spark.",
-     "after": "4 weeks below average, and a busy transfer week did not fix it."
+     "item": "rating:Aryamann",
+     "reason": "fresh: \"weeks above average\" is already in 2 other lines; find this manager's own story",
+     "before": "6 weeks above average and 4th place, yet the bench cost real points.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "true: numbers not in the sheet ['2', '20']; numbers: 3 numbers, at most 2"
     },
     {
      "item": "rating:Sahil Phadnis",
      "reason": "numbers: 3 numbers, at most 2",
-     "before": "Konsa cost a -8 and scored 1. A 3-week good run ended with a thud.",
-     "after": "Konsa cost a -8 and scored 1. A good run ended there."
+     "before": "A -8 for Konsa bought 1 point. Costly tinkering, and 16th stays home.",
+     "after": "A -8 hit bought Konsa. Konsa returned 1. Costly tinkering."
     },
     {
      "item": "rating:Nihar",
-     "reason": "fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "6 weeks below average and still going. The slide is past bad luck now.",
-     "after": "Won Captain of the Week and still got The Doghouse. Sudev went past."
+     "reason": "true: 12th to 18th isn't a real move (it was 17th to 18th)",
+     "before": "Slide from 12th to 18th, and the captain's 18 could not stop it.",
+     "after": "6 weeks below average and counting. The Haaland armband won a Captain award and still could not rescue it."
     },
     {
      "item": "rating:Atharva Singh",
-     "reason": "fresh: \"muharemovi\" is already in their verdict above; make a different point",
-     "before": "Sat 12th for 3 weeks. Muharemović might finally be the move that shifts it.",
-     "after": "3 weeks parked on 12th, then a week that finally moves things."
+     "reason": "fresh: \"looked\" is already in their verdict above; make a different point",
+     "before": "Last week's hit looked costly. Muharemović turned it into a quiet week to enjoy.",
+     "after": "Muharemović made last week's hit worth it. Stuck on 12th for 3 weeks, and one point behind the next place up."
     },
     {
      "item": "rating:Aarin",
-     "reason": "fresh: \"haaland\" is already in their verdict above; make a different point",
-     "before": "4 weeks below average, then Wirtz and Haaland. The slump has a crack in it.",
-     "after": "4 weeks below average, then Wirtz. The slump has a crack in it."
+     "reason": "fresh: \"parth\" is already in their verdict above; make a different point",
+     "before": "Slump paused. Wirtz and the armband did the work, and Parth got passed.",
+     "after": "4 weeks below average ended here. Wirtz did the work, and the season's slump finally paused."
     },
     {
      "item": "rating:Rushikesh",
      "reason": "fresh: \"kayode\" is already in their verdict above; make a different point",
-     "before": "Stuck on 24th, yet the private Kayode punt keeps paying. Smug mode engaged.",
-     "after": "(kept: the rewrite was worse)",
-     "still": "numbers: 3 numbers, at most 2; true: a 11-week run against the average isn't right (the real run: 3)"
+     "before": "Kayode landed again, and nobody else owns him. The smug message writes itself.",
+     "after": "3 weeks above average and still 24th. Good form, awful starting position."
     },
     {
-     "item": "winners:0",
-     "reason": "true: 'Tinkering with a point of view' is vague; the Muharemović payback is supported as +7 transfers.",
-     "before": "Last week a hit on the Jackson move looked pricey. This week Muharemović paid it back. Tinkering with a point of view, and the table has stopped sulking.",
-     "after": "Last week the Jackson move came with a hit and looked pricey. This week Muharemović paid it back. Sometimes the tinkering works."
+     "item": "headline",
+     "reason": "fresh: 'Holds on' and 'closes in' repeat stock phrasing from earlier GW headlines like 'Sukrut's Lead Narrows'; reads generic",
+     "before": "SUKRUT HOLDS ON AS DALAL CLOSES IN",
+     "after": "THIN ICE FOR SUKRUT AS A FREE HIT SHARES THE WEEK"
     },
     {
-     "item": "losers:1",
-     "reason": "true: sheet says Konsa scored 1, not that the -8 bought exactly 1 point or that three good weeks preceded it.",
-     "before": "A -8 for Konsa bought exactly 1 point. After 3 good weeks, one hit undid the good work. Costly, and entirely self-inflicted.",
-     "after": "Konsa cost a -8 and scored 1. A run of good weeks ended on that one decision."
+     "item": "one_to_watch",
+     "reason": "true: claims Anuj's bench leaks points and the gap could vanish in one week, which SHEET does not support",
+     "before": "The Gold spots line is the fight to watch: Aryamann sits 7 points ahead of Anuj. If Anuj's bench stops leaking points, that gap could vanish in one week.",
+     "after": "The Gold spots line is the fight to watch. Aryamann sits 7 points ahead of Anuj. If Aryamann slips, Anuj could be right on his heels."
     },
     {
-     "item": "losers:2",
-     "reason": "true: Isak captained for 4 is supported, but 'alone' and 'none lifted the week' are not shown in SHEET.",
-     "before": "Isak at the armband, alone, returned 4. 3 new players came in and none lifted the week. A tough run, and it is not for lack of effort.",
-     "after": "Isak at the armband, picked by nobody else, returned 4. The league average was 47, and this week was well short of it."
+     "item": "winners:2",
+     "reason": "true: 'a habit rather than a fluke' and 'private punt again' overreach; 3 weeks above average is only supported, not a settled habit",
+     "before": "Kayode was a private punt again and paid 9, which is now a habit rather than a fluke. 3 weeks above average, though 24th is still home.",
+     "after": "Kayode, owned by nobody else here, paid 9. A third week above average, though 24th is still home."
     },
     {
      "item": "rating:Aryan",
-     "reason": "true: 'Parked in 6th for weeks' is supported, but 'Wirtz did not help enough' is an unsupported verdict.",
-     "before": "Parked in 6th for weeks, with Arya now closing the gap. Wirtz did not help enough.",
-     "after": "6th place again, and Arya is closing in from behind."
+     "reason": "true: 'Haaland armband paid in full, yet the week still fell short' conflicts with Aryan scoring 42, 5 below average; 'Arya is 6 behind' is accurate but unexpla",
+     "before": "Haaland armband paid in full, yet the week still fell short. Arya is 6 behind.",
+     "after": "Haaland's armband paid, yet the week landed below average. Arya sits just 6 behind."
     },
     {
-     "item": "rating:Anuj",
-     "reason": "true: 'Robertson, a solo pick, delivered 11' is supported, but 'bench wasted a heap of points' understates the 19 pts left on the bench.",
-     "before": "Robertson, a solo pick, delivered 11. The bench then wasted a heap of points.",
+     "item": "rating:Atharva Kshirsagar",
+     "reason": "fun: the 'Wrong 11 again' joke repeats the sheet phrasing without a clear sting about the 28 benched points",
+     "before": "Wrong 11 again. The armband was right and the team sheet was not.",
+     "after": "Right captain, wrong 11. 28 benched points is the sting."
+    },
+    {
+     "item": "rating:Sudev",
+     "reason": "true: says 'the 4-week slump ended' and Nihar went past, but the armband/McBurnie line omits the 21 benched points, the week's real story",
+     "before": "McBurnie, owned by Sudev alone, delivered. Nihar went past and the 4-week slump ended.",
+     "after": "Hill and McBurnie lifted the week, but 21 benched points took back a lot. Nihar went past."
+    },
+    {
+     "item": "rating:Sahil Gore",
+     "reason": "kind: savage tone toward a go_easy manager, 'Guéhi and company need time' mocks the decision while blaming the group, and 'busy transfer window' overstates the ",
+     "before": "Back-to-back sinking weeks despite a busy transfer window. Guéhi and company need time.",
      "after": null,
      "still": "fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Aary",
-     "reason": "fresh: 'good taste in a defender' is a generic stock phrase; also 'a lone pick again' repeats the Thiaw-as-lone-pick idea used elsewhere.",
-     "before": "Thiaw, a lone pick again, scored 8. 7 weeks below average, but good taste in a defender.",
-     "after": "(kept: the rewrite was worse)",
-     "still": "fresh: copies an example or an earlier line"
+     "item": "losers:1",
+     "reason": "second try",
+     "before": "Konsa came in on a hit and delivered 1 point. A 3-week run above average ended in one expensive reshuffle. The bench held another 14.",
+     "after": "Konsa cost a -8 and returned 1 point. 3 weeks above average ended on one reshuffle that backfired."
     },
     {
-     "item": "rating:Aditya Dalal",
+     "item": "rating:Sahil Gore",
      "reason": "second try",
-     "before": "9 weeks above average, and the Free Hit did the rest. Still 22 short.",
-     "after": "Free Hit played, a share of the week's best score, and still no ground made on Sukrut."
+     "before": "Back-to-back sinking weeks despite a busy transfer window. Guéhi and company need time.",
+     "after": "4th week running below average, but the climb from 22nd is still there to be made."
     }
    ],
    "usage": {
-    "in": 57852,
-    "out": 2918,
+    "in": 57977,
+    "out": 3268,
     "calls": 4
    },
-   "sent_back": 18,
+   "sent_back": 19,
    "unknown_names": [],
    "top_3": [
     {
@@ -13603,11 +13611,18 @@
     "Prerana",
     "Shantanu"
    ],
-   "tries": 1,
-   "sig": "3988d915093d",
-   "resigned": false,
+   "tries": 2,
+   "wsig": "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)",
+   "wtries": 0,
+   "wtried": [
+    "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 3)",
+    "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)",
+    "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)"
+   ],
+   "sig": "05f27c746ebb",
+   "resigned": true,
    "bd": "ok",
-   "published": "2026-11-30T15:12:43Z"
+   "published": "2026-12-01T18:36:50Z"
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -13626,7 +13641,8 @@
    "c27a006d358c": 1,
    "16e8795e3e88": 1,
    "3988d915093d": 1,
-   "12:n:3988d915093d": 2
+   "12:n:3988d915093d": 2,
+   "05f27c746ebb": 1
   },
   "gaffer_candidate": {
    "gw": 12,
@@ -14387,6 +14403,159 @@
   },
   "desks": [
    {
+    "headline": "Free Hit hauls 57, Sukrut's lead falls to 22",
+    "text": "**Aditya Dalal** and Prerana shared the week's top score with **57 points** each, Aditya Dalal's Free Hit doing the heavy lifting. Sukrut still leads, but his lead shrank from 24 to **22 points** as Aditya Dalal closed in. Our preview said Palmer blanking would let Aarin pass Parth, and Aarin did.",
+    "you": {
+     "3991082": "Selling Enzo cost you, as he went on to score 6 points for someone else.",
+     "3504829": "Benching Hall cost you 10 points, so Prerana pulled 4 clear of you this week.",
+     "2994764": "Haaland as captain won you Captain of the Week, though benching Slater cost 13 points.",
+     "1310155": "Captaining Haaland won you Captain of the Week, but Anuj gained 10 points on you this week.",
+     "5703947": "Your Triple Captain returned only 6 points, still lifting you a place to 7th.",
+     "8893621": "Your Wildcard hauled 52 points, closing 5 on Arya, now 3 behind them.",
+     "3234443": "Beating Kalash by 18 points this week lifted you to 10th place.",
+     "2784861": "Your 28 bench points were the costly mistake, letting Atharva Singh close 9 points on you.",
+     "5772383": "Your Muharemović armband returned 16 points, keeping you just 1 behind Atharva Kshirsagar.",
+     "1979363": "You climbed to 13th, though Atharva Singh's 54 points kept you 9 behind.",
+     "748886": "You gained 2 points on Sujal to climb to 14th, still 1 behind them.",
+     "4979869": "Your Hill and McBurnie swap added 16 points, the week's best transfer, lifting you to 16th.",
+     "7244060": "Konsa, bought for a -8, returned just 1 point, your week's Transfer Flop.",
+     "5781412": "Haaland as captain won you Captain of the Week, but 35 points left you in the Doghouse.",
+     "4875847": "Selling Hall cost you 10 points, the week's One That Got Away.",
+     "9004622": "Aary outscored you by 6 points this week, though you stay 20 ahead of them.",
+     "3188980": "You gained 6 points on Sahil Gore this week, but Rushikesh is only 3 behind.",
+     "10320954": "Your 53 points ranked 6th best this week, with Aary just 3 ahead of you."
+    },
+    "ts": "2026-12-01T18:36:50Z",
+    "gw": 12,
+    "moment": "gameweek_over",
+    "sig": "111:f:2-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "5703947": 7,
+     "8893621": 8,
+     "224457": 9,
+     "3234443": 10,
+     "2784861": 11,
+     "5772383": 12,
+     "1979363": 13,
+     "748886": 14,
+     "6519111": 15,
+     "7244060": 17,
+     "4979869": 16,
+     "5781412": 18,
+     "4875847": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "9004622": 22,
+     "3188980": 23,
+     "10320954": 24
+    },
+    "totals": {
+     "3991082": 797,
+     "6543415": 775,
+     "8849458": 772,
+     "3504829": 743,
+     "2994764": 736,
+     "1310155": 714,
+     "5703947": 708,
+     "8893621": 705,
+     "224457": 698,
+     "3234443": 693,
+     "2784861": 688,
+     "5772383": 687,
+     "1979363": 678,
+     "748886": 677,
+     "6519111": 665,
+     "7244060": 644,
+     "4979869": 645,
+     "5781412": 637,
+     "4875847": 624,
+     "8824397": 610,
+     "5733897": 587,
+     "9004622": 569,
+     "3188980": 549,
+     "10320954": 546
+    },
+    "ga": {
+     "268": [
+      0,
+      1
+     ],
+     "290": [
+      1,
+      1
+     ],
+     "295": [
+      1,
+      1
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "368": [
+      1,
+      0
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "155": [
+      1,
+      0
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "502": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-01T18:36:50Z",
+    "v": 7,
+    "deadline": "2026-12-01T18:30:00Z"
+   },
+   {
     "headline": "Free Hit ties top score; Sukrut's lead shrinks to 22",
     "text": "Aditya Dalal's **Free Hit** and Prerana both hauled 57, the week's top score. Sukrut still leads, but his lead shrank from 24 to **22 points** as Aditya Dalal closed in. Our preview said Palmer blanking would let Aarin pass Parth, and Aarin did.",
     "you": {
@@ -14999,165 +15168,11 @@
      ]
     },
     "you_full_ts": "2026-11-29T17:42:58Z"
-   },
-   {
-    "headline": "Sukrut's sale of Enzo backfires as he scores",
-    "text": "Sukrut sold Enzo this week, and now **Enzo has scored 6 points** with Shantanu having benched him. Sukrut still leads, but a sale that backfires can cost a top spot if **Haaland**, captained by 10 managers, gets moving at ARS v MCI.",
-    "you": {
-     "3991082": "Your sale of Enzo has backfired, as he has just scored **6 points**.",
-     "6543415": "You sold Haaland this week, and he has now scored 8 points at ARS v MCI.",
-     "8849458": "3 of you benched Konsa, and he is on the pitch now, with you among them.",
-     "3504829": "You benched Hall, who has since scored **10 points** at BHA v NEWC.",
-     "2994764": "You benched Slater, who has scored 13 points at CRY v HUL.",
-     "1310155": "You have passed Pruthviraj today. ARS v MCI is still on for your side.",
-     "5703947": "You have passed Pruthviraj today. Your Triple Captain on N.Jackson is worth 6 points.",
-     "8893621": "Aryan and Arya have both passed you today, with your side still waiting on ARS v MCI.",
-     "224457": "Aditya Dharap passed you today. 5 of your players are still in play.",
-     "3234443": "Haaland scored 8 points on your bench, a painful miss.",
-     "2784861": "You have passed Atharva Singh and Parth today, though McBurnie's 12 points went on your bench.",
-     "5772383": "Atharva Kshirsagar has passed you today, a sting on a day of autosubs.",
-     "748886": "You have passed Parth today. ARS v MCI is still to come for your side.",
-     "1979363": "You have passed Parth today, and Schade's goal is one you share only with Aryamann.",
-     "7244060": "Your -8 hit has paid for itself, with Evanilson's armband bringing 14 points.",
-     "4979869": "You have passed Nihar today. Your new signing McBurnie has scored 12 points at CRY v HUL.",
-     "5781412": "Sudev has passed you today. 4 of your players are still in play.",
-     "4875847": "Selling Haaland this week stings now, after his 8 points at ARS v MCI.",
-     "9004622": "Dubravka didn't play, so autosubs are coming in for your side.",
-     "10320954": "You have passed Aary today. Hall, whom you left on the bench, has scored 10 points.",
-     "3188980": "Rushikesh has passed you today. Rogers' armband is worth 4 points for you."
-    },
-    "ts": "2026-11-29T17:42:58Z",
-    "gw": 12,
-    "moment": "matches_on",
-    "sig": "111:i:1-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "1310155": 6,
-     "5703947": 7,
-     "8893621": 8,
-     "224457": 9,
-     "3234443": 10,
-     "2784861": 11,
-     "5772383": 12,
-     "1979363": 13,
-     "748886": 13,
-     "6519111": 15,
-     "7244060": 16,
-     "4979869": 17,
-     "5781412": 18,
-     "4875847": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "9004622": 22,
-     "10320954": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "3991082": 796,
-     "6543415": 775,
-     "8849458": 770,
-     "3504829": 739,
-     "2994764": 721,
-     "1310155": 709,
-     "5703947": 707,
-     "8893621": 700,
-     "224457": 692,
-     "3234443": 690,
-     "2784861": 685,
-     "5772383": 683,
-     "1979363": 672,
-     "748886": 672,
-     "6519111": 663,
-     "7244060": 651,
-     "4979869": 644,
-     "5781412": 632,
-     "4875847": 624,
-     "8824397": 595,
-     "5733897": 579,
-     "9004622": 564,
-     "10320954": 543,
-     "3188980": 541
-    },
-    "ga": {
-     "268": [
-      0,
-      1
-     ],
-     "290": [
-      1,
-      1
-     ],
-     "295": [
-      1,
-      1
-     ],
-     "53": [
-      0,
-      1
-     ],
-     "68": [
-      1,
-      0
-     ],
-     "79": [
-      0,
-      1
-     ],
-     "87": [
-      1,
-      0
-     ],
-     "88": [
-      0,
-      1
-     ],
-     "346": [
-      1,
-      0
-     ],
-     "94": [
-      1,
-      0
-     ],
-     "366": [
-      0,
-      1
-     ],
-     "368": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "155": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "453": [
-      1,
-      0
-     ],
-     "502": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-11-29T17:42:58Z"
    }
   ],
-  "desk_last_ok": "2026-11-30T11:38:30Z",
+  "desk_last_ok": "2026-12-01T18:36:50Z",
   "desk_day": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "ranks": {
     "3991082": 1,
     "6543415": 2,
@@ -15174,8 +15189,8 @@
     "1979363": 13,
     "748886": 14,
     "6519111": 15,
-    "7244060": 16,
-    "4979869": 17,
+    "7244060": 17,
+    "4979869": 16,
     "5781412": 18,
     "4875847": 19,
     "8824397": 20,
@@ -15188,10 +15203,9 @@
   "verdict_tries": {
    "12:6": 3,
    "12:t:3988d915093d": 1,
-   "12:7": 1
-  },
-  "_replaced_ts": "2026-11-30T10:46:27Z",
-  "plots_recheck": "12:n:3988d915093d"
+   "12:7": 2,
+   "12:t:05f27c746ebb": 1
+  }
  },
  "plot_log": {
   "hot:6543415": [
@@ -15204,10 +15218,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "9 Weeks and Counting",
-    "text": "Aditya Dalal's run above the league average has reached 9 weeks in a row. A 57 in GW12 bounced back from the 37 in GW11, the lowest score of the streak.",
-    "next": "9 weeks down. How many more?"
+    "day": "2026-12-01",
+    "title": "Streak Survives Another Dip",
+    "text": "Aditya Dalal's run above the league average now stands at 9 weeks, after 57 points in GW12 followed the 37 low of GW11. The streak is alive, but it has been bumpy.",
+    "next": "Can the streak reach 10 weeks?"
    }
   ],
   "bench:2784861": [
@@ -15220,10 +15234,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Bench Losses Keep Piling Up",
-    "text": "Atharva Kshirsagar has now left 244 points on the bench, against a league average of 93. Since GW11's 216, the bench has cost him another 28 points, and the team sheet still hasn't caught up.",
-    "next": "Will the bench ever stop costing him?"
+    "day": "2026-12-01",
+    "title": "Bench Bleeds On",
+    "text": "Atharva Kshirsagar's bench losses have climbed from 216 to 244 points, against a league average of 93. The team sheet is still costing him, and the bench keeps filling up.",
+    "next": "Will the next team sheet finally be the right one?"
    }
   ],
   "underdog:3504829": [
@@ -15236,10 +15250,10 @@
    },
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Aryamann Climbs to 4th",
-    "text": "Aryamann is now 4th, 16 places above where he sat in 20th in GW2. He was 7th in GW10, so the climb has kept coming in the last 2 gameweeks.",
-    "next": "Can he reach the top 3?"
+    "day": "2026-12-01",
+    "title": "Aryamann Keeps Rising",
+    "text": "Aryamann has climbed from 20th in GW2 to 4th of 24, and has moved up from 7th to 4th since GW10. The top 3 are now within reach if the climb continues.",
+    "next": "Can Aryamann break into the top 3?"
    }
   ],
   "chase:3234443": [
@@ -15254,10 +15268,10 @@
   "title": [
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Sukrut's Lead Narrows",
-    "text": "Sukrut still leads Aditya Dalal by 22, but his lead shrank from 24 this week. He has been top for 4 weeks in this run, and the lead has changed hands 5 times this season.",
-    "next": "Will the 22-point cushion keep shrinking?"
+    "day": "2026-12-01",
+    "title": "Sukrut Reclaims The Lead",
+    "text": "Sukrut is back on top, 22 points clear of Aditya Dalal, though the gap has shrunk from 24. Prerana sits third, 25 points off the leader, and the lead has changed hands 5 times this season.",
+    "next": "Sukrut has led for 4 weeks running. Can the run last?"
    }
   ],
   "gold": [
@@ -15272,26 +15286,26 @@
   "chase:5703947": [
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Arya Closes In",
-    "text": "Arya is now 6 behind Aryan, down from 42 in GW9. The gap has shrunk every gameweek since, and the chase is getting tighter.",
-    "next": "If the gap keeps shrinking, Arya could go past Aryan."
+    "day": "2026-12-01",
+    "title": "Arya Keeps Gaining",
+    "text": "Arya trails Aryan by 6 points, down from 42 in GW9, 28 in GW10 and 11 in GW11. The chase has tightened every week.",
+    "next": "6 points. Will Arya finish the job?"
    }
   ]
  },
  "share": {
-  "key": "8faa4f3be6d1",
+  "key": "850a025eb2a4",
   "gw": 12,
   "files": {
-   "week": "share/gw12-8faa4f3be6d1-week.png",
-   "motw": "share/gw12-8faa4f3be6d1-motw.png",
-   "captain": "share/gw12-8faa4f3be6d1-captain.png",
-   "genius": "share/gw12-8faa4f3be6d1-genius.png",
-   "bench": "share/gw12-8faa4f3be6d1-bench.png",
-   "flop": "share/gw12-8faa4f3be6d1-flop.png",
-   "gotaway": "share/gw12-8faa4f3be6d1-gotaway.png",
-   "fall": "share/gw12-8faa4f3be6d1-fall.png",
-   "spoon": "share/gw12-8faa4f3be6d1-spoon.png"
+   "week": "share/gw12-850a025eb2a4-week.png",
+   "motw": "share/gw12-850a025eb2a4-motw.png",
+   "captain": "share/gw12-850a025eb2a4-captain.png",
+   "genius": "share/gw12-850a025eb2a4-genius.png",
+   "bench": "share/gw12-850a025eb2a4-bench.png",
+   "flop": "share/gw12-850a025eb2a4-flop.png",
+   "gotaway": "share/gw12-850a025eb2a4-gotaway.png",
+   "fall": "share/gw12-850a025eb2a4-fall.png",
+   "spoon": "share/gw12-850a025eb2a4-spoon.png"
   }
  },
  "moment_imgs": {
@@ -15646,7 +15660,7 @@
    "286": "12:down",
    "268": "12:down",
    "57": "11:up",
-   "565": "11:down",
+   "565": "12:down",
    "40": "12:down",
    "87": "12:up",
    "53": "12:up",
@@ -16482,14 +16496,22 @@
     "el": 268,
     "kind": "surge",
     "net": -25142
+   },
+   {
+    "ts": "2026-12-01T18:36:50Z",
+    "el": 565,
+    "kind": "surge",
+    "net": -25226
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-01T18:09:06Z",
+  "ts": "2026-12-01T18:36:50Z",
   "issues": [],
   "page": [
-   "storyline \"Can anyone stop Sukrut?\": \"Sukrut still leads Aditya Dalal by 22, but his lead shrank from 24 this week.\" has a week score of 24; Aditya Dalal / Sukrut scored 55, 57"
+   "line for Aditya Dalal: \"Your Free Hit hauled 57 points, the joint-best score, and cut 2 points off Sukrut's lead.\" has a gap of 2; the gaps between Aditya Dalal / Sukrut are 22",
+   "briefing for Sahil Phadnis: \"You are 16th on 652 after 36 points, with an 8-point hit taken.\" has a total of 652; Sahil Phadnis are on 644",
+   "briefing for Sudev: \"You are 17th on 645 after 54 points, 7 behind Sahil Phadnis.\" has a gap of 7; the gaps between Sahil Phadnis / Sudev are 1"
   ]
  },
  "phase": "between",
@@ -16930,7 +16952,7 @@
      "pts": {
       "Verbruggen": 2
      },
-     "rank": 16
+     "rank": 17
     }
    },
    "4979869": {
@@ -16970,7 +16992,7 @@
       "McBurnie": 12,
       "Hill": 4
      },
-     "rank": 17
+     "rank": 16
     }
    },
    "4875847": {

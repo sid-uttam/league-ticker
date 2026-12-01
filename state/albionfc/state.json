@@ -10864,9 +10864,9 @@
    "467107": 7,
    "4323427": 8,
    "8560172": 9,
-   "1920699": 10,
-   "1218410": 11,
-   "3692278": 12,
+   "1920699": 12,
+   "1218410": 10,
+   "3692278": 10,
    "1934269": 13,
    "2283156": 14,
    "3138956": 15,
@@ -10903,7 +10903,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-01T18:08:31Z",
+ "updated": "2026-12-01T18:32:23Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -10914,8 +10914,6 @@
    "467107": "You are 7th on 726 after a 41-point week that left 29 on the bench. Watch the chase from Barnaby and keep an eye on your chips.",
    "4323427": "You are 8th on 705. Haaland's armband was yours, but your captain was Haaland and you are inactive, so watch your 21 points gap to James.",
    "8560172": "You are 9th on 700 after a 57-point week. Joe is 5 ahead and Alex Green is 19 behind, so keep an eye on your chip plans.",
-   "1920699": "You are 10th on 681, climbing after a 64-point week that cost you a -4 hit. Watch Alex Whichelo's threat and whether Wirtz keeps paying.",
-   "1218410": "You are 11th on 678, 3 behind Alex Green. Watch Dan's 0-point gap and whether your Haaland captaincy keeps paying.",
    "3692278": "You are 12th on 678, level with Alex Whichelo. Watch the threat from Arsh and whether your Risk Taker style keeps paying.",
    "1934269": "You are 13th on 662 after a 61-point week. Watch Henry's 6-point gap and whether Haaland's armband keeps you in the chase.",
    "2283156": "You are 14th on 656. Watch Arsh's 6-point gap and whether Calvert-Lewin keeps you in the hunt.",
@@ -10933,22 +10931,187 @@
   "ts": "2026-12-01T16:08:32Z",
   "usage": {
    "12": {
-    "in": 320739,
-    "out": 65432,
-    "calls": 28,
+    "in": 346762,
+    "out": 74802,
+    "calls": 32,
     "refreshes": 9,
-    "desks": 3,
-    "desk_in": 70089,
-    "desk_out": 23193,
-    "plots": 2
+    "desks": 4,
+    "desk_in": 92180,
+    "desk_out": 29689,
+    "plots": 3
    }
   },
   "verdict_tries": {
    "12:6": 1,
-   "12:7": 2,
-   "12:t:804cf30d6176": 1
+   "12:7": 3,
+   "12:t:804cf30d6176": 1,
+   "12:t:9f152e837425": 1
   },
   "desks": [
+   {
+    "headline": "Jack takes top spot from Fraser by a single point",
+    "text": "**Tom Preston** won the week with **68 points**, Haaland's armband carrying him to third. **Jack** took top spot from Fraser with 62 points and now sits 1 clear. Stewart's 27 was the week's lowest, dropping him into the Tin Pot spots.",
+    "you": {
+     "1322362": "Taking top spot with a 62-point week, you now sit 1 ahead of Fraser.",
+     "1697954": "Schade scoring 6 after you sold him stung, and Jack's 62 ended your 3 weeks on top.",
+     "4933906": "Your Haaland armband, worth 18, earned Manager of the Week and a climb to third.",
+     "422906": "Tom Preston beat your Free Hit by 17 points; Robertson scoring 11 after you sold him hurt.",
+     "592236": "Benching Ajer, who scored 14, was your costly call, leaving you 45 behind Andrew.",
+     "3686348": "Backing Tavernier with the armband earned you Captain of the Week with 20 points.",
+     "467107": "Bench Disaster: 29 points sat idle, including Ajer's 14, costing you a place.",
+     "1218410": "Your +7 transfer swap earned Transfer Genius, but Dan is still level with you.",
+     "3692278": "Benching Gibbs-White, who scored 13, cost you a chance to pull clear of Alex Whichelo.",
+     "1920699": "Selling Hall, who then scored 10, was costly, but Wirtz's armband lifted you 2 places.",
+     "2283156": "Your +7 transfer swap earned Transfer Genius, leaving Scott 14 behind you.",
+     "3138956": "Henry beat you by 7 points, with Kayode's 9 on your bench a painful reminder.",
+     "308209": "Your Wildcard brought 58 points and a climb to 17th, the week's Rocket.",
+     "8678175": "Tom South's Wildcard run left you 10 behind him, though 46 points kept Cameron at bay.",
+     "4015596": "Free Fall to 20th after the Doghouse: 27 points, the week's lowest, far below average.",
+     "3853476": "Ben's Haaland armband closed in on you, leaving just 1 point between you.",
+     "3904109": "Your Haaland armband, worth 18, lifted you on Tom Jeffries, now just 1 above."
+    },
+    "ts": "2026-12-01T18:32:23Z",
+    "gw": 12,
+    "moment": "gameweek_over",
+    "sig": "111:f:2-2|112:f:0-1|113:f:2-3|114:f:1-1|115:f:1-2|116:f:2-2|117:f:3-0|118:f:0-4|119:f:3-2|120:f:0-2",
+    "ranks": {
+     "1322362": 1,
+     "1697954": 2,
+     "4933906": 3,
+     "422906": 4,
+     "592236": 5,
+     "3686348": 6,
+     "467107": 7,
+     "4323427": 8,
+     "8560172": 9,
+     "1920699": 12,
+     "1218410": 10,
+     "3692278": 10,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "7066228": 16,
+     "308209": 17,
+     "8678175": 18,
+     "6848931": 19,
+     "4015596": 20,
+     "3853476": 21,
+     "3904109": 22
+    },
+    "totals": {
+     "1322362": 797,
+     "1697954": 796,
+     "4933906": 791,
+     "422906": 785,
+     "592236": 740,
+     "3686348": 732,
+     "467107": 726,
+     "4323427": 705,
+     "8560172": 700,
+     "1920699": 677,
+     "1218410": 678,
+     "3692278": 678,
+     "1934269": 662,
+     "2283156": 656,
+     "3138956": 642,
+     "7066228": 627,
+     "308209": 621,
+     "8678175": 611,
+     "6848931": 608,
+     "4015596": 603,
+     "3853476": 591,
+     "3904109": 590
+    },
+    "ga": {
+     "290": [
+      1,
+      1
+     ],
+     "305": [
+      1,
+      0
+     ],
+     "53": [
+      0,
+      1
+     ],
+     "316": [
+      1,
+      0
+     ],
+     "68": [
+      1,
+      0
+     ],
+     "79": [
+      0,
+      1
+     ],
+     "591": [
+      0,
+      1
+     ],
+     "338": [
+      0,
+      1
+     ],
+     "87": [
+      1,
+      0
+     ],
+     "88": [
+      0,
+      1
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "94": [
+      1,
+      0
+     ],
+     "366": [
+      0,
+      1
+     ],
+     "368": [
+      1,
+      0
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "453": [
+      1,
+      0
+     ],
+     "201": [
+      0,
+      1
+     ],
+     "480": [
+      2,
+      0
+     ],
+     "236": [
+      0,
+      1
+     ],
+     "502": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-01T18:32:23Z",
+    "v": 7,
+    "deadline": "2026-12-01T18:30:00Z"
+   },
    {
     "headline": "Jack snatches top spot; Tom Preston takes the week",
     "text": "**Jack** took top spot with 62 points, passing Fraser, now 1 point behind. **Tom Preston** won the week with **68 points**, lifting him to third, while Stewart's 27 dropped him into Tin Pot trouble. Just 1 point separates the top 2.",
@@ -11279,7 +11442,7 @@
    }
   ],
   "desk_day": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "ranks": {
     "1322362": 1,
     "1697954": 2,
@@ -11305,17 +11468,17 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-11-30T14:59:30Z",
+  "desk_last_ok": "2026-12-01T18:32:23Z",
   "plots_v_tries": {
    "8": 1
   },
   "plots": [
    {
     "id": "title",
-    "title": "Jack Reclaims the Summit",
+    "title": "Jack Reclaims the Crown",
     "status": "Twist",
-    "text": "Jack has moved back on top, leading Fraser 797 to 796 after Fraser's 3-week reign. The crown has changed hands 7 times this season, and Tom Preston sits 6 points behind the leader.",
-    "next": "Who can hold the crown past GW12?",
+    "text": "Jack has overturned Fraser's lead, going 1 ahead of him at 797 to 796 after trailing by 11 last week. The lead has now changed hands 7 times this season, and Fraser's 3 weeks at the top are his longest run.",
+    "next": "Can Fraser take the top spot back before the season ends?",
     "who": [
      1322362,
      1697954
@@ -11323,7 +11486,7 @@
     "kind": "title race",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T14:59:30Z",
+    "ts": "2026-12-01T18:32:23Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -11349,16 +11512,16 @@
    {
     "id": "underdog:1697954",
     "title": "Fraser's Remarkable Climb",
-    "status": "Twist",
-    "text": "Fraser has risen from a worst of 20th in GW1 to 2nd, climbing 18 places. He topped the table in GW9 and GW11 before slipping to 2nd this week.",
-    "next": "If Fraser holds the top 3, the title race stays hot.",
+    "status": "Heating up",
+    "text": "Fraser has climbed 18 places from his worst finish of 20th in GW1, and now sits second of 22. He held first for 3 weeks in GW9 to GW11 before slipping to second.",
+    "next": "Could he return to the summit and this time stay there?",
     "who": [
      1697954
     ],
     "kind": "underdog",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T14:59:30Z",
+    "ts": "2026-12-01T18:32:23Z",
     "question": "How high can Fraser go?",
     "line": [
      [
@@ -11391,11 +11554,10 @@
    },
    {
     "id": "chase:4933906",
-    "title": "Tom keeps closing in",
-    "status": "Building",
-    "text": "Tom Preston has cut Fraser's lead from 52 in GW9 to just 5 now, shrinking every week. Tom sits third, 6 points behind Jack.",
-    "next": "Does Tom Preston finally get past Fraser?",
-    "kept": true,
+    "title": "The Gap Keeps Shrinking",
+    "status": "Heating up",
+    "text": "Tom Preston's deficit to Fraser has fallen from 52 in GW9 to just 5 in GW12. He is now the closest chaser to the top 2.",
+    "next": "5 points. That's all.",
     "who": [
      4933906,
      1697954
@@ -11403,7 +11565,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T14:59:30Z",
+    "ts": "2026-12-01T18:32:23Z",
     "question": "Can Tom Preston catch Fraser?",
     "line": [
      [
@@ -11428,17 +11590,17 @@
    },
    {
     "id": "hot:1322362",
-    "title": "Jack's 6-Week Streak",
-    "status": "Heating up",
-    "text": "Jack has now been above the league average for 6 weeks in a row, scoring 62 this week. GW11's 37 was the lowest dip in the run, yet the streak survived.",
-    "next": "Can the streak reach a 7th week?",
+    "title": "Jack's Streak Survives a Dip",
+    "status": "Building",
+    "text": "Jack has been above the league average for 6 weeks in a row, scoring 62 in GW12. A 37 in GW11 threatened the run, but he bounced back quickly.",
+    "next": "Was that 37 just a blip, or the start of a fade?",
     "who": [
      1322362
     ],
     "kind": "hot streak",
     "episode": 1,
     "gw": 12,
-    "ts": "2026-11-30T14:59:30Z",
+    "ts": "2026-12-01T18:32:23Z",
     "question": "How long can Jack stay hot?",
     "line": [
      [
@@ -11464,12 +11626,48 @@
     ],
     "since": 12,
     "streak": 6
+   },
+   {
+    "id": "rivalry:1218410-3692278",
+    "title": "Level Pegging at the Top",
+    "status": "Heating up",
+    "text": "Alex Whichelo and Dan are level on points after Dan led by 6 in GW10 and Alex led by 1 in GW11. They have swapped places 5 times this season.",
+    "next": "Who blinks first now that the scores are level?",
+    "who": [
+     1218410,
+     3692278
+    ],
+    "kind": "rivalry",
+    "episode": 1,
+    "gw": 12,
+    "ts": "2026-12-01T18:32:23Z",
+    "question": "Alex Whichelo v Dan: who blinks first?",
+    "line": [
+     [
+      "GW9",
+      "Dan +1"
+     ],
+     [
+      "GW10",
+      "Dan +6"
+     ],
+     [
+      "GW11",
+      "Alex +1"
+     ],
+     [
+      "GW12",
+      "level"
+     ]
+    ],
+    "since": 12,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-11-30T14:59:30Z",
+  "plots_ts": "2026-12-01T18:32:23Z",
   "plots_key": "12:between",
   "plots_v": 8,
-  "plots_sig": "804cf30d6176",
+  "plots_sig": "9f152e837425",
   "column": {
    "headline": "Jack holds on by a point as Tom Preston's Haaland armband rolls on",
    "text": "Jack took top spot with 62 and sits 1 point clear of Fraser, who finished 50 on the night. Tom Preston was the week's standout with 68, carried by Haaland's armband, which returned 18 for him and lifted him to 3rd. The Haaland story keeps running: 9 managers captained him and returned 9 points, while 6 rebels ignored the armband altogether. Isak blanked as captain for Jack and Fraser, a reminder that armbands can backfire. Stewart's 27 dropped him into the Tin Pot spots, with Tom Jeffries just 12 back.",
@@ -11532,9 +11730,9 @@
     ]
    }
   ],
-  "_replaced_ts": "2026-11-30T11:35:51Z",
   "plots_sig_tries": {
-   "804cf30d6176": 1
+   "804cf30d6176": 1,
+   "9f152e837425": 1
   },
   "gaffer_draft": {
    "gw": 12,
@@ -11543,37 +11741,37 @@
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "Jack back on top, Fraser's reign ends",
-    "standfirst": "Jack takes the lead by a single point, ending Fraser's 3-week stay at the top, while Tom Preston wins the week.",
-    "big_picture": "Fraser was alone at the top from GW9. Jack sat second for 3 weeks, 6 weeks above average, and waited. This week he went past Fraser, and the lead is 1 point. Fraser scored exactly the league average and that was enough to lose the crown. Jack was last first in GW8, and now the title race is 2 names deep.",
-    "decision_of_the_week": "James picked the wrong 11. The armband on N.Jackson, which nobody else shared, made it worse. Barnaby went past him, so selection cost him a place too.",
-    "one_to_watch": "Jack leads Fraser by 1 point. Jack has been above average for 6 weeks running, so Fraser has a fight on. Tom Preston is lurking in 3rd and could join in.",
+    "headline": "JACK TAKES THE CROWN BACK BY A SINGLE POINT",
+    "standfirst": "",
+    "big_picture": "Jack: Back on top: alone in 1st again, last there in GW8. Fraser: Lost top spot this week after 3 weeks alone at the top (from GW9), now 2nd.",
+    "decision_of_the_week": "James picked the wrong 11 and left 29 points on the bench, the most in the league. He slid to 7th, with Barnaby 6 ahead.",
+    "one_to_watch": "Jack and Fraser are 1 point apart. Fraser brought in Wirtz and Trafford, so the crown could change hands again. Tom Preston is 6 back and watching.",
     "winners": [
      {
       "name": "Jack",
-      "verdict": "Manzambi got 9 and nobody else had him. That kind of differential wins title races. Jack is back on top after last leading in GW8."
+      "verdict": "Manzambi, a player nobody else here owned, gave Jack 9 points. The armband on Isak did little, so this was a differentiator win. Skill, with a touch of nerve."
      },
      {
       "name": "Tom Preston",
-      "verdict": "Passed Andrew on the way to a season-high 3rd. Outscored Fraser in 7 of 12 weeks, so this chase has history."
+      "verdict": "Third place is the best of Tom's season. Fraser is 5 ahead, and Tom has outscored him in 7 of 12 weeks. The chase looks real."
      },
      {
       "name": "Alex Green",
-      "verdict": "Sold Hall, who then scored 10. Still passed Alex Whichelo and Dan on the way up. The -4 paid off, though it could have been even better."
+      "verdict": "Sold Hall, who then scored 10, and still finished up 2 places. The hit stung but the Wirtz move softened it."
      }
     ],
     "losers": [
      {
       "name": "Stewart",
-      "verdict": "Tom South, Ade and Cameron all went past in one week. A tough one after reaching 17th last week. The Isak armband did not help, and brighter days are close."
+      "verdict": "The week's lowest score, and Tom South, Ade and Cameron all went past him. A bruising one, so go gently."
      },
      {
       "name": "James",
-      "verdict": "Passed by Barnaby, with 29 points sat on the bench. Picking the wrong 11 is how a 4th-place run becomes 7th."
+      "verdict": "3 weeks below average, with a slide from 4th to 7th. Barnaby went past him this week. Captaining N.Jackson alone is a lonely road."
      },
      {
       "name": "Scott",
-      "verdict": "Stuck in the 14th-15th zone for a month. The De Cuyper armband was a lone punt that went nowhere. Wirtz came in, but it was not enough to climb."
+      "verdict": "Scott was the only one to captain De Cuyper, and it returned 4. Wirtz arrived but 11 points sat on the bench."
      }
     ]
    },
@@ -11582,7 +11780,7 @@
      "name": "Jack",
      "rating": 9,
      "points": 62,
-     "line": "Back on top after Fraser's reign. Fraser went past in GW9, Jack took it back.",
+     "line": "6 weeks above average and a differentiator that landed. The crown is back.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11616,7 +11814,7 @@
      "name": "Tom Preston",
      "rating": 8,
      "points": 68,
-     "line": "Climbed past Andrew into 3rd, the best spot all season. Fraser can hear it.",
+     "line": "5th, then 4th, 4th, now 3rd. A quiet climb that has got loud.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11650,7 +11848,7 @@
      "name": "Alex Green",
      "rating": 8,
      "points": 64,
-     "line": "Passed Alex Whichelo and Dan. The 10th place is the best since the GW3 hole.",
+     "line": "Passed Alex Whichelo and Dan. The Hall miss stung, the Wirtz move soothed.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11684,8 +11882,8 @@
      "name": "Tom South",
      "rating": 7,
      "points": 58,
-     "line": "17th is the highest place of the season so far.",
-     "plain": true,
+     "line": "Wildcard played, and 17th is the best spot of the season. The reshuffle looks sensible.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -11714,7 +11912,7 @@
      "name": "Barnaby",
      "rating": 7,
      "points": 54,
-     "line": "Tavernier got the armband from Barnaby alone. Passed James and earned the award.",
+     "line": "Only Barnaby backed Tavernier. The armband paid and James got passed.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11744,7 +11942,7 @@
      "name": "Ben",
      "rating": 7,
      "points": 54,
-     "line": "A 5-week run below average is over. Tom Jeffries is now just 1 point away.",
+     "line": "A 5-week run below average is over. Still 22nd, but the mood should lift.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11766,7 +11964,7 @@
      "name": "Hector",
      "rating": 7,
      "points": 53,
-     "line": "Above average for 6 weeks running. Wirtz came in, though the bench stayed costly.",
+     "line": "6 weeks above average, and the Haaland armband did its job. The bench cost plenty.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11796,7 +11994,7 @@
      "name": "Alex Whichelo",
      "rating": 7,
      "points": 49,
-     "line": "Won Transfer Genius with Wirtz. Alex Green went past, which spoils it a little.",
+     "line": "Transfer Genius for the Wirtz switch. Alex Green went past anyway.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11826,7 +12024,7 @@
      "name": "Henry",
      "rating": 6,
      "points": 48,
-     "line": "Won Transfer Genius with Calvert-Lewin. Arsh went past, so the swap is not enough yet.",
+     "line": "Calvert-Lewin was a sound swap. Arsh went past anyway.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11860,7 +12058,7 @@
      "name": "Ade",
      "rating": 5,
      "points": 46,
-     "line": "Down to 21st by GW10, now 18th. Passed Stewart, and the recovery has started.",
+     "line": "Down to 21st by GW10, now 18th. The comeback is real but unfinished.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11886,8 +12084,8 @@
      "name": "Fraser",
      "rating": 4,
      "points": 50,
-     "line": "3 weeks alone on top, then a week with nothing to show. Jack went past.",
-     "plain": false,
+     "line": "Lost top spot this week after 3 weeks alone at the top (from GW9), now 2nd.",
+     "plain": true,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -11920,7 +12118,7 @@
      "name": "Tom Jeffries",
      "rating": 4,
      "points": 39,
-     "line": "12 points on the bench, and 21st again. Chip away at that first.",
+     "line": "Stuck around 21st again. The bench held 12 points.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11946,7 +12144,7 @@
      "name": "Andrew",
      "rating": 3,
      "points": 51,
-     "line": "Free Hit week with a big bench. Tom Preston went past him.",
+     "line": "The Free Hit left plenty on the bench, and Tom Preston went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -11976,7 +12174,7 @@
      "name": "Dan",
      "rating": 3,
      "points": 50,
-     "line": "Groß got the armband and 4 points. Alex Green went past, and 21 sat on the bench.",
+     "line": "Groß as captain gave 4 and the bench held 21. Alex Green went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -12006,7 +12204,7 @@
      "name": "Scott",
      "rating": 3,
      "points": 41,
-     "line": "Parked in 14th and 15th for weeks. Henry, 14 points ahead, looks far away.",
+     "line": "Sitting 15th, 14 points behind Henry. The chase needs a better armband.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -12040,7 +12238,7 @@
      "name": "James",
      "rating": 2,
      "points": 41,
-     "line": "Down a place every week for a month. Bench Disaster is the latest sting.",
+     "line": "Slid from 4th to 7th in 4 weeks. The bench is the problem.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -12070,7 +12268,7 @@
      "name": "Stewart",
      "rating": 1,
      "points": 27,
-     "line": "Tom South, Ade and Cameron all went past. 17th last week now feels distant.",
+     "line": "A tough week, and Cameron, Ade and Tom South all went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -12095,173 +12293,161 @@
    ],
    "editor": [
     {
-     "item": "winners:1",
-     "reason": "numbers: 4 numbers, at most 3; clear: \"A season-high 3rd, with Andrew passed\" reads as if they passed Tom Preston; say \"Passed Andrew\"",
-     "before": "A season-high 3rd, with Andrew passed on the way. Outscored Fraser in 7 of 12 weeks, so the chase is real. Still left 21 points on the bench, which is the only grumble.",
+     "item": "standfirst",
+     "reason": "true: Jack's time on top was 1 week or 5 weeks, not 3 weeks",
+     "before": "Jack is back on top by 1 point after Fraser's 3-week reign, and Tom Preston is lurking behind them both.",
      "after": null,
-     "still": "numbers: 4 numbers, at most 3"
+     "still": "true: Jack's time on top was 1 week or 5 weeks, not 3 weeks"
+    },
+    {
+     "item": "big_picture",
+     "reason": "true: Jack's time on top was 1 week or 5 weeks, not 6 weeks",
+     "before": "Fraser had 3 weeks alone at the top and looked settled. Then he scored exactly the league average, and Jack went past him. Jack was last in 1st in GW8, and 6 weeks above average got him back. One point separates them. Tom Preston is 6 behind the leader and has cut Fraser's lead every week since GW9.",
+     "after": null,
+     "still": "true: Jack's time on top was 1 week or 5 weeks, not 6 weeks"
     },
     {
      "item": "rating:Tom Preston",
+     "reason": "true: \"twice\" hides a number the sheet can't confirm; use the digit",
+     "before": "5th, then 4th twice, now 3rd. A quiet climb that has got loud.",
+     "after": "5th, then 4th, 4th, now 3rd. A quiet climb that has got loud."
+    },
+    {
+     "item": "rating:Tom South",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "Season-high 3rd and the week's best score. The chase is no longer a bluff.",
-     "after": null,
-     "still": "fresh: copies an example or an earlier line"
+     "before": "Highest place of the season, and the Wildcard looks like a plan.",
+     "after": "Wildcard played, and 17th is the best spot of the season. The reshuffle looks sensible."
     },
     {
      "item": "rating:Ade",
      "reason": "true: 12th to 21st isn't a real move (it was 18th to 18th)",
-     "before": "From 12th to 21st and back up to 18th. The comeback is on.",
-     "after": "Down to 21st by GW10, now 18th. Passed Stewart, and the recovery has started."
+     "before": "From 12th to 21st and back up to 18th. Comeback still under construction.",
+     "after": null,
+     "still": "numbers: 3 numbers, at most 2"
     },
     {
      "item": "rating:Fraser",
      "reason": "true: a 3-week run against the average isn't right (there's no run of 3+ weeks)",
-     "before": "3 weeks on top, then average. The crown slipped by one point.",
-     "after": "3 weeks alone on top, then a week with nothing to show. Jack went past."
-    },
-    {
-     "item": "decision_of_the_week",
-     "reason": "fresh: repeats 29 from losers:1; say something new",
-     "before": "James picked the wrong 11 and left 29 points on the bench. That is the biggest swing in the league this week. A selection error, not bad luck. The bench was the story.",
-     "after": "James picked the wrong 11. The armband on N.Jackson, which nobody else shared, made it worse. Barnaby went past him, so selection cost him a place too."
-    },
-    {
-     "item": "one_to_watch",
-     "reason": "fresh: repeats 12 from winners:1; say something new",
-     "before": "Jack leads Fraser by 1 point. Fraser has outscored Jack in 5 of 12 weeks, so it could flip again next week. Tom Preston is only 6 behind the leader and could join the fight.",
-     "after": "Jack leads Fraser by 1 point. Jack has been above average for 6 weeks running, so Fraser has a fight on. Tom Preston is lurking in 3rd and could join in."
+     "before": "3 weeks on top, then a perfectly average score. Footsteps became a overtaking.",
+     "after": null,
+     "still": "true: a 3-week run against the average isn't right (there's no run of 3+ weeks)"
     },
     {
      "item": "rating:Jack",
-     "reason": "fresh: \"manzambi\" is already in their verdict above; make a different point",
-     "before": "Manzambi was the secret weapon. Nobody else had him, and it showed.",
-     "after": "Back on top after Fraser's reign. Fraser went past in GW9, Jack took it back."
+     "reason": "fresh: \"differentiator\" is already in their verdict above; make a different point",
+     "before": "6 weeks above average and a differentiator that landed. The crown is back.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "true: Jack's time on top was 1 week or 5 weeks, not 6 weeks"
     },
     {
      "item": "rating:Alex Green",
-     "reason": "fresh: \"scored\" is already in their verdict above; make a different point",
-     "before": "Sold Hall, who scored 10. Still climbed, so the gamble mostly worked.",
-     "after": "Passed Alex Whichelo and Dan. The 10th place is the best since the GW3 hole."
+     "reason": "fresh: \"still\" is already in their verdict above; make a different point",
+     "before": "Sold Hall, watched Hall score 10, and still climbed. Brave hit, mostly justified.",
+     "after": "Passed Alex Whichelo and Dan. The Hall miss stung, the Wirtz move soothed."
     },
     {
      "item": "rating:Scott",
-     "reason": "fresh: \"month\" is already in their verdict above; make a different point",
-     "before": "Stuck in the same zone for a month. Needs a different plan.",
-     "after": "Parked in 14th and 15th for weeks. Henry, 14 points ahead, looks far away."
+     "reason": "fresh: \"cuyper\" is already in their verdict above; make a different point",
+     "before": "Lone De Cuyper armband and no reward. 15th is where it stays.",
+     "after": "Sitting 15th, 14 points behind Henry. The chase needs a better armband."
     },
     {
-     "item": "rating:Stewart",
-     "reason": "fresh: \"brighter\" is already in their verdict above; make a different point",
-     "before": "Worst week of the season so far. Brighter days are close.",
-     "after": "Tom South, Ade and Cameron all went past. 17th last week now feels distant."
+     "item": "decision_of_the_week",
+     "reason": "true: 'the most in the league' is supported (29 is highest); 'outweighs most of this week's transfer gains' is unsupported.",
+     "before": "James picked the wrong 11 and left 29 points on the bench, the most in the league. That alone outweighs most of this week's transfer gains. The gap to Barnaby was 6.",
+     "after": "James picked the wrong 11 and left 29 points on the bench, the most in the league. He slid to 7th, with Barnaby 6 ahead."
     },
     {
-     "item": "winners:0",
-     "reason": "true: SHEET says Manzambi scored 9, but 'nobody else in the league had him' is supported; 'looks like skill' is opinion, fine. fun: none",
-     "before": "Started Manzambi, who got 9. Nobody else in the league had him. That is the sort of differential that wins a title race, and it looks like skill.",
-     "after": "Manzambi got 9 and nobody else had him. That kind of differential wins title races. Jack is back on top after last leading in GW8."
-    },
-    {
-     "item": "losers:1",
-     "reason": "true: 'Down from 4th to 7th across 4 weeks' is unsupported; SHEET shows James's last 4 weeks as 4th to 7th, but 'Barnaby went past this week' is supported; 'sti",
-     "before": "Down from 4th to 7th across 4 weeks, and Barnaby went past this week. The bench held 29 points, which is the sort of selection error that stings all week.",
-     "after": null,
-     "still": "fresh: copies an example or an earlier line"
-    },
-    {
-     "item": "rating:Tom South",
-     "reason": "true: 'season-high 17th' is supported, but 'reset looks smart so far' is opinion, fine. kind: none",
-     "before": "Wildcard played, and a season-high 17th. The reset looks smart so far.",
-     "after": null,
-     "still": "clear: \"Wildcard played, then Ade and Stewart passed\" reads as if they passed Tom South; say \"Passed Ade and Stewart\""
-    },
-    {
-     "item": "rating:Barnaby",
-     "reason": "true: 'nobody else dared' is supported (only he backed Tavernier); 'earned its award' is supported. fun: none",
-     "before": "Tavernier armband, and nobody else dared. A captaincy call that earned its award.",
-     "after": "Tavernier got the armband from Barnaby alone. Passed James and earned the award."
-    },
-    {
-     "item": "rating:Ben",
-     "reason": "true: 'Davis was the quiet pick that helped' is unsupported; SHEET says Davis was started by nobody else, not that he helped Ben's total.",
-     "before": "5 weeks below average ended. Davis was the quiet pick that helped.",
-     "after": "A 5-week run below average is over. Tom Jeffries is now just 1 point away."
-    },
-    {
-     "item": "rating:Hector",
-     "reason": "true: '6 weeks above average and still going' is supported; 'quiet, steady' is opinion. fresh: none",
-     "before": "6 weeks above average and still going. Quiet, steady, 23 points left on the bench.",
-     "after": "Above average for 6 weeks running. Wirtz came in, though the bench stayed costly."
-    },
-    {
-     "item": "rating:Alex Whichelo",
-     "reason": "true: 'Alex Green went past, but the week was fine' is supported, but 'Wirtz was a smart transfer' is unsupported as a claim about outcome; fun: none",
-     "before": "Wirtz was a smart transfer. Alex Green went past, but the week was fine.",
-     "after": "Won Transfer Genius with Wirtz. Alex Green went past, which spoils it a little."
-    },
-    {
-     "item": "rating:Henry",
-     "reason": "true: 'Calvert-Lewin came in well' is unsupported; SHEET only gives the transfer as +7. important: none",
-     "before": "Calvert-Lewin came in well. Arsh went past, which stings a little.",
-     "after": "Won Transfer Genius with Calvert-Lewin. Arsh went past, so the swap is not enough yet."
-    },
-    {
-     "item": "rating:Tom Jeffries",
-     "reason": "true: 'Stuck near the foot of the table again' is supported, but 'again' is not shown; SHEET shows only the last 4 weeks at 19th to 21st, so 'again' is partly s",
-     "before": "Stuck near the foot of the table again, with 12 points on the bench.",
-     "after": null,
-     "still": "true: numbers not in the sheet ['3']; numbers: 4 numbers, at most 2; fresh: copies an example or an earlier line"
-    },
-    {
-     "item": "rating:Andrew",
-     "reason": "true: 'The chip did not pay off' is unsupported; SHEET does not show the chip's result in total, only 27 points on the bench.",
-     "before": "Free Hit played and 27 points sat on the bench. The chip did not pay off.",
-     "after": "Free Hit week with a big bench. Tom Preston went past him."
-    },
-    {
-     "item": "rating:Dan",
-     "reason": "true: 'Groß armband flopped' is supported (4 points, Groß got 4); 'Alex Green went past' is supported. kind: none",
-     "before": "Groß armband flopped. Alex Green went past, and 21 points sat unused.",
-     "after": "Groß got the armband and 4 points. Alex Green went past, and 21 sat on the bench."
-    },
-    {
-     "item": "rating:James",
-     "reason": "true: '4 weeks of sliding' is unsupported; SHEET shows last 4 weeks as 4th to 7th, which is sliding, but 'Bench Disaster is the latest chapter' is supported. fr",
-     "before": "4 weeks of sliding, and Bench Disaster is the latest chapter.",
-     "after": "Down a place every week for a month. Bench Disaster is the latest sting."
+     "item": "one_to_watch",
+     "reason": "true: 'Wirtz and Trafford moves' and 'Tom Preston is only 6 back' are supported; 'could change hands again' is a claim about the future, acceptable as speculati",
+     "before": "Jack and Fraser are 1 point apart. If Fraser's Wirtz and Trafford moves land next week, the crown could change hands again. Tom Preston is only 6 back.",
+     "after": "Jack and Fraser are 1 point apart. Fraser brought in Wirtz and Trafford, so the crown could change hands again. Tom Preston is 6 back and watching."
     },
     {
      "item": "winners:1",
-     "reason": "second try",
-     "before": "A season-high 3rd, with Andrew passed on the way. Outscored Fraser in 7 of 12 weeks, so the chase is real. Still left 21 points on the bench, which is the only grumble.",
-     "after": "Passed Andrew on the way to a season-high 3rd. Outscored Fraser in 7 of 12 weeks, so this chase has history."
+     "reason": "fresh: 'the highest place of Tom's season' repeats the 'Tom keeps closing in' tone without a sting; also 'the best score' is a stats-sheet restatement.",
+     "before": "Third is the highest place of Tom's season, and the week's best score put him there. Outscored Fraser in 7 of 12 weeks, so the chase is real.",
+     "after": "Third place is the best of Tom's season. Fraser is 5 ahead, and Tom has outscored him in 7 of 12 weeks. The chase looks real."
     },
     {
-     "item": "rating:Tom Preston",
-     "reason": "second try",
-     "before": "Season-high 3rd and the week's best score. The chase is no longer a bluff.",
-     "after": "Climbed past Andrew into 3rd, the best spot all season. Fraser can hear it."
+     "item": "winners:2",
+     "reason": "true: '2 of those transfers paid' is not in SHEET; sheet only shows Alex Green's +5 transfers and a 10-point miss.",
+     "before": "Sold Hall, who then scored 10, and still finished the week up 2 places. 2 of those transfers paid. The hit looks smarter now.",
+     "after": "Sold Hall, who then scored 10, and still finished up 2 places. The hit stung but the Wirtz move softened it."
     },
     {
-     "item": "losers:1",
-     "reason": "second try",
-     "before": "Down from 4th to 7th across 4 weeks, and Barnaby went past this week. The bench held 29 points, which is the sort of selection error that stings all week.",
-     "after": "Passed by Barnaby, with 29 points sat on the bench. Picking the wrong 11 is how a 4th-place run becomes 7th."
+     "item": "losers:0",
+     "reason": "true: '17th last week' is not supported; SHEET shows Stewart's season best as 17th in GW11, not last week.",
+     "before": "The season's lowest score, and 3 managers went past him. A rough one, but 17th last week shows the ceiling is higher than this.",
+     "after": "The week's lowest score, and Tom South, Ade and Cameron all went past him. A bruising one, so go gently."
+    },
+    {
+     "item": "losers:2",
+     "reason": "true: 'Stuck around 15th' is supported by 14th-15th; 'Wirtz arrived but the points stayed on the bench' is unsupported as 'Wirtz arrived' is in the sheet for Sc",
+     "before": "Scott was the only one to captain De Cuyper, and it returned 4. Wirtz arrived but the points stayed on the bench. Stuck around 15th.",
+     "after": "Scott was the only one to captain De Cuyper, and it returned 4. Wirtz arrived but 11 points sat on the bench."
+    },
+    {
+     "item": "rating:Ben",
+     "reason": "true: '22nd' is supported; 'the mood should lift' is speculation, acceptable.",
+     "before": "A 5-week run below average is over. Still 22nd, but the mood should lift.",
+     "after": "A 5-week run below average is over. Still 22nd, but the mood should lift."
+    },
+    {
+     "item": "rating:Hector",
+     "reason": "true: 'Haaland armband did its job' is supported; 'Bench cost plenty' is supported (23 points).",
+     "before": "6 weeks above average, and the Haaland armband did its job. Bench cost plenty.",
+     "after": "6 weeks above average, and the Haaland armband did its job. The bench cost plenty."
+    },
+    {
+     "item": "rating:Alex Whichelo",
+     "reason": "true: 'Level-headed week' is a verdict, fine; 'close to average' is supported (1 below).",
+     "before": "Transfer Genius award for the Wirtz switch. Level-headed week, close to average.",
+     "after": "Transfer Genius for the Wirtz switch. Alex Green went past anyway."
+    },
+    {
+     "item": "rating:Henry",
+     "reason": "true: 'Calvert-Lewin was a sound swap' is supported; 'Arsh went past anyway' is supported.",
+     "before": "Calvert-Lewin was a sound swap. Arsh went past anyway.",
+     "after": "Calvert-Lewin was a sound swap. Arsh went past anyway."
     },
     {
      "item": "rating:Tom Jeffries",
+     "reason": "true: 'Stuck around 21st again' is supported; '12 points on the bench did not help' is a claim about cause, slightly unsupported.",
+     "before": "Stuck around 21st again. 12 points on the bench did not help.",
+     "after": "Stuck around 21st again. The bench held 12 points."
+    },
+    {
+     "item": "rating:Andrew",
+     "reason": "true: 'Tom Preston went past' is supported; 'left plenty on the bench' is supported (27).",
+     "before": "The Free Hit left plenty on the bench, and Tom Preston went past.",
+     "after": "The Free Hit left plenty on the bench, and Tom Preston went past."
+    },
+    {
+     "item": "rating:Dan",
+     "reason": "true: 'Groß as captain gave 4 and the bench held 21' is supported; 'Alex Green went past' is supported.",
+     "before": "Groß as captain gave 4 and the bench held 21. Alex Green went past.",
+     "after": "Groß as captain gave 4 and the bench held 21. Alex Green went past."
+    },
+    {
+     "item": "rating:James",
+     "reason": "true: 'Slid from 4th to 7th in 4 weeks' is supported; 'The bench is the problem' is a verdict, supported.",
+     "before": "Slid from 4th to 7th in 4 weeks. The bench is the problem.",
+     "after": "Slid from 4th to 7th in 4 weeks. The bench is the problem."
+    },
+    {
+     "item": "rating:Ade",
      "reason": "second try",
-     "before": "Stuck near the foot of the table again, with 12 points on the bench.",
-     "after": "12 points on the bench, and 21st again. Chip away at that first."
+     "before": "From 12th to 21st and back up to 18th. Comeback still under construction.",
+     "after": "Down to 21st by GW10, now 18th. The comeback is real but unfinished."
     }
    ],
    "usage": {
-    "in": 47818,
-    "out": 3922,
+    "in": 47745,
+    "out": 3777,
     "calls": 4
    },
-   "sent_back": 22,
+   "sent_back": 23,
    "unknown_names": [],
    "top_3": [
     {
@@ -12288,11 +12474,16 @@
     "Ryan",
     "Sam"
    ],
-   "tries": 1,
-   "sig": "804cf30d6176",
-   "resigned": false,
+   "tries": 2,
+   "wsig": "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)",
+   "wtries": 0,
+   "wtried": [
+    "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)"
+   ],
+   "sig": "9f152e837425",
+   "resigned": true,
    "bd": "ok",
-   "published": "2026-11-30T14:59:30Z"
+   "published": "2026-12-01T18:32:23Z"
   },
   "gaffer_candidate": {
    "gw": 12,
@@ -13064,37 +13255,37 @@
   "title": [
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Jack Reclaims the Summit",
-    "text": "Jack has moved back on top, leading Fraser 797 to 796 after Fraser's 3-week reign. The crown has changed hands 7 times this season, and Tom Preston sits 6 points behind the leader.",
-    "next": "Who can hold the crown past GW12?"
+    "day": "2026-12-01",
+    "title": "Jack Reclaims the Crown",
+    "text": "Jack has overturned Fraser's lead, going 1 ahead of him at 797 to 796 after trailing by 11 last week. The lead has now changed hands 7 times this season, and Fraser's 3 weeks at the top are his longest run.",
+    "next": "Can Fraser take the top spot back before the season ends?"
    }
   ],
   "underdog:1697954": [
    {
     "gw": 12,
-    "day": "2026-11-30",
+    "day": "2026-12-01",
     "title": "Fraser's Remarkable Climb",
-    "text": "Fraser has risen from a worst of 20th in GW1 to 2nd, climbing 18 places. He topped the table in GW9 and GW11 before slipping to 2nd this week.",
-    "next": "If Fraser holds the top 3, the title race stays hot."
+    "text": "Fraser has climbed 18 places from his worst finish of 20th in GW1, and now sits second of 22. He held first for 3 weeks in GW9 to GW11 before slipping to second.",
+    "next": "Could he return to the summit and this time stay there?"
    }
   ],
   "chase:4933906": [
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Tom keeps closing in",
-    "text": "Tom Preston has cut Fraser's lead from 52 in GW9 to just 5 now, shrinking every week. Tom sits third, 6 points behind Jack.",
-    "next": "Does Tom Preston finally get past Fraser?"
+    "day": "2026-12-01",
+    "title": "The Gap Keeps Shrinking",
+    "text": "Tom Preston's deficit to Fraser has fallen from 52 in GW9 to just 5 in GW12. He is now the closest chaser to the top 2.",
+    "next": "5 points. That's all."
    }
   ],
   "hot:1322362": [
    {
     "gw": 12,
-    "day": "2026-11-30",
-    "title": "Jack's 6-Week Streak",
-    "text": "Jack has now been above the league average for 6 weeks in a row, scoring 62 this week. GW11's 37 was the lowest dip in the run, yet the streak survived.",
-    "next": "Can the streak reach a 7th week?"
+    "day": "2026-12-01",
+    "title": "Jack's Streak Survives a Dip",
+    "text": "Jack has been above the league average for 6 weeks in a row, scoring 62 in GW12. A 37 in GW11 threatened the run, but he bounced back quickly.",
+    "next": "Was that 37 just a blip, or the start of a fade?"
    }
   ],
   "bench:592236": [
@@ -13105,21 +13296,30 @@
     "text": "Hector has left 181 points on his bench this season, against a league average of 106. His team selection remains the league's most talked-about question mark.",
     "next": "181 points on the bench. That's the bill so far."
    }
+  ],
+  "rivalry:1218410-3692278": [
+   {
+    "gw": 12,
+    "day": "2026-12-01",
+    "title": "Level Pegging at the Top",
+    "text": "Alex Whichelo and Dan are level on points after Dan led by 6 in GW10 and Alex led by 1 in GW11. They have swapped places 5 times this season.",
+    "next": "Who blinks first now that the scores are level?"
+   }
   ]
  },
  "share": {
-  "key": "f17a7a09f04f",
+  "key": "e756bacdb00d",
   "gw": 12,
   "files": {
-   "week": "share/gw12-f17a7a09f04f-week.png",
-   "motw": "share/gw12-f17a7a09f04f-motw.png",
-   "captain": "share/gw12-f17a7a09f04f-captain.png",
-   "genius": "share/gw12-f17a7a09f04f-genius.png",
-   "rocket": "share/gw12-f17a7a09f04f-rocket.png",
-   "bench": "share/gw12-f17a7a09f04f-bench.png",
-   "gotaway": "share/gw12-f17a7a09f04f-gotaway.png",
-   "fall": "share/gw12-f17a7a09f04f-fall.png",
-   "spoon": "share/gw12-f17a7a09f04f-spoon.png"
+   "week": "share/gw12-e756bacdb00d-week.png",
+   "motw": "share/gw12-e756bacdb00d-motw.png",
+   "captain": "share/gw12-e756bacdb00d-captain.png",
+   "genius": "share/gw12-e756bacdb00d-genius.png",
+   "rocket": "share/gw12-e756bacdb00d-rocket.png",
+   "bench": "share/gw12-e756bacdb00d-bench.png",
+   "gotaway": "share/gw12-e756bacdb00d-gotaway.png",
+   "fall": "share/gw12-e756bacdb00d-fall.png",
+   "spoon": "share/gw12-e756bacdb00d-spoon.png"
   }
  },
  "moment_imgs": {
@@ -13574,9 +13774,12 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T18:08:31Z",
+  "ts": "2026-12-01T18:32:23Z",
   "issues": [],
-  "page": []
+  "page": [
+   "briefing for Alex Green: \"You are 10th on 681, climbing after a 64-point week that cost you a -4 hit.\" has a total of 681; Alex Green are on 677",
+   "briefing for Alex Whichelo: \"You are 11th on 678, 3 behind Alex Green.\" has a gap of 3; the gaps between Alex Green / Alex Whichelo are 1"
+  ]
  },
  "phase": "between",
  "next_deadline": "2026-12-01T18:30:00Z"
