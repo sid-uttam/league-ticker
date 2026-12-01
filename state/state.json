@@ -2667,7 +2667,7 @@
     1,
     0,
     0,
-    45,
+    53,
     0,
     0,
     0
@@ -2898,7 +2898,7 @@
     1,
     0,
     0,
-    45,
+    53,
     0,
     0,
     0
@@ -2909,7 +2909,7 @@
     1,
     0,
     0,
-    45,
+    53,
     0,
     0,
     0
@@ -3621,10 +3621,10 @@
    "173": [
     0,
     0,
-    1,
+    3,
     0,
     0,
-    45,
+    53,
     0,
     0,
     0
@@ -3632,10 +3632,10 @@
    "175": [
     0,
     0,
-    1,
+    3,
     0,
     0,
-    45,
+    53,
     0,
     0,
     0
@@ -3646,7 +3646,7 @@
     1,
     0,
     0,
-    45,
+    53,
     0,
     0,
     0
@@ -3831,8 +3831,8 @@
    "3219276": 2,
    "573491": 3,
    "3323262": 4,
-   "1541394": 5,
-   "7471754": 6,
+   "7471754": 5,
+   "1541394": 6,
    "1378937": 7,
    "5489583": 8,
    "4841175": 9,
@@ -3862,8 +3862,8 @@
    "3219276": "gold",
    "573491": "gold",
    "3323262": "gold",
-   "1541394": "silver",
    "7471754": "silver",
+   "1541394": "silver",
    "1378937": "silver",
    "5489583": "silver",
    "4841175": null,
@@ -3889,7 +3889,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-01T21:03:51Z",
+ "updated": "2026-12-01T21:13:51Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -9898,22 +9898,22 @@
     "event_total": 0
    },
    {
-    "entry": 1541394,
-    "player_name": "Nanik Samtani",
-    "entry_name": "Red Devils",
-    "rank": 5,
-    "last_rank": 5,
-    "total": 754,
-    "event_total": 0
-   },
-   {
     "entry": 7471754,
     "player_name": "Tonna Egbuchunam",
     "entry_name": "Tonnatus",
-    "rank": 6,
+    "rank": 5,
     "last_rank": 6,
-    "total": 753,
-    "event_total": 2
+    "total": 755,
+    "event_total": 4
+   },
+   {
+    "entry": 1541394,
+    "player_name": "Nanik Samtani",
+    "entry_name": "Red Devils",
+    "rank": 6,
+    "last_rank": 5,
+    "total": 754,
+    "event_total": 0
    },
    {
     "entry": 1378937,
@@ -9948,8 +9948,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 10,
     "last_rank": 10,
-    "total": 717,
-    "event_total": 2
+    "total": 719,
+    "event_total": 4
    },
    {
     "entry": 4922092,
@@ -9966,8 +9966,8 @@
     "entry_name": "Crème De La Prèm",
     "rank": 12,
     "last_rank": 12,
-    "total": 713,
-    "event_total": 1
+    "total": 715,
+    "event_total": 3
    },
    {
     "entry": 962024,
@@ -10002,8 +10002,8 @@
     "entry_name": "eyezil",
     "rank": 16,
     "last_rank": 16,
-    "total": 699,
-    "event_total": 2
+    "total": 701,
+    "event_total": 4
    },
    {
     "entry": 6619523,
@@ -10038,8 +10038,8 @@
     "entry_name": "Raus' XV",
     "rank": 20,
     "last_rank": 20,
-    "total": 689,
-    "event_total": 1
+    "total": 691,
+    "event_total": 3
    },
    {
     "entry": 1457736,
@@ -17708,8 +17708,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 3",
+      "pts": 3,
       "player": "Thomas"
      }
     ]
@@ -18387,18 +18387,16 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-01T21:03:51Z",
-  "issues": [],
+  "ts": "2026-12-01T21:13:51Z",
+  "issues": [
+   "desk written from older totals (5 managers changed since)"
+  ],
   "page": [],
   "wording": [
-   "wording (1 points): ...eek · 11 to play   you +2    RA   Ravi  1 pts this week...",
-   "wording (1 points): ...13 to play   +1 to them    AH   Ahmad  1 pts this week...",
-   "wording (1 points): ...eek · 11 to play   you +1    RA   Ravi  1 pts this week...",
-   "wording (1 points): ...eek · 11 to play   level    AH   Ahmad  1 pts this week...",
-   "wording (1 points): ...9 to play   +2 to them    DO   Dominic  1 pts this week...",
-   "wording (1 points): ...k · 11 to play   level    DO   Dominic  1 pts this week...",
-   "wording (1 points): ...0 to play   +1 to them    RA   Raushan  1 pts this week...",
-   "wording (1 points): ...k · 11 to play   level    RA   Raushan  1 pts this week..."
+   "wording (1 points): ...eek · 11 to play   you +4    RA   Ravi  1 pts this week...",
+   "wording (1 points): ...eek · 11 to play   you +3    RA   Ravi  1 pts this week...",
+   "wording (1 points): ...9 to play   +4 to them    DO   Dominic  1 pts this week...",
+   "wording (1 points): ...k · 11 to play   level    DO   Dominic  1 pts this week..."
   ]
  },
  "pwatch": {
