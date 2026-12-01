@@ -12942,7 +12942,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-12-01T21:56:06Z",
+ "updated": "2026-12-01T22:07:15Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -13022,13 +13022,14 @@
     "plots": 8
    },
    "13": {
-    "in": 247531,
-    "out": 42265,
-    "calls": 23,
+    "in": 262781,
+    "out": 48384,
+    "calls": 26,
     "refreshes": 5,
-    "desks": 7,
-    "desk_in": 77091,
-    "desk_out": 27930
+    "desks": 8,
+    "desk_in": 87743,
+    "desk_out": 31556,
+    "plots": 1
    }
   },
   "plots_v_tries": {
@@ -13037,17 +13038,17 @@
   "plots": [
    {
     "id": "bench:2784861",
-    "title": "Bench Bleeds On",
+    "title": "The Bench Keeps Bleeding",
     "status": "Building",
-    "text": "Atharva Kshirsagar's bench losses have climbed from 216 to 244 points, against a league average of 93. The team sheet is still costing him, and the bench keeps filling up.",
-    "next": "Will the next team sheet finally be the right one?",
+    "text": "Atharva Kshirsagar has left 244 points on the bench this season, more than double the league average of 93. The team sheet is still the story, and no fix has shown up yet.",
+    "next": "Does the team sheet finally get it right?",
     "who": [
      2784861
     ],
     "kind": "bench curse",
-    "episode": 2,
-    "gw": 12,
-    "ts": "2026-12-01T18:36:50Z",
+    "episode": 3,
+    "gw": 13,
+    "ts": "2026-12-01T22:07:15Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -13055,17 +13056,17 @@
    },
    {
     "id": "hot:6543415",
-    "title": "Streak Survives Another Dip",
+    "title": "Still Alive, Still Bumpy",
     "status": "Building",
-    "text": "Aditya Dalal's run above the league average now stands at 9 weeks, after 57 points in GW12 followed the 37 low of GW11. The streak is alive, but it has been bumpy.",
-    "next": "Can the streak reach 10 weeks?",
+    "text": "Aditya Dalal's run above the league average stands at 9 weeks in a row. The streak has survived a 37-point low in GW11, and 57 in GW12 kept it breathing.",
+    "next": "How many more weeks before the next dip?",
     "who": [
      6543415
     ],
     "kind": "hot streak",
-    "episode": 2,
-    "gw": 12,
-    "ts": "2026-12-01T18:36:50Z",
+    "episode": 3,
+    "gw": 13,
+    "ts": "2026-12-01T22:07:15Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -13094,23 +13095,19 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Aryamann Keeps Rising",
-    "status": "Heating up",
-    "text": "Aryamann has climbed from 20th in GW2 to 4th of 24, and has moved up from 7th to 4th since GW10. The top 3 are now within reach if the climb continues.",
-    "next": "Can Aryamann break into the top 3?",
+    "title": "4th and Holding",
+    "status": "Building",
+    "text": "Aryamann has climbed from 20th in GW2 to 4th of 24, and has sat there since GW12. The climb has slowed, but the top 3 are still in sight.",
+    "next": "Can the climb reach the top 3?",
     "who": [
      3504829
     ],
     "kind": "underdog",
-    "episode": 2,
-    "gw": 12,
-    "ts": "2026-12-01T18:36:50Z",
+    "episode": 3,
+    "gw": 13,
+    "ts": "2026-12-01T22:07:15Z",
     "question": "How high can Aryamann go?",
     "line": [
-     [
-      "GW2",
-      "20th"
-     ],
      [
       "GW4",
       "16th"
@@ -13130,52 +13127,95 @@
      [
       "GW12",
       "4th"
+     ],
+     [
+      "GW13",
+      "4th"
      ]
     ],
     "since": 11,
     "streak": null
    },
    {
-    "id": "chase:5703947",
-    "title": "Arya Keeps Gaining",
-    "status": "Heating up",
-    "text": "Arya trails Aryan by 6 points, down from 42 in GW9, 28 in GW10 and 11 in GW11. The chase has tightened every week.",
-    "next": "6 points. Will Arya finish the job?",
+    "id": "slump:3188980",
+    "title": "7 Weeks Under Water",
+    "status": "Building",
+    "text": "Aary has been below the league average for 7 weeks in a row, starting with 34 in GW6. The 44 in GW12 is the best score of the run, but the streak is not yet broken.",
+    "next": "Does 44 mark the turn, or another dip?",
     "who": [
-     5703947,
-     1310155
+     3188980
     ],
-    "kind": "chaser",
+    "kind": "slump",
     "episode": 1,
-    "gw": 12,
-    "ts": "2026-12-01T18:36:50Z",
-    "question": "Can Arya catch Aryan?",
+    "gw": 13,
+    "ts": "2026-12-01T22:07:15Z",
+    "question": "Can Aary snap out of it?",
     "line": [
      [
+      "GW8",
+      "26 pts"
+     ],
+     [
       "GW9",
-      "Aryan +42"
+      "34 pts"
      ],
      [
       "GW10",
-      "Aryan +28"
+      "42 pts"
      ],
      [
       "GW11",
-      "Aryan +11"
+      "25 pts"
      ],
      [
       "GW12",
-      "Aryan +6"
+      "44 pts"
      ]
     ],
-    "since": 12,
+    "since": 13,
+    "streak": 7
+   },
+   {
+    "id": "title",
+    "title": "Sukrut's Lead Holds",
+    "status": "Building",
+    "text": "Sukrut leads 797 to 775 over Aditya Dalal, a 22-point gap that has not moved since the last gameweek. Sukrut has now led for 5 weeks in this run, and has been top before in GW3 to GW5.",
+    "next": "Prerana sits 25 back. Watch that gap.",
+    "who": [
+     3991082,
+     6543415
+    ],
+    "kind": "title race",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-01T22:07:15Z",
+    "question": "Can anyone stop Sukrut?",
+    "line": [
+     [
+      "GW10",
+      "Sukrut"
+     ],
+     [
+      "GW11",
+      "Sukrut"
+     ],
+     [
+      "GW12",
+      "Sukrut"
+     ],
+     [
+      "GW13",
+      "Sukrut"
+     ]
+    ],
+    "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "",
-  "plots_key": "12:between",
+  "plots_ts": "2026-12-01T22:07:15Z",
+  "plots_key": "13:live",
   "plots_v": 8,
-  "plots_sig": "05f27c746ebb",
+  "plots_sig": "3c7709d9b634",
   "gaffer_draft": {
    "gw": 12,
    "v": 4,
@@ -15087,9 +15127,9 @@
    "12:t:05f27c746ebb": 1
   },
   "desk_try": {
-   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
-   "ts": "2026-12-01T21:56:06Z",
-   "draft": "Aryan benched Thomas-Asante, who has scored 2 for Coventry | Aryan's bench call is backfiring as **Thomas-Asante** scores twice for Coventry, bringing **13 points** that Aryan left on the sidelines. Coventry lead Ipswich 2-0, and every rival in the Tin Pot scrap will be counting. Pradnyesh, Sahil Gore and Aary all still have players to come as the fight for escape continues.",
+   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:f:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+   "ts": "2026-12-01T22:07:15Z",
+   "draft": "Aryan's bench call backfires as Thomas-Asante scores 13 points | **Thomas-Asante** scored twice for Coventry and finished on **13 points**, the day's biggest swing, after Aryan benched him. That call hurts, but Aryan still has 10 players to come. Meanwhile **Sukrut** leads Aditya Dalal by **22 points** at the top, with Haaland still to play for both.",
    "why": "numbers: [] words: ['twice'] empty: False keys: ['headline', 'text', 'you']"
   }
  },
@@ -15108,6 +15148,13 @@
     "title": "Streak Survives Another Dip",
     "text": "Aditya Dalal's run above the league average now stands at 9 weeks, after 57 points in GW12 followed the 37 low of GW11. The streak is alive, but it has been bumpy.",
     "next": "Can the streak reach 10 weeks?"
+   },
+   {
+    "gw": 13,
+    "day": "2026-12-01",
+    "title": "Still Alive, Still Bumpy",
+    "text": "Aditya Dalal's run above the league average stands at 9 weeks in a row. The streak has survived a 37-point low in GW11, and 57 in GW12 kept it breathing.",
+    "next": "How many more weeks before the next dip?"
    }
   ],
   "bench:2784861": [
@@ -15124,6 +15171,13 @@
     "title": "Bench Bleeds On",
     "text": "Atharva Kshirsagar's bench losses have climbed from 216 to 244 points, against a league average of 93. The team sheet is still costing him, and the bench keeps filling up.",
     "next": "Will the next team sheet finally be the right one?"
+   },
+   {
+    "gw": 13,
+    "day": "2026-12-01",
+    "title": "The Bench Keeps Bleeding",
+    "text": "Atharva Kshirsagar has left 244 points on the bench this season, more than double the league average of 93. The team sheet is still the story, and no fix has shown up yet.",
+    "next": "Does the team sheet finally get it right?"
    }
   ],
   "underdog:3504829": [
@@ -15140,6 +15194,13 @@
     "title": "Aryamann Keeps Rising",
     "text": "Aryamann has climbed from 20th in GW2 to 4th of 24, and has moved up from 7th to 4th since GW10. The top 3 are now within reach if the climb continues.",
     "next": "Can Aryamann break into the top 3?"
+   },
+   {
+    "gw": 13,
+    "day": "2026-12-01",
+    "title": "4th and Holding",
+    "text": "Aryamann has climbed from 20th in GW2 to 4th of 24, and has sat there since GW12. The climb has slowed, but the top 3 are still in sight.",
+    "next": "Can the climb reach the top 3?"
    }
   ],
   "chase:3234443": [
@@ -15151,7 +15212,15 @@
     "next": "1 point. That's all."
    }
   ],
-  "title": [],
+  "title": [
+   {
+    "gw": 13,
+    "day": "2026-12-01",
+    "title": "Sukrut's Lead Holds",
+    "text": "Sukrut leads 797 to 775 over Aditya Dalal, a 22-point gap that has not moved since the last gameweek. Sukrut has now led for 5 weeks in this run, and has been top before in GW3 to GW5.",
+    "next": "Prerana sits 25 back. Watch that gap."
+   }
+  ],
   "gold": [
    {
     "gw": 12,
@@ -15168,6 +15237,15 @@
     "title": "Arya Keeps Gaining",
     "text": "Arya trails Aryan by 6 points, down from 42 in GW9, 28 in GW10 and 11 in GW11. The chase has tightened every week.",
     "next": "6 points. Will Arya finish the job?"
+   }
+  ],
+  "slump:3188980": [
+   {
+    "gw": 13,
+    "day": "2026-12-01",
+    "title": "7 Weeks Under Water",
+    "text": "Aary has been below the league average for 7 weeks in a row, starting with 34 in GW6. The 44 in GW12 is the best score of the run, but the streak is not yet broken.",
+    "next": "Does 44 mark the turn, or another dip?"
    }
   ]
  },
@@ -16350,7 +16428,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T21:56:06Z",
+  "ts": "2026-12-01T22:07:15Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],
