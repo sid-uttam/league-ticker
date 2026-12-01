@@ -10230,6 +10230,21 @@
  ],
  "stories": [
   {
+   "key": "d13:regret:194:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Aryan benched Thomas-Asante. Thomas-Asante scores",
+   "body": "The team sheet will be studied very carefully tonight.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    1310155
+   ],
+   "ts": "2026-12-01T20:45:16Z",
+   "gw": 13,
+   "img": "share/live/gw13-p194-8d81c1d362.png"
+  },
+  {
    "key": "d13:onpitch:259",
    "kind": "live",
    "tag": "Bench",
@@ -11685,7 +11700,8 @@
   "d13:hit:4979869",
   "d13:hit:10320954",
   "d13:onpitch:259",
-  "d13:onpitch:175"
+  "d13:onpitch:175",
+  "d13:regret:194:1:0"
  ],
  "done": [
   "deadline:11",
@@ -11714,7 +11730,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -12297,7 +12313,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -12616,7 +12632,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -12627,7 +12643,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -12666,12 +12682,12 @@
     0
    ],
    "194": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    32,
+    0,
+    42,
     0,
     0,
     0
@@ -12911,7 +12927,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-12-01T20:34:45Z",
+ "updated": "2026-12-01T20:45:16Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -12971,7 +12987,7 @@
    "4979869": "Sudev, you are 17th on 641 after a -4 hit, with N.Jackson as captain. Sahil Phadnis is 11 ahead."
   },
   "key": "13:live",
-  "ts": "2026-12-01T20:15:18Z",
+  "ts": "2026-12-01T20:45:16Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -12991,13 +13007,13 @@
     "plots": 8
    },
    "13": {
-    "in": 136234,
-    "out": 25022,
-    "calls": 12,
-    "refreshes": 3,
-    "desks": 3,
-    "desk_in": 33530,
-    "desk_out": 13343
+    "in": 178905,
+    "out": 29367,
+    "calls": 16,
+    "refreshes": 4,
+    "desks": 4,
+    "desk_in": 42510,
+    "desk_out": 16332
    }
   },
   "plots_v_tries": {
@@ -14873,9 +14889,9 @@
    "12:t:05f27c746ebb": 1
   },
   "desk_try": {
-   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:0-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
-   "ts": "2026-12-01T20:32:40Z",
-   "draft": "Haaland's armband keeps the top spot battle alive | **Haaland** is the armband both Sukrut and Aditya Dalal are still waiting on, and he has yet to play. **Sukrut leads**, with Konsa, Silva and Palmer still to come for him, while **Jacquet and Gibbs-White** are the names Aditya Dalal needs to chase him down.",
+   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:1-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+   "ts": "2026-12-01T20:45:16Z",
+   "draft": "Thomas-Asante's goal stings Aryan, who benched him | **Thomas-Asante** has scored for COV against IPS, and his 8 points are a bitter pill for Aryan, who benched him. **Haaland**, captained by 12 managers, is still to play in the top spot fight, where Sukrut leads Aditya Dalal with 11 players still to come each.",
    "why": "fact-check: ['headline']"
   }
  },
@@ -14974,7 +14990,13 @@
  },
  "moment_imgs": {
   "gw": 13,
-  "files": {}
+  "files": {
+   "p194": {
+    "key": "d13:regret:194:1:0",
+    "sig": "8d81c1d362",
+    "file": "share/live/gw13-p194-8d81c1d362.png"
+   }
+  }
  },
  "pwatch": {
   "seen": {
@@ -16130,7 +16152,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T20:34:45Z",
+  "ts": "2026-12-01T20:45:16Z",
   "issues": [
    "desk written from older totals (3 managers changed since)"
   ],
