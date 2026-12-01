@@ -9348,6 +9348,37 @@
  },
  "stories": [
   {
+   "key": "d13:onpitch:173",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Thomas is on the pitch. 2 of you benched him",
+   "body": "Deepak and Inesh will be watching through their fingers.",
+   "stat": "2 started him",
+   "score": 56,
+   "who": [
+    735721,
+    2465483
+   ],
+   "ts": "2026-12-01T20:03:19Z",
+   "gw": 13
+  },
+  {
+   "key": "d13:onpitch:175",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "van Ewijk is on the pitch. 3 of you benched him",
+   "body": "Amit, Prem and Rajiv will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    1036311,
+    4487775,
+    7043406
+   ],
+   "ts": "2026-12-01T20:03:19Z",
+   "gw": 13
+  },
+  {
    "key": "d13:bandwagon:362",
    "kind": "deadline",
    "tag": "Transfers",
@@ -11718,34 +11749,6 @@
    ],
    "ts": "2026-11-08T16:48:38Z",
    "gw": 10
-  },
-  {
-   "key": "z10:3314780:None>tinpot:599",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Ravi Bhojwani drops into the Tin Pot",
-   "body": "Down to 24th.",
-   "stat": "24th (live)",
-   "score": 60,
-   "who": [
-    3314780
-   ],
-   "ts": "2026-11-08T16:48:38Z",
-   "gw": 10
-  },
-  {
-   "key": "d10:capflop:40",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Ravin's armband flops: Rogers gets 2",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "1 captained him",
-   "score": 65,
-   "who": [
-    1921902
-   ],
-   "ts": "2026-11-08T16:14:14Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -11937,7 +11940,9 @@
   "d13:rivals:2687116:2321301",
   "d13:template",
   "d13:bandwagon:362",
-  "d13:bandwagon:366"
+  "d13:bandwagon:366",
+  "d13:onpitch:173",
+  "d13:onpitch:175"
  ],
  "done": [
   "deadline:10",
@@ -11976,10 +11981,10 @@
    "259": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12152,10 +12157,10 @@
    "304": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12163,10 +12168,10 @@
    "305": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12724,10 +12729,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12735,10 +12740,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12757,10 +12762,10 @@
    "183": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -12969,14 +12974,14 @@
    "1036311": 8,
    "3350483": 9,
    "5474293": 10,
-   "4487775": 11,
-   "5682768": 11,
+   "4487775": 12,
+   "5682768": 10,
    "3072827": 13,
    "2934546": 14,
    "75778": 15,
    "2465483": 16,
    "3506595": 17,
-   "4922092": 17,
+   "4922092": 18,
    "6892917": 19,
    "6279027": 20,
    "7043406": 21,
@@ -13015,7 +13020,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-01T19:52:57Z",
+ "updated": "2026-12-01T20:03:19Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -13079,16 +13084,114 @@
     "plots": 8
    },
    "13": {
-    "in": 77292,
-    "out": 16349,
-    "calls": 6,
+    "in": 99303,
+    "out": 25538,
+    "calls": 8,
     "refreshes": 2,
-    "desks": 1,
-    "desk_in": 6951,
-    "desk_out": 6228
+    "desks": 2,
+    "desk_in": 28962,
+    "desk_out": 15417
    }
   },
   "desks": [
+   {
+    "headline": "Matt leads as Deepak chases, both armbands on Haaland",
+    "text": "**Matt still leads**, with Haaland still to play for both him and Deepak, and 11 players each left to come. Deepak has Raya, Konsa and Calafiori to come, while Matt has Kinsky, Van Hecke and Gabriel, so the top spot is wide open. **Deepak benched Thomas**, who is on the pitch with 1 point.",
+    "you": {
+     "3029346": "Deepak is close behind you, with Kinsky and Gabriel still to come on your side.",
+     "735721": "Thomas is on the pitch now, benched by you and one other manager.",
+     "1655993": "Chandru is closing in behind you, with Belloumi still to come for your side.",
+     "2687116": "Sunny is just ahead of you, with Palmer still to play on your armband.",
+     "2321301": "Level with Chandru, Isak is still to come on your armband.",
+     "1921902": "Level with Rohan, N.Jackson is still to come on your armband.",
+     "3344797": "Ravin is level with you, and Kinsky could be the player who splits you.",
+     "1036311": "Van Ewijk is on the pitch after you benched him, along with 2 others.",
+     "3350483": "Sahil is close behind you, with Virgil, Szoboszlai and Barry still to come.",
+     "5474293": "Aashiv is just ahead of you, with Raya, Calafiori and Silva still to come for your side.",
+     "5682768": "Your day has dipped and recovered, with Ajayi and B.Fernandes still to come.",
+     "4487775": "Van Ewijk is on the pitch after you benched him, a call that could cost you.",
+     "3072827": "Prem is just ahead of you, while your Bench Boost is in play with Leno still to come.",
+     "2934546": "Marcel is close behind you, with McGinn still to come for you.",
+     "75778": "Naresh is just ahead of you, with Ødegaard and Silva still to come.",
+     "2465483": "Thomas is on the pitch now, benched by you and one other manager.",
+     "3506595": "Ravi Mahtani is close behind you, while your Bench Boost is live.",
+     "4922092": "Your day has wobbled, with Araujo and Ngumoha still to come.",
+     "6892917": "A.Becker and Kudus are yours alone, still to play.",
+     "6279027": "Evanilson, your solo captain, is still to play, with Kelleher yours alone to come.",
+     "7043406": "Van Ewijk is on the pitch after you benched him, with Justin yours alone to come.",
+     "865376": "Rayan is yours alone still to play, with the Tin Pot close enough to fear.",
+     "6159011": "N.Jackson is your differential captain, still to play.",
+     "3314780": "Pickford and Gakpo are yours alone still to come.",
+     "6051923": "Ravi Bhojwani is ahead of you, with Tzolakis and Gvardiol still to come.",
+     "6476662": "Wirtz is your solo captain, with Petrović, N.Williams and Anderson yours alone still to come."
+    },
+    "ts": "2026-12-01T20:03:19Z",
+    "gw": 13,
+    "moment": "matches_on",
+    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:0-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "2687116": 4,
+     "2321301": 4,
+     "1921902": 6,
+     "3344797": 6,
+     "1036311": 8,
+     "3350483": 9,
+     "5474293": 10,
+     "4487775": 12,
+     "5682768": 10,
+     "3072827": 13,
+     "2934546": 14,
+     "75778": 15,
+     "2465483": 16,
+     "3506595": 17,
+     "4922092": 18,
+     "6892917": 19,
+     "6279027": 20,
+     "7043406": 21,
+     "865376": 22,
+     "6159011": 23,
+     "3314780": 24,
+     "6051923": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 826,
+     "735721": 798,
+     "1655993": 789,
+     "2687116": 786,
+     "2321301": 786,
+     "1921902": 777,
+     "3344797": 777,
+     "1036311": 767,
+     "3350483": 740,
+     "5474293": 737,
+     "4487775": 736,
+     "5682768": 737,
+     "3072827": 734,
+     "2934546": 729,
+     "75778": 727,
+     "2465483": 725,
+     "3506595": 717,
+     "4922092": 716,
+     "6892917": 712,
+     "6279027": 708,
+     "7043406": 699,
+     "865376": 694,
+     "6159011": 688,
+     "3314780": 684,
+     "6051923": 674,
+     "6476662": 661
+    },
+    "ga": {},
+    "you_full_ts": "2026-12-01T20:03:19Z",
+    "next": {
+     "ko": "2026-12-02T19:30:00Z",
+     "match": "CHE v CRY"
+    }
+   },
    {
     "headline": "GW13: what could happen",
     "text": "Every team is locked in. These are the results that could shake up the table this week.",
@@ -13179,26 +13282,26 @@
    }
   ],
   "desk_day": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "ranks": {
     "3029346": 1,
     "735721": 2,
     "1655993": 3,
-    "2321301": 4,
     "2687116": 4,
+    "2321301": 4,
     "1921902": 6,
     "3344797": 6,
     "1036311": 8,
     "3350483": 9,
     "5474293": 10,
-    "4487775": 11,
-    "5682768": 11,
+    "4487775": 12,
+    "5682768": 10,
     "3072827": 13,
     "2934546": 14,
     "75778": 15,
     "2465483": 16,
     "3506595": 17,
-    "4922092": 17,
+    "4922092": 18,
     "6892917": 19,
     "6279027": 20,
     "7043406": 21,
@@ -13209,7 +13312,7 @@
     "6476662": 26
    }
   },
-  "desk_last_ok": "2026-12-01T19:06:30Z",
+  "desk_last_ok": "2026-12-01T20:03:19Z",
   "plots": [
    {
     "id": "gold",
@@ -16595,9 +16698,15 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-01T19:52:57Z",
+  "ts": "2026-12-01T20:03:19Z",
   "issues": [],
-  "page": []
+  "page": [],
+  "wording": [
+   "wording (1 points): ...k · 11 to play   level    VA   Vanessa  1 pts this week...",
+   "wording (1 points): ...to play   you +2    RA   Ravi Mahtani  1 pts this week...",
+   "wording (1 points): ...your rivals today    RA   Ravi Mahtani  1 pts this week...",
+   "wording (1 points): ...week · 11 to play   level    AL   Alia  1 pts this week..."
+  ]
  },
  "pwatch": {
   "seen": {
@@ -16898,12 +17007,6 @@
    "627": "12:down"
   },
   "log": [
-   {
-    "ts": "2026-11-21T19:57:42Z",
-    "el": 411,
-    "kind": "surge",
-    "net": -25040
-   },
    {
     "ts": "2026-11-21T21:02:15Z",
     "el": 1,
