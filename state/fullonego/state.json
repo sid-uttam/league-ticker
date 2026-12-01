@@ -2560,8 +2560,8 @@
     "entry_name": "kitchingsimms",
     "rank": 9,
     "last_rank": 9,
-    "total": 698,
-    "event_total": 0
+    "total": 699,
+    "event_total": 1
    },
    {
     "entry": 3234443,
@@ -2614,8 +2614,8 @@
     "entry_name": "Ashvatthama",
     "rank": 15,
     "last_rank": 15,
-    "total": 665,
-    "event_total": 0
+    "total": 666,
+    "event_total": 1
    },
    {
     "entry": 7244060,
@@ -2677,8 +2677,8 @@
     "entry_name": "thook",
     "rank": 22,
     "last_rank": 22,
-    "total": 569,
-    "event_total": 0
+    "total": 570,
+    "event_total": 1
    },
    {
     "entry": 3188980,
@@ -10230,6 +10230,39 @@
  ],
  "stories": [
   {
+   "key": "d13:onpitch:259",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Diop is on the pitch. 3 of you benched him",
+   "body": "Sujal, Nihar and Omkar will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    1979363,
+    5733897,
+    5781412
+   ],
+   "ts": "2026-12-01T20:15:18Z",
+   "gw": 13
+  },
+  {
+   "key": "d13:onpitch:175",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "van Ewijk is on the pitch. 4 of you benched him",
+   "body": "4 managers will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    5733897,
+    6519111,
+    6543415,
+    7244060
+   ],
+   "ts": "2026-12-01T20:15:18Z",
+   "gw": 13
+  },
+  {
    "key": "d13:bandwagon:112",
    "kind": "deadline",
    "tag": "Transfers",
@@ -11650,7 +11683,9 @@
   "d13:bandwagon:112",
   "d13:bandwagon:366",
   "d13:hit:4979869",
-  "d13:hit:10320954"
+  "d13:hit:10320954",
+  "d13:onpitch:259",
+  "d13:onpitch:175"
  ],
  "done": [
   "deadline:11",
@@ -11676,10 +11711,10 @@
    "259": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    12,
     0,
     0,
     0
@@ -12259,10 +12294,10 @@
    "110": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    12,
     0,
     0,
     0
@@ -12578,10 +12613,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    12,
     0,
     0,
     0
@@ -12589,10 +12624,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    12,
     0,
     0,
     0
@@ -12633,10 +12668,10 @@
    "194": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    12,
     0,
     0,
     0
@@ -12876,7 +12911,7 @@
    "10320954": "tinpot"
   }
  },
- "updated": "2026-12-01T20:02:39Z",
+ "updated": "2026-12-01T20:15:18Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -12936,7 +12971,7 @@
    "4979869": "Sudev, you are 17th on 641 after a -4 hit, with N.Jackson as captain. Sahil Phadnis is 11 ahead."
   },
   "key": "13:live",
-  "ts": "2026-12-01T19:35:57Z",
+  "ts": "2026-12-01T20:15:18Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -12956,10 +12991,10 @@
     "plots": 8
    },
    "13": {
-    "in": 93589,
-    "out": 18700,
-    "calls": 8,
-    "refreshes": 2,
+    "in": 127375,
+    "out": 21933,
+    "calls": 10,
+    "refreshes": 3,
     "desks": 2,
     "desk_in": 24671,
     "desk_out": 10254
@@ -16089,9 +16124,14 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T20:02:39Z",
-  "issues": [],
-  "page": []
+  "ts": "2026-12-01T20:15:18Z",
+  "issues": [
+   "desk written from older totals (3 managers changed since)"
+  ],
+  "page": [],
+  "wording": [
+   "wording (1 points): ...11 to play   level    SA   Sahil Gore  1 pts this week..."
+  ]
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",

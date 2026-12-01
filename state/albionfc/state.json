@@ -2348,8 +2348,8 @@
     "entry_name": "Valley of the Eagle",
     "rank": 1,
     "last_rank": 1,
-    "total": 797,
-    "event_total": 0
+    "total": 798,
+    "event_total": 1
    },
    {
     "entry": 1697954,
@@ -2375,8 +2375,8 @@
     "entry_name": "Bobby Thomas Head",
     "rank": 4,
     "last_rank": 4,
-    "total": 785,
-    "event_total": 0
+    "total": 786,
+    "event_total": 1
    },
    {
     "entry": 592236,
@@ -2393,8 +2393,8 @@
     "entry_name": "Sean is rubbish",
     "rank": 6,
     "last_rank": 6,
-    "total": 732,
-    "event_total": 0
+    "total": 733,
+    "event_total": 1
    },
    {
     "entry": 467107,
@@ -2483,8 +2483,8 @@
     "entry_name": "moyesiah",
     "rank": 16,
     "last_rank": 16,
-    "total": 627,
-    "event_total": 0
+    "total": 628,
+    "event_total": 1
    },
    {
     "entry": 308209,
@@ -2510,8 +2510,8 @@
     "entry_name": "On the GreLash",
     "rank": 19,
     "last_rank": 19,
-    "total": 608,
-    "event_total": 0
+    "total": 609,
+    "event_total": 1
    },
    {
     "entry": 4015596,
@@ -2523,21 +2523,21 @@
     "event_total": 0
    },
    {
-    "entry": 3853476,
-    "player_name": "Tom Jeffries",
-    "entry_name": "Can't get any Wirtz",
-    "rank": 21,
-    "last_rank": 21,
-    "total": 591,
-    "event_total": 0
-   },
-   {
     "entry": 3904109,
     "player_name": "Ben Keogh-Burnett",
     "entry_name": "Red Djed Redemption",
-    "rank": 22,
+    "rank": 21,
     "last_rank": 22,
-    "total": 590,
+    "total": 592,
+    "event_total": 2
+   },
+   {
+    "entry": 3853476,
+    "player_name": "Tom Jeffries",
+    "entry_name": "Can't get any Wirtz",
+    "rank": 22,
+    "last_rank": 21,
+    "total": 591,
     "event_total": 0
    }
   ]
@@ -9571,6 +9571,37 @@
  ],
  "stories": [
   {
+   "key": "d13:onpitch:305",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Davis is on the pitch. 3 of you benched him",
+   "body": "Tom Preston, James and Henry will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    467107,
+    2283156,
+    4933906
+   ],
+   "ts": "2026-12-01T20:13:04Z",
+   "gw": 13
+  },
+  {
+   "key": "d13:onpitch:175",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "van Ewijk is on the pitch. 2 of you benched him",
+   "body": "Alex Whichelo and Ryan will be watching through their fingers.",
+   "stat": "2 started him",
+   "score": 48,
+   "who": [
+    1218410,
+    7066228
+   ],
+   "ts": "2026-12-01T20:13:04Z",
+   "gw": 13
+  },
+  {
    "key": "d13:bandwagon:366",
    "kind": "deadline",
    "tag": "Transfers",
@@ -10003,7 +10034,9 @@
   "d13:rivals:1322362:1697954",
   "d13:rivals:1697954:4933906",
   "d13:bandwagon:366",
-  "d13:template"
+  "d13:template",
+  "d13:onpitch:305",
+  "d13:onpitch:175"
  ],
  "done": [
   "deadline:12",
@@ -10049,10 +10082,10 @@
    "259": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10258,10 +10291,10 @@
    "304": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10269,10 +10302,10 @@
    "305": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10346,10 +10379,10 @@
    "316": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10434,10 +10467,10 @@
    "591": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10588,10 +10621,10 @@
    "110": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10863,10 +10896,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -10874,10 +10907,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    11,
     0,
     0,
     0
@@ -11126,8 +11159,8 @@
    "8678175": 18,
    "6848931": 19,
    "4015596": 20,
-   "3853476": 21,
-   "3904109": 22
+   "3904109": 21,
+   "3853476": 22
   },
   "zones": {
    "1322362": "gold",
@@ -11150,11 +11183,11 @@
    "8678175": "tinpot",
    "6848931": "tinpot",
    "4015596": "tinpot",
-   "3853476": "tinpot",
-   "3904109": "tinpot"
+   "3904109": "tinpot",
+   "3853476": "tinpot"
   }
  },
- "updated": "2026-12-01T20:02:19Z",
+ "updated": "2026-12-01T20:13:04Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11179,7 +11212,7 @@
    "1322362": "You sit top on 797, just 1 point ahead of Fraser. Watch Fraser's move and whether Isak's blank changes your captaincy next time."
   },
   "key": "13:live",
-  "ts": "2026-12-01T19:33:12Z",
+  "ts": "2026-12-01T20:13:04Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -11192,13 +11225,13 @@
     "plots": 3
    },
    "13": {
-    "in": 67402,
-    "out": 7527,
-    "calls": 6,
-    "refreshes": 2,
-    "desks": 1,
-    "desk_in": 6499,
-    "desk_out": 5928
+    "in": 116164,
+    "out": 13739,
+    "calls": 10,
+    "refreshes": 3,
+    "desks": 2,
+    "desk_in": 24198,
+    "desk_out": 11384
    }
   },
   "verdict_tries": {
@@ -11208,6 +11241,87 @@
    "12:t:9f152e837425": 1
   },
   "desks": [
+   {
+    "headline": "Jack and Fraser fight for top spot, both captaining Isak",
+    "text": "**Jack** leads the top-spot fight with **Fraser** closing, and both captain Isak, who is still to play. Only Jack has Kinsky, Vuskovic and Calafiori still to come, while **Fraser's hopes rest on Verbruggen, Konsa and De Cuyper**.",
+    "you": {
+     "1322362": "Fraser is right behind you, with Isak, your captain, still to play.",
+     "1697954": "Jack is just ahead of you; Isak, your armband, is still to play.",
+     "4933906": "3 managers benched Davis, who is on the pitch for COV v IPS.",
+     "422906": "Only you have Silva still to come, so his haul would be yours alone.",
+     "592236": "Andrew is well clear of you; Haaland, your captain, is still to play.",
+     "3686348": "Only you have captained Tavernier, so his haul would be yours alone.",
+     "467107": "3 managers benched Davis, who is now on the pitch for COV v IPS.",
+     "1920699": "You have passed Alex Whichelo and Dan today; Muharemović is still to come.",
+     "1218410": "2 managers benched van Ewijk, who is on the pitch for COV v IPS.",
+     "3692278": "Alex Green has passed you today; Egan is still to come for you.",
+     "2283156": "Davis is on the pitch; you are one of 3 managers who benched him.",
+     "3138956": "Palmer, your captain, is still to play, and few in the league have him.",
+     "308209": "Dubravka is still to play, and only you in the league start him.",
+     "8678175": "Cameron is right behind you; Araujo is yours alone still to play.",
+     "4015596": "Your Triple Captain on Isak is still to play, so a haul could be huge.",
+     "3904109": "You have passed Tom Jeffries today; Giles is still to come for you.",
+     "3853476": "Ben has passed you today; Evanilson, your captain, is still to play."
+    },
+    "ts": "2026-12-01T20:13:04Z",
+    "gw": 13,
+    "moment": "matches_on",
+    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:0-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+    "ranks": {
+     "1322362": 1,
+     "1697954": 2,
+     "4933906": 3,
+     "422906": 4,
+     "592236": 5,
+     "3686348": 6,
+     "467107": 7,
+     "4323427": 8,
+     "8560172": 9,
+     "1920699": 10,
+     "1218410": 11,
+     "3692278": 11,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "7066228": 16,
+     "308209": 17,
+     "8678175": 18,
+     "6848931": 19,
+     "4015596": 20,
+     "3904109": 21,
+     "3853476": 22
+    },
+    "totals": {
+     "1322362": 798,
+     "1697954": 796,
+     "4933906": 791,
+     "422906": 786,
+     "592236": 740,
+     "3686348": 733,
+     "467107": 726,
+     "4323427": 705,
+     "8560172": 700,
+     "1920699": 681,
+     "1218410": 678,
+     "3692278": 678,
+     "1934269": 662,
+     "2283156": 656,
+     "3138956": 642,
+     "7066228": 628,
+     "308209": 621,
+     "8678175": 611,
+     "6848931": 609,
+     "4015596": 603,
+     "3904109": 592,
+     "3853476": 591
+    },
+    "ga": {},
+    "you_full_ts": "2026-12-01T20:13:04Z",
+    "next": {
+     "ko": "2026-12-02T19:30:00Z",
+     "match": "CHE v CRY"
+    }
+   },
    {
     "headline": "If Isak hauls, Stewart could pass Ryan.",
     "text": "If **Isak hauls against SUN (H)**, Stewart could close the 24 gap on Ryan. Only 7 managers start Isak, yet Jack, Fraser and Stewart all captain him, and **Stewart's triple captain could make a haul worth 30**.",
@@ -11319,7 +11433,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-01T19:02:46Z",
+  "desk_last_ok": "2026-12-01T20:13:04Z",
   "plots_v_tries": {
    "8": 1
   },
@@ -13604,9 +13718,16 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T20:02:19Z",
+  "ts": "2026-12-01T20:13:04Z",
   "issues": [],
-  "page": []
+  "page": [],
+  "wording": [
+   "wording (1 points): ...You vs your rivals today    JA   Jack  1 pts this week...",
+   "wording (1 points): ...ek · 11 to play   level    AN   Andrew  1 pts this week...",
+   "wording (1 points): ...ou vs your rivals today    AN   Andrew  1 pts this week...",
+   "wording (1 points): ...0 to play   +1 to them    BA   Barnaby  1 pts this week...",
+   "wording (1 points): ...u vs your rivals today    BA   Barnaby  1 pts this week..."
+  ]
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",
