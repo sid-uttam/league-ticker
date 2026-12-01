@@ -1,7 +1,7 @@
 name: League ticker
 
 # One long run that keeps checking the leagues: every 10 minutes while a gameweek is live,
-# every 30 minutes otherwise. The engine lives in a private repository; each round fetches its
+# every 5 minutes between a deadline and the reveal, every 30 minutes otherwise. The engine lives in a private repository; each round fetches its
 # latest version with a read-only key (secret ENGINE_KEY), so updates apply on their own.
 # Before GitHub's 6-hour limit it starts a fresh run, so the ticker never stops.
 on:
@@ -55,6 +55,11 @@ jobs:
             fi
             if [ -f engine/run.py ]; then
               rm -rf micromanager leagues && cp -r engine/micromanager engine/leagues engine/run.py engine/config.json .
+              # Q41 (2 Dec): after a deadline, say "team sheets are in" the moment FPL is back, before the long build,
+              # so the locked card on everyone's phone moves on while the reveal is being built.
+              if [ "$(python run.py --sheets 2>/dev/null | tail -1)" = "sheets: in" ] && [ -n "$(git status --porcelain docs/sheets.json)" ]; then
+                git add docs/sheets.json && git commit -q -m "Team sheets are in" && (git pull -q --rebase origin main && git push -q) || true
+              fi
               python run.py 2>&1 | tee /tmp/round.log || echo "This check failed; trying again next round."
               # 28 Nov: on 27 Nov FPL refused one GitHub machine for 5 hours before the deadline while it answered
               # others. Two refused rounds in a row now hand over to a fresh machine (see the end of the loop).
@@ -68,6 +73,10 @@ jobs:
             if [ $fpl_fails -ge 2 ]; then echo "FPL keeps refusing this machine; handing over to a fresh one."; break; fi
             phase=$(python -c "import json;print(json.load(open('state/state.json')).get('phase',''))" 2>/dev/null || true)
             if [ "$phase" = "live" ]; then wait=600; else wait=1800; fi
+            # Q41: between the deadline and the reveal (the page isn't on the new gameweek yet), check every 5 minutes:
+            # a round that came just before FPL was back used to leave the reveal waiting a whole 30 minutes (62 min, GW13).
+            dl0=$(python -c "import json,datetime as d;x=json.load(open('state/state.json')).get('next_deadline') or '';print(int(d.datetime.fromisoformat(x.replace('Z','+00:00')).timestamp()) if x else 0)" 2>/dev/null || echo 0)
+            if [ "$phase" != "live" ] && [ "$dl0" -gt 0 ] && [ "$dl0" -le "$(date +%s)" ]; then wait=300; fi
             # 23 Nov (GW11 audit): the wait used to start after the round, so a 12-minute round made a 22-minute gap
             # while the footer promised 10. Now the 10 (or 30) minutes run from the start of the round.
             wait=$(( wait - ($(date +%s) - round) )); [ $wait -lt 60 ] && wait=60
