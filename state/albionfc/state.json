@@ -2348,8 +2348,8 @@
     "entry_name": "Valley of the Eagle",
     "rank": 1,
     "last_rank": 1,
-    "total": 800,
-    "event_total": 3
+    "total": 805,
+    "event_total": 8
    },
    {
     "entry": 1697954,
@@ -2361,22 +2361,22 @@
     "event_total": 0
    },
    {
-    "entry": 4933906,
-    "player_name": "Tom Preston",
-    "entry_name": "Preston South End",
-    "rank": 3,
-    "last_rank": 3,
-    "total": 791,
-    "event_total": 0
-   },
-   {
     "entry": 422906,
     "player_name": "Andrew Newman",
     "entry_name": "Bobby Thomas Head",
-    "rank": 4,
+    "rank": 3,
     "last_rank": 4,
-    "total": 788,
-    "event_total": 3
+    "total": 793,
+    "event_total": 8
+   },
+   {
+    "entry": 4933906,
+    "player_name": "Tom Preston",
+    "entry_name": "Preston South End",
+    "rank": 4,
+    "last_rank": 3,
+    "total": 791,
+    "event_total": 0
    },
    {
     "entry": 592236,
@@ -2393,8 +2393,8 @@
     "entry_name": "Sean is rubbish",
     "rank": 6,
     "last_rank": 6,
-    "total": 733,
-    "event_total": 1
+    "total": 734,
+    "event_total": 2
    },
    {
     "entry": 467107,
@@ -2483,8 +2483,8 @@
     "entry_name": "moyesiah",
     "rank": 16,
     "last_rank": 16,
-    "total": 628,
-    "event_total": 1
+    "total": 629,
+    "event_total": 2
    },
    {
     "entry": 308209,
@@ -2501,8 +2501,8 @@
     "entry_name": "On the GreLash",
     "rank": 18,
     "last_rank": 19,
-    "total": 611,
-    "event_total": 3
+    "total": 617,
+    "event_total": 9
    },
    {
     "entry": 8678175,
@@ -2528,8 +2528,8 @@
     "entry_name": "Red Djed Redemption",
     "rank": 21,
     "last_rank": 22,
-    "total": 594,
-    "event_total": 4
+    "total": 601,
+    "event_total": 11
    },
    {
     "entry": 3853476,
@@ -9571,6 +9571,20 @@
  ],
  "stories": [
   {
+   "key": "l13:top3:422906:793",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Andrew moves into 3rd",
+   "body": "Up from 4th.",
+   "stat": "3rd (live)",
+   "score": 63,
+   "who": [
+    422906
+   ],
+   "ts": "2026-12-01T21:24:52Z",
+   "gw": 13
+  },
+  {
    "key": "d13:onpitch:305",
    "kind": "live",
    "tag": "Bench",
@@ -10036,7 +10050,8 @@
   "d13:bandwagon:366",
   "d13:template",
   "d13:onpitch:305",
-  "d13:onpitch:175"
+  "d13:onpitch:175",
+  "l13:top3:422906:793"
  ],
  "done": [
   "deadline:12",
@@ -10082,10 +10097,10 @@
    "259": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    54,
+    64,
     0,
     0,
     0
@@ -10291,10 +10306,10 @@
    "304": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    54,
+    64,
     0,
     0,
     0
@@ -10302,10 +10317,10 @@
    "305": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    54,
+    64,
     0,
     0,
     0
@@ -10379,10 +10394,10 @@
    "316": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    54,
+    64,
     0,
     0,
     0
@@ -10467,10 +10482,10 @@
    "591": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    54,
+    64,
     0,
     0,
     0
@@ -10621,10 +10636,10 @@
    "110": [
     0,
     0,
+    6,
     1,
     0,
-    0,
-    54,
+    64,
     0,
     0,
     0
@@ -10896,10 +10911,10 @@
    "173": [
     0,
     0,
-    3,
+    8,
+    1,
     0,
-    0,
-    54,
+    64,
     0,
     0,
     0
@@ -10907,10 +10922,10 @@
    "175": [
     0,
     0,
-    3,
+    9,
+    1,
     0,
-    0,
-    54,
+    64,
     0,
     0,
     0
@@ -11141,8 +11156,8 @@
   "ranks": {
    "1322362": 1,
    "1697954": 2,
-   "4933906": 3,
-   "422906": 4,
+   "422906": 3,
+   "4933906": 4,
    "592236": 5,
    "3686348": 6,
    "467107": 7,
@@ -11157,7 +11172,7 @@
    "7066228": 16,
    "308209": 17,
    "6848931": 18,
-   "8678175": 18,
+   "8678175": 19,
    "4015596": 20,
    "3904109": 21,
    "3853476": 22
@@ -11165,8 +11180,8 @@
   "zones": {
    "1322362": "gold",
    "1697954": "gold",
-   "4933906": "gold",
    "422906": "gold",
+   "4933906": "gold",
    "592236": "silver",
    "3686348": "silver",
    "467107": "silver",
@@ -11187,7 +11202,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-01T21:14:12Z",
+ "updated": "2026-12-01T21:24:52Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11212,7 +11227,7 @@
    "1322362": "You sit top on 797, just 1 point ahead of Fraser. Watch Fraser's move and whether Isak's blank changes your captaincy next time."
   },
   "key": "13:live",
-  "ts": "2026-12-01T20:13:04Z",
+  "ts": "2026-12-01T21:24:52Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -11225,13 +11240,13 @@
     "plots": 3
    },
    "13": {
-    "in": 129926,
-    "out": 16184,
-    "calls": 14,
-    "refreshes": 3,
-    "desks": 4,
-    "desk_in": 37960,
-    "desk_out": 13829
+    "in": 180019,
+    "out": 24832,
+    "calls": 18,
+    "refreshes": 4,
+    "desks": 5,
+    "desk_in": 56645,
+    "desk_out": 20212
    }
   },
   "verdict_tries": {
@@ -11241,6 +11256,87 @@
    "12:t:9f152e837425": 1
   },
   "desks": [
+   {
+    "headline": "Jack and Fraser duel for top spot as Isak waits",
+    "text": "**Jack leads the top-spot fight** with Fraser closing, and both have Isak as captain, still to play. Jack's only players still to come are Kinsky, Vuskovic and Calafiori, while Fraser's hopes rest on Verbruggen, Konsa and De Cuyper. **Isak's haul** could decide who holds the top spot.",
+    "you": {
+     "1322362": "Manzambi is yours alone still to play, so any haul from him would be all yours.",
+     "1697954": "Andrew is closing in behind you, so your Verbruggen, Konsa and De Cuyper must deliver.",
+     "422906": "Only you have Silva still to come, so any haul from him would be yours alone.",
+     "4933906": "Andrew has passed you today, so you need a big reply from Raya and Jacquet.",
+     "592236": "Tom Preston sits above you, with Raya and Jacquet still to come for him.",
+     "3686348": "Only you have captained Tavernier, so a haul from him would be yours alone.",
+     "467107": "You benched Davis, who is now on the pitch for COV v IPS, with 2 points already.",
+     "1920699": "You have passed Alex Whichelo and Dan today, with Muharemović yours alone to come.",
+     "1218410": "Alex Green has passed you today, so your Wildcard needs Suzuki to deliver.",
+     "3692278": "Alex Green has passed you today, so Egan is your big hope to come.",
+     "2283156": "You benched Davis, who is now on the pitch for COV v IPS, which stings.",
+     "3138956": "Few in the league have Palmer as captain, so his haul would really stand out.",
+     "308209": "Only you have Dubravka still to play, so any points from him are yours alone.",
+     "8678175": "Cameron has passed you today, with Araujo yours alone still to come.",
+     "4015596": "Your Triple Captain on Isak is still to play, so a haul could be huge.",
+     "3904109": "You have passed Tom Jeffries today, with Giles, Kamada and Havertz yours alone to come.",
+     "3853476": "Ben has passed you today, so Evanilson, your captain, needs to deliver."
+    },
+    "ts": "2026-12-01T21:24:52Z",
+    "gw": 13,
+    "moment": "matches_on",
+    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:i:1-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+    "ranks": {
+     "1322362": 1,
+     "1697954": 2,
+     "422906": 3,
+     "4933906": 4,
+     "592236": 5,
+     "3686348": 6,
+     "467107": 7,
+     "4323427": 8,
+     "8560172": 9,
+     "1920699": 10,
+     "1218410": 11,
+     "3692278": 11,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "7066228": 16,
+     "308209": 17,
+     "6848931": 18,
+     "8678175": 19,
+     "4015596": 20,
+     "3904109": 21,
+     "3853476": 22
+    },
+    "totals": {
+     "1322362": 805,
+     "1697954": 796,
+     "422906": 793,
+     "4933906": 791,
+     "592236": 740,
+     "3686348": 734,
+     "467107": 726,
+     "4323427": 705,
+     "8560172": 700,
+     "1920699": 681,
+     "1218410": 678,
+     "3692278": 678,
+     "1934269": 662,
+     "2283156": 656,
+     "3138956": 642,
+     "7066228": 629,
+     "308209": 621,
+     "6848931": 617,
+     "8678175": 611,
+     "4015596": 603,
+     "3904109": 601,
+     "3853476": 591
+    },
+    "ga": {},
+    "you_full_ts": "2026-12-01T21:24:52Z",
+    "next": {
+     "ko": "2026-12-02T19:30:00Z",
+     "match": "CHE v CRY"
+    }
+   },
    {
     "headline": "Jack leads top spot as Fraser closes, Isak still to play",
     "text": "**Jack leads the top-spot fight with Fraser closing**, and both are captaining Isak, who is still to play. Jack has Kinsky, Vuskovic and Calafiori still to come, while **Fraser's hopes rest on Verbruggen, Konsa and De Cuyper**. Isak's haul could decide who holds the top spot.",
@@ -11514,7 +11610,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-01T20:54:24Z",
+  "desk_last_ok": "2026-12-01T21:24:52Z",
   "plots_v_tries": {
    "8": 1
   },
@@ -13295,8 +13391,7 @@
    "text": "*Jack holds on by a point*\nJack 62, Fraser 50, and Jack still leads by 1.\nTom Preston's 68 with Haaland's armband lifts him to 3rd.\nIsak blanked for Jack and Fraser. Tough luck.",
    "ts": "2026-12-01T16:08:32Z",
    "gw": 12
-  },
-  "_replaced_ts": "2026-12-01T20:44:26Z"
+  }
  },
  "plot_log": {
   "title": [
@@ -13800,15 +13895,9 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-01T21:14:12Z",
-  "issues": [
-   "desk written from older totals (4 managers changed since)"
-  ],
-  "page": [],
-  "wording": [
-   "wording (1 points): ...0 to play   +3 to them    BA   Barnaby  1 pts this week...",
-   "wording (1 points): ...u vs your rivals today    BA   Barnaby  1 pts this week..."
-  ]
+  "ts": "2026-12-01T21:24:52Z",
+  "issues": [],
+  "page": []
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",
