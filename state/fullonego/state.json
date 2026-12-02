@@ -10230,6 +10230,21 @@
  ],
  "stories": [
   {
+   "key": "d13:capflop:79",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Sahil Phadnis's armband flops: Evanilson gets 2",
+   "body": "That captaincy call will be discussed in the group chat.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    7244060
+   ],
+   "ts": "2026-12-02T22:23:16Z",
+   "gw": 13,
+   "img": "share/live/gw13-p79-ef803abac2.png"
+  },
+  {
    "key": "d13:sold:427:0:1",
    "kind": "live",
    "tag": "Transfers",
@@ -10477,8 +10492,7 @@
     9004622
    ],
    "ts": "2026-12-02T21:34:42Z",
-   "gw": 13,
-   "img": "share/live/gw13-p379-78f63b9b0a.png"
+   "gw": 13
   },
   {
    "key": "d13:bought:627:1:0",
@@ -12383,7 +12397,8 @@
   "d13:capflop:68",
   "l13:cs-lost:Arsenal",
   "d13:dnp:8",
-  "d13:dnp:31"
+  "d13:dnp:31",
+  "d13:capflop:79"
  ],
  "done": [
   "deadline:11",
@@ -13609,7 +13624,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-02T22:12:51Z",
+ "updated": "2026-12-02T22:23:16Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -13689,13 +13704,13 @@
     "plots": 8
    },
    "13": {
-    "in": 900067,
-    "out": 168983,
-    "calls": 74,
+    "in": 914288,
+    "out": 174568,
+    "calls": 75,
     "refreshes": 13,
-    "desks": 23,
-    "desk_in": 439685,
-    "desk_out": 126607,
+    "desks": 24,
+    "desk_in": 453906,
+    "desk_out": 132192,
     "plots": 3
    }
   },
@@ -16226,8 +16241,8 @@
   },
   "desk_try": {
    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
-   "ts": "2026-12-02T22:12:51Z",
-   "draft": "Barnes haul gives Rushikesh 15 points nobody else owns | **Barnes** scored twice for **15 points**, owned by Rushikesh alone, while Mbeumo, sold by Aditya Dalal and Rushikesh, assisted for 4 points. At the top, Sukrut still leads Aditya Dalal by **22 points**, with 2 players each still to play.",
+   "ts": "2026-12-02T22:23:16Z",
+   "draft": "Barnes's 15 points lift Rushikesh while Mbeumo haunts sellers | **Barnes scored twice for 15 points**, and Rushikesh is the only manager who started him. Aditya Dalal and Rushikesh sold **Mbeumo** this week, and he then set up a goal. **Sukrut** still leads Aditya Dalal by **22 points**, with 2 players each still to play.",
    "why": "numbers: [] words: ['twice'] empty: False keys: ['headline', 'text', 'you']"
   }
  },
@@ -16413,11 +16428,6 @@
     "sig": "3ecb136820",
     "file": "share/live/gw13-p334-3ecb136820.png"
    },
-   "p379": {
-    "key": "d13:capflop:379",
-    "sig": "78f63b9b0a",
-    "file": "share/live/gw13-p379-78f63b9b0a.png"
-   },
    "p427": {
     "key": "d13:sold:427:0:1",
     "sig": "e6bb7da2dc",
@@ -16432,6 +16442,11 @@
     "key": "d13:capflop:68",
     "sig": "dcf31995d2",
     "file": "share/live/gw13-p68-dcf31995d2.png"
+   },
+   "p79": {
+    "key": "d13:capflop:79",
+    "sig": "ef803abac2",
+    "file": "share/live/gw13-p79-ef803abac2.png"
    }
   }
  },
@@ -16706,7 +16721,7 @@
    "350": "12:up",
    "385": "11:up",
    "138": "11:down",
-   "60": "12:up",
+   "60": "13:up",
    "295": "12:up",
    "346": "11:up",
    "106": "12:down",
@@ -16727,7 +16742,7 @@
    "249": "12:down",
    "277": "12:down",
    "605": "12:down",
-   "31": "11:down",
+   "31": "13:down",
    "362": "12:up",
    "10": "11:down",
    "259": "11:down",
@@ -17714,11 +17729,23 @@
     "el": 8,
     "kind": "surge",
     "net": -25944
+   },
+   {
+    "ts": "2026-12-02T22:23:16Z",
+    "el": 31,
+    "kind": "surge",
+    "net": -29413
+   },
+   {
+    "ts": "2026-12-02T22:23:16Z",
+    "el": 60,
+    "kind": "surge",
+    "net": 30468
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-02T22:12:51Z",
+  "ts": "2026-12-02T22:23:16Z",
   "issues": [
    "desk written from older totals (14 managers changed since)"
   ],

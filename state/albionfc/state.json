@@ -2402,8 +2402,8 @@
     "entry_name": "Sean is rubbish",
     "rank": 7,
     "last_rank": 6,
-    "total": 767,
-    "event_total": 35
+    "total": 766,
+    "event_total": 34
    },
    {
     "entry": 8560172,
@@ -2411,8 +2411,8 @@
     "entry_name": "Stubbed Tonali",
     "rank": 8,
     "last_rank": 9,
-    "total": 746,
-    "event_total": 46
+    "total": 745,
+    "event_total": 45
    },
    {
     "entry": 4323427,
@@ -2487,22 +2487,22 @@
     "event_total": 41
    },
    {
-    "entry": 7066228,
-    "player_name": "Ryan Poon",
-    "entry_name": "moyesiah",
-    "rank": 17,
-    "last_rank": 16,
-    "total": 655,
-    "event_total": 28
-   },
-   {
     "entry": 6848931,
     "player_name": "Cameron Pallister",
     "entry_name": "On the GreLash",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 19,
     "total": 655,
     "event_total": 47
+   },
+   {
+    "entry": 7066228,
+    "player_name": "Ryan Poon",
+    "entry_name": "moyesiah",
+    "rank": 18,
+    "last_rank": 16,
+    "total": 654,
+    "event_total": 27
    },
    {
     "entry": 8678175,
@@ -9571,6 +9571,43 @@
  ],
  "stories": [
   {
+   "key": "d13:dnp:31",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Konsa didn't play. Autosubs incoming for 10 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "10 started him",
+   "score": 48,
+   "who": [
+    308209,
+    422906,
+    592236,
+    1697954,
+    1934269,
+    2283156,
+    3686348,
+    4323427,
+    4933906,
+    7066228
+   ],
+   "ts": "2026-12-02T22:21:39Z",
+   "gw": 13
+  },
+  {
+   "key": "z13:7066228:tin",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Ryan drops into the Tin Pot",
+   "body": "Down to 18th.",
+   "stat": "18th (live)",
+   "score": 60,
+   "who": [
+    7066228
+   ],
+   "ts": "2026-12-02T22:21:39Z",
+   "gw": 13
+  },
+  {
    "key": "d13:regret:427:0:1",
    "kind": "live",
    "tag": "Bench",
@@ -10566,7 +10603,9 @@
   "d13:capflop:79",
   "l13:cs-lost:Arsenal",
   "l13:cs-lost:Newcastle",
-  "d13:dnp:8"
+  "d13:dnp:8",
+  "d13:dnp:31",
+  "z13:7066228:tin"
  ],
  "done": [
   "deadline:12",
@@ -11580,7 +11619,7 @@
    "236": [
     0,
     0,
-    2,
+    1,
     0,
     0,
     90,
@@ -11685,8 +11724,8 @@
    "2283156": 14,
    "3138956": 15,
    "308209": 16,
-   "7066228": 17,
    "6848931": 17,
+   "7066228": 18,
    "8678175": 19,
    "3853476": 20,
    "3904109": 21,
@@ -11709,15 +11748,15 @@
    "2283156": null,
    "3138956": null,
    "308209": null,
-   "7066228": null,
    "6848931": null,
+   "7066228": "tinpot",
    "8678175": "tinpot",
    "3853476": "tinpot",
    "3904109": "tinpot",
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-02T22:11:24Z",
+ "updated": "2026-12-02T22:21:39Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11755,14 +11794,14 @@
     "plots": 3
    },
    "13": {
-    "in": 793687,
-    "out": 148608,
-    "calls": 70,
+    "in": 811499,
+    "out": 155493,
+    "calls": 73,
     "refreshes": 12,
-    "desks": 22,
-    "desk_in": 410089,
-    "desk_out": 118223,
-    "plots": 2
+    "desks": 23,
+    "desk_in": 422897,
+    "desk_out": 122061,
+    "plots": 3
    }
   },
   "verdict_tries": {
@@ -12381,18 +12420,18 @@
   "plots": [
    {
     "id": "title",
-    "title": "Jack's Lead Stretches",
-    "status": "Building",
-    "text": "Jack leads Fraser 805 to 796, a gap of 9, after going 1 ahead last week. The crown has changed hands 7 times this season, and Jack has now been top for 2 weeks in a row.",
-    "next": "Can Fraser cut into that 9-point lead before the season ends?",
+    "title": "Tom Preston Seizes Top",
+    "status": "Twist",
+    "text": "Tom Preston has flipped the title race, moving from 5 behind Fraser to 6 ahead at 848 points. Jack, third, sits 16 points off the leader, and this is only the first week Tom Preston has led.",
+    "next": "Can Fraser, on 842, hit back before Tom Preston settles in?",
     "who": [
-     1322362,
+     4933906,
      1697954
     ],
     "kind": "title race",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T09:17:58Z",
+    "ts": "2026-12-02T22:21:39Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -12409,7 +12448,7 @@
      ],
      [
       "GW13",
-      "Jack"
+      "Tom"
      ]
     ],
     "since": 12,
@@ -12417,17 +12456,17 @@
    },
    {
     "id": "underdog:1697954",
-    "title": "Fraser's Long Climb",
+    "title": "Fraser's Rise Continues",
     "status": "Building",
-    "text": "Fraser has climbed 18 places from his 20th-place start in GW1 and sits second of 22. He held first for 3 weeks in GW9 to GW11 before slipping to second in GW12.",
-    "next": "One more place and he is back on top. Would he take it?",
+    "text": "Fraser has climbed 18 places from his worst finish of 20th in GW1 and now sits second of 22. He is one place from the summit, having held first across GW9 to GW11.",
+    "next": "One place separates Fraser from the top. Will he take it?",
     "who": [
      1697954
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T09:17:58Z",
+    "ts": "2026-12-02T22:21:39Z",
     "question": "How high can Fraser go?",
     "line": [
      [
@@ -12459,18 +12498,54 @@
     "streak": null
    },
    {
+    "id": "chase:1920699",
+    "title": "Joe's Lead Shrinks to One",
+    "status": "Heating up",
+    "text": "Alex Green has cut Joe's lead from 54 in GW10 to just 1 now. The gap has narrowed every week, and the chase is now down to a single point.",
+    "next": "Does Joe hold on, or does Alex Green finally go past?",
+    "who": [
+     1920699,
+     4323427
+    ],
+    "kind": "chaser",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-02T22:21:39Z",
+    "question": "Can Alex Green catch Joe?",
+    "line": [
+     [
+      "GW10",
+      "Joe +54"
+     ],
+     [
+      "GW11",
+      "Joe +41"
+     ],
+     [
+      "GW12",
+      "Joe +24"
+     ],
+     [
+      "GW13",
+      "Joe +1"
+     ]
+    ],
+    "since": 13,
+    "streak": null
+   },
+   {
     "id": "hot:1322362",
-    "title": "Jack's Streak Rolls On",
+    "title": "Jack's Run Still Alive",
     "status": "Building",
-    "text": "Jack has now been above the league average for 6 weeks in a row. His 62 in GW12 followed a 37 in GW11, and the run is still intact.",
-    "next": "Does the streak reach 7 weeks when GW13 is totted up?",
+    "text": "Jack has now been above the league average for 6 weeks in a row. His lowest score of the run was 37 in GW11, while his best was 76 in GW7.",
+    "next": "Can Jack keep the streak going through the next gameweek?",
     "who": [
      1322362
     ],
     "kind": "hot streak",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T09:17:58Z",
+    "ts": "2026-12-02T22:21:39Z",
     "question": "How long can Jack stay hot?",
     "line": [
      [
@@ -12498,47 +12573,11 @@
     "streak": 6
    },
    {
-    "id": "tinpot",
-    "title": "Tom South's Narrow Escape",
-    "status": "Building",
-    "text": "Tom South has spent 11 of 13 weeks in the Tin Pot spots, the most of anyone this season. Yet he remains the last safe manager, with a gap of 5 back to Cameron.",
-    "next": "Can Tom South finally shake off the Tin Pot spots?",
-    "who": [
-     308209,
-     6848931
-    ],
-    "kind": "zone line",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-02T09:17:58Z",
-    "question": "Who escapes the Tin Pot spots?",
-    "line": [
-     [
-      "GW10",
-      "Cameron +4"
-     ],
-     [
-      "GW11",
-      "level"
-     ],
-     [
-      "GW12",
-      "Tom +13"
-     ],
-     [
-      "GW13",
-      "Tom +5"
-     ]
-    ],
-    "since": 13,
-    "streak": null
-   },
-   {
     "id": "rivalry:1218410-3692278",
-    "title": "Level at the Top",
-    "status": "Building",
-    "text": "Alex Whichelo and Dan are level on points, having traded places 5 times this season. Alex led by 1 in GW11, and Dan led by 6 in GW10 before the pair squared up.",
-    "next": "",
+    "title": "Alex Whichelo Pulls Clear",
+    "status": "Twist",
+    "text": "Alex Whichelo has moved 7 ahead of Dan after the pair were level in GW12. They have now swapped places 6 times this season.",
+    "next": "Does Dan have an answer, or will the gap keep growing?",
     "who": [
      1218410,
      3692278
@@ -12546,7 +12585,7 @@
     "kind": "rivalry",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T09:17:58Z",
+    "ts": "2026-12-02T22:21:39Z",
     "question": "Alex Whichelo v Dan: who blinks first?",
     "line": [
      [
@@ -12563,35 +12602,54 @@
      ],
      [
       "GW13",
-      "level"
+      "Alex +7"
      ]
     ],
     "since": 12,
     "streak": null
    },
    {
-    "id": "bench:592236",
-    "title": "Hector's Bench Bleeds",
+    "id": "tinpot",
+    "title": "Ryan Clinging to Danger",
     "status": "Building",
-    "text": "Hector has left 181 points on his bench this season, against a league average of 115. His selection decisions remain the league's most talked-about question mark.",
-    "next": "Every week on the bench adds to the pile. Will he finally pick right?",
+    "text": "Ryan sits first in the Tin Pot spots, just 1 point behind Cameron in the last safe place. Tom South has spent 11 of 13 weeks in the zone, the most of anyone this season.",
+    "next": "Tom South has been stuck in the zone for 11 of 13 weeks.",
     "who": [
-     592236
+     6848931,
+     7066228,
+     308209
     ],
-    "kind": "bench curse",
-    "episode": 2,
+    "kind": "zone line",
+    "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T09:17:58Z",
-    "question": "Will Hector ever pick the right 11?",
-    "line": [],
-    "since": 12,
+    "ts": "2026-12-02T22:21:39Z",
+    "question": "Who escapes the Tin Pot spots?",
+    "line": [
+     [
+      "GW10",
+      "Ryan +20"
+     ],
+     [
+      "GW11",
+      "Ryan +19"
+     ],
+     [
+      "GW12",
+      "Ryan +19"
+     ],
+     [
+      "GW13",
+      "Cameron +1"
+     ]
+    ],
+    "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-02T09:17:58Z",
+  "plots_ts": "2026-12-02T22:21:39Z",
   "plots_key": "13:live",
   "plots_v": 9,
-  "plots_sig": "1902807965c5",
+  "plots_sig": "e0df8f4cd9d5",
   "column": {
    "headline": "Jack holds on by a point as Tom Preston's Haaland armband rolls on",
    "text": "Jack took top spot with 62 and sits 1 point clear of Fraser, who finished 50 on the night. Tom Preston was the week's standout with 68, carried by Haaland's armband, which returned 18 for him and lifted him to 3rd. The Haaland story keeps running: 9 managers captained him and returned 9 points, while 6 rebels ignored the armband altogether. Isak blanked as captain for Jack and Fraser, a reminder that armbands can backfire. Stewart's 27 dropped him into the Tin Pot spots, with Tom Jeffries just 12 back.",
@@ -14175,7 +14233,7 @@
    "gw": 12
   },
   "plots_scores": {
-   "ts": "2026-12-02T09:17:58Z",
+   "ts": "2026-12-02T22:21:39Z",
    "gw": 13,
    "top": [
     [
@@ -14191,9 +14249,21 @@
      true
     ],
     [
+     "chase:1920699",
+     "chaser",
+     95,
+     true
+    ],
+    [
      "hot:1322362",
      "hot streak",
      82,
+     true
+    ],
+    [
+     "rivalry:1218410-3692278",
+     "rivalry",
+     78,
      true
     ],
     [
@@ -14203,16 +14273,10 @@
      true
     ],
     [
-     "rivalry:1218410-3692278",
-     "rivalry",
-     73,
-     true
-    ],
-    [
      "bench:592236",
      "bench curse",
-     63.2,
-     true
+     71.2,
+     false
     ],
     [
      "award:motw:4933906",
@@ -14243,12 +14307,6 @@
      "fall",
      50.0,
      false
-    ],
-    [
-     "chips",
-     "chip war",
-     38,
-     false
     ]
    ]
   },
@@ -14269,10 +14327,10 @@
    }
   },
   "desk_try": {
-   "sig": "121:i:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
-   "ts": "2026-12-02T22:11:24Z",
-   "draft": "Barnes scores twice as Alex Green's bench call backfires | **Barnes** has scored 2 goals for NEWC v MUN and banked 15 points, a huge haul for the 5 managers who started him, while Alex Green's decision to bench him looks very costly. Tom Preston still leads, and Fraser's hopes rest on **Van Hecke**, owned by him alone and still to play.",
-   "why": "numbers: [] words: ['twice'] empty: False keys: ['headline', 'text', 'you']"
+   "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
+   "ts": "2026-12-02T22:21:39Z",
+   "draft": "Barnes scores twice, 15 points, Alex Green benched him | Barnes scored twice for NEWC v MUN, hauling **15 points** for the 5 managers who started him while **Alex Green** watched from the bench. Alex Green now sits a single point behind Joe, so that benching could cost him in the **close battle**.",
+   "why": "numbers: [] words: ['twice', 'twice'] empty: False keys: ['headline', 'text', 'you']"
   }
  },
  "plot_log": {
@@ -14287,9 +14345,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Jack's Lead Stretches",
-    "text": "Jack leads Fraser 805 to 796, a gap of 9, after going 1 ahead last week. The crown has changed hands 7 times this season, and Jack has now been top for 2 weeks in a row.",
-    "next": "Can Fraser cut into that 9-point lead before the season ends?"
+    "title": "Tom Preston Seizes Top",
+    "text": "Tom Preston has flipped the title race, moving from 5 behind Fraser to 6 ahead at 848 points. Jack, third, sits 16 points off the leader, and this is only the first week Tom Preston has led.",
+    "next": "Can Fraser, on 842, hit back before Tom Preston settles in?"
    }
   ],
   "underdog:1697954": [
@@ -14303,9 +14361,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Fraser's Long Climb",
-    "text": "Fraser has climbed 18 places from his 20th-place start in GW1 and sits second of 22. He held first for 3 weeks in GW9 to GW11 before slipping to second in GW12.",
-    "next": "One more place and he is back on top. Would he take it?"
+    "title": "Fraser's Rise Continues",
+    "text": "Fraser has climbed 18 places from his worst finish of 20th in GW1 and now sits second of 22. He is one place from the summit, having held first across GW9 to GW11.",
+    "next": "One place separates Fraser from the top. Will he take it?"
    }
   ],
   "chase:4933906": [
@@ -14328,9 +14386,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Jack's Streak Rolls On",
-    "text": "Jack has now been above the league average for 6 weeks in a row. His 62 in GW12 followed a 37 in GW11, and the run is still intact.",
-    "next": "Does the streak reach 7 weeks when GW13 is totted up?"
+    "title": "Jack's Run Still Alive",
+    "text": "Jack has now been above the league average for 6 weeks in a row. His lowest score of the run was 37 in GW11, while his best was 76 in GW7.",
+    "next": "Can Jack keep the streak going through the next gameweek?"
    }
   ],
   "bench:592236": [
@@ -14360,18 +14418,27 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Level at the Top",
-    "text": "Alex Whichelo and Dan are level on points, having traded places 5 times this season. Alex led by 1 in GW11, and Dan led by 6 in GW10 before the pair squared up.",
-    "next": ""
+    "title": "Alex Whichelo Pulls Clear",
+    "text": "Alex Whichelo has moved 7 ahead of Dan after the pair were level in GW12. They have now swapped places 6 times this season.",
+    "next": "Does Dan have an answer, or will the gap keep growing?"
    }
   ],
   "tinpot": [
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Tom South's Narrow Escape",
-    "text": "Tom South has spent 11 of 13 weeks in the Tin Pot spots, the most of anyone this season. Yet he remains the last safe manager, with a gap of 5 back to Cameron.",
-    "next": "Can Tom South finally shake off the Tin Pot spots?"
+    "title": "Ryan Clinging to Danger",
+    "text": "Ryan sits first in the Tin Pot spots, just 1 point behind Cameron in the last safe place. Tom South has spent 11 of 13 weeks in the zone, the most of anyone this season.",
+    "next": "Tom South has been stuck in the zone for 11 of 13 weeks."
+   }
+  ],
+  "chase:1920699": [
+   {
+    "gw": 13,
+    "day": "2026-12-02",
+    "title": "Joe's Lead Shrinks to One",
+    "text": "Alex Green has cut Joe's lead from 54 in GW10 to just 1 now. The gap has narrowed every week, and the chase is now down to a single point.",
+    "next": "Does Joe hold on, or does Alex Green finally go past?"
    }
   ]
  },
@@ -14697,7 +14764,8 @@
    "286": "12:down",
    "277": "12:down",
    "627": "12:down",
-   "400": "12:down"
+   "400": "12:down",
+   "31": "13:down"
   },
   "log": [
    {
@@ -14968,11 +15036,17 @@
     "el": 480,
     "kind": "surge",
     "net": 26033
+   },
+   {
+    "ts": "2026-12-02T22:21:39Z",
+    "el": 31,
+    "kind": "surge",
+    "net": -29413
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-02T22:11:24Z",
+  "ts": "2026-12-02T22:21:39Z",
   "issues": [
    "desk written from older totals (19 managers changed since)"
   ],
@@ -15277,9 +15351,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 5",
+      "state": "neither",
       "pts": 5,
+      "label": "Quiet · 5",
       "player": "Barry"
      },
      {
@@ -15573,9 +15647,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 5",
+      "state": "neither",
       "pts": 5,
+      "label": "Quiet · 5",
       "player": "Barry"
      },
      {

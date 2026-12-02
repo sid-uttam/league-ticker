@@ -1,6 +1,37 @@
 {
  "stories": [
   {
+   "key": "d13:capflop:166",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Justin's armband flops: N.Jackson gets 2",
+   "body": "Not the return the armband was meant for.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    5873092
+   ],
+   "ts": "2026-12-02T22:20:40Z",
+   "gw": 13,
+   "img": "share/live/gw13-p166-08cc0da0ed.png"
+  },
+  {
+   "key": "d13:dnp:229",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Tarkowski didn't play. Autosubs incoming for 3 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "3 started him",
+   "score": 30,
+   "who": [
+    3552160,
+    5706920,
+    8316989
+   ],
+   "ts": "2026-12-02T22:20:40Z",
+   "gw": 13
+  },
+  {
    "key": "d13:sold:427:0:1",
    "kind": "live",
    "tag": "Transfers",
@@ -376,8 +407,7 @@
     4841175
    ],
    "ts": "2026-12-02T20:00:39Z",
-   "gw": 13,
-   "img": "share/live/gw13-p366-f2f3133e04.png"
+   "gw": 13
   },
   {
    "key": "l13:ret:400:0:1",
@@ -2363,35 +2393,6 @@
    ],
    "ts": "2026-11-21T15:55:47Z",
    "gw": 11
-  },
-  {
-   "key": "d11:bought:68:0:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Sid and Ravi's new signing Tavernier sets one up",
-   "body": "Straight into the team, straight into the points.",
-   "stat": "Bought by 2 managers",
-   "score": 66,
-   "who": [
-    3323262,
-    4922092
-   ],
-   "ts": "2026-11-21T15:55:47Z",
-   "gw": 11
-  },
-  {
-   "key": "z11:1474501:tin",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Dinesh climbs out of the Tin Pot",
-   "body": "Up to 24th.",
-   "stat": "24th (live)",
-   "score": 62,
-   "who": [
-    1474501
-   ],
-   "ts": "2026-11-21T15:55:47Z",
-   "gw": 11
   }
  ],
  "seen": [
@@ -2671,7 +2672,9 @@
   "d13:capflop:79",
   "l13:cs-lost:Arsenal",
   "d13:dnp:8",
-  "d13:dnp:31"
+  "d13:dnp:31",
+  "d13:capflop:166",
+  "d13:dnp:229"
  ],
  "done": [
   "deadline:10",
@@ -3937,7 +3940,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-02T22:10:39Z",
+ "updated": "2026-12-02T22:20:40Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7192,14 +7195,14 @@
     "plots": 8
    },
    "13": {
-    "in": 945780,
-    "out": 185530,
-    "calls": 68,
+    "in": 967363,
+    "out": 194856,
+    "calls": 71,
     "refreshes": 11,
-    "desks": 22,
-    "desk_in": 527050,
-    "desk_out": 153994,
-    "plots": 2
+    "desks": 23,
+    "desk_in": 542984,
+    "desk_out": 159400,
+    "plots": 3
    }
   },
   "desks": [
@@ -7897,18 +7900,55 @@
   "desk_last_ok": "2026-12-02T21:40:40Z",
   "plots": [
    {
+    "id": "title",
+    "title": "Ayodele's Lead Shrinks",
+    "status": "Heating up",
+    "text": "Ayodele still leads on 828, but his advantage has fallen from 12 to 5. Nihal is on 823, and Ayodele has held the top for 4 weeks this run.",
+    "next": "5 points. That's all.",
+    "who": [
+     1092588,
+     573491
+    ],
+    "kind": "title race",
+    "episode": 5,
+    "gw": 13,
+    "ts": "2026-12-02T22:20:40Z",
+    "question": "Can anyone stop Ayodele?",
+    "line": [
+     [
+      "GW10",
+      "Ayodele"
+     ],
+     [
+      "GW11",
+      "Ayodele"
+     ],
+     [
+      "GW12",
+      "Ayodele"
+     ],
+     [
+      "GW13",
+      "Ayodele"
+     ]
+    ],
+    "since": 10,
+    "streak": null
+   },
+   {
     "id": "underdog:573491",
     "title": "Nihal Holds the Podium",
     "status": "Building",
     "text": "Nihal has climbed 23 places from 26th in GW1 to 3rd, and held that spot again this week. He is now one of the league's clear success stories, with the top 2 still ahead of him.",
     "next": "Can Nihal climb any higher than third?",
+    "kept": true,
     "who": [
      573491
     ],
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-02T09:17:27Z",
+    "ts": "2026-12-02T22:20:40Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -7940,90 +7980,93 @@
     "streak": null
    },
    {
-    "id": "title",
-    "title": "Ayodele Pulls Clear",
-    "status": "Building",
-    "text": "Ayodele's lead has grown from 6 to 10 points over Cherag, and he has now been on top for 4 weeks. Cherag, who led for 6 weeks earlier in the season, has not yet found an answer.",
-    "next": "Does Cherag have an answer, or is the crown gone?",
-    "who": [
-     1092588,
-     3219276
-    ],
-    "kind": "title race",
-    "episode": 5,
-    "gw": 13,
-    "ts": "2026-12-02T09:17:27Z",
-    "question": "Can anyone stop Ayodele?",
-    "line": [
-     [
-      "GW10",
-      "Ayodele"
-     ],
-     [
-      "GW11",
-      "Ayodele"
-     ],
-     [
-      "GW12",
-      "Ayodele"
-     ],
-     [
-      "GW13",
-      "Ayodele"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "gold",
-    "title": "Tonna Takes the Last Gold",
+    "title": "Tonna Takes the Gold",
     "status": "Twist",
-    "text": "Tonna has moved into the last Gold spot this week, and Sid has dropped out of the zone. The gap between them is just 1 point, and Sid has spent 4 of the last 5 weeks inside the zone.",
-    "next": "1 point. That is all that separates them.",
+    "text": "Tonna has moved into the last Gold spot this week, pushing Cherag out after 4 of the last 5 weeks inside the zone. The gap between them is 4 points.",
+    "next": "",
     "who": [
      7471754,
-     3323262
+     3219276
     ],
     "kind": "zone line",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T09:17:27Z",
+    "ts": "2026-12-02T22:20:40Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
       "GW10",
-      "Sid +13"
+      "Cherag +34"
      ],
      [
       "GW11",
-      "Sid +14"
+      "Cherag +26"
      ],
      [
       "GW12",
-      "Sid +10"
+      "Cherag +27"
      ],
      [
       "GW13",
-      "Tonna +1"
+      "Tonna +4"
      ]
     ],
     "since": 10,
     "streak": null
    },
    {
-    "id": "slump:4125292",
-    "title": "Bhavik's Slump Goes On",
-    "status": "Building",
-    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 in GW12 was better than the 35 before it, but the run is still unbroken.",
+    "id": "rise:4841175",
+    "title": "Maanav Keeps Rising",
+    "status": "Heating up",
+    "text": "Maanav has climbed from 23rd at GW8 to 9th, with a rise every single week. He is now inside the top 10 and the climb has not stopped.",
     "next": "",
+    "who": [
+     4841175
+    ],
+    "kind": "rise",
+    "episode": 2,
+    "gw": 13,
+    "ts": "2026-12-02T22:20:40Z",
+    "question": "How far can Maanav's climb go?",
+    "line": [
+     [
+      "GW8",
+      "23rd"
+     ],
+     [
+      "GW9",
+      "22nd"
+     ],
+     [
+      "GW10",
+      "19th"
+     ],
+     [
+      "GW11",
+      "14th"
+     ],
+     [
+      "GW12",
+      "9th"
+     ]
+    ],
+    "since": 12,
+    "streak": null
+   },
+   {
+    "id": "slump:4125292",
+    "title": "Bhavik Still Stuck",
+    "status": "Building",
+    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 last week was better than 35, but the slump has not broken.",
+    "next": "Will a bigger score finally end the run?",
     "who": [
      4125292
     ],
     "kind": "slump",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T09:17:27Z",
+    "ts": "2026-12-02T22:20:40Z",
     "question": "Can Bhavik snap out of it?",
     "line": [
      [
@@ -8051,46 +8094,43 @@
     "streak": 6
    },
    {
-    "id": "rise:4841175",
-    "title": "Maanav Keeps Climbing",
-    "status": "Building",
-    "text": "Maanav has climbed from 23rd in GW8 to 9th, rising every single week since. He is inside the top 10 and has given no sign of slowing down.",
-    "next": "If the run continues, could a top 8 finish be next?",
+    "id": "rivalry:75187-6619523",
+    "title": "Dominic Strikes Back",
+    "status": "Twist",
+    "text": "Dominic has swapped places with Lavesh 6 times this season. After Lavesh led by 2 in GW12, Dominic is ahead by 3 this week.",
+    "next": "3 points. Who blinks first?",
     "who": [
-     4841175
+     75187,
+     6619523
     ],
-    "kind": "rise",
-    "episode": 2,
+    "kind": "rivalry",
+    "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T09:17:27Z",
-    "question": "How far can Maanav's climb go?",
+    "ts": "2026-12-02T22:20:40Z",
+    "question": "Dominic v Lavesh: who blinks first?",
     "line": [
      [
-      "GW8",
-      "23rd"
-     ],
-     [
-      "GW9",
-      "22nd"
-     ],
-     [
       "GW10",
-      "19th"
+      "Dominic +12"
      ],
      [
       "GW11",
-      "14th"
+      "Dominic +1"
      ],
      [
       "GW12",
-      "9th"
+      "Lavesh +2"
+     ],
+     [
+      "GW13",
+      "Dominic +3"
      ]
     ],
-    "since": 12,
+    "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-02T09:17:27Z",
+  "plots_ts": "2026-12-02T22:20:40Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -8117,7 +8157,7 @@
    "9": 1
   },
   "plots_v": 9,
-  "plots_sig": "28d8347d40f1",
+  "plots_sig": "8723722d8958",
   "preview": {
    "headline": "What's at stake for gameweek 13",
    "points": [
@@ -10151,19 +10191,19 @@
    "0785d32303c7": 1
   },
   "plots_scores": {
-   "ts": "2026-12-02T09:17:27Z",
+   "ts": "2026-12-02T22:20:40Z",
    "gw": 13,
    "top": [
+    [
+     "title",
+     "title race",
+     119,
+     true
+    ],
     [
      "underdog:573491",
      "underdog",
      112.0,
-     true
-    ],
-    [
-     "title",
-     "title race",
-     104,
      true
     ],
     [
@@ -10173,9 +10213,9 @@
      true
     ],
     [
-     "rivalry:1378937-4922092",
-     "rivalry",
-     85,
+     "rise:4841175",
+     "rise",
+     88.0,
      true
     ],
     [
@@ -10191,10 +10231,16 @@
      false
     ],
     [
-     "rise:4841175",
-     "rise",
-     80.0,
+     "rivalry:75187-6619523",
+     "rivalry",
+     70,
      true
+    ],
+    [
+     "chase:1474501",
+     "chaser",
+     70,
+     false
     ],
     [
      "fall:4125292",
@@ -10218,12 +10264,6 @@
      "award:genius:7471754",
      "repeat glory",
      54,
-     false
-    ],
-    [
-     "tinpot",
-     "zone line",
-     53,
      false
     ]
    ]
@@ -10249,9 +10289,9 @@
    }
   },
   "desk_try": {
-   "sig": "121:i:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
-   "ts": "2026-12-02T22:10:39Z",
-   "draft": "Barnes scores twice as Mbeumo's sold-off assist bites | **Barnes** has scored twice for **15 points** at NEWC v MUN, and 4 managers started him. Tonna, Cherag and Omar sold **Mbeumo** this week, and he has just set one up. Tonna and Cherag are still fighting for the last Gold spot.",
+   "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
+   "ts": "2026-12-02T22:20:40Z",
+   "draft": "Barnes scores twice for 15 points | **Barnes** scored twice for **15 points** at NEWC v MUN, a huge day for Sid, Nanik, Bhavik and Raushan who started him. Tonna, Cherag and Omar sold Mbeumo, whose assist still earned 4 points. Ayodele leads Nihal by **5 points**, with Kinsky still to play for Nihal alone.",
    "why": "numbers: [] words: ['twice', 'twice'] empty: False keys: ['headline', 'text', 'you']"
   }
  },
@@ -17541,9 +17581,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Ayodele Pulls Clear",
-    "text": "Ayodele's lead has grown from 6 to 10 points over Cherag, and he has now been on top for 4 weeks. Cherag, who led for 6 weeks earlier in the season, has not yet found an answer.",
-    "next": "Does Cherag have an answer, or is the crown gone?"
+    "title": "Ayodele's Lead Shrinks",
+    "text": "Ayodele still leads on 828, but his advantage has fallen from 12 to 5. Nihal is on 823, and Ayodele has held the top for 4 weeks this run.",
+    "next": "5 points. That's all."
    }
   ],
   "gamble:3506595:10": [
@@ -17578,9 +17618,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Tonna Takes the Last Gold",
-    "text": "Tonna has moved into the last Gold spot this week, and Sid has dropped out of the zone. The gap between them is just 1 point, and Sid has spent 4 of the last 5 weeks inside the zone.",
-    "next": "1 point. That is all that separates them."
+    "title": "Tonna Takes the Gold",
+    "text": "Tonna has moved into the last Gold spot this week, pushing Cherag out after 4 of the last 5 weeks inside the zone. The gap between them is 4 points.",
+    "next": ""
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17741,9 +17781,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Bhavik's Slump Goes On",
-    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 in GW12 was better than the 35 before it, but the run is still unbroken.",
-    "next": ""
+    "title": "Bhavik Still Stuck",
+    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 last week was better than 35, but the slump has not broken.",
+    "next": "Will a bigger score finally end the run?"
    }
   ],
   "rise:4841175": [
@@ -17757,9 +17797,9 @@
    {
     "gw": 13,
     "day": "2026-12-02",
-    "title": "Maanav Keeps Climbing",
-    "text": "Maanav has climbed from 23rd in GW8 to 9th, rising every single week since. He is inside the top 10 and has given no sign of slowing down.",
-    "next": "If the run continues, could a top 8 finish be next?"
+    "title": "Maanav Keeps Rising",
+    "text": "Maanav has climbed from 23rd at GW8 to 9th, with a rise every single week. He is now inside the top 10 and the climb has not stopped.",
+    "next": ""
    }
   ],
   "chase:3323262": [
@@ -17769,6 +17809,15 @@
     "title": "Sid Closes the Gap",
     "text": "Sid has cut Cherag's lead from 30 points in GW9 to 8 this week, shrinking every gameweek. Cherag is still ahead, but the gap is now small.",
     "next": "8 points. That's all."
+   }
+  ],
+  "rivalry:75187-6619523": [
+   {
+    "gw": 13,
+    "day": "2026-12-02",
+    "title": "Dominic Strikes Back",
+    "text": "Dominic has swapped places with Lavesh 6 times this season. After Lavesh led by 2 in GW12, Dominic is ahead by 3 this week.",
+    "next": "3 points. Who blinks first?"
    }
   ]
  },
@@ -18327,9 +18376,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Alysson"
      },
      {
@@ -18387,9 +18436,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Alysson"
      },
      {
@@ -18416,9 +18465,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Alysson"
      },
      {
@@ -18738,9 +18787,9 @@
     "text": "Dominic's dream week: if Alysson and Haaland both haul, Dominic could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Alysson"
      },
      {
@@ -18879,7 +18928,7 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-02T22:10:39Z",
+  "ts": "2026-12-02T22:20:40Z",
   "issues": [
    "desk written from older totals (16 managers changed since)"
   ],
@@ -19155,7 +19204,7 @@
   "surge": {
    "1": "11:down",
    "391": "11:down",
-   "31": "11:down",
+   "31": "13:down",
    "115": "12:up",
    "40": "13:down",
    "68": "13:up",
@@ -19228,7 +19277,7 @@
    "362": "12:up",
    "13": "12:down",
    "57": "11:up",
-   "60": "12:up",
+   "60": "13:up",
    "87": "12:up",
    "52": "12:up",
    "428": "12:down",
@@ -20382,6 +20431,18 @@
     "el": 8,
     "kind": "surge",
     "net": -25944
+   },
+   {
+    "ts": "2026-12-02T22:20:40Z",
+    "el": 31,
+    "kind": "surge",
+    "net": -29413
+   },
+   {
+    "ts": "2026-12-02T22:20:40Z",
+    "el": 60,
+    "kind": "surge",
+    "net": 30468
    }
   ]
  },
@@ -20405,11 +20466,6 @@
     "key": "d13:sold:400:0:1",
     "sig": "8cd14be345",
     "file": "share/live/gw13-p400-8cd14be345.png"
-   },
-   "p366": {
-    "key": "l13:cap-haul:366",
-    "sig": "f2f3133e04",
-    "file": "share/live/gw13-p366-f2f3133e04.png"
    },
    "p480": {
     "key": "d13:regret:480:0:1",
@@ -20450,6 +20506,11 @@
     "key": "d13:capflop:79",
     "sig": "91d8ac3dc9",
     "file": "share/live/gw13-p79-91d8ac3dc9.png"
+   },
+   "p166": {
+    "key": "d13:capflop:166",
+    "sig": "08cc0da0ed",
+    "file": "share/live/gw13-p166-08cc0da0ed.png"
    }
   }
  },
