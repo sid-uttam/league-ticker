@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "key": "d13:bought:366:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Wirtz, bought by 6 of you this week, scores",
+   "body": "A debut worth the transfer.",
+   "stat": "Bought by 6 managers",
+   "score": 66,
+   "who": [
+    363548,
+    1541394,
+    3323262,
+    3375627,
+    4125292,
+    5489583
+   ],
+   "ts": "2026-12-02T19:40:39Z",
+   "gw": 13
+  },
+  {
+   "key": "l13:ret:366:1:0",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Wirtz scores for his 3 captains",
+   "body": "Good news for Edd, Maanav and Lavesh.",
+   "stat": "17 of 29 own him",
+   "score": 50,
+   "who": [
+    1378937,
+    4841175,
+    6619523
+   ],
+   "ts": "2026-12-02T19:40:39Z",
+   "gw": 13
+  },
+  {
+   "key": "d13:onpitch:286",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Belloumi is on the pitch. 2 of you benched him",
+   "body": "Ahmad and Simon will be watching through their fingers.",
+   "stat": "4 started him",
+   "score": 48,
+   "who": [
+    363548,
+    962024
+   ],
+   "ts": "2026-12-02T19:40:39Z",
+   "gw": 13
+  },
+  {
+   "key": "d13:onpitch:346",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Calvert-Lewin is on the pitch. 2 of you benched him",
+   "body": "Lavesh and Saurabh will be watching through their fingers.",
+   "stat": "6 started him",
+   "score": 48,
+   "who": [
+    3552160,
+    6619523
+   ],
+   "ts": "2026-12-02T19:40:39Z",
+   "gw": 13
+  },
+  {
    "key": "l13:ret:183:0:1",
    "kind": "live",
    "tag": "Live",
@@ -2308,69 +2373,6 @@
    ],
    "ts": "2026-11-21T11:56:39Z",
    "gw": 11
-  },
-  {
-   "key": "d11:chip:3375627",
-   "kind": "deadline",
-   "tag": "Chips",
-   "head": "IB goes all in: Triple Captain on Haaland",
-   "body": "Big call. Full time will tell if it paid off.",
-   "stat": "Triple Captain",
-   "score": 65,
-   "who": [
-    3375627
-   ],
-   "ts": "2026-11-21T11:56:39Z",
-   "gw": 11
-  },
-  {
-   "key": "d11:rivals:3323262:573491",
-   "kind": "deadline",
-   "tag": "Rivalry",
-   "head": "Sid vs Nihal: 1 point apart",
-   "body": "3rd and 4th going into the weekend. One good captain call settles it.",
-   "stat": "Gap: 1 pt",
-   "score": 58,
-   "who": [
-    573491,
-    3323262
-   ],
-   "ts": "2026-11-21T11:56:39Z",
-   "gw": 11
-  },
-  {
-   "key": "news:173:Calf injury - 75% chance of playing",
-   "kind": "news",
-   "tag": "News",
-   "head": "Injury watch: Thomas",
-   "body": "Calf injury - 75% chance of playing. 7 of you own him.",
-   "stat": "75% to play",
-   "score": 42,
-   "who": [
-    363548,
-    1378937,
-    3359227,
-    4125292,
-    4841175,
-    5489583,
-    7471754
-   ],
-   "ts": "2026-11-19T14:15:34Z",
-   "gw": 10
-  },
-  {
-   "key": "w10",
-   "kind": "wrap",
-   "tag": "Wrap",
-   "head": "GW10 wrap: Dominic wins the week with 75",
-   "body": "Manager of the week: Dominic · 75\nCaptain call: Hishaan's Barry · 32\nTransfer of the week: Tonna's Vuskovic · 12\nThe one that got away: Ayodele sold Ødegaard · 11\nBench of shame: Cherag · 24 left on the bench\nClimber of the week: Hishaan · up 5 to 9th\nWooden spoon: Sasha · 30",
-   "stat": "Top: 1 Ayodele · 2 Cherag · 3 Sid",
-   "score": 95,
-   "who": [
-    75187
-   ],
-   "ts": "2026-11-09T15:02:45Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -2620,7 +2622,11 @@
   "z13:7471754:gold",
   "l13:shuffle:2026-12-01T21",
   "z13:3323262:gold",
-  "l13:ret:183:0:1"
+  "l13:ret:183:0:1",
+  "d13:bought:366:1:0",
+  "l13:ret:366:1:0",
+  "d13:onpitch:286",
+  "d13:onpitch:346"
  ],
  "done": [
   "deadline:10",
@@ -2749,10 +2755,10 @@
    "533": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -2771,10 +2777,10 @@
    "279": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2804,10 +2810,10 @@
    "539": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -2815,10 +2821,10 @@
    "286": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2848,10 +2854,10 @@
    "290": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2859,10 +2865,10 @@
    "40": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -2980,10 +2986,10 @@
    "572": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3035,10 +3041,10 @@
    "579": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3046,10 +3052,10 @@
    "581": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3068,10 +3074,10 @@
    "586": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3090,10 +3096,10 @@
    "332": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3101,10 +3107,10 @@
    "334": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3123,10 +3129,10 @@
    "336": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3178,10 +3184,10 @@
    "346": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3200,10 +3206,10 @@
    "356": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3211,10 +3217,10 @@
    "101": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3233,10 +3239,10 @@
    "362": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3253,12 +3259,12 @@
     0
    ],
    "366": [
+    1,
+    0,
+    6,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3299,10 +3305,10 @@
    "368": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3321,10 +3327,10 @@
    "369": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3343,10 +3349,10 @@
    "379": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3376,10 +3382,10 @@
    "384": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3398,10 +3404,10 @@
    "385": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3420,10 +3426,10 @@
    "388": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3431,10 +3437,10 @@
    "391": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3497,10 +3503,10 @@
    "400": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3519,10 +3525,10 @@
    "154": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3530,10 +3536,10 @@
    "411": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3574,10 +3580,10 @@
    "167": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3673,10 +3679,10 @@
    "201": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3695,10 +3701,10 @@
    "480": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3706,10 +3712,10 @@
    "481": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    9,
     0,
     0,
     0
@@ -3814,7 +3820,7 @@
     0
    ],
    "_hits": {
-    "3219276": 0,
+    "3219276": 2,
     "1474501": 0
    },
    "_bench": {
@@ -3825,28 +3831,28 @@
   },
   "ranks": {
    "1092588": 1,
-   "3219276": 2,
-   "573491": 3,
+   "3219276": 3,
+   "573491": 2,
    "7471754": 4,
    "3323262": 5,
    "1541394": 6,
    "3506595": 7,
    "1378937": 8,
-   "5489583": 9,
-   "4922092": 10,
-   "363548": 11,
-   "4841175": 11,
-   "962024": 13,
-   "4125292": 14,
-   "7273369": 15,
-   "5873092": 16,
-   "3359227": 17,
-   "6619523": 18,
-   "75187": 19,
+   "5489583": 10,
+   "4922092": 11,
+   "4841175": 9,
+   "363548": 12,
+   "4125292": 13,
+   "962024": 15,
+   "7273369": 14,
+   "5873092": 17,
+   "75187": 18,
+   "3359227": 19,
    "6341709": 20,
+   "6619523": 16,
    "1457736": 21,
-   "1474501": 22,
-   "5028423": 23,
+   "1474501": 23,
+   "5028423": 22,
    "3552160": 24,
    "383423": 25,
    "3375627": 26,
@@ -3865,16 +3871,16 @@
    "1378937": "silver",
    "5489583": null,
    "4922092": null,
-   "363548": null,
    "4841175": null,
-   "962024": null,
+   "363548": null,
    "4125292": null,
+   "962024": null,
    "7273369": null,
    "5873092": null,
-   "3359227": null,
-   "6619523": null,
    "75187": null,
+   "3359227": null,
    "6341709": null,
+   "6619523": null,
    "1457736": null,
    "1474501": null,
    "5028423": null,
@@ -3886,7 +3892,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-02T19:30:39Z",
+ "updated": "2026-12-02T19:40:39Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7006,7 +7012,7 @@
    "GW12 between: Ayodele's lead survives as Edd and Maanav surge. Edd took gameweek 12 with 58 points, climbing from 10th to 7th, while Ayodele's lead shrank to 6 over Cherag after Ayodele scored 51. Maanav's 57 has him up to 9th from 14th, and Lavesh's 54 lifted him to 17th. Haaland continues to cause misery: 5 managers sold him, and he scored 9, with 18 for the 5 managers who captained him. The title race is tight at the top, and the chase is well and truly on.",
    "GW11 between: Maanav's bench-boosted 58 still ripples through the top half. Maanav took gameweek 11 with 58 points on a Bench Boost, climbing from 19th to 14th, and the Haaland armband bloc is still bleeding: 22 managers captained him for just 2 points, so 4 each. Ayodele holds the summit on 733, 11 clear of Cherag, while Nihal's Bench Boost took him to 50 and into 3rd. Tarkowski's red card and Raya's injury doubt add jeopardy for those who own them. The chase is on."
   ],
-  "ts": "2026-12-01T21:53:51Z",
+  "ts": "2026-12-02T19:40:39Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7141,10 +7147,10 @@
     "plots": 8
    },
    "13": {
-    "in": 362788,
-    "out": 75878,
-    "calls": 32,
-    "refreshes": 4,
+    "in": 400285,
+    "out": 77277,
+    "calls": 34,
+    "refreshes": 5,
     "desks": 10,
     "desk_in": 202372,
     "desk_out": 61554,
@@ -10049,7 +10055,7 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 92,
+    "checked": 94,
     "failed": 15,
     "why": [
      "you:7471754: true: Tonna has 13 players still to play, not one",
@@ -10078,8 +10084,8 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 784,
-    "event_total": 0
+    "total": 788,
+    "event_total": 4
    },
    {
     "entry": 3219276,
@@ -10087,8 +10093,8 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 2,
     "last_rank": 2,
-    "total": 774,
-    "event_total": 0
+    "total": 781,
+    "event_total": 7
    },
    {
     "entry": 573491,
@@ -10096,8 +10102,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 3,
     "last_rank": 3,
-    "total": 772,
-    "event_total": 0
+    "total": 778,
+    "event_total": 6
    },
    {
     "entry": 7471754,
@@ -10105,8 +10111,8 @@
     "entry_name": "Tonnatus",
     "rank": 4,
     "last_rank": 6,
-    "total": 762,
-    "event_total": 11
+    "total": 768,
+    "event_total": 17
    },
    {
     "entry": 3323262,
@@ -10114,8 +10120,8 @@
     "entry_name": "Choke City",
     "rank": 5,
     "last_rank": 4,
-    "total": 761,
-    "event_total": 0
+    "total": 766,
+    "event_total": 5
    },
    {
     "entry": 1541394,
@@ -10123,8 +10129,8 @@
     "entry_name": "Red Devils",
     "rank": 6,
     "last_rank": 5,
-    "total": 754,
-    "event_total": 0
+    "total": 758,
+    "event_total": 4
    },
    {
     "entry": 3506595,
@@ -10132,8 +10138,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 7,
     "last_rank": 10,
-    "total": 733,
-    "event_total": 18
+    "total": 742,
+    "event_total": 27
    },
    {
     "entry": 1378937,
@@ -10141,8 +10147,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 8,
     "last_rank": 7,
-    "total": 729,
-    "event_total": 0
+    "total": 734,
+    "event_total": 5
    },
    {
     "entry": 5489583,
@@ -10150,8 +10156,8 @@
     "entry_name": "Boooooooca",
     "rank": 9,
     "last_rank": 8,
-    "total": 728,
-    "event_total": 0
+    "total": 733,
+    "event_total": 5
    },
    {
     "entry": 4922092,
@@ -10159,17 +10165,8 @@
     "entry_name": "Ravi's Team",
     "rank": 10,
     "last_rank": 11,
-    "total": 725,
-    "event_total": 10
-   },
-   {
-    "entry": 363548,
-    "player_name": "Ahmad Ali",
-    "entry_name": "Crème De La Prèm",
-    "rank": 11,
-    "last_rank": 12,
-    "total": 720,
-    "event_total": 8
+    "total": 732,
+    "event_total": 17
    },
    {
     "entry": 4841175,
@@ -10177,26 +10174,35 @@
     "entry_name": "Brewmore",
     "rank": 11,
     "last_rank": 9,
-    "total": 720,
-    "event_total": 0
+    "total": 726,
+    "event_total": 6
    },
    {
-    "entry": 962024,
-    "player_name": "Simon Morrison",
-    "entry_name": "Kobbie Wan Kenobi",
-    "rank": 13,
-    "last_rank": 13,
-    "total": 711,
-    "event_total": 0
+    "entry": 363548,
+    "player_name": "Ahmad Ali",
+    "entry_name": "Crème De La Prèm",
+    "rank": 12,
+    "last_rank": 12,
+    "total": 725,
+    "event_total": 13
    },
    {
     "entry": 4125292,
     "player_name": "Bhavik Desai",
     "entry_name": "Shawshank Relegation",
-    "rank": 14,
+    "rank": 13,
     "last_rank": 14,
-    "total": 710,
-    "event_total": 0
+    "total": 715,
+    "event_total": 5
+   },
+   {
+    "entry": 962024,
+    "player_name": "Simon Morrison",
+    "entry_name": "Kobbie Wan Kenobi",
+    "rank": 14,
+    "last_rank": 13,
+    "total": 714,
+    "event_total": 3
    },
    {
     "entry": 7273369,
@@ -10204,8 +10210,8 @@
     "entry_name": "eyezil",
     "rank": 15,
     "last_rank": 16,
-    "total": 706,
-    "event_total": 9
+    "total": 710,
+    "event_total": 13
    },
    {
     "entry": 5873092,
@@ -10213,44 +10219,44 @@
     "entry_name": "The Bench",
     "rank": 16,
     "last_rank": 15,
-    "total": 704,
-    "event_total": 0
-   },
-   {
-    "entry": 3359227,
-    "player_name": "Raushan Uttamchandani",
-    "entry_name": "Raus' XV",
-    "rank": 17,
-    "last_rank": 20,
-    "total": 696,
-    "event_total": 8
-   },
-   {
-    "entry": 6619523,
-    "player_name": "Lavesh Sakhrani",
-    "entry_name": "Lav's Elite",
-    "rank": 18,
-    "last_rank": 17,
-    "total": 695,
-    "event_total": 0
+    "total": 709,
+    "event_total": 5
    },
    {
     "entry": 75187,
     "player_name": "Dominic Hagerty",
     "entry_name": "Enzo in the City",
-    "rank": 19,
+    "rank": 17,
     "last_rank": 18,
-    "total": 694,
-    "event_total": 1
+    "total": 701,
+    "event_total": 8
+   },
+   {
+    "entry": 3359227,
+    "player_name": "Raushan Uttamchandani",
+    "entry_name": "Raus' XV",
+    "rank": 18,
+    "last_rank": 20,
+    "total": 701,
+    "event_total": 13
    },
    {
     "entry": 6341709,
     "player_name": "Tomisin Adeshiyan",
     "entry_name": "Chalupa Batmen 3.0�",
-    "rank": 20,
+    "rank": 19,
     "last_rank": 19,
-    "total": 693,
-    "event_total": 0
+    "total": 700,
+    "event_total": 7
+   },
+   {
+    "entry": 6619523,
+    "player_name": "Lavesh Sakhrani",
+    "entry_name": "Lav's Elite",
+    "rank": 20,
+    "last_rank": 17,
+    "total": 700,
+    "event_total": 5
    },
    {
     "entry": 1457736,
@@ -10258,8 +10264,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 21,
     "last_rank": 20,
-    "total": 688,
-    "event_total": 0
+    "total": 693,
+    "event_total": 5
    },
    {
     "entry": 1474501,
@@ -10267,8 +10273,8 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 22,
     "last_rank": 22,
-    "total": 671,
-    "event_total": 0
+    "total": 678,
+    "event_total": 7
    },
    {
     "entry": 5028423,
@@ -10276,8 +10282,8 @@
     "entry_name": "Kolo's sidepiece",
     "rank": 23,
     "last_rank": 23,
-    "total": 670,
-    "event_total": 0
+    "total": 674,
+    "event_total": 4
    },
    {
     "entry": 3552160,
@@ -10285,8 +10291,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 24,
     "last_rank": 24,
-    "total": 666,
-    "event_total": 0
+    "total": 671,
+    "event_total": 5
    },
    {
     "entry": 383423,
@@ -10294,8 +10300,8 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 25,
     "last_rank": 25,
-    "total": 656,
-    "event_total": 0
+    "total": 659,
+    "event_total": 3
    },
    {
     "entry": 3375627,
@@ -10303,8 +10309,8 @@
     "entry_name": "Maximus",
     "rank": 26,
     "last_rank": 26,
-    "total": 644,
-    "event_total": 0
+    "total": 650,
+    "event_total": 6
    },
    {
     "entry": 8316989,
@@ -10312,8 +10318,8 @@
     "entry_name": "EA FC",
     "rank": 27,
     "last_rank": 27,
-    "total": 621,
-    "event_total": 0
+    "total": 624,
+    "event_total": 3
    },
    {
     "entry": 3591460,
@@ -10321,8 +10327,8 @@
     "entry_name": "GoonerVision",
     "rank": 28,
     "last_rank": 28,
-    "total": 609,
-    "event_total": 0
+    "total": 615,
+    "event_total": 6
    },
    {
     "entry": 5706920,
@@ -10330,8 +10336,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 528,
-    "event_total": 0
+    "total": 534,
+    "event_total": 6
    }
   ]
  },
@@ -17623,8 +17629,8 @@
     "branch": "haul",
     "status": {
      "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "label": "Playing · 1",
+     "pts": 1
     }
    },
    {
@@ -17684,8 +17690,8 @@
     "branch": "blank",
     "status": {
      "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "label": "Playing · 1",
+     "pts": 1
     }
    },
    {
@@ -17723,8 +17729,8 @@
     "branch": "haul",
     "status": {
      "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "label": "Playing · 6",
+     "pts": 6
     }
    },
    {
@@ -17807,8 +17813,8 @@
     "branch": "both",
     "status": {
      "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "label": "Playing · 1",
+     "pts": 1
     }
    }
   ],
@@ -17850,8 +17856,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gibbs-White"
      },
      {
@@ -17878,8 +17884,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gibbs-White"
      },
      {
@@ -17908,8 +17914,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gibbs-White"
      },
      {
@@ -17934,8 +17940,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Tzolakis"
      }
     ]
@@ -17957,8 +17963,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Palmer"
      },
      {
@@ -18042,14 +18048,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Szoboszlai"
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Calvert-Lewin"
      }
     ]
@@ -18101,14 +18107,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gibbs-White"
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Delap"
      }
     ]
@@ -18135,8 +18141,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Trafford"
      }
     ]
@@ -18160,14 +18166,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Calvert-Lewin"
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Ajayi"
      }
     ]
@@ -18194,8 +18200,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Trafford"
      }
     ]
@@ -18273,8 +18279,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Calvert-Lewin"
      },
      {
@@ -18308,8 +18314,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Trafford"
      }
     ]
@@ -18328,8 +18334,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Wirtz"
      }
     ]
@@ -18370,8 +18376,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gibbs-White"
      }
     ]
@@ -18395,8 +18401,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Tzolakis"
      }
     ]
@@ -18413,8 +18419,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Wirtz"
      }
     ]
@@ -18433,8 +18439,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Wirtz"
      },
      {
@@ -18473,8 +18479,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Wirtz"
      }
     ]
@@ -18491,8 +18497,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Szoboszlai"
      }
     ]
@@ -18509,8 +18515,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Wirtz"
      }
     ]
@@ -18534,8 +18540,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Haaland"
      }
     ]
@@ -18554,14 +18560,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Calvert-Lewin"
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Ajayi"
      }
     ]
@@ -18602,8 +18608,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Isak"
      }
     ]
@@ -18620,8 +18626,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Wirtz"
      }
     ]
@@ -18638,8 +18644,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Haaland"
      }
     ]
@@ -18656,8 +18662,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Isak"
      }
     ]
@@ -18667,13 +18673,11 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-02T19:30:39Z",
-  "issues": [],
-  "page": [],
-  "wording": [
-   "wording (1 points): ...9 to play   +8 to them    DO   Dominic  1 pts this week...",
-   "wording (1 points): ...ek · 7 to play   level    DO   Dominic  1 pts this week..."
-  ]
+  "ts": "2026-12-02T19:40:39Z",
+  "issues": [
+   "desk written from older totals (29 managers changed since)"
+  ],
+  "page": []
  },
  "pwatch": {
   "seen": {
@@ -19023,12 +19027,6 @@
    "627": "12:down"
   },
   "log": [
-   {
-    "ts": "2026-11-22T19:37:24Z",
-    "el": 109,
-    "kind": "surge",
-    "net": 25181
-   },
    {
     "ts": "2026-11-22T20:21:25Z",
     "el": 330,
