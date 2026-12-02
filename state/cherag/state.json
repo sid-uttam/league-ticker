@@ -70183,7 +70183,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-02T16:30:14Z",
+ "updated": "2026-12-02T16:40:22Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -70243,13 +70243,13 @@
     "plots": 6
    },
    "13": {
-    "in": 772101,
-    "out": 121944,
-    "calls": 60,
+    "in": 802274,
+    "out": 132977,
+    "calls": 62,
     "refreshes": 8,
-    "desks": 8,
-    "desk_in": 493370,
-    "desk_out": 96888,
+    "desks": 9,
+    "desk_in": 523543,
+    "desk_out": 107921,
     "plots": 2
    }
   },
@@ -79969,13 +79969,13 @@
   },
   "desk_try": {
    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:f:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
-   "ts": "2026-12-02T16:30:14Z",
-   "draft": "Sahil breaks into the Top prizes with a Free Hit | **Sahil** has broken into the Top prizes and is now level with Akshat for the last spot. Akshat's Triple Captain on Wirtz rides on LIV v SUN, so both men have plenty still to play. With Haaland still to play, the top spot could move when CHE v CRY kicks off.",
-   "why": "fact-check: ['headline']"
+   "ts": "2026-12-02T16:40:22Z",
+   "draft": "Sahil's Free Hit breaks him into the Top prizes | Sahil's **Free Hit** has broken him into the Top prizes, one of the biggest moves of the week. The fight at the top is still open, with **Rajat Arora** leading and Biswadeep and Neol chasing, and Haaland still to play for the leader when CHE v CRY kicks off.",
+   "why": "fact-check: ['headline', 'you:3949616']"
   },
   "fact_gate": {
    "13": {
-    "checked": 35,
+    "checked": 69,
     "failed": 0,
     "why": []
    }
@@ -79997,7 +79997,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-02T16:30:14Z",
+  "ts": "2026-12-02T16:40:22Z",
   "issues": [
    "desk written from older totals (6 managers changed since)"
   ],
@@ -80726,14 +80726,6 @@
    "627": "12:down"
   },
   "log": [
-   {
-    "ts": "2026-11-22T16:30:21Z",
-    "el": 367,
-    "kind": "flag",
-    "status": "d",
-    "chance": 75,
-    "news": "Calf injury - 75% chance of playing"
-   },
    {
     "ts": "2026-11-22T17:08:16Z",
     "el": 154,

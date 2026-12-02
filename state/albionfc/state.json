@@ -11202,7 +11202,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-02T16:29:37Z",
+ "updated": "2026-12-02T16:39:37Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11240,13 +11240,13 @@
     "plots": 3
    },
    "13": {
-    "in": 240335,
-    "out": 43412,
-    "calls": 28,
+    "in": 262874,
+    "out": 50542,
+    "calls": 30,
     "refreshes": 4,
-    "desks": 8,
-    "desk_in": 107465,
-    "desk_out": 33472,
+    "desks": 9,
+    "desk_in": 130004,
+    "desk_out": 40602,
     "plots": 2
    }
   },
@@ -11258,30 +11258,30 @@
   },
   "desks": [
    {
-    "headline": "Isak decides the top spot as Jack leads Fraser",
-    "text": "Jack holds top spot, **9 points** clear of Fraser, and both are backing Isak, still to play. Jack has Kinsky, Vuskovic and Calafiori to come, while Fraser needs Verbruggen, Konsa and De Cuyper. **Isak's haul** could settle the top spot.",
+    "headline": "Isak decides the top spot as Jack and Fraser both wait",
+    "text": "Isak could settle the top spot between **Jack and Fraser**, who both captain him, with LIV v SUN still to kick off. Jack has Kinsky, Vuskovic and Calafiori still to come, while Fraser needs **Verbruggen, Konsa and De Cuyper** to deliver if he is to close the gap.",
     "you": {
-     "1322362": "Manzambi is yours alone still to play, so any haul from him would be all yours.",
-     "1697954": "Andrew sits 3 points behind you, so your Verbruggen, Konsa and De Cuyper must hold him off.",
-     "422906": "You have passed Tom Preston today. Silva is yours alone still to come.",
-     "4933906": "Andrew passed you today, so Raya and Jacquet need to reply.",
-     "592236": "Tom Preston sits 51 points above you, with Raya and Jacquet still to come for him.",
-     "3686348": "Tavernier is captained by only you, still to play, so any haul is yours alone.",
-     "467107": "You benched Davis, who finished with 1 point for COV v IPS.",
-     "1920699": "You have passed Alex Whichelo and Dan today. Muharemović is yours alone still to come.",
-     "1218410": "Alex Green passed you today. Suzuki is yours alone still to play under your Wildcard.",
-     "3692278": "Alex Green passed you today. Egan is your big hope, and yours alone, still to come.",
-     "2283156": "You benched Davis, who finished with 1 point for COV v IPS.",
-     "3138956": "Only 2 managers have Palmer as captain, still to play, so his haul would stand out.",
-     "308209": "Dubravka and Virgil are yours alone still to play.",
-     "8678175": "Cameron has passed you today. Araujo is yours alone still to come.",
-     "4015596": "Your Triple Captain on Isak is still to play, so that gamble is not settled yet.",
-     "3904109": "You have passed Tom Jeffries today. Giles, Kamada and Havertz are yours alone still to come.",
-     "3853476": "Ben passed you today. Evanilson, the captain only you backed, is still to play."
+     "1322362": "Manzambi is yours alone still to play, a rare hope in a tight top spot.",
+     "1697954": "Andrew is right on your heels, with Kinsky, Silva and Robertson still to come for him.",
+     "422906": "Fraser sits ahead of you, and Silva is yours alone still to come for your push.",
+     "4933906": "Andrew is directly ahead of you, with Raya and Jacquet needing to reply for you.",
+     "592236": "Tom Preston is ahead of you, with Raya and Jacquet still to come for him.",
+     "3686348": "Only you have Tavernier as captain, still to play when BOU v BHA kicks off.",
+     "467107": "A.Becker is yours alone still to play when LIV v SUN kicks off.",
+     "1920699": "Alex Whichelo sits behind you, with Suzuki still to come for him.",
+     "1218410": "Your Wildcard team leans on Suzuki, yours alone still to play, with Alex Green ahead of you.",
+     "3692278": "Level with Alex Whichelo, with Egan your big hope, yours alone still to come.",
+     "2283156": "Palmer is your captain alongside only 2 managers, still to play when CHE v CRY kicks off.",
+     "3138956": "Palmer is your armband, with only 2 managers backing him when CHE v CRY kicks off.",
+     "308209": "Dubravka is yours alone still to play, with Virgil also yours alone this week.",
+     "8678175": "Araujo is yours alone still to come, a lone hope for your Tin Pot push.",
+     "4015596": "João Pedro is yours alone still to play, while your Triple Captain on Isak waits.",
+     "3904109": "Giles is yours alone still to come, with Kamada and Havertz also yours alone.",
+     "3853476": "Evanilson is captained by you alone, still to play when BOU v BHA kicks off."
     },
-    "ts": "2026-12-01T22:04:58Z",
+    "ts": "2026-12-02T16:39:37Z",
     "gw": 13,
-    "moment": "day_over",
+    "moment": "matches_on",
     "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:f:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
     "ranks": {
      "1322362": 1,
@@ -11332,11 +11332,12 @@
      "3853476": 591
     },
     "ga": {},
-    "you_full_ts": "2026-12-01T22:04:58Z",
+    "you_full_ts": "2026-12-02T16:39:37Z",
     "next": {
      "ko": "2026-12-02T19:30:00Z",
      "match": "CHE v CRY"
-    }
+    },
+    "buildup_for": 124
    },
    {
     "headline": "Isak decides top spot as Fraser closes on Jack",
@@ -11664,33 +11665,33 @@
    }
   ],
   "desk_day": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "ranks": {
     "1322362": 1,
     "1697954": 2,
-    "4933906": 3,
-    "422906": 4,
+    "422906": 3,
+    "4933906": 4,
     "592236": 5,
     "3686348": 6,
     "467107": 7,
     "4323427": 8,
     "8560172": 9,
-    "1920699": 12,
-    "1218410": 10,
-    "3692278": 10,
+    "1920699": 10,
+    "1218410": 11,
+    "3692278": 11,
     "1934269": 13,
     "2283156": 14,
     "3138956": 15,
     "7066228": 16,
     "308209": 17,
-    "8678175": 18,
-    "6848931": 19,
+    "6848931": 18,
+    "8678175": 19,
     "4015596": 20,
-    "3853476": 21,
-    "3904109": 22
+    "3904109": 21,
+    "3853476": 22
    }
   },
-  "desk_last_ok": "2026-12-01T22:04:58Z",
+  "desk_last_ok": "2026-12-02T16:39:37Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1
@@ -13569,19 +13570,14 @@
     ]
    ]
   },
-  "desk_try": {
-   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:f:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
-   "ts": "2026-12-02T16:29:37Z",
-   "draft": "Isak decides the top spot as Jack and Fraser duel | Nothing has kicked off yet, but **Isak** is the captain both Jack and Fraser are backing, and he plays when CHE v CRY kicks off. Jack leads, with Manzambi still to come as his one hope nobody else starts, while Fraser needs Verbruggen, Konsa and De Cuyper to close the gap. **Isak's haul** could settle who sits on top once the remaining matches finish.",
-   "why": "fact-check: ['headline']"
-  },
   "fact_gate": {
    "13": {
-    "checked": 21,
+    "checked": 42,
     "failed": 0,
     "why": []
    }
-  }
+  },
+  "_replaced_ts": "2026-12-01T22:04:58Z"
  },
  "plot_log": {
   "title": [
@@ -14142,7 +14138,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-02T16:29:37Z",
+  "ts": "2026-12-02T16:39:37Z",
   "issues": [],
   "page": []
  },
