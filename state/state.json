@@ -3886,7 +3886,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-02T16:18:57Z",
+ "updated": "2026-12-02T16:28:56Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7141,13 +7141,13 @@
     "plots": 8
    },
    "13": {
-    "in": 279573,
-    "out": 56787,
-    "calls": 26,
+    "in": 307161,
+    "out": 62487,
+    "calls": 28,
     "refreshes": 4,
-    "desks": 7,
-    "desk_in": 119157,
-    "desk_out": 42463,
+    "desks": 8,
+    "desk_in": 146745,
+    "desk_out": 48163,
     "plots": 2
    }
   },
@@ -10042,6 +10042,27 @@
      false
     ]
    ]
+  },
+  "desk_try": {
+   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:f:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+   "ts": "2026-12-02T16:28:56Z",
+   "draft": "Ayodele leads, but Cherag hunts him with Haaland to come | **Ayodele** still leads the table, but **Cherag** is closing, with both managers armbanding **Haaland**, who is still to play when MCI v LEE kicks off. Raya, Konsa and Tavernier are Ayodele's to come, while Kinsky, Jacquet and Palmer give Cherag hope. Those 6 players could settle the top spot.",
+   "why": "fact-check: ['headline']"
+  },
+  "fact_gate": {
+   "13": {
+    "checked": 31,
+    "failed": 7,
+    "why": [
+     "you:3219276: true: Cherag has 11 players still to play, not one",
+     "you:7471754: true: Tonna has 13 players still to play, not one",
+     "you:5873092: true: Justin has 11 players still to play, not one",
+     "you:3359227: true: Bench Boost named but Lavesh didn't play it this week",
+     "you:6619523: true: Raushan has 14 players still to play, not one",
+     "you:1457736: true: Naishadh has 11 players still to play, not one",
+     "you:3375627: true: IB has 11 players still to play, not one"
+    ]
+   }
   }
  },
  "league": {
@@ -18609,7 +18630,7 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-02T16:18:57Z",
+  "ts": "2026-12-02T16:28:56Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],

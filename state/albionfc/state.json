@@ -11202,7 +11202,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-02T16:19:16Z",
+ "updated": "2026-12-02T16:29:37Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11240,13 +11240,13 @@
     "plots": 3
    },
    "13": {
-    "in": 217758,
-    "out": 38181,
-    "calls": 26,
+    "in": 240335,
+    "out": 43412,
+    "calls": 28,
     "refreshes": 4,
-    "desks": 7,
-    "desk_in": 84888,
-    "desk_out": 28241,
+    "desks": 8,
+    "desk_in": 107465,
+    "desk_out": 33472,
     "plots": 2
    }
   },
@@ -13568,6 +13568,19 @@
      false
     ]
    ]
+  },
+  "desk_try": {
+   "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:n:0-0|125:f:2-0|126:n:0-0|127:n:0-0|128:n:0-0|129:n:0-0|130:n:0-0",
+   "ts": "2026-12-02T16:29:37Z",
+   "draft": "Isak decides the top spot as Jack and Fraser duel | Nothing has kicked off yet, but **Isak** is the captain both Jack and Fraser are backing, and he plays when CHE v CRY kicks off. Jack leads, with Manzambi still to come as his one hope nobody else starts, while Fraser needs Verbruggen, Konsa and De Cuyper to close the gap. **Isak's haul** could settle who sits on top once the remaining matches finish.",
+   "why": "fact-check: ['headline']"
+  },
+  "fact_gate": {
+   "13": {
+    "checked": 21,
+    "failed": 0,
+    "why": []
+   }
   }
  },
  "plot_log": {
@@ -14129,7 +14142,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-02T16:19:16Z",
+  "ts": "2026-12-02T16:29:37Z",
   "issues": [],
   "page": []
  },
