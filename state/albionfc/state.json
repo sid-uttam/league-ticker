@@ -11756,7 +11756,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-02T22:31:26Z",
+ "updated": "2026-12-02T22:41:11Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11794,13 +11794,13 @@
     "plots": 3
    },
    "13": {
-    "in": 856171,
-    "out": 162072,
-    "calls": 76,
+    "in": 868981,
+    "out": 165800,
+    "calls": 77,
     "refreshes": 13,
-    "desks": 24,
-    "desk_in": 435707,
-    "desk_out": 126411,
+    "desks": 25,
+    "desk_in": 448517,
+    "desk_out": 130139,
     "plots": 3
    }
   },
@@ -14328,9 +14328,9 @@
   },
   "desk_try": {
    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
-   "ts": "2026-12-02T22:31:26Z",
-   "draft": "Barnes scores twice for 15 points, benched by Alex Green | **Barnes** scored twice for **15 points** in NEWC v MUN, and Alex Green, who benched him, watched it happen. At the top, **Tom Preston** leads Fraser by 6 points, with Fraser's Van Hecke still to play.",
-   "why": "numbers: [] words: ['twice', 'twice'] empty: False keys: ['headline', 'text', 'you']"
+   "ts": "2026-12-02T22:41:11Z",
+   "draft": "Barnes's 2 goals sink Alex Green's bench call | **Barnes** scored twice in NEWC v MUN for 15 points, a painful day for Alex Green, who benched him. Tom Preston still sits top, and Fraser, 6 behind, has **Van Hecke** still to play.",
+   "why": "numbers: [] words: ['twice'] empty: False keys: ['headline', 'text', 'you']"
   }
  },
  "plot_log": {
@@ -14766,7 +14766,8 @@
    "277": "12:down",
    "627": "12:down",
    "400": "12:down",
-   "31": "13:down"
+   "31": "13:down",
+   "346": "13:up"
   },
   "log": [
    {
@@ -15051,11 +15052,17 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-02T22:41:11Z",
+    "el": 346,
+    "kind": "surge",
+    "net": 27768
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-02T22:31:26Z",
+  "ts": "2026-12-02T22:41:11Z",
   "issues": [
    "desk written from older totals (19 managers changed since)"
   ],

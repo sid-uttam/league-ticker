@@ -13624,7 +13624,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-02T22:32:48Z",
+ "updated": "2026-12-02T22:42:18Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -13684,7 +13684,7 @@
    "4979869": "Sudev, you are 17th on 641 after a -4 hit, with N.Jackson as captain. Sahil Phadnis is 11 ahead."
   },
   "key": "13:live",
-  "ts": "2026-12-02T22:12:51Z",
+  "ts": "2026-12-02T22:42:18Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -13704,10 +13704,10 @@
     "plots": 8
    },
    "13": {
-    "in": 941787,
-    "out": 181667,
-    "calls": 77,
-    "refreshes": 13,
+    "in": 975261,
+    "out": 183511,
+    "calls": 79,
+    "refreshes": 14,
     "desks": 25,
     "desk_in": 481405,
     "desk_out": 139291,
@@ -16259,7 +16259,7 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 308,
+    "checked": 310,
     "failed": 0,
     "why": []
    }
@@ -16743,7 +16743,7 @@
    "138": "11:down",
    "60": "13:up",
    "295": "12:up",
-   "346": "11:up",
+   "346": "13:up",
    "106": "12:down",
    "379": "12:up",
    "229": "13:down",
@@ -17769,11 +17769,17 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-02T22:42:18Z",
+    "el": 346,
+    "kind": "surge",
+    "net": 27768
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-02T22:32:48Z",
+  "ts": "2026-12-02T22:42:18Z",
   "issues": [],
   "page": []
  },
