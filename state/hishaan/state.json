@@ -13021,7 +13021,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-02T09:08:18Z",
+ "updated": "2026-12-02T09:19:19Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -13085,14 +13085,14 @@
     "plots": 8
    },
    "13": {
-    "in": 262228,
-    "out": 63722,
-    "calls": 26,
+    "in": 267595,
+    "out": 66806,
+    "calls": 28,
     "refreshes": 4,
     "desks": 8,
     "desk_in": 119201,
     "desk_out": 45092,
-    "plots": 1
+    "plots": 2
    }
   },
   "desks": [
@@ -13628,8 +13628,8 @@
     "id": "gold",
     "title": "Chandru Takes the Spot",
     "status": "Twist",
-    "text": "Chandru now holds the last Gold spot, with Nikhil first out and the gap at zero points. Nikhil has spent 5 of the last 5 weeks in the zone, yet finds himself on the wrong side of a tie.",
-    "next": "Does Nikhil win the spot back?",
+    "text": "Chandru now holds the last Gold spot, with Nikhil first out and level on points. Nikhil had spent all of the last 5 weeks in the zone, so his grip has slipped.",
+    "next": "Nikhil's 5-week run is on the line. Can he win the spot back?",
     "who": [
      2687116,
      2321301
@@ -13637,7 +13637,7 @@
     "kind": "zone line",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-01T22:07:59Z",
+    "ts": "2026-12-02T09:19:19Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -13662,10 +13662,10 @@
    },
    {
     "id": "title",
-    "title": "Matt's Cushion Holds",
+    "title": "Matt's Lead Holds Firm",
     "status": "Building",
-    "text": "Matt still leads Deepak by 28 points, 826 to 798, with the gap unchanged since last gameweek. Matt has been top for 3 weeks, and Sunny sits third, 37 points off the top.",
-    "next": "28 points. That is the cushion to defend.",
+    "text": "Matt leads Deepak 826 to 798, a gap of 28 that stayed the same this week. Matt has been top for 3 weeks in this run, and Sunny sits third, 37 points off the top.",
+    "next": "Sunny sits 37 points off the top. Can he find a way into the fight?",
     "who": [
      3029346,
      735721
@@ -13673,7 +13673,7 @@
     "kind": "title race",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-01T22:07:59Z",
+    "ts": "2026-12-02T09:19:19Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -13698,17 +13698,17 @@
    },
    {
     "id": "bench:7043406",
-    "title": "Bench Points Keep Leaking",
+    "title": "Bench Costs Rajiv Again",
     "status": "Building",
-    "text": "Rajiv has left 197 points on the bench this season, against a league average of 111. Every team sheet he submits adds another chance for the wrong 11 to go out.",
-    "next": "",
+    "text": "Rajiv has left 197 points on the bench this season, against a league average of 111. Every week the wrong 11 goes out, that figure grows harder to explain.",
+    "next": "Will Rajiv ever pick the right 11?",
     "who": [
      7043406
     ],
     "kind": "bench curse",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:07:59Z",
+    "ts": "2026-12-02T09:19:19Z",
     "question": "Will Rajiv ever pick the right 11?",
     "line": [],
     "since": 12,
@@ -13716,17 +13716,17 @@
    },
    {
     "id": "award:captain:3344797",
-    "title": "Rohan's Crown Stands",
+    "title": "Rohan's Record Stands",
     "status": "Building",
-    "text": "Rohan's 5 Captain of the Week wins still set the bar for the whole league. Each new captaincy pick gives the chasing managers a fresh shot at that record.",
-    "next": "5 wins. The number everyone is chasing.",
+    "text": "Rohan remains on 5 Captain of the Week wins, a total unchanged since GW10. The rest of the league still has no one within reach of that record.",
+    "next": "Who breaks the 5 first?",
     "who": [
      3344797
     ],
     "kind": "repeat glory",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-01T22:07:59Z",
+    "ts": "2026-12-02T09:19:19Z",
     "question": "Can anyone match Rohan?",
     "line": [],
     "since": 10,
@@ -13734,17 +13734,17 @@
    },
    {
     "id": "hot:3029346",
-    "title": "Matt's Streak Rolls On",
+    "title": "Matt's Hot Streak",
     "status": "Building",
-    "text": "Matt has scored above the league average for 5 weeks in a row, peaking at 96 in GW10. He posted 52 in both GW11 and GW12, so the streak is alive but the scores have dipped.",
-    "next": "If the scores keep dipping, the streak could end soon.",
+    "text": "Matt has finished above the league average for 5 weeks in a row, peaking at 96 points in GW10. Points have dropped to 52 in each of the last 2 weeks.",
+    "next": "Is 52 the new floor, or can the streak find more?",
     "who": [
      3029346
     ],
     "kind": "hot streak",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-01T22:07:59Z",
+    "ts": "2026-12-02T09:19:19Z",
     "question": "How long can Matt stay hot?",
     "line": [
      [
@@ -13770,9 +13770,46 @@
     ],
     "since": 13,
     "streak": 5
+   },
+   {
+    "id": "tinpot",
+    "title": "Lakshay Edges Closer",
+    "status": "Building",
+    "text": "Rajiv is the last safe manager, with Lakshay first in the Tin Pot spots and just 5 points between them. Bella has spent 13 of 13 weeks in the zone this season.",
+    "next": "5 points. That's all that separates them.",
+    "who": [
+     7043406,
+     865376,
+     6476662
+    ],
+    "kind": "zone line",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-02T09:19:19Z",
+    "question": "Who escapes the Tin Pot spots?",
+    "line": [
+     [
+      "GW10",
+      "Lakshay +5"
+     ],
+     [
+      "GW11",
+      "level"
+     ],
+     [
+      "GW12",
+      "Rajiv +5"
+     ],
+     [
+      "GW13",
+      "Rajiv +5"
+     ]
+    ],
+    "since": 13,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-01T22:07:59Z",
+  "plots_ts": "2026-12-02T09:19:19Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -13796,10 +13833,11 @@
    "5": 1,
    "6": 1,
    "7": 1,
-   "8": 1
+   "8": 1,
+   "9": 1
   },
-  "plots_v": 8,
-  "plots_sig": "51737d9c1cb3",
+  "plots_v": 9,
+  "plots_sig": "f78669d89177",
   "group": {
    "text": "*Deepak's Free Hit ruins everyone's week*\nDeepak hauled 66 to jump from 5th to 2nd, and Matt still sits top on 826.\nRavin dropped out of the Gold spots while Chandru broke in.\nRohan and Vanessa both hit 59 to climb.",
    "ts": "2026-11-30T15:14:43Z",
@@ -15850,7 +15888,85 @@
    "GW11 between: Haaland blanks again as Sunny's Bench Boost steals the week. Matt's Lammo's Lads still sit top after collecting 52, with Nikhil 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, and that blank cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week so far. Ravin, Deepak and Chandru are all still within touching distance, so the chase is far from over.",
    "GW11 between: Matt holds top as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil 17 points back in Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the week's standout. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you.",
    "GW11 between: Matt holds the summit as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil now 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week of the season so far. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you."
-  ]
+  ],
+  "plots_scores": {
+   "ts": "2026-12-02T09:19:19Z",
+   "gw": 13,
+   "top": [
+    [
+     "gold",
+     "zone line",
+     93,
+     true
+    ],
+    [
+     "title",
+     "title race",
+     84,
+     true
+    ],
+    [
+     "bench:7043406",
+     "bench curse",
+     81.1,
+     true
+    ],
+    [
+     "award:captain:3344797",
+     "repeat glory",
+     78,
+     true
+    ],
+    [
+     "hot:3029346",
+     "hot streak",
+     75,
+     true
+    ],
+    [
+     "tinpot",
+     "zone line",
+     65,
+     true
+    ],
+    [
+     "rivalry:735721-2687116",
+     "rivalry",
+     65,
+     false
+    ],
+    [
+     "award:bench:7043406",
+     "repeat shame",
+     61,
+     false
+    ],
+    [
+     "slump:6159011",
+     "slump",
+     60,
+     false
+    ],
+    [
+     "rise:3506595",
+     "rise",
+     56.0,
+     false
+    ],
+    [
+     "fall:4922092",
+     "fall",
+     53.0,
+     false
+    ],
+    [
+     "chips",
+     "chip war",
+     36,
+     false
+    ]
+   ]
+  }
  },
  "plot_log": {
   "gamble:3506595:10": [
@@ -15885,10 +16001,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Matt's Cushion Holds",
-    "text": "Matt still leads Deepak by 28 points, 826 to 798, with the gap unchanged since last gameweek. Matt has been top for 3 weeks, and Sunny sits third, 37 points off the top.",
-    "next": "28 points. That is the cushion to defend."
+    "day": "2026-12-02",
+    "title": "Matt's Lead Holds Firm",
+    "text": "Matt leads Deepak 826 to 798, a gap of 28 that stayed the same this week. Matt has been top for 3 weeks in this run, and Sunny sits third, 37 points off the top.",
+    "next": "Sunny sits 37 points off the top. Can he find a way into the fight?"
    }
   ],
   "rivalry:4922092-5682768": [
@@ -15937,10 +16053,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "title": "Chandru Takes the Spot",
-    "text": "Chandru now holds the last Gold spot, with Nikhil first out and the gap at zero points. Nikhil has spent 5 of the last 5 weeks in the zone, yet finds himself on the wrong side of a tie.",
-    "next": "Does Nikhil win the spot back?"
+    "text": "Chandru now holds the last Gold spot, with Nikhil first out and level on points. Nikhil had spent all of the last 5 weeks in the zone, so his grip has slipped.",
+    "next": "Nikhil's 5-week run is on the line. Can he win the spot back?"
    }
   ],
   "chase:4487775": [
@@ -16000,10 +16116,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Rohan's Crown Stands",
-    "text": "Rohan's 5 Captain of the Week wins still set the bar for the whole league. Each new captaincy pick gives the chasing managers a fresh shot at that record.",
-    "next": "5 wins. The number everyone is chasing."
+    "day": "2026-12-02",
+    "title": "Rohan's Record Stands",
+    "text": "Rohan remains on 5 Captain of the Week wins, a total unchanged since GW10. The rest of the league still has no one within reach of that record.",
+    "next": "Who breaks the 5 first?"
    }
   ],
   "rise:2934546": [
@@ -16043,19 +16159,28 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Bench Points Keep Leaking",
-    "text": "Rajiv has left 197 points on the bench this season, against a league average of 111. Every team sheet he submits adds another chance for the wrong 11 to go out.",
-    "next": ""
+    "day": "2026-12-02",
+    "title": "Bench Costs Rajiv Again",
+    "text": "Rajiv has left 197 points on the bench this season, against a league average of 111. Every week the wrong 11 goes out, that figure grows harder to explain.",
+    "next": "Will Rajiv ever pick the right 11?"
    }
   ],
   "hot:3029346": [
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Matt's Streak Rolls On",
-    "text": "Matt has scored above the league average for 5 weeks in a row, peaking at 96 in GW10. He posted 52 in both GW11 and GW12, so the streak is alive but the scores have dipped.",
-    "next": "If the scores keep dipping, the streak could end soon."
+    "day": "2026-12-02",
+    "title": "Matt's Hot Streak",
+    "text": "Matt has finished above the league average for 5 weeks in a row, peaking at 96 points in GW10. Points have dropped to 52 in each of the last 2 weeks.",
+    "next": "Is 52 the new floor, or can the streak find more?"
+   }
+  ],
+  "tinpot": [
+   {
+    "gw": 13,
+    "day": "2026-12-02",
+    "title": "Lakshay Edges Closer",
+    "text": "Rajiv is the last safe manager, with Lakshay first in the Tin Pot spots and just 5 points between them. Bella has spent 13 of 13 weeks in the zone this season.",
+    "next": "5 points. That's all that separates them."
    }
   ]
  },
@@ -17046,7 +17171,7 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-02T09:08:18Z",
+  "ts": "2026-12-02T09:19:19Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],

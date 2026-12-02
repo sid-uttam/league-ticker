@@ -3886,7 +3886,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-02T09:07:27Z",
+ "updated": "2026-12-02T09:17:27Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7141,14 +7141,14 @@
     "plots": 8
    },
    "13": {
-    "in": 273581,
-    "out": 53981,
-    "calls": 24,
+    "in": 279573,
+    "out": 56787,
+    "calls": 26,
     "refreshes": 4,
     "desks": 7,
     "desk_in": 119157,
     "desk_out": 42463,
-    "plots": 1
+    "plots": 2
    }
   },
   "desks": [
@@ -7713,17 +7713,17 @@
   "plots": [
    {
     "id": "underdog:573491",
-    "title": "Third and Holding",
+    "title": "Nihal Holds the Podium",
     "status": "Building",
-    "text": "Nihal has held third for 3 straight weeks after climbing 23 places from 26th in GW1. He sits 12 points behind the leader, and the top 3 is still within reach.",
-    "next": "Can Nihal turn 12 points into a real shot at the top?",
+    "text": "Nihal has climbed 23 places from 26th in GW1 to 3rd, and held that spot again this week. He is now one of the league's clear success stories, with the top 2 still ahead of him.",
+    "next": "Can Nihal climb any higher than third?",
     "who": [
      573491
     ],
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-01T22:03:51Z",
+    "ts": "2026-12-02T09:17:27Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -7747,7 +7747,7 @@
       "3rd"
      ],
      [
-      "GW13",
+      "GW12",
       "3rd"
      ]
     ],
@@ -7756,10 +7756,10 @@
    },
    {
     "id": "title",
-    "title": "Ayodele's Lead Grows",
+    "title": "Ayodele Pulls Clear",
     "status": "Building",
-    "text": "Ayodele's lead has grown from 6 to 10 points this week, and Cherag sits second on 774 in the live GW13 table. Ayodele has now been top for 4 weeks in this run, and the lead has changed hands 4 times this season.",
-    "next": "10 points. That is the gap Cherag must find a way to close.",
+    "text": "Ayodele's lead has grown from 6 to 10 points over Cherag, and he has now been on top for 4 weeks. Cherag, who led for 6 weeks earlier in the season, has not yet found an answer.",
+    "next": "Does Cherag have an answer, or is the crown gone?",
     "who": [
      1092588,
      3219276
@@ -7767,7 +7767,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 13,
-    "ts": "2026-12-01T22:03:51Z",
+    "ts": "2026-12-02T09:17:27Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -7791,10 +7791,46 @@
     "streak": null
    },
    {
+    "id": "gold",
+    "title": "Tonna Takes the Last Gold",
+    "status": "Twist",
+    "text": "Tonna has moved into the last Gold spot this week, and Sid has dropped out of the zone. The gap between them is just 1 point, and Sid has spent 4 of the last 5 weeks inside the zone.",
+    "next": "1 point. That is all that separates them.",
+    "who": [
+     7471754,
+     3323262
+    ],
+    "kind": "zone line",
+    "episode": 2,
+    "gw": 13,
+    "ts": "2026-12-02T09:17:27Z",
+    "question": "Who holds the last Gold spot?",
+    "line": [
+     [
+      "GW10",
+      "Sid +13"
+     ],
+     [
+      "GW11",
+      "Sid +14"
+     ],
+     [
+      "GW12",
+      "Sid +10"
+     ],
+     [
+      "GW13",
+      "Tonna +1"
+     ]
+    ],
+    "since": 10,
+    "streak": null
+   },
+   {
     "id": "slump:4125292",
-    "title": "Still Stuck Below Par",
+    "title": "Bhavik's Slump Goes On",
     "status": "Building",
-    "text": "Bhavik has now been below the league average for 6 weeks in a row. His points have ranged from 35 to 57, and the best of that run came in GW7.",
+    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 in GW12 was better than the 35 before it, but the run is still unbroken.",
     "next": "",
     "who": [
      4125292
@@ -7802,7 +7838,7 @@
     "kind": "slump",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:03:51Z",
+    "ts": "2026-12-02T09:17:27Z",
     "question": "Can Bhavik snap out of it?",
     "line": [
      [
@@ -7830,43 +7866,46 @@
     "streak": 6
    },
    {
-    "id": "gold",
-    "title": "Tonna Takes the Last Gold",
-    "status": "Twist",
-    "text": "Tonna has moved into the last Gold spot this week, leaving Sid just 1 point outside after 4 weeks inside the zone. Tonna has spent only 1 of the last 5 weeks in the zone.",
-    "next": "Can Sid win back the last spot from just 1 point out?",
+    "id": "rise:4841175",
+    "title": "Maanav Keeps Climbing",
+    "status": "Building",
+    "text": "Maanav has climbed from 23rd in GW8 to 9th, rising every single week since. He is inside the top 10 and has given no sign of slowing down.",
+    "next": "If the run continues, could a top 8 finish be next?",
     "who": [
-     7471754,
-     3323262
+     4841175
     ],
-    "kind": "zone line",
+    "kind": "rise",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:03:51Z",
-    "question": "Who holds the last Gold spot?",
+    "ts": "2026-12-02T09:17:27Z",
+    "question": "How far can Maanav's climb go?",
     "line": [
      [
+      "GW8",
+      "23rd"
+     ],
+     [
+      "GW9",
+      "22nd"
+     ],
+     [
       "GW10",
-      "Sid +13"
+      "19th"
      ],
      [
       "GW11",
-      "Sid +14"
+      "14th"
      ],
      [
       "GW12",
-      "Sid +10"
-     ],
-     [
-      "GW13",
-      "Tonna +1"
+      "9th"
      ]
     ],
-    "since": 10,
+    "since": 12,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-01T22:03:51Z",
+  "plots_ts": "2026-12-02T09:17:27Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -7889,10 +7928,11 @@
    "5": 1,
    "6": 1,
    "7": 1,
-   "8": 1
+   "8": 1,
+   "9": 1
   },
-  "plots_v": 8,
-  "plots_sig": "00b3a4c31f68",
+  "plots_v": 9,
+  "plots_sig": "28d8347d40f1",
   "preview": {
    "headline": "What's at stake for gameweek 13",
    "points": [
@@ -9924,6 +9964,84 @@
    "45ad47c7def0": 1,
    "12:n:45ad47c7def0": 1,
    "0785d32303c7": 1
+  },
+  "plots_scores": {
+   "ts": "2026-12-02T09:17:27Z",
+   "gw": 13,
+   "top": [
+    [
+     "underdog:573491",
+     "underdog",
+     112.0,
+     true
+    ],
+    [
+     "title",
+     "title race",
+     104,
+     true
+    ],
+    [
+     "gold",
+     "zone line",
+     89,
+     true
+    ],
+    [
+     "rivalry:1378937-4922092",
+     "rivalry",
+     85,
+     true
+    ],
+    [
+     "slump:4125292",
+     "slump",
+     82,
+     true
+    ],
+    [
+     "hot:573491",
+     "hot streak",
+     81,
+     false
+    ],
+    [
+     "rise:4841175",
+     "rise",
+     80.0,
+     true
+    ],
+    [
+     "fall:4125292",
+     "fall",
+     65.0,
+     false
+    ],
+    [
+     "award:spoon:3591460",
+     "repeat shame",
+     61,
+     false
+    ],
+    [
+     "bench:6619523",
+     "bench curse",
+     60.8,
+     false
+    ],
+    [
+     "award:genius:7471754",
+     "repeat glory",
+     54,
+     false
+    ],
+    [
+     "tinpot",
+     "zone line",
+     53,
+     false
+    ]
+   ]
   }
  },
  "league": {
@@ -17211,10 +17329,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Ayodele's Lead Grows",
-    "text": "Ayodele's lead has grown from 6 to 10 points this week, and Cherag sits second on 774 in the live GW13 table. Ayodele has now been top for 4 weeks in this run, and the lead has changed hands 4 times this season.",
-    "next": "10 points. That is the gap Cherag must find a way to close."
+    "day": "2026-12-02",
+    "title": "Ayodele Pulls Clear",
+    "text": "Ayodele's lead has grown from 6 to 10 points over Cherag, and he has now been on top for 4 weeks. Cherag, who led for 6 weeks earlier in the season, has not yet found an answer.",
+    "next": "Does Cherag have an answer, or is the crown gone?"
    }
   ],
   "gamble:3506595:10": [
@@ -17248,10 +17366,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "title": "Tonna Takes the Last Gold",
-    "text": "Tonna has moved into the last Gold spot this week, leaving Sid just 1 point outside after 4 weeks inside the zone. Tonna has spent only 1 of the last 5 weeks in the zone.",
-    "next": "Can Sid win back the last spot from just 1 point out?"
+    "text": "Tonna has moved into the last Gold spot this week, and Sid has dropped out of the zone. The gap between them is just 1 point, and Sid has spent 4 of the last 5 weeks inside the zone.",
+    "next": "1 point. That is all that separates them."
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17286,10 +17404,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Third and Holding",
-    "text": "Nihal has held third for 3 straight weeks after climbing 23 places from 26th in GW1. He sits 12 points behind the leader, and the top 3 is still within reach.",
-    "next": "Can Nihal turn 12 points into a real shot at the top?"
+    "day": "2026-12-02",
+    "title": "Nihal Holds the Podium",
+    "text": "Nihal has climbed 23 places from 26th in GW1 to 3rd, and held that spot again this week. He is now one of the league's clear success stories, with the top 2 still ahead of him.",
+    "next": "Can Nihal climb any higher than third?"
    }
   ],
   "chase:3506595": [
@@ -17411,9 +17529,9 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Still Stuck Below Par",
-    "text": "Bhavik has now been below the league average for 6 weeks in a row. His points have ranged from 35 to 57, and the best of that run came in GW7.",
+    "day": "2026-12-02",
+    "title": "Bhavik's Slump Goes On",
+    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 in GW12 was better than the 35 before it, but the run is still unbroken.",
     "next": ""
    }
   ],
@@ -17424,6 +17542,13 @@
     "title": "Maanav's Climb Continues",
     "text": "Maanav has climbed from 23rd at GW8 to 9th, with a rise every single week. He is now inside the top 10 and still moving.",
     "next": "Will the climb reach the top 10?"
+   },
+   {
+    "gw": 13,
+    "day": "2026-12-02",
+    "title": "Maanav Keeps Climbing",
+    "text": "Maanav has climbed from 23rd in GW8 to 9th, rising every single week since. He is inside the top 10 and has given no sign of slowing down.",
+    "next": "If the run continues, could a top 8 finish be next?"
    }
   ],
   "chase:3323262": [
@@ -18484,7 +18609,7 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-02T09:07:27Z",
+  "ts": "2026-12-02T09:17:27Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],

@@ -11202,7 +11202,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-02T09:07:44Z",
+ "updated": "2026-12-02T09:17:58Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11240,14 +11240,14 @@
     "plots": 3
    },
    "13": {
-    "in": 212823,
-    "out": 35386,
-    "calls": 24,
+    "in": 217758,
+    "out": 38181,
+    "calls": 26,
     "refreshes": 4,
     "desks": 7,
     "desk_in": 84888,
     "desk_out": 28241,
-    "plots": 1
+    "plots": 2
    }
   },
   "verdict_tries": {
@@ -11692,15 +11692,16 @@
   },
   "desk_last_ok": "2026-12-01T22:04:58Z",
   "plots_v_tries": {
-   "8": 1
+   "8": 1,
+   "9": 1
   },
   "plots": [
    {
     "id": "title",
-    "title": "Jack Stretches His Lead",
+    "title": "Jack's Lead Stretches",
     "status": "Building",
-    "text": "Jack has pushed his lead to 9 points, sitting on 805 to Fraser's 796, after being just 1 ahead last week. Andrew is 12 points back in third, so the chasing pack has work to do.",
-    "next": "Can Fraser find a way to close the gap?",
+    "text": "Jack leads Fraser 805 to 796, a gap of 9, after going 1 ahead last week. The crown has changed hands 7 times this season, and Jack has now been top for 2 weeks in a row.",
+    "next": "Can Fraser cut into that 9-point lead before the season ends?",
     "who": [
      1322362,
      1697954
@@ -11708,7 +11709,7 @@
     "kind": "title race",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:04:58Z",
+    "ts": "2026-12-02T09:17:58Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -11733,17 +11734,17 @@
    },
    {
     "id": "underdog:1697954",
-    "title": "Fraser's Fall From the Top",
+    "title": "Fraser's Long Climb",
     "status": "Building",
-    "text": "Fraser has climbed 18 places from 20th in GW1 to second of 22 this season. He held first for 3 weeks in GW9 to GW11 but has since slipped to second.",
-    "next": "Can he win back the top spot?",
+    "text": "Fraser has climbed 18 places from his 20th-place start in GW1 and sits second of 22. He held first for 3 weeks in GW9 to GW11 before slipping to second in GW12.",
+    "next": "One more place and he is back on top. Would he take it?",
     "who": [
      1697954
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:04:58Z",
+    "ts": "2026-12-02T09:17:58Z",
     "question": "How high can Fraser go?",
     "line": [
      [
@@ -11767,7 +11768,7 @@
       "1st"
      ],
      [
-      "GW13",
+      "GW12",
       "2nd"
      ]
     ],
@@ -11776,17 +11777,17 @@
    },
    {
     "id": "hot:1322362",
-    "title": "Jack's Streak Under Test",
+    "title": "Jack's Streak Rolls On",
     "status": "Building",
-    "text": "Jack has been above the league average for 6 weeks in a row, and his 62 in GW12 eased the worry after a 37 in GW11. The run is still alive, but that dip showed how fragile it can be.",
-    "next": "Can the streak survive another test?",
+    "text": "Jack has now been above the league average for 6 weeks in a row. His 62 in GW12 followed a 37 in GW11, and the run is still intact.",
+    "next": "Does the streak reach 7 weeks when GW13 is totted up?",
     "who": [
      1322362
     ],
     "kind": "hot streak",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:04:58Z",
+    "ts": "2026-12-02T09:17:58Z",
     "question": "How long can Jack stay hot?",
     "line": [
      [
@@ -11814,11 +11815,47 @@
     "streak": 6
    },
    {
-    "id": "rivalry:1218410-3692278",
-    "title": "Level at the Summit",
+    "id": "tinpot",
+    "title": "Tom South's Narrow Escape",
     "status": "Building",
-    "text": "Alex Whichelo and Dan are level on points again in GW13, after Alex edged ahead by 1 in GW11. The pair have swapped places 5 times this season, so neither has managed to pull clear.",
-    "next": "Who edges ahead first?",
+    "text": "Tom South has spent 11 of 13 weeks in the Tin Pot spots, the most of anyone this season. Yet he remains the last safe manager, with a gap of 5 back to Cameron.",
+    "next": "Can Tom South finally shake off the Tin Pot spots?",
+    "who": [
+     308209,
+     6848931
+    ],
+    "kind": "zone line",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-02T09:17:58Z",
+    "question": "Who escapes the Tin Pot spots?",
+    "line": [
+     [
+      "GW10",
+      "Cameron +4"
+     ],
+     [
+      "GW11",
+      "level"
+     ],
+     [
+      "GW12",
+      "Tom +13"
+     ],
+     [
+      "GW13",
+      "Tom +5"
+     ]
+    ],
+    "since": 13,
+    "streak": null
+   },
+   {
+    "id": "rivalry:1218410-3692278",
+    "title": "Level at the Top",
+    "status": "Building",
+    "text": "Alex Whichelo and Dan are level on points, having traded places 5 times this season. Alex led by 1 in GW11, and Dan led by 6 in GW10 before the pair squared up.",
+    "next": "",
     "who": [
      1218410,
      3692278
@@ -11826,7 +11863,7 @@
     "kind": "rivalry",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:04:58Z",
+    "ts": "2026-12-02T09:17:58Z",
     "question": "Alex Whichelo v Dan: who blinks first?",
     "line": [
      [
@@ -11850,45 +11887,27 @@
     "streak": null
    },
    {
-    "id": "tinpot",
-    "title": "Tom South's Tin Pot Trouble",
+    "id": "bench:592236",
+    "title": "Hector's Bench Bleeds",
     "status": "Building",
-    "text": "Tom South has spent 11 of 13 weeks in the Tin Pot spots, more than anyone else. He remains the last safe side, with Cameron first in the zone just 5 points behind him.",
-    "next": "11 of 13 weeks. How long can he hold on?",
+    "text": "Hector has left 181 points on his bench this season, against a league average of 115. His selection decisions remain the league's most talked-about question mark.",
+    "next": "Every week on the bench adds to the pile. Will he finally pick right?",
     "who": [
-     308209,
-     6848931
+     592236
     ],
-    "kind": "zone line",
-    "episode": 1,
+    "kind": "bench curse",
+    "episode": 2,
     "gw": 13,
-    "ts": "2026-12-01T22:04:58Z",
-    "question": "Who escapes the Tin Pot spots?",
-    "line": [
-     [
-      "GW10",
-      "Cameron +4"
-     ],
-     [
-      "GW11",
-      "level"
-     ],
-     [
-      "GW12",
-      "Tom +13"
-     ],
-     [
-      "GW13",
-      "Tom +5"
-     ]
-    ],
-    "since": 13,
+    "ts": "2026-12-02T09:17:58Z",
+    "question": "Will Hector ever pick the right 11?",
+    "line": [],
+    "since": 12,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-01T22:04:58Z",
+  "plots_ts": "2026-12-02T09:17:58Z",
   "plots_key": "13:live",
-  "plots_v": 8,
+  "plots_v": 9,
   "plots_sig": "1902807965c5",
   "column": {
    "headline": "Jack holds on by a point as Tom Preston's Haaland armband rolls on",
@@ -13471,6 +13490,84 @@
    "text": "*Jack holds on by a point*\nJack 62, Fraser 50, and Jack still leads by 1.\nTom Preston's 68 with Haaland's armband lifts him to 3rd.\nIsak blanked for Jack and Fraser. Tough luck.",
    "ts": "2026-12-01T16:08:32Z",
    "gw": 12
+  },
+  "plots_scores": {
+   "ts": "2026-12-02T09:17:58Z",
+   "gw": 13,
+   "top": [
+    [
+     "title",
+     "title race",
+     108,
+     true
+    ],
+    [
+     "underdog:1697954",
+     "underdog",
+     102.0,
+     true
+    ],
+    [
+     "hot:1322362",
+     "hot streak",
+     82,
+     true
+    ],
+    [
+     "tinpot",
+     "zone line",
+     73,
+     true
+    ],
+    [
+     "rivalry:1218410-3692278",
+     "rivalry",
+     73,
+     true
+    ],
+    [
+     "bench:592236",
+     "bench curse",
+     63.2,
+     true
+    ],
+    [
+     "award:motw:4933906",
+     "repeat glory",
+     62,
+     false
+    ],
+    [
+     "award:spoon:4015596",
+     "repeat shame",
+     61,
+     false
+    ],
+    [
+     "gold",
+     "zone line",
+     53,
+     false
+    ],
+    [
+     "slump:467107",
+     "slump",
+     53,
+     false
+    ],
+    [
+     "fall:3904109",
+     "fall",
+     50.0,
+     false
+    ],
+    [
+     "chips",
+     "chip war",
+     38,
+     false
+    ]
+   ]
   }
  },
  "plot_log": {
@@ -13484,10 +13581,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Jack Stretches His Lead",
-    "text": "Jack has pushed his lead to 9 points, sitting on 805 to Fraser's 796, after being just 1 ahead last week. Andrew is 12 points back in third, so the chasing pack has work to do.",
-    "next": "Can Fraser find a way to close the gap?"
+    "day": "2026-12-02",
+    "title": "Jack's Lead Stretches",
+    "text": "Jack leads Fraser 805 to 796, a gap of 9, after going 1 ahead last week. The crown has changed hands 7 times this season, and Jack has now been top for 2 weeks in a row.",
+    "next": "Can Fraser cut into that 9-point lead before the season ends?"
    }
   ],
   "underdog:1697954": [
@@ -13500,10 +13597,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Fraser's Fall From the Top",
-    "text": "Fraser has climbed 18 places from 20th in GW1 to second of 22 this season. He held first for 3 weeks in GW9 to GW11 but has since slipped to second.",
-    "next": "Can he win back the top spot?"
+    "day": "2026-12-02",
+    "title": "Fraser's Long Climb",
+    "text": "Fraser has climbed 18 places from his 20th-place start in GW1 and sits second of 22. He held first for 3 weeks in GW9 to GW11 before slipping to second in GW12.",
+    "next": "One more place and he is back on top. Would he take it?"
    }
   ],
   "chase:4933906": [
@@ -13525,10 +13622,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Jack's Streak Under Test",
-    "text": "Jack has been above the league average for 6 weeks in a row, and his 62 in GW12 eased the worry after a 37 in GW11. The run is still alive, but that dip showed how fragile it can be.",
-    "next": "Can the streak survive another test?"
+    "day": "2026-12-02",
+    "title": "Jack's Streak Rolls On",
+    "text": "Jack has now been above the league average for 6 weeks in a row. His 62 in GW12 followed a 37 in GW11, and the run is still intact.",
+    "next": "Does the streak reach 7 weeks when GW13 is totted up?"
    }
   ],
   "bench:592236": [
@@ -13538,6 +13635,13 @@
     "title": "The bench keeps bleeding",
     "text": "Hector has left 181 points on his bench this season, against a league average of 106. His team selection remains the league's most talked-about question mark.",
     "next": "181 points on the bench. That's the bill so far."
+   },
+   {
+    "gw": 13,
+    "day": "2026-12-02",
+    "title": "Hector's Bench Bleeds",
+    "text": "Hector has left 181 points on his bench this season, against a league average of 115. His selection decisions remain the league's most talked-about question mark.",
+    "next": "Every week on the bench adds to the pile. Will he finally pick right?"
    }
   ],
   "rivalry:1218410-3692278": [
@@ -13550,19 +13654,19 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Level at the Summit",
-    "text": "Alex Whichelo and Dan are level on points again in GW13, after Alex edged ahead by 1 in GW11. The pair have swapped places 5 times this season, so neither has managed to pull clear.",
-    "next": "Who edges ahead first?"
+    "day": "2026-12-02",
+    "title": "Level at the Top",
+    "text": "Alex Whichelo and Dan are level on points, having traded places 5 times this season. Alex led by 1 in GW11, and Dan led by 6 in GW10 before the pair squared up.",
+    "next": ""
    }
   ],
   "tinpot": [
    {
     "gw": 13,
-    "day": "2026-12-01",
-    "title": "Tom South's Tin Pot Trouble",
-    "text": "Tom South has spent 11 of 13 weeks in the Tin Pot spots, more than anyone else. He remains the last safe side, with Cameron first in the zone just 5 points behind him.",
-    "next": "11 of 13 weeks. How long can he hold on?"
+    "day": "2026-12-02",
+    "title": "Tom South's Narrow Escape",
+    "text": "Tom South has spent 11 of 13 weeks in the Tin Pot spots, the most of anyone this season. Yet he remains the last safe manager, with a gap of 5 back to Cameron.",
+    "next": "Can Tom South finally shake off the Tin Pot spots?"
    }
   ]
  },
@@ -14019,7 +14123,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-02T09:07:44Z",
+  "ts": "2026-12-02T09:17:58Z",
   "issues": [],
   "page": []
  },
