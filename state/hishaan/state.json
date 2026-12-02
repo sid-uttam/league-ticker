@@ -3049,8 +3049,8 @@
     "entry_name": "Haalahfame",
     "rank": 26,
     "last_rank": 26,
-    "total": 695,
-    "event_total": 34
+    "total": 700,
+    "event_total": 39
    }
   ]
  },
@@ -9348,6 +9348,34 @@
  },
  "stories": [
   {
+   "key": "l13:ret:295:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "McBurnie scores. Only Bella owns him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "1 of 26 own him",
+   "score": 75,
+   "who": [
+    6476662
+   ],
+   "ts": "2026-12-02T20:33:55Z",
+   "gw": 13
+  },
+  {
+   "key": "d13:bought:295:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Bella's new signing McBurnie scores",
+   "body": "Money well spent, so far.",
+   "stat": "Bought by 1 manager",
+   "score": 58,
+   "who": [
+    6476662
+   ],
+   "ts": "2026-12-02T20:33:55Z",
+   "gw": 13
+  },
+  {
    "key": "l13:ret:249:0:1",
    "kind": "live",
    "tag": "Live",
@@ -11708,38 +11736,6 @@
    ],
    "ts": "2026-11-21T12:00:35Z",
    "gw": 11
-  },
-  {
-   "key": "news:165:Thigh injury - Unknown return date",
-   "kind": "news",
-   "tag": "News",
-   "head": "Injury watch: João Pedro",
-   "body": "Thigh injury - Unknown return date. 3 of you own him.",
-   "stat": "0% to play",
-   "score": 38,
-   "who": [
-    3344797,
-    4487775,
-    6159011
-   ],
-   "ts": "2026-11-20T15:37:20Z",
-   "gw": 10
-  },
-  {
-   "key": "news:173:Calf injury - 75% chance of playing",
-   "kind": "news",
-   "tag": "News",
-   "head": "Injury watch: Thomas",
-   "body": "Calf injury - 75% chance of playing. 3 of you own him.",
-   "stat": "75% to play",
-   "score": 38,
-   "who": [
-    735721,
-    2465483,
-    6051923
-   ],
-   "ts": "2026-11-20T15:05:51Z",
-   "gw": 10
   }
  ],
  "seen": [
@@ -11951,7 +11947,9 @@
   "d13:sold:249:0:1",
   "d13:regret:249:0:1",
   "d13:bought:480:0:1",
-  "d13:onpitch:115"
+  "d13:onpitch:115",
+  "l13:ret:295:1:0",
+  "d13:bought:295:1:0"
  ],
  "done": [
   "deadline:10",
@@ -11982,7 +11980,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12004,7 +12002,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12026,7 +12024,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12048,7 +12046,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12120,9 +12118,9 @@
     0
    ],
    "295": [
-    0,
-    0,
     1,
+    0,
+    6,
     0,
     0,
     45,
@@ -12136,7 +12134,7 @@
     2,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -12147,7 +12145,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12191,7 +12189,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12202,7 +12200,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12213,7 +12211,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12235,7 +12233,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12279,7 +12277,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12323,7 +12321,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12334,7 +12332,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12345,7 +12343,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12356,7 +12354,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12378,7 +12376,7 @@
     1,
     0,
     0,
-    9,
+    18,
     0,
     0,
     0
@@ -12422,7 +12420,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12488,7 +12486,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12532,7 +12530,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12543,7 +12541,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12598,7 +12596,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12642,7 +12640,7 @@
     1,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -12664,7 +12662,7 @@
     4,
     0,
     0,
-    45,
+    46,
     0,
     0,
     0
@@ -12686,7 +12684,7 @@
     1,
     0,
     0,
-    9,
+    17,
     0,
     0,
     0
@@ -12708,7 +12706,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12719,7 +12717,7 @@
     1,
     0,
     0,
-    9,
+    17,
     0,
     0,
     0
@@ -12785,7 +12783,7 @@
     1,
     0,
     0,
-    9,
+    17,
     0,
     0,
     0
@@ -12796,7 +12794,7 @@
     1,
     0,
     0,
-    9,
+    17,
     0,
     0,
     0
@@ -12851,7 +12849,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12873,7 +12871,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12884,7 +12882,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12895,7 +12893,7 @@
     1,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -12939,7 +12937,7 @@
     1,
     0,
     0,
-    9,
+    13,
     0,
     0,
     0
@@ -12950,7 +12948,7 @@
     4,
     0,
     0,
-    7,
+    18,
     0,
     0,
     0
@@ -13029,7 +13027,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-02T20:25:17Z",
+ "updated": "2026-12-02T20:33:55Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -13060,7 +13058,7 @@
    "6279027": "You climbed to 20th on 708 after a 59-point week, with Evanilson's armband paying 14. You have Bench Boost and Free Hit still available, so keep building."
   },
   "key": "13:live",
-  "ts": "2026-12-02T20:25:17Z",
+  "ts": "2026-12-02T20:33:55Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -13093,17 +13091,146 @@
     "plots": 8
    },
    "13": {
-    "in": 579634,
-    "out": 126460,
-    "calls": 48,
-    "refreshes": 8,
-    "desks": 14,
-    "desk_in": 294399,
-    "desk_out": 94351,
+    "in": 626359,
+    "out": 132104,
+    "calls": 52,
+    "refreshes": 9,
+    "desks": 15,
+    "desk_in": 307646,
+    "desk_out": 96709,
     "plots": 2
    }
   },
   "desks": [
+   {
+    "headline": "McBurnie scores, and only Bella owns him",
+    "text": "**McBurnie scores** for 6 points in HUL v NFO, and only Bella owns him, a differential that could drag Bella up the Tin Pot table. Matt still leads the top spot, with Deepak closing and Kinsky and Van Hecke still to come for Matt.",
+    "you": {
+     "3029346": "Justin is on the pitch after 2 of you benched him, a call that could bite if he scores.",
+     "735721": "Selling Barry this week now stings, because he has just assisted for **4 points**.",
+     "1655993": "Deepak is directly ahead of you, and one player is still to come for you.",
+     "3344797": "You have passed Nikhil and Chandru today, with 2 of your players still to play.",
+     "1036311": "Gibbs-White has just assisted for 6 points, and only you and Rajiv own him.",
+     "2321301": "Only you and Aashiv own Barry, who has just assisted for 4 points.",
+     "2687116": "Rohan and Amit have both passed you today, though your Palmer armband is on the pitch.",
+     "1921902": "Amit has passed you today, but your N.Jackson armband is still on the pitch.",
+     "3350483": "Only you and Nikhil own Barry, who has just assisted for 4 points.",
+     "5682768": "Hishaan has passed you today, but your B.Fernandes is yours alone still to play.",
+     "5474293": "Hishaan has passed you today, with your team's points still building in live matches.",
+     "2934546": "You have passed Prem today, and McGinn is yours alone still to come.",
+     "75778": "You have passed Sunil today, with Ødegaard and Silva your route back.",
+     "3072827": "Hishaan, Naresh and Marcel passed you today, but your Bench Boost is still live with Leno yours alone.",
+     "2465483": "Doku has just assisted for 6 points, a sale that now stings.",
+     "4922092": "Only you and Hishaan own Rudoni, who has just set one up.",
+     "6892917": "Kudus is yours alone still to play, so his goals could change your week.",
+     "7043406": "Only you and Amit own Gibbs-White, who has just assisted for 6 points.",
+     "6279027": "Rajiv has passed you today, but Kelleher is yours alone still to play.",
+     "6051923": "You have passed Lakshay, Ravi Bhojwani and Vinesh today, with your own players still in play.",
+     "865376": "Alia has passed you today, with your Palmer armband on the pitch now.",
+     "3314780": "You have passed Vinesh today, while Alia's pass is the one stinging.",
+     "6476662": "McBurnie's **6 points** are yours alone, a differential that could lift you out of the Tin Pot spots.",
+     "6159011": "Alia and Ravi Bhojwani have both passed you today, with 11 of your players on the pitch to fight back."
+    },
+    "ts": "2026-12-02T20:33:55Z",
+    "gw": 13,
+    "moment": "matches_on",
+    "sig": "121:i:0-1|122:i:0-0|123:i:0-0|124:i:0-0|125:f:2-0|126:i:1-1|127:i:1-1|128:i:2-0|129:i:0-0|130:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "3344797": 4,
+     "2321301": 5,
+     "1036311": 5,
+     "2687116": 7,
+     "1921902": 8,
+     "3506595": 9,
+     "3350483": 10,
+     "5682768": 10,
+     "5474293": 12,
+     "2934546": 13,
+     "75778": 14,
+     "4487775": 14,
+     "3072827": 16,
+     "2465483": 17,
+     "4922092": 18,
+     "6892917": 19,
+     "7043406": 20,
+     "6279027": 21,
+     "6051923": 22,
+     "865376": 23,
+     "3314780": 24,
+     "6159011": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 858,
+     "735721": 835,
+     "1655993": 821,
+     "3344797": 809,
+     "2321301": 804,
+     "1036311": 804,
+     "2687116": 802,
+     "1921902": 793,
+     "3506595": 770,
+     "3350483": 768,
+     "5682768": 768,
+     "5474293": 762,
+     "2934546": 761,
+     "75778": 760,
+     "4487775": 760,
+     "3072827": 759,
+     "2465483": 743,
+     "4922092": 742,
+     "6892917": 737,
+     "7043406": 727,
+     "6279027": 721,
+     "6051923": 714,
+     "865376": 713,
+     "3314780": 710,
+     "6159011": 706,
+     "6476662": 700
+    },
+    "ga": {
+     "295": [
+      1,
+      0
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "183": [
+      0,
+      1
+     ],
+     "480": [
+      0,
+      1
+     ],
+     "237": [
+      0,
+      1
+     ],
+     "249": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-02T20:25:17Z",
+    "next": {
+     "ko": "2026-12-03T20:00:00Z",
+     "match": "TOT v FUL"
+    }
+   },
    {
     "headline": "Barry sets one up, stinging Deepak's sale and Nikhil's bench",
     "text": "Barry has assisted for **4 points** in AVL v EVE, and it stings Deepak, who sold him this week, and Nikhil, who benched him. Only Nikhil and Aashiv own him, and Aashiv is the one cheering. Matt still leads, with Kinsky and Van Hecke still to come for him.",
@@ -13563,108 +13690,6 @@
      "ko": "2026-12-02T20:15:00Z",
      "match": "AVL v EVE"
     }
-   },
-   {
-    "headline": "Matt and Deepak lock horns, Haaland armbands on both",
-    "text": "Matt leads Deepak, with Haaland the armband for both and **Kinsky, Van Hecke and Gabriel** yours alone to come. Deepak has **Raya, Konsa and Calafiori** of his own still to play, so the **top spot** is wide open until the final whistle. Every goal in MCI v LEE could tip it.",
-    "you": {
-     "3029346": "2 managers benched **Justin**, who is on the pitch now, and Kinsky, Van Hecke and Gabriel are yours alone to come.",
-     "735721": "2 managers benched Thomas, who is on the pitch now, and Ndiaye is yours alone to come.",
-     "1655993": "Deepak is directly above you, with Belloumi still to come for your side.",
-     "2687116": "Nikhil is level with you for the last Gold spot, and Palmer, your armband, is already on the pitch.",
-     "2321301": "Chandru is level with you for the last Gold spot, with Barcola yours alone to come.",
-     "3344797": "Ravin is right behind you, and Kinsky could be the one to decide who holds the Silver spot.",
-     "1036311": "3 managers benched van Ewijk, who is on the pitch now, a call that still matters for you.",
-     "5682768": "**B.Fernandes** is yours alone still to play, so his goals could lift your week.",
-     "3350483": "Barry is yours alone still to play, and Sahil is pushing hard behind you.",
-     "3506595": "You have passed Sunil today, and your Bench Boost is still doing the work.",
-     "4487775": "You dipped behind the pack today before climbing back, with Trafford yours alone to come.",
-     "5474293": "Level with Prem, your Haaland armband is already on the pitch.",
-     "3072827": "Hishaan has passed you today, leaving your Bench Boost to answer back with Leno yours alone to come.",
-     "2934546": "Marcel is right behind you, with McGinn yours alone to come.",
-     "75778": "Naresh is just ahead of you, and Ødegaard and Silva are your route back.",
-     "4922092": "**Rudoni's assist** gave you 9 points that only Hishaan shares.",
-     "2465483": "2 managers benched Thomas, who is on the pitch now, and Gomez is yours alone to come.",
-     "6892917": "**Kudus** is yours alone still to play, so his goals could change your week.",
-     "6279027": "Kelleher is yours alone still to play, on top of your lone Evanilson armband.",
-     "7043406": "3 managers benched van Ewijk, who is on the pitch now, while Justin is yours alone to come.",
-     "865376": "Rayan is yours alone still to play, with the Tin Pot close enough to fear.",
-     "6159011": "N.Jackson is your differential armband, still to play.",
-     "6051923": "2 managers benched Justin, who is on the pitch now.",
-     "3314780": "Alia is level with you, with Pickford yours alone still to come.",
-     "6476662": "Petrović is yours alone still to play, on top of your solo Wirtz armband."
-    },
-    "ts": "2026-12-02T19:34:14Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:n:0-0|122:n:0-0|123:n:0-0|124:i:0-0|125:f:2-0|126:i:0-0|127:i:0-0|128:i:0-0|129:n:0-0|130:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "1655993": 3,
-     "2687116": 4,
-     "2321301": 4,
-     "3344797": 6,
-     "1921902": 7,
-     "1036311": 8,
-     "5682768": 9,
-     "3350483": 10,
-     "3506595": 11,
-     "5474293": 11,
-     "4487775": 11,
-     "3072827": 14,
-     "2934546": 15,
-     "75778": 16,
-     "4922092": 17,
-     "2465483": 18,
-     "6892917": 19,
-     "6279027": 20,
-     "7043406": 21,
-     "865376": 22,
-     "6159011": 23,
-     "6051923": 24,
-     "3314780": 24,
-     "6476662": 26
-    },
-    "totals": {
-     "3029346": 831,
-     "735721": 804,
-     "1655993": 796,
-     "2687116": 791,
-     "2321301": 791,
-     "3344797": 783,
-     "1921902": 782,
-     "1036311": 773,
-     "5682768": 750,
-     "3350483": 746,
-     "3506595": 742,
-     "5474293": 742,
-     "4487775": 742,
-     "3072827": 740,
-     "2934546": 735,
-     "75778": 733,
-     "4922092": 732,
-     "2465483": 731,
-     "6892917": 718,
-     "6279027": 710,
-     "7043406": 704,
-     "865376": 698,
-     "6159011": 692,
-     "6051923": 688,
-     "3314780": 688,
-     "6476662": 667
-    },
-    "ga": {
-     "183": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-02T19:34:14Z",
-    "next": {
-     "ko": "2026-12-02T20:15:00Z",
-     "match": "AVL v EVE"
-    }
    }
   ],
   "desk_day": {
@@ -13698,7 +13723,7 @@
     "6476662": 26
    }
   },
-  "desk_last_ok": "2026-12-02T20:25:17Z",
+  "desk_last_ok": "2026-12-02T20:33:55Z",
   "plots": [
    {
     "id": "gold",
@@ -16045,7 +16070,7 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 190,
+    "checked": 198,
     "failed": 5,
     "why": [
      "you:3506595: true: Bench Boost named but Sahil didn't play it this week",
@@ -17312,7 +17337,7 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-02T20:25:17Z",
+  "ts": "2026-12-02T20:33:55Z",
   "issues": [],
   "page": [],
   "wording": [
