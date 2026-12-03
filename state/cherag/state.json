@@ -70366,7 +70366,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-03T07:14:29Z",
+ "updated": "2026-12-03T07:24:58Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -70426,14 +70426,14 @@
     "plots": 6
    },
    "13": {
-    "in": 2862405,
-    "out": 447125,
-    "calls": 183,
+    "in": 2868761,
+    "out": 450317,
+    "calls": 185,
     "refreshes": 19,
     "desks": 27,
     "desk_in": 2202401,
     "desk_out": 390831,
-    "plots": 3
+    "plots": 4
    }
   },
   "verdict_tries": {
@@ -72531,7 +72531,8 @@
    "6": 2,
    "7": 1,
    "8": 1,
-   "9": 1
+   "9": 1,
+   "10": 1
   },
   "column": {
    "headline": "Rajat holds, Haaland haunts, Adrian rises",
@@ -72601,23 +72602,26 @@
   "plots": [
    {
     "id": "underdog:1312692",
-    "title": "8th and Holding",
-    "status": "Building",
-    "text": "Adrian sits 8th of 113 after climbing 88 places from a worst of 96th in GW1. The facts show no further move since last week's jump from 20th to 8th, so the climb is holding for now.",
-    "next": "Will Adrian's climb stall at 8th?",
-    "kept": true,
+    "title": "Adrian Edges Up",
+    "status": "Heating up",
+    "text": "Adrian has climbed 88 places from a worst of 96th in GW1, and sat 8th after GW12. Live, he is up to 7th with one player still to play.",
+    "next": "Can 7th hold once the last match finishes?",
+    "low": [
+     96,
+     "GW1"
+    ],
     "who": [
      1312692
     ],
     "kind": "underdog",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T22:22:23Z",
+    "ts": "2026-12-03T07:24:58Z",
     "question": "How high can Adrian go?",
     "line": [
      [
-      "GW3",
-      "23rd"
+      "GW1",
+      "96th"
      ],
      [
       "GW5",
@@ -72644,19 +72648,54 @@
     "streak": null
    },
    {
+    "id": "title",
+    "title": "Arora's Lead Narrows",
+    "status": "Heating up",
+    "text": "Rajat Arora leads Utkarsh 877 to 852 live, a gap of 25 after shrinking from 29 last gameweek. Arora has been top for 7 weeks this season, with Sahil 31 points off the lead.",
+    "next": "Can Utkarsh cut 25 points before the season ends?",
+    "who": [
+     5949580,
+     3949616
+    ],
+    "kind": "title race",
+    "episode": 2,
+    "gw": 13,
+    "ts": "2026-12-03T07:24:58Z",
+    "question": "Can anyone stop Rajat Arora?",
+    "line": [
+     [
+      "GW10",
+      "Rajat"
+     ],
+     [
+      "GW11",
+      "Rajat"
+     ],
+     [
+      "GW12",
+      "Rajat"
+     ],
+     [
+      "GW13",
+      "Rajat"
+     ]
+    ],
+    "since": 10,
+    "streak": null
+   },
+   {
     "id": "slump:10615",
-    "title": "Still Stuck Below Par",
-    "status": "Building",
-    "text": "Maanas has been below the league average for 8 weeks in a row. The latest 50 beat the 36 before it but fell short of the 55 scored in GW10.",
-    "next": "Can Maanas beat that 55 from GW10?",
-    "kept": true,
+    "title": "Maanas Breaks Pattern",
+    "status": "Twist",
+    "text": "Maanas has been below the league average for 8 weeks in a row, but live this week they have 61 against an average of 45. No players are left to play, so the score is set for now.",
+    "next": "Does 61 mark the turn? Their best recent total was 55.",
     "who": [
      10615
     ],
     "kind": "slump",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-02T22:22:23Z",
+    "ts": "2026-12-03T07:24:58Z",
     "question": "Can Maanas snap out of it?",
     "line": [
      [
@@ -72684,157 +72723,105 @@
     "streak": 8
    },
    {
-    "id": "title",
-    "title": "Lead Shrinks to 27",
-    "status": "Heating up",
-    "text": "Rajat Arora leads Utkarsh 878 to 851, a gap that has narrowed from 29 to 27 this week. Arora has been top for 7 weeks, and the lead has changed hands 4 times this season.",
-    "next": "Does Utkarsh keep chipping away at the gap?",
-    "who": [
-     5949580,
-     3949616
-    ],
-    "kind": "title race",
-    "episode": 2,
-    "gw": 13,
-    "ts": "2026-12-02T22:22:23Z",
-    "question": "Can anyone stop Rajat Arora?",
-    "line": [
-     [
-      "GW10",
-      "Rajat"
-     ],
-     [
-      "GW11",
-      "Rajat"
-     ],
-     [
-      "GW12",
-      "Rajat"
-     ],
-     [
-      "GW13",
-      "Rajat"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "gold",
-    "title": "Clawin Holds The Gate",
+    "title": "Arshad Takes The Gate",
     "status": "Twist",
-    "text": "Clawin now holds the last top-prize place, 3 points ahead of Yash Bhatia, after Sahil and Arshad came in and Yash Bhatia and Biswadeep dropped out. Yash Bhatia has spent 4 of the last 5 weeks in the zone.",
-    "next": "Yash Bhatia has spent 4 of the last 5 weeks inside.",
+    "text": "Arshad holds the last top-prize place, 3 points ahead of Yash Bhatia. Sahil and Arshad came into the zone this week as Yash Bhatia and Biswadeep dropped out.",
+    "next": "Yash Bhatia spent 4 of the last 5 gameweeks in the zone.",
     "who": [
-     2671682,
+     18991,
      13978,
      4722308,
-     780469,
-     18991
+     780469
     ],
     "kind": "zone line",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-02T22:22:23Z",
+    "ts": "2026-12-03T07:24:58Z",
     "question": "Who holds the last big-prize place?",
     "line": [
      [
       "GW10",
-      "Yash +16"
+      "Yash +36"
      ],
      [
       "GW11",
-      "Yash +19"
+      "Yash +29"
      ],
      [
       "GW12",
-      "Yash +13"
+      "Yash +21"
      ],
      [
       "GW13",
-      "Clawin +3"
+      "Arshad +3"
      ]
     ],
     "since": 10,
     "streak": null
    },
    {
-    "id": "chase:1312692",
-    "title": "Neol's Lead Nearly Gone",
-    "status": "Heating up",
-    "text": "Neol leads Adrian by just 5 points live, down from 18 last week and 48 in GW10. The chase has tightened quickly, and Adrian's momentum is the story to watch.",
-    "next": "5 points. That's all that separates them.",
+    "id": "rivalry:1312692-2671682",
+    "title": "Adrian Pulls Ahead",
+    "status": "Twist",
+    "text": "Adrian is 6 points ahead of Clawin live, after Clawin led by 1 at the end of GW12. The pair have swapped places 7 times this season.",
+    "next": "Will Clawin fight back before the week ends?",
     "who": [
      1312692,
-     305234
+     2671682
     ],
-    "kind": "chaser",
+    "kind": "rivalry",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T22:22:23Z",
-    "question": "Can Adrian catch Neol?",
+    "ts": "2026-12-03T07:24:58Z",
+    "question": "Adrian v Clawin: who blinks first?",
     "line": [
      [
       "GW10",
-      "Neol +48"
+      "Clawin +18"
      ],
      [
       "GW11",
-      "Neol +34"
+      "Clawin +11"
      ],
      [
       "GW12",
-      "Neol +18"
+      "Clawin +1"
      ],
      [
       "GW13",
-      "Neol +5"
+      "Adrian +6"
      ]
     ],
     "since": 13,
     "streak": null
    },
    {
-    "id": "rivalry:2671682-4722308",
-    "title": "Clawin Edges Ahead",
-    "status": "Twist",
-    "text": "Clawin has moved in front of Biswadeep by 5 points, after Biswadeep led by 17 in GW12. The pair have swapped places 8 times this season, so neither has settled the rivalry.",
-    "next": "Will Biswadeep answer, or will Clawin pull away?",
+    "id": "ghosts",
+    "title": "Silence Continues",
+    "status": "Building",
+    "text": "Aritra, Rohan, Janak and Janit remain inactive, with Aritra sitting 111th. That is a long way from his best of 62nd this season.",
+    "next": "Will any of them wake up before the season ends?",
     "who": [
-     2671682,
-     4722308
+     531033,
+     6598615,
+     7613031,
+     9531391
     ],
-    "kind": "rivalry",
-    "episode": 1,
+    "kind": "ghosts",
+    "episode": 3,
     "gw": 13,
-    "ts": "2026-12-02T22:22:23Z",
-    "question": "Clawin v Biswadeep: who blinks first?",
-    "line": [
-     [
-      "GW10",
-      "Biswadeep +13"
-     ],
-     [
-      "GW11",
-      "Biswadeep +8"
-     ],
-     [
-      "GW12",
-      "Biswadeep +17"
-     ],
-     [
-      "GW13",
-      "Clawin +5"
-     ]
-    ],
-    "since": 13,
+    "ts": "2026-12-03T07:24:58Z",
+    "question": "Will the ghosts ever wake up?",
+    "line": [],
+    "since": 11,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-02T22:22:23Z",
+  "plots_ts": "2026-12-03T07:24:58Z",
   "plots_key": "13:live",
-  "plots_v": 9,
-  "plots_sig": "b1b9f683492c",
+  "plots_v": 10,
+  "plots_sig": "fa728372a8be",
   "gaffer_draft": {
    "gw": 12,
    "v": 4,
@@ -80336,7 +80323,7 @@
    ]
   },
   "plots_scores": {
-   "ts": "2026-12-02T22:22:23Z",
+   "ts": "2026-12-03T07:24:58Z",
    "gw": 13,
    "top": [
     [
@@ -80346,15 +80333,15 @@
      true
     ],
     [
-     "slump:10615",
-     "slump",
-     96,
+     "title",
+     "title race",
+     99,
      true
     ],
     [
-     "title",
-     "title race",
-     91,
+     "slump:10615",
+     "slump",
+     96,
      true
     ],
     [
@@ -80364,22 +80351,16 @@
      true
     ],
     [
-     "chase:1312692",
-     "chaser",
-     85,
-     true
-    ],
-    [
-     "rivalry:2671682-4722308",
+     "rivalry:1312692-2671682",
      "rivalry",
-     80,
+     75,
      true
     ],
     [
      "ghosts",
      "ghosts",
-     77,
-     false
+     69,
+     true
     ],
     [
      "hot:3991082",
@@ -80409,6 +80390,12 @@
      "bench:6830291",
      "bench curse",
      63.1,
+     false
+    ],
+    [
+     "award:captain:6034028",
+     "repeat glory",
+     62,
      false
     ]
    ]
@@ -80443,7 +80430,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-03T07:14:29Z",
+  "ts": "2026-12-03T07:24:58Z",
   "issues": [
    "desk written from older totals (72 managers changed since)"
   ],
@@ -80461,10 +80448,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Lead Shrinks to 27",
-    "text": "Rajat Arora leads Utkarsh 878 to 851, a gap that has narrowed from 29 to 27 this week. Arora has been top for 7 weeks, and the lead has changed hands 4 times this season.",
-    "next": "Does Utkarsh keep chipping away at the gap?"
+    "day": "2026-12-03",
+    "title": "Arora's Lead Narrows",
+    "text": "Rajat Arora leads Utkarsh 877 to 852 live, a gap of 25 after shrinking from 29 last gameweek. Arora has been top for 7 weeks this season, with Sahil 31 points off the lead.",
+    "next": "Can Utkarsh cut 25 points before the season ends?"
    }
   ],
   "underdog:4722308": [
@@ -80522,10 +80509,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Clawin Holds The Gate",
-    "text": "Clawin now holds the last top-prize place, 3 points ahead of Yash Bhatia, after Sahil and Arshad came in and Yash Bhatia and Biswadeep dropped out. Yash Bhatia has spent 4 of the last 5 weeks in the zone.",
-    "next": "Yash Bhatia has spent 4 of the last 5 weeks inside."
+    "day": "2026-12-03",
+    "title": "Arshad Takes The Gate",
+    "text": "Arshad holds the last top-prize place, 3 points ahead of Yash Bhatia. Sahil and Arshad came into the zone this week as Yash Bhatia and Biswadeep dropped out.",
+    "next": "Yash Bhatia spent 4 of the last 5 gameweeks in the zone."
    }
   ],
   "champions": [
@@ -80584,10 +80571,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Still Stuck Below Par",
-    "text": "Maanas has been below the league average for 8 weeks in a row. The latest 50 beat the 36 before it but fell short of the 55 scored in GW10.",
-    "next": "Can Maanas beat that 55 from GW10?"
+    "day": "2026-12-03",
+    "title": "Maanas Breaks Pattern",
+    "text": "Maanas has been below the league average for 8 weeks in a row, but live this week they have 61 against an average of 45. No players are left to play, so the score is set for now.",
+    "next": "Does 61 mark the turn? Their best recent total was 55."
    }
   ],
   "rivalry:107315-780469": [
@@ -80652,10 +80639,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "title": "Silence Continues",
-    "text": "Aritra has climbed one place to 111th, still a long way from a best of 62nd this season. Rohan, Janak and Janit remain inactive too, and the silence hasn't lifted.",
-    "next": "Will any of the quiet managers finally return?"
+    "text": "Aritra, Rohan, Janak and Janit remain inactive, with Aritra sitting 111th. That is a long way from his best of 62nd this season.",
+    "next": "Will any of them wake up before the season ends?"
    }
   ],
   "chase:780469": [
@@ -80695,10 +80682,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "8th and Holding",
-    "text": "Adrian sits 8th of 113 after climbing 88 places from a worst of 96th in GW1. The facts show no further move since last week's jump from 20th to 8th, so the climb is holding for now.",
-    "next": "Will Adrian's climb stall at 8th?"
+    "day": "2026-12-03",
+    "title": "Adrian Edges Up",
+    "text": "Adrian has climbed 88 places from a worst of 96th in GW1, and sat 8th after GW12. Live, he is up to 7th with one player still to play.",
+    "next": "Can 7th hold once the last match finishes?"
    }
   ],
   "rivalry:1967440-5660348": [
@@ -80726,6 +80713,15 @@
     "title": "Clawin Edges Ahead",
     "text": "Clawin has moved in front of Biswadeep by 5 points, after Biswadeep led by 17 in GW12. The pair have swapped places 8 times this season, so neither has settled the rivalry.",
     "next": "Will Biswadeep answer, or will Clawin pull away?"
+   }
+  ],
+  "rivalry:1312692-2671682": [
+   {
+    "gw": 13,
+    "day": "2026-12-03",
+    "title": "Adrian Pulls Ahead",
+    "text": "Adrian is 6 points ahead of Clawin live, after Clawin led by 1 at the end of GW12. The pair have swapped places 7 times this season.",
+    "next": "Will Clawin fight back before the week ends?"
    }
   ]
  },
@@ -81094,7 +81090,7 @@
   "surge": {
    "1": "11:down",
    "31": "13:down",
-   "112": "12:up",
+   "112": "13:up",
    "115": "12:up",
    "427": "12:down",
    "124": "12:down",
@@ -81108,7 +81104,7 @@
    "166": "13:down",
    "53": "12:up",
    "346": "13:up",
-   "449": "12:up",
+   "449": "13:up",
    "379": "12:up",
    "165": "13:down",
    "4": "12:up",
@@ -82654,6 +82650,18 @@
     "el": 183,
     "kind": "surge",
     "net": 25089
+   },
+   {
+    "ts": "2026-12-03T07:24:58Z",
+    "el": 112,
+    "kind": "surge",
+    "net": 25039
+   },
+   {
+    "ts": "2026-12-03T07:24:58Z",
+    "el": 449,
+    "kind": "surge",
+    "net": 25190
    }
   ]
  },

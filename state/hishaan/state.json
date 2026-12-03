@@ -13042,7 +13042,7 @@
    "6159011": "tinpot"
   }
  },
- "updated": "2026-12-03T07:14:50Z",
+ "updated": "2026-12-03T07:25:47Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -13106,14 +13106,14 @@
     "plots": 8
    },
    "13": {
-    "in": 990820,
-    "out": 207597,
-    "calls": 77,
+    "in": 995857,
+    "out": 210745,
+    "calls": 79,
     "refreshes": 13,
     "desks": 23,
     "desk_in": 531400,
     "desk_out": 159416,
-    "plots": 3
+    "plots": 4
    }
   },
   "desks": [
@@ -13840,10 +13840,10 @@
   "plots": [
    {
     "id": "chase:3344797",
-    "title": "The Gap Keeps Shrinking",
+    "title": "Rohan Closing the Gap",
     "status": "Heating up",
-    "text": "Rohan began GW10 trailing Nikhil by 49 points, and the gap has fallen to 39, then 9, and now 7 in GW13 live. Nikhil is still ahead, but the chase is becoming real.",
-    "next": "Can Rohan turn 7 points into the lead?",
+    "text": "Nikhil still leads Rohan, but the gap has shrunk from 49 points in GW10 to 5 live in GW13. Rohan is now within touching distance of the chaser's target.",
+    "next": "5 points. That is all that separates them right now.",
     "who": [
      3344797,
      2321301
@@ -13851,7 +13851,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T22:14:04Z",
+    "ts": "2026-12-03T07:25:47Z",
     "question": "Can Rohan catch Nikhil?",
     "line": [
      [
@@ -13868,7 +13868,7 @@
      ],
      [
       "GW13",
-      "Nikhil +7"
+      "Nikhil +5"
      ]
     ],
     "since": 13,
@@ -13876,10 +13876,10 @@
    },
    {
     "id": "title",
-    "title": "Matt's Lead Keeps Narrowing",
+    "title": "Matt's Lead Narrows",
     "status": "Heating up",
-    "text": "Matt still leads on 869 to Deepak's 846, but the gap has shrunk from 28 to 23 since GW12. Sunny sits third, 41 points off the top, and the crown has changed hands 4 times this season.",
-    "next": "23 points. Deepak's move.",
+    "text": "Matt leads Deepak 869 to 846, a live gap of 23 after 28 points last week. Sunny sits third, 39 points off the top, and the crown has changed hands 4 times this season.",
+    "next": "Can Deepak turn a 23-point deficit into a title push?",
     "who": [
      3029346,
      735721
@@ -13887,7 +13887,7 @@
     "kind": "title race",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-02T22:14:04Z",
+    "ts": "2026-12-03T07:25:47Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -13912,17 +13912,17 @@
    },
    {
     "id": "bench:7043406",
-    "title": "Rajiv's Bench Bleeds On",
+    "title": "Bench Points Keep Piling Up",
     "status": "Building",
-    "text": "Rajiv has left 197 points on the bench this season, while the league average is 111. The wrong 11 keeps going out, and the damage keeps piling up.",
-    "next": "",
+    "text": "Rajiv has left 197 points on the bench this season, against a league average of 111. Every week the wrong 11 goes out, the gap to the rest of the league grows harder to explain.",
+    "next": "197 points left on the bench. The average is 111.",
     "who": [
      7043406
     ],
     "kind": "bench curse",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T22:14:04Z",
+    "ts": "2026-12-03T07:25:47Z",
     "question": "Will Rajiv ever pick the right 11?",
     "line": [],
     "since": 12,
@@ -13934,13 +13934,14 @@
     "status": "Building",
     "text": "Rohan has won Captain of the Week 5 times this season, and that total remains the bar for everyone else. Each new captaincy pick is another chance for a rival to start chasing it.",
     "next": "Who will be the first to draw level?",
+    "kept": true,
     "who": [
      3344797
     ],
     "kind": "repeat glory",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-02T22:14:04Z",
+    "ts": "2026-12-03T07:25:47Z",
     "question": "Can anyone match Rohan?",
     "line": [],
     "since": 10,
@@ -13948,17 +13949,17 @@
    },
    {
     "id": "hot:3029346",
-    "title": "Matt's Streak Burns On",
-    "status": "Building",
-    "text": "Matt has been above the league average for 5 weeks in a row, scoring 55, 72, 96, 52 and 52 points from GW8 to GW12. The peak came in GW10, and the streak has held steady since.",
-    "next": "96 points: the streak's high mark.",
+    "title": "Matt's Streak Under Threat",
+    "status": "Twist",
+    "text": "Matt has been above the league average for 5 weeks in a row, but GW13 is live and he is on 43 against an average of 46. 2 players still have to play, so the run could end this week.",
+    "next": "Does Matt's 5-week streak survive the final 2 players?",
     "who": [
      3029346
     ],
     "kind": "hot streak",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T22:14:04Z",
+    "ts": "2026-12-03T07:25:47Z",
     "question": "How long can Matt stay hot?",
     "line": [
      [
@@ -13987,10 +13988,10 @@
    },
    {
     "id": "tinpot",
-    "title": "Bella Can't Shake Zone",
+    "title": "Pishu Fights for Safety",
     "status": "Building",
-    "text": "Bella has spent all 13 of 13 played weeks in the Tin Pot spots, the most of anyone. Rajiv is the last safe manager, with Pishu first in the zone, just 5 points away.",
-    "next": "If Pishu climbs out, who drops in?",
+    "text": "Pishu is first in the Tin Pot zone, 5 points behind last safe Rajiv. Bella has been in the zone for all 13 weeks played, the most of anyone.",
+    "next": "5 points is the only gap between Pishu and safety.",
     "who": [
      7043406,
      6279027,
@@ -13999,7 +14000,7 @@
     "kind": "zone line",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T22:14:04Z",
+    "ts": "2026-12-03T07:25:47Z",
     "question": "Who escapes the Tin Pot spots?",
     "line": [
      [
@@ -14023,7 +14024,7 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-02T22:14:04Z",
+  "plots_ts": "2026-12-03T07:25:47Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -14048,10 +14049,11 @@
    "6": 1,
    "7": 1,
    "8": 1,
-   "9": 1
+   "9": 1,
+   "10": 1
   },
-  "plots_v": 9,
-  "plots_sig": "c3f934bafda7",
+  "plots_v": 10,
+  "plots_sig": "e13809abaf9a",
   "group": {
    "text": "*Deepak's Free Hit ruins everyone's week*\nDeepak hauled 66 to jump from 5th to 2nd, and Matt still sits top on 826.\nRavin dropped out of the Gold spots while Chandru broke in.\nRohan and Vanessa both hit 59 to climb.",
    "ts": "2026-11-30T15:14:43Z",
@@ -16104,13 +16106,13 @@
    "GW11 between: Matt holds the summit as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil now 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week of the season so far. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you."
   ],
   "plots_scores": {
-   "ts": "2026-12-02T22:14:04Z",
+   "ts": "2026-12-03T07:25:47Z",
    "gw": 13,
    "top": [
     [
      "chase:3344797",
      "chaser",
-     84,
+     94,
      true
     ],
     [
@@ -16144,6 +16146,12 @@
      true
     ],
     [
+     "gold",
+     "zone line",
+     65,
+     false
+    ],
+    [
      "rivalry:75778-3506595",
      "rivalry",
      65,
@@ -16152,12 +16160,6 @@
     [
      "award:bench:7043406",
      "repeat shame",
-     61,
-     false
-    ],
-    [
-     "gold",
-     "zone line",
      61,
      false
     ],
@@ -16228,10 +16230,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Matt's Lead Keeps Narrowing",
-    "text": "Matt still leads on 869 to Deepak's 846, but the gap has shrunk from 28 to 23 since GW12. Sunny sits third, 41 points off the top, and the crown has changed hands 4 times this season.",
-    "next": "23 points. Deepak's move."
+    "day": "2026-12-03",
+    "title": "Matt's Lead Narrows",
+    "text": "Matt leads Deepak 869 to 846, a live gap of 23 after 28 points last week. Sunny sits third, 39 points off the top, and the crown has changed hands 4 times this season.",
+    "next": "Can Deepak turn a 23-point deficit into a title push?"
    }
   ],
   "rivalry:4922092-5682768": [
@@ -16343,7 +16345,7 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "title": "Rohan's Captaincy Record Stands",
     "text": "Rohan has won Captain of the Week 5 times this season, and that total remains the bar for everyone else. Each new captaincy pick is another chance for a rival to start chasing it.",
     "next": "Who will be the first to draw level?"
@@ -16386,37 +16388,37 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Rajiv's Bench Bleeds On",
-    "text": "Rajiv has left 197 points on the bench this season, while the league average is 111. The wrong 11 keeps going out, and the damage keeps piling up.",
-    "next": ""
+    "day": "2026-12-03",
+    "title": "Bench Points Keep Piling Up",
+    "text": "Rajiv has left 197 points on the bench this season, against a league average of 111. Every week the wrong 11 goes out, the gap to the rest of the league grows harder to explain.",
+    "next": "197 points left on the bench. The average is 111."
    }
   ],
   "hot:3029346": [
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Matt's Streak Burns On",
-    "text": "Matt has been above the league average for 5 weeks in a row, scoring 55, 72, 96, 52 and 52 points from GW8 to GW12. The peak came in GW10, and the streak has held steady since.",
-    "next": "96 points: the streak's high mark."
+    "day": "2026-12-03",
+    "title": "Matt's Streak Under Threat",
+    "text": "Matt has been above the league average for 5 weeks in a row, but GW13 is live and he is on 43 against an average of 46. 2 players still have to play, so the run could end this week.",
+    "next": "Does Matt's 5-week streak survive the final 2 players?"
    }
   ],
   "tinpot": [
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Bella Can't Shake Zone",
-    "text": "Bella has spent all 13 of 13 played weeks in the Tin Pot spots, the most of anyone. Rajiv is the last safe manager, with Pishu first in the zone, just 5 points away.",
-    "next": "If Pishu climbs out, who drops in?"
+    "day": "2026-12-03",
+    "title": "Pishu Fights for Safety",
+    "text": "Pishu is first in the Tin Pot zone, 5 points behind last safe Rajiv. Bella has been in the zone for all 13 weeks played, the most of anyone.",
+    "next": "5 points is the only gap between Pishu and safety."
    }
   ],
   "chase:3344797": [
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "The Gap Keeps Shrinking",
-    "text": "Rohan began GW10 trailing Nikhil by 49 points, and the gap has fallen to 39, then 9, and now 7 in GW13 live. Nikhil is still ahead, but the chase is becoming real.",
-    "next": "Can Rohan turn 7 points into the lead?"
+    "day": "2026-12-03",
+    "title": "Rohan Closing the Gap",
+    "text": "Nikhil still leads Rohan, but the gap has shrunk from 49 points in GW10 to 5 live in GW13. Rohan is now within touching distance of the chaser's target.",
+    "next": "5 points. That is all that separates them right now."
    }
   ]
  },
@@ -17459,7 +17461,7 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-03T07:14:50Z",
+  "ts": "2026-12-03T07:25:47Z",
   "issues": [
    "desk written from older totals (16 managers changed since)"
   ],
@@ -17700,7 +17702,7 @@
    "249": "12:down",
    "166": "13:down",
    "124": "12:down",
-   "112": "12:up",
+   "112": "13:up",
    "4": "12:up",
    "68": "13:up",
    "366": "13:up",
@@ -17715,7 +17717,7 @@
    "79": "13:up",
    "236": "11:down",
    "388": "11:down",
-   "449": "12:up",
+   "449": "13:up",
    "426": "12:down",
    "464": "10:down",
    "453": "13:up",
@@ -18875,6 +18877,18 @@
     "el": 183,
     "kind": "surge",
     "net": 25089
+   },
+   {
+    "ts": "2026-12-03T07:25:47Z",
+    "el": 112,
+    "kind": "surge",
+    "net": 25039
+   },
+   {
+    "ts": "2026-12-03T07:25:47Z",
+    "el": 449,
+    "kind": "surge",
+    "net": 25190
    }
   ]
  },

@@ -3940,7 +3940,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-03T07:13:57Z",
+ "updated": "2026-12-03T07:23:57Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7195,14 +7195,14 @@
     "plots": 8
    },
    "13": {
-    "in": 1035008,
-    "out": 205059,
-    "calls": 75,
+    "in": 1041215,
+    "out": 207815,
+    "calls": 77,
     "refreshes": 12,
     "desks": 24,
     "desk_in": 574205,
     "desk_out": 166734,
-    "plots": 3
+    "plots": 4
    }
   },
   "desks": [
@@ -7913,10 +7913,10 @@
   "plots": [
    {
     "id": "title",
-    "title": "Ayodele's Lead Shrinks",
+    "title": "5 Points Left Standing",
     "status": "Heating up",
-    "text": "Ayodele still leads on 828, but his advantage has fallen from 12 to 5. Nihal is on 823, and Ayodele has held the top for 4 weeks this run.",
-    "next": "5 points. That's all.",
+    "text": "Ayodele's lead has shrunk from 47 in GW8 to just 5 live in GW13, with Nihal in second. Ayodele has held top spot for 4 weeks, but the lead has changed hands 4 times this season.",
+    "next": "Can Nihal finish the job before the final whistle?",
     "who": [
      1092588,
      573491
@@ -7924,7 +7924,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 13,
-    "ts": "2026-12-02T22:20:40Z",
+    "ts": "2026-12-03T07:23:57Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -7949,23 +7949,26 @@
    },
    {
     "id": "underdog:573491",
-    "title": "Nihal Holds the Podium",
-    "status": "Building",
-    "text": "Nihal has climbed 23 places from 26th in GW1 to 3rd, and held that spot again this week. He is now one of the league's clear success stories, with the top 2 still ahead of him.",
-    "next": "Can Nihal climb any higher than third?",
-    "kept": true,
+    "title": "Nihal Knocks on the Door",
+    "status": "Heating up",
+    "text": "Nihal started GW1 26th of 29 and has risen 23 places to 3rd after GW12. Live in GW13 he is up to 2nd, with 2 players still to play.",
+    "next": "A place in the top 2 could be on the cards.",
+    "low": [
+     26,
+     "GW1"
+    ],
     "who": [
      573491
     ],
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-02T22:20:40Z",
+    "ts": "2026-12-03T07:23:57Z",
     "question": "How high can Nihal go?",
     "line": [
      [
-      "GW3",
-      "22nd"
+      "GW1",
+      "26th"
      ],
      [
       "GW5",
@@ -7992,54 +7995,18 @@
     "streak": null
    },
    {
-    "id": "gold",
-    "title": "Tonna Takes the Gold",
-    "status": "Twist",
-    "text": "Tonna has moved into the last Gold spot this week, pushing Cherag out after 4 of the last 5 weeks inside the zone. The gap between them is 4 points.",
-    "next": "",
-    "who": [
-     7471754,
-     3219276
-    ],
-    "kind": "zone line",
-    "episode": 2,
-    "gw": 13,
-    "ts": "2026-12-02T22:20:40Z",
-    "question": "Who holds the last Gold spot?",
-    "line": [
-     [
-      "GW10",
-      "Cherag +34"
-     ],
-     [
-      "GW11",
-      "Cherag +26"
-     ],
-     [
-      "GW12",
-      "Cherag +27"
-     ],
-     [
-      "GW13",
-      "Tonna +4"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "rise:4841175",
-    "title": "Maanav Keeps Rising",
-    "status": "Heating up",
-    "text": "Maanav has climbed from 23rd at GW8 to 9th, with a rise every single week. He is now inside the top 10 and the climb has not stopped.",
-    "next": "",
+    "title": "Maanav's Climb Stalls",
+    "status": "Building",
+    "text": "Maanav has climbed from 23rd at GW8 to 9th after GW12, rising every week. Live in GW13 he has dipped to 10th, with one place lost so far and 2 players still to play.",
+    "next": "Can he win back the 9th place before the week ends?",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T22:20:40Z",
+    "ts": "2026-12-03T07:23:57Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8068,17 +8035,17 @@
    },
    {
     "id": "slump:4125292",
-    "title": "Bhavik Still Stuck",
-    "status": "Building",
-    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 last week was better than 35, but the slump has not broken.",
-    "next": "Will a bigger score finally end the run?",
+    "title": "Bhavik Finally Breaks Free",
+    "status": "Twist",
+    "text": "Bhavik has been below the league average for 6 weeks in a row, with 41 in GW12. Live in GW13 he has 64 against an average of 48, with 2 players still to play.",
+    "next": "Will 64 be enough to end the run?",
     "who": [
      4125292
     ],
     "kind": "slump",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-02T22:20:40Z",
+    "ts": "2026-12-03T07:23:57Z",
     "question": "Can Bhavik snap out of it?",
     "line": [
      [
@@ -8109,8 +8076,8 @@
     "id": "rivalry:75187-6619523",
     "title": "Dominic Strikes Back",
     "status": "Twist",
-    "text": "Dominic has swapped places with Lavesh 6 times this season. After Lavesh led by 2 in GW12, Dominic is ahead by 3 this week.",
-    "next": "3 points. Who blinks first?",
+    "text": "Dominic and Lavesh have swapped places 6 times this season, and Lavesh edged ahead after GW12. Live in GW13, Dominic has retaken the lead by 2.",
+    "next": "Does Lavesh hit back, or does Dominic hold firm?",
     "who": [
      75187,
      6619523
@@ -8118,7 +8085,7 @@
     "kind": "rivalry",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-02T22:20:40Z",
+    "ts": "2026-12-03T07:23:57Z",
     "question": "Dominic v Lavesh: who blinks first?",
     "line": [
      [
@@ -8135,14 +8102,50 @@
      ],
      [
       "GW13",
-      "Dominic +3"
+      "Dominic +2"
      ]
     ],
     "since": 13,
     "streak": null
+   },
+   {
+    "id": "gold",
+    "title": "Tonna Takes the Last Gold",
+    "status": "Twist",
+    "text": "Tonna has moved into the final Gold spot this week, while Cherag has dropped out after spending 4 of the last 5 weeks in the zone. Cherag is first out, 6 points behind.",
+    "next": "6 points. That is the gap Cherag must close.",
+    "who": [
+     7471754,
+     3219276
+    ],
+    "kind": "zone line",
+    "episode": 2,
+    "gw": 13,
+    "ts": "2026-12-03T07:23:57Z",
+    "question": "Who holds the last Gold spot?",
+    "line": [
+     [
+      "GW10",
+      "Cherag +34"
+     ],
+     [
+      "GW11",
+      "Cherag +26"
+     ],
+     [
+      "GW12",
+      "Cherag +27"
+     ],
+     [
+      "GW13",
+      "Tonna +6"
+     ]
+    ],
+    "since": 10,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-02T22:20:40Z",
+  "plots_ts": "2026-12-03T07:23:57Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -8166,10 +8169,11 @@
    "6": 1,
    "7": 1,
    "8": 1,
-   "9": 1
+   "9": 1,
+   "10": 1
   },
-  "plots_v": 9,
-  "plots_sig": "8723722d8958",
+  "plots_v": 10,
+  "plots_sig": "83e4747951d1",
   "preview": {
    "headline": "What's at stake for gameweek 13",
    "points": [
@@ -10203,7 +10207,7 @@
    "0785d32303c7": 1
   },
   "plots_scores": {
-   "ts": "2026-12-02T22:20:40Z",
+   "ts": "2026-12-03T07:23:57Z",
    "gw": 13,
    "top": [
     [
@@ -10216,12 +10220,6 @@
      "underdog:573491",
      "underdog",
      112.0,
-     true
-    ],
-    [
-     "gold",
-     "zone line",
-     89,
      true
     ],
     [
@@ -10245,13 +10243,19 @@
     [
      "rivalry:75187-6619523",
      "rivalry",
-     70,
+     78,
+     true
+    ],
+    [
+     "gold",
+     "zone line",
+     77,
      true
     ],
     [
      "chase:1474501",
      "chaser",
-     70,
+     73,
      false
     ],
     [
@@ -17586,10 +17590,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Ayodele's Lead Shrinks",
-    "text": "Ayodele still leads on 828, but his advantage has fallen from 12 to 5. Nihal is on 823, and Ayodele has held the top for 4 weeks this run.",
-    "next": "5 points. That's all."
+    "day": "2026-12-03",
+    "title": "5 Points Left Standing",
+    "text": "Ayodele's lead has shrunk from 47 in GW8 to just 5 live in GW13, with Nihal in second. Ayodele has held top spot for 4 weeks, but the lead has changed hands 4 times this season.",
+    "next": "Can Nihal finish the job before the final whistle?"
    }
   ],
   "gamble:3506595:10": [
@@ -17623,10 +17627,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Tonna Takes the Gold",
-    "text": "Tonna has moved into the last Gold spot this week, pushing Cherag out after 4 of the last 5 weeks inside the zone. The gap between them is 4 points.",
-    "next": ""
+    "day": "2026-12-03",
+    "title": "Tonna Takes the Last Gold",
+    "text": "Tonna has moved into the final Gold spot this week, while Cherag has dropped out after spending 4 of the last 5 weeks in the zone. Cherag is first out, 6 points behind.",
+    "next": "6 points. That is the gap Cherag must close."
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17661,10 +17665,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Nihal Holds the Podium",
-    "text": "Nihal has climbed 23 places from 26th in GW1 to 3rd, and held that spot again this week. He is now one of the league's clear success stories, with the top 2 still ahead of him.",
-    "next": "Can Nihal climb any higher than third?"
+    "day": "2026-12-03",
+    "title": "Nihal Knocks on the Door",
+    "text": "Nihal started GW1 26th of 29 and has risen 23 places to 3rd after GW12. Live in GW13 he is up to 2nd, with 2 players still to play.",
+    "next": "A place in the top 2 could be on the cards."
    }
   ],
   "chase:3506595": [
@@ -17786,10 +17790,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Bhavik Still Stuck",
-    "text": "Bhavik has been below the league average for 6 weeks in a row. His 41 last week was better than 35, but the slump has not broken.",
-    "next": "Will a bigger score finally end the run?"
+    "day": "2026-12-03",
+    "title": "Bhavik Finally Breaks Free",
+    "text": "Bhavik has been below the league average for 6 weeks in a row, with 41 in GW12. Live in GW13 he has 64 against an average of 48, with 2 players still to play.",
+    "next": "Will 64 be enough to end the run?"
    }
   ],
   "rise:4841175": [
@@ -17802,10 +17806,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-02",
-    "title": "Maanav Keeps Rising",
-    "text": "Maanav has climbed from 23rd at GW8 to 9th, with a rise every single week. He is now inside the top 10 and the climb has not stopped.",
-    "next": ""
+    "day": "2026-12-03",
+    "title": "Maanav's Climb Stalls",
+    "text": "Maanav has climbed from 23rd at GW8 to 9th after GW12, rising every week. Live in GW13 he has dipped to 10th, with one place lost so far and 2 players still to play.",
+    "next": "Can he win back the 9th place before the week ends?"
    }
   ],
   "chase:3323262": [
@@ -17820,10 +17824,10 @@
   "rivalry:75187-6619523": [
    {
     "gw": 13,
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "title": "Dominic Strikes Back",
-    "text": "Dominic has swapped places with Lavesh 6 times this season. After Lavesh led by 2 in GW12, Dominic is ahead by 3 this week.",
-    "next": "3 points. Who blinks first?"
+    "text": "Dominic and Lavesh have swapped places 6 times this season, and Lavesh edged ahead after GW12. Live in GW13, Dominic has retaken the lead by 2.",
+    "next": "Does Lavesh hit back, or does Dominic hold firm?"
    }
   ]
  },
@@ -18934,7 +18938,7 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-03T07:13:57Z",
+  "ts": "2026-12-03T07:23:57Z",
   "issues": [
    "desk written from older totals (13 managers changed since)"
   ],
@@ -19222,8 +19226,8 @@
    "8": "13:down",
    "346": "13:up",
    "124": "12:down",
-   "449": "12:up",
-   "112": "12:up",
+   "449": "13:up",
+   "112": "13:up",
    "453": "13:up",
    "94": "12:down",
    "379": "12:up",
@@ -20529,6 +20533,18 @@
     "el": 183,
     "kind": "surge",
     "net": 25089
+   },
+   {
+    "ts": "2026-12-03T07:23:57Z",
+    "el": 112,
+    "kind": "surge",
+    "net": 25039
+   },
+   {
+    "ts": "2026-12-03T07:23:57Z",
+    "el": 449,
+    "kind": "surge",
+    "net": 25190
    }
   ]
  },
