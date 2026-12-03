@@ -2824,8 +2824,8 @@
     "entry_name": "Lammo's Lads",
     "rank": 1,
     "last_rank": 1,
-    "total": 870,
-    "event_total": 44
+    "total": 871,
+    "event_total": 45
    },
    {
     "entry": 735721,
@@ -2860,8 +2860,8 @@
     "entry_name": "orangeblaze78",
     "rank": 5,
     "last_rank": 6,
-    "total": 823,
-    "event_total": 46
+    "total": 824,
+    "event_total": 47
    },
    {
     "entry": 2687116,
@@ -2869,8 +2869,8 @@
     "entry_name": "Bruno Dos Tres",
     "rank": 6,
     "last_rank": 4,
-    "total": 817,
-    "event_total": 31
+    "total": 818,
+    "event_total": 32
    },
    {
     "entry": 1036311,
@@ -2878,8 +2878,8 @@
     "entry_name": "AMFC 11",
     "rank": 7,
     "last_rank": 8,
-    "total": 814,
-    "event_total": 47
+    "total": 815,
+    "event_total": 48
    },
    {
     "entry": 1921902,
@@ -2932,8 +2932,8 @@
     "entry_name": "Red Devils United",
     "rank": 13,
     "last_rank": 13,
-    "total": 782,
-    "event_total": 48
+    "total": 783,
+    "event_total": 49
    },
    {
     "entry": 3350483,
@@ -2950,8 +2950,8 @@
     "entry_name": "Legends FC",
     "rank": 15,
     "last_rank": 14,
-    "total": 774,
-    "event_total": 45
+    "total": 775,
+    "event_total": 46
    },
    {
     "entry": 4487775,
@@ -2977,8 +2977,8 @@
     "entry_name": "Ravi's Team",
     "rank": 18,
     "last_rank": 18,
-    "total": 757,
-    "event_total": 42
+    "total": 758,
+    "event_total": 43
    },
    {
     "entry": 6892917,
@@ -11984,7 +11984,7 @@
     1,
     0,
     0,
-    14,
+    27,
     0,
     0,
     0
@@ -12047,10 +12047,10 @@
    "268": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    59,
+    70,
     0,
     0,
     0
@@ -12619,10 +12619,10 @@
    "650": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    59,
+    72,
     0,
     0,
     0
@@ -12927,10 +12927,10 @@
    "496": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    59,
+    72,
     0,
     0,
     0
@@ -12971,10 +12971,10 @@
    "250": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    59,
+    72,
     0,
     0,
     0
@@ -13001,7 +13001,7 @@
    "3072827": 13,
    "3350483": 14,
    "2934546": 15,
-   "4487775": 15,
+   "4487775": 16,
    "2465483": 17,
    "4922092": 18,
    "6892917": 19,
@@ -13042,7 +13042,7 @@
    "6159011": "tinpot"
   }
  },
- "updated": "2026-12-03T21:19:33Z",
+ "updated": "2026-12-03T21:32:31Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -13106,17 +13106,152 @@
     "plots": 8
    },
    "13": {
-    "in": 1100872,
-    "out": 250327,
-    "calls": 89,
+    "in": 1124939,
+    "out": 257207,
+    "calls": 91,
     "refreshes": 13,
-    "desks": 28,
-    "desk_in": 636415,
-    "desk_out": 198998,
+    "desks": 29,
+    "desk_in": 660482,
+    "desk_out": 205878,
     "plots": 4
    }
   },
   "desks": [
+   {
+    "headline": "Matt holds top spot as Spurs v Fulham plays on",
+    "text": "Matt holds top spot while **Van Hecke and Kinsky** are still on the pitch in TOT v FUL, which is 1-1 after 72 minutes. **Deepak** has no players left to play, so any goal from here can only help Matt's hopes, and Sahil will be wincing at benching Kinsky.",
+    "you": {
+     "3029346": "Justin is on the pitch after 2 of you benched him, so that bench call is being tested now.",
+     "735721": "Barry has set one up since you sold him, so that sale is looking a little costly.",
+     "1655993": "Nikhil is right behind you, and only one of your players is still playing.",
+     "2321301": "Barcola has scored, and he is yours alone, which keeps your Gold hopes alive.",
+     "2687116": "Palmer's blank has left your armband with just 4 points.",
+     "1036311": "Gibbs-White has set one up, and only you and Rajiv own him.",
+     "1921902": "Your N.Jackson armband blanked, leaving you with just 4 points.",
+     "3506595": "You have climbed sharply this gameweek, and your Bench Boost is in play.",
+     "5682768": "Marcel's 61-point gameweek has him right behind you.",
+     "75778": "Your 61-point gameweek has you flying, with Vanessa right in front.",
+     "5474293": "Newcastle conceding has cost you a clean sheet, with Marcel right above.",
+     "3072827": "Your Bench Boost is live, and 2 of your players are still on the pitch.",
+     "3350483": "Barry has set one up, and only Nikhil and you own him.",
+     "4487775": "Naresh passed you today, but Wirtz has scored for a player you share with 2 others.",
+     "2465483": "Isak blanked, leaving your armband with just 4 points.",
+     "4922092": "Rudoni has set one up, and only you and Hishaan own him.",
+     "6892917": "Ravi Mahtani is just ahead, and 2 of your players are still on the pitch.",
+     "865376": "Your Palmer armband has given just 4 points, with Rajiv level with you.",
+     "7043406": "Your Gibbs-White, owned only by you and Amit, has set one up.",
+     "6279027": "Your Evanilson armband gives just 4 points after his blank.",
+     "6476662": "Your Wirtz armband is worth 20 points, a real boost this gameweek.",
+     "6159011": "Your N.Jackson armband has given only 4 points after blanking."
+    },
+    "ts": "2026-12-03T21:32:31Z",
+    "gw": 13,
+    "moment": "matches_on",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:i:1-1",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "2321301": 4,
+     "3344797": 5,
+     "2687116": 6,
+     "1036311": 7,
+     "1921902": 8,
+     "3506595": 9,
+     "5682768": 10,
+     "75778": 11,
+     "5474293": 12,
+     "3072827": 13,
+     "3350483": 14,
+     "2934546": 15,
+     "4487775": 16,
+     "2465483": 17,
+     "4922092": 18,
+     "6892917": 19,
+     "865376": 20,
+     "7043406": 20,
+     "6279027": 22,
+     "3314780": 23,
+     "6051923": 24,
+     "6476662": 25,
+     "6159011": 26
+    },
+    "totals": {
+     "3029346": 871,
+     "735721": 846,
+     "1655993": 830,
+     "2321301": 827,
+     "3344797": 824,
+     "2687116": 818,
+     "1036311": 815,
+     "1921902": 802,
+     "3506595": 796,
+     "5682768": 789,
+     "75778": 788,
+     "5474293": 786,
+     "3072827": 783,
+     "3350483": 780,
+     "2934546": 775,
+     "4487775": 774,
+     "2465483": 767,
+     "4922092": 758,
+     "6892917": 751,
+     "865376": 747,
+     "7043406": 747,
+     "6279027": 742,
+     "3314780": 734,
+     "6051923": 728,
+     "6476662": 725,
+     "6159011": 718
+    },
+    "ga": {
+     "295": [
+      1,
+      0
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "183": [
+      0,
+      1
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ],
+     "237": [
+      0,
+      1
+     ],
+     "249": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-03T21:32:31Z"
+   },
    {
     "headline": "Matt's top spot rests on Van Hecke and Kinsky",
     "text": "Matt holds top spot, and Spurs v Fulham is **0-1** with 45 minutes played, leaving **Van Hecke and Kinsky** as the only players still to come for him. Deepak has no players left to play, so any goals from here can only help **Matt's hopes**.",
@@ -13670,144 +13805,6 @@
      "ko": "2026-12-03T20:00:00Z",
      "match": "TOT v FUL"
     }
-   },
-   {
-    "headline": "Barcola scores for Nikhil alone as Isak blanks",
-    "text": "**Barcola scores 7 points** in LIV v SUN, and only Nikhil owns him, a lone bonus in his close battle with Sunny. Isak's blank wasted **3 armbands**, including Nikhil's, while Matt still leads with Kinsky and Van Hecke still to come.",
-    "you": {
-     "3029346": "**Justin** is on the pitch, and the 2 managers who benched him could pay if he scores.",
-     "3350483": "Hishaan, Sahil and Marcel have all passed you today, and the pressure is on.",
-     "3072827": "Your Bench Boost is live with Leno still to come, and nobody else here starts him.",
-     "4487775": "Hishaan, Marcel and Sunil have all passed you today, and you need a response.",
-     "2465483": "Your new signing Barnes has scored 11 points, a bright spot after Isak's blank.",
-     "735721": "**Barry**, the player you sold this week, has set one up for someone else.",
-     "2321301": "You have fought back up today, and Barcola's goal belongs only to you in this league.",
-     "1655993": "You are level with Nikhil, and one of your players is still to come.",
-     "3344797": "You have passed Chandru today. Wirtz scored for the 3 of you who bought him.",
-     "2687116": "Rohan has passed you today. Your Palmer armband gives you just 6 points.",
-     "1036311": "You have passed Ravin today. Gibbs-White, shared only with Rajiv, has set one up.",
-     "1921902": "Amit has passed you today. Your N.Jackson armband is still live, worth 4 points.",
-     "5474293": "You have passed Vanessa and Aashiv today. Nobody has passed you yet.",
-     "3506595": "You have passed Vanessa, Aashiv and Sunil today. Your **Bench Boost** is live.",
-     "75778": "You have passed Vanessa, Aashiv and Sunil today. The climb is on.",
-     "5682768": "Sahil, Hishaan and Marcel have passed you today. 5 of your players are still on the pitch.",
-     "4922092": "Lakshay is hard on your heels. Isak blanked, so your armband gave just 4 points.",
-     "865376": "You have passed Poonam, Rajiv and Pishu today. Palmer's armband gives you 6 points.",
-     "6892917": "Lakshay has passed you today. Kudus is still to come, and only you own him.",
-     "7043406": "You have passed Pishu today. Your new signing Gibbs-White has set one up for you.",
-     "6279027": "Lakshay and Rajiv have passed you today. Evanilson's armband is still live for you.",
-     "3314780": "Barnes has scored after you benched him. You have passed Vinesh today.",
-     "6476662": "You have passed Alia and Vinesh today. Your **Wirtz armband** is worth 20 points.",
-     "6051923": "Bella has passed you today. You have passed Vinesh, though.",
-     "6159011": "Ravi Bhojwani, Bella and Alia have all passed you today. N.Jackson is still on the pitch."
-    },
-    "ts": "2026-12-02T21:51:36Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:i:2-1|122:i:0-0|123:i:0-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:i:1-0|130:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "1655993": 3,
-     "2321301": 3,
-     "3344797": 5,
-     "2687116": 6,
-     "1036311": 7,
-     "1921902": 8,
-     "5474293": 9,
-     "3506595": 10,
-     "75778": 11,
-     "5682768": 12,
-     "3350483": 13,
-     "3072827": 14,
-     "2934546": 15,
-     "4487775": 16,
-     "2465483": 17,
-     "4922092": 18,
-     "865376": 19,
-     "6892917": 20,
-     "7043406": 21,
-     "6279027": 22,
-     "3314780": 23,
-     "6476662": 24,
-     "6051923": 25,
-     "6159011": 26
-    },
-    "totals": {
-     "3029346": 876,
-     "735721": 850,
-     "1655993": 832,
-     "2321301": 832,
-     "3344797": 821,
-     "2687116": 817,
-     "1036311": 811,
-     "1921902": 801,
-     "5474293": 795,
-     "3506595": 794,
-     "75778": 790,
-     "5682768": 788,
-     "3350483": 785,
-     "3072827": 782,
-     "2934546": 771,
-     "4487775": 769,
-     "2465483": 767,
-     "4922092": 756,
-     "865376": 753,
-     "6892917": 749,
-     "7043406": 743,
-     "6279027": 741,
-     "3314780": 735,
-     "6476662": 730,
-     "6051923": 728,
-     "6159011": 718
-    },
-    "ga": {
-     "295": [
-      1,
-      0
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "627": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "183": [
-      0,
-      1
-     ],
-     "453": [
-      1,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ],
-     "237": [
-      0,
-      1
-     ],
-     "249": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-02T21:35:39Z",
-    "next": {
-     "ko": "2026-12-03T20:00:00Z",
-     "match": "TOT v FUL"
-    }
    }
   ],
   "desk_day": {
@@ -13841,7 +13838,7 @@
     "6159011": 26
    }
   },
-  "desk_last_ok": "2026-12-03T20:58:48Z",
+  "desk_last_ok": "2026-12-03T21:32:31Z",
   "plots": [
    {
     "id": "chase:3344797",
@@ -16191,7 +16188,7 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 538,
+    "checked": 567,
     "failed": 7,
     "why": [
      "you:3506595: true: Bench Boost named but Ravi Mahtani didn't play it this week",
@@ -16203,8 +16200,7 @@
      "you:3506595: true: Bench Boost named but Ravi Mahtani didn't play it this week"
     ]
    }
-  },
-  "_replaced_ts": "2026-12-03T20:30:44Z"
+  }
  },
  "plot_log": {
   "gamble:3506595:10": [
@@ -16634,8 +16630,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Kinsky"
      },
      {
@@ -16713,8 +16709,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Kinsky"
      }
     ]
@@ -16835,8 +16831,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Leno"
      }
     ]
@@ -16860,8 +16856,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Kinsky"
      },
      {
@@ -17298,8 +17294,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Kinsky"
      }
     ]
@@ -17477,10 +17473,8 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-03T21:19:33Z",
-  "issues": [
-   "desk written from older totals (1 managers changed since)"
-  ],
+  "ts": "2026-12-03T21:32:31Z",
+  "issues": [],
   "page": []
  },
  "pwatch": {
