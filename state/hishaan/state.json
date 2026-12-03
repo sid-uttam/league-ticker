@@ -2986,8 +2986,8 @@
     "entry_name": "Fifteen Fighters",
     "rank": 19,
     "last_rank": 19,
-    "total": 750,
-    "event_total": 38
+    "total": 751,
+    "event_total": 39
    },
    {
     "entry": 865376,
@@ -11981,10 +11981,10 @@
    "512": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -12050,7 +12050,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -12622,7 +12622,7 @@
     0,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -12930,7 +12930,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -12974,7 +12974,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -13042,7 +13042,7 @@
    "6159011": "tinpot"
   }
  },
- "updated": "2026-12-03T20:58:48Z",
+ "updated": "2026-12-03T21:07:55Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -16987,8 +16987,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Kudus"
      }
     ]
@@ -17477,8 +17477,10 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-03T20:58:48Z",
-  "issues": [],
+  "ts": "2026-12-03T21:07:55Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
@@ -17780,7 +17782,8 @@
    "57": "11:up",
    "45": "12:down",
    "627": "12:down",
-   "368": "13:up"
+   "368": "13:up",
+   "385": "13:up"
   },
   "log": [
    {
@@ -18920,6 +18923,12 @@
     "el": 427,
     "kind": "surge",
     "net": -25007
+   },
+   {
+    "ts": "2026-12-03T21:07:55Z",
+    "el": 385,
+    "kind": "surge",
+    "net": 25192
    }
   ]
  },

@@ -12579,10 +12579,19 @@
     "event_total": 41
    },
    {
+    "entry": 3654448,
+    "player_name": "Abhimanyu Pathania",
+    "entry_name": "FPLXV",
+    "rank": 42,
+    "last_rank": 40,
+    "total": 788,
+    "event_total": 43
+   },
+   {
     "entry": 257074,
     "player_name": "Shahaan Syed",
     "entry_name": "Aham brahmasmi",
-    "rank": 42,
+    "rank": 43,
     "last_rank": 47,
     "total": 788,
     "event_total": 46
@@ -12591,7 +12600,7 @@
     "entry": 6543092,
     "player_name": "Eli K",
     "entry_name": "Liverpool X  FC",
-    "rank": 43,
+    "rank": 44,
     "last_rank": 43,
     "total": 787,
     "event_total": 44
@@ -12600,19 +12609,10 @@
     "entry": 10821,
     "player_name": "Ram Narayan",
     "entry_name": "FPL Neutral",
-    "rank": 44,
+    "rank": 45,
     "last_rank": 42,
     "total": 787,
     "event_total": 43
-   },
-   {
-    "entry": 3654448,
-    "player_name": "Abhimanyu Pathania",
-    "entry_name": "FPLXV",
-    "rank": 45,
-    "last_rank": 40,
-    "total": 787,
-    "event_total": 42
    },
    {
     "entry": 383029,
@@ -13124,8 +13124,8 @@
     "entry_name": "chander's Team",
     "rank": 102,
     "last_rank": 100,
-    "total": 699,
-    "event_total": 27
+    "total": 700,
+    "event_total": 28
    },
    {
     "entry": 1183002,
@@ -68471,10 +68471,10 @@
    "512": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -68925,7 +68925,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69123,7 +69123,7 @@
     0,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69343,7 +69343,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69354,7 +69354,7 @@
     6,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69365,7 +69365,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69398,7 +69398,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69409,7 +69409,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69805,7 +69805,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -69948,7 +69948,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -70047,7 +70047,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -70066,10 +70066,10 @@
    "498": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -70174,10 +70174,10 @@
    "32831": 39,
    "1662734": 40,
    "119259": 41,
+   "3654448": 42,
    "257074": 42,
-   "6543092": 43,
-   "10821": 43,
-   "3654448": 43,
+   "6543092": 44,
+   "10821": 44,
    "383029": 46,
    "3479732": 47,
    "480904": 48,
@@ -70289,10 +70289,10 @@
    "32831": null,
    "1662734": null,
    "119259": null,
+   "3654448": null,
    "257074": null,
    "6543092": null,
    "10821": null,
-   "3654448": null,
    "383029": null,
    "3479732": null,
    "480904": null,
@@ -70363,7 +70363,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-03T20:58:00Z",
+ "updated": "2026-12-03T21:07:33Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -80364,10 +80364,13 @@
   }
  },
  "checks": {
-  "ts": "2026-12-03T20:58:00Z",
-  "issues": [],
+  "ts": "2026-12-03T21:07:33Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)"
+  ],
   "page": [],
   "wording": [
+   "wording (1 points): ...er Sanket Nahata nor Monty has these ·  1 pts       Kin...",
    "wording (1 points): ...2   65 are +5 on you       Kinsky TOT   1 pts so far..."
   ]
  },
@@ -81064,7 +81067,7 @@
    "552": "11:down",
    "167": "10:up",
    "566": "13:up",
-   "385": "11:up",
+   "385": "13:up",
    "412": "12:down",
    "544": "11:down",
    "399": "13:down",
@@ -82610,6 +82613,12 @@
     "el": 427,
     "kind": "surge",
     "net": -25007
+   },
+   {
+    "ts": "2026-12-03T21:07:33Z",
+    "el": 385,
+    "kind": "surge",
+    "net": 25192
    }
   ]
  },
@@ -83603,8 +83612,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Senesi"
      }
     ]
@@ -84932,8 +84941,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Kudus"
      }
     ]

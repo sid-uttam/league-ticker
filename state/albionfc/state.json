@@ -11644,7 +11644,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -11699,7 +11699,7 @@
     1,
     0,
     0,
-    45,
+    48,
     0,
     0,
     0
@@ -11756,7 +11756,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T20:57:31Z",
+ "updated": "2026-12-03T21:07:19Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -14813,7 +14813,8 @@
    "400": "12:down",
    "31": "13:down",
    "346": "13:up",
-   "566": "13:up"
+   "566": "13:up",
+   "385": "13:up"
   },
   "log": [
    {
@@ -15287,11 +15288,17 @@
     "status": "d",
     "chance": 75,
     "news": "Thigh injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-03T21:07:19Z",
+    "el": 385,
+    "kind": "surge",
+    "net": 25192
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-03T20:57:31Z",
+  "ts": "2026-12-03T21:07:19Z",
   "issues": [],
   "page": []
  },
