@@ -11756,7 +11756,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T04:12:34Z",
+ "updated": "2026-12-03T04:22:34Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -14780,7 +14780,8 @@
    "627": "12:down",
    "400": "12:down",
    "31": "13:down",
-   "346": "13:up"
+   "346": "13:up",
+   "566": "13:up"
   },
   "log": [
    {
@@ -15166,11 +15167,17 @@
     "el": 411,
     "kind": "surge",
     "net": 25130
+   },
+   {
+    "ts": "2026-12-03T04:22:34Z",
+    "el": 566,
+    "kind": "surge",
+    "net": 25253
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-03T04:12:34Z",
+  "ts": "2026-12-03T04:22:34Z",
   "issues": [
    "desk written from older totals (10 managers changed since)"
   ],
