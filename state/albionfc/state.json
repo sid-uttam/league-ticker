@@ -2348,8 +2348,8 @@
     "entry_name": "Preston South End",
     "rank": 1,
     "last_rank": 3,
-    "total": 848,
-    "event_total": 57
+    "total": 850,
+    "event_total": 59
    },
    {
     "entry": 1697954,
@@ -2519,8 +2519,8 @@
     "entry_name": "Can't get any Wirtz",
     "rank": 20,
     "last_rank": 21,
-    "total": 640,
-    "event_total": 49
+    "total": 642,
+    "event_total": 51
    },
    {
     "entry": 3904109,
@@ -2537,8 +2537,8 @@
     "entry_name": "Unique Team Name IV",
     "rank": 22,
     "last_rank": 20,
-    "total": 631,
-    "event_total": 28
+    "total": 633,
+    "event_total": 30
    }
   ]
  },
@@ -11168,7 +11168,7 @@
    "362": [
     0,
     0,
-    2,
+    4,
     0,
     0,
     90,
@@ -11756,7 +11756,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T00:22:34Z",
+ "updated": "2026-12-03T00:32:36Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -15164,8 +15164,10 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-03T00:22:34Z",
-  "issues": [],
+  "ts": "2026-12-03T00:32:36Z",
+  "issues": [
+   "desk written from older totals (3 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -15444,9 +15446,9 @@
       "player": "Barnes"
      },
      {
-      "state": "blank",
-      "pts": 2,
-      "label": "Blanked · 2",
+      "state": "neither",
+      "pts": 4,
+      "label": "Quiet · 4",
       "player": "Jacquet"
      }
     ]

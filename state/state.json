@@ -3287,7 +3287,7 @@
    "362": [
     0,
     0,
-    2,
+    4,
     0,
     0,
     90,
@@ -3868,7 +3868,7 @@
     0
    ],
    "_hits": {
-    "3219276": 0,
+    "3219276": 2,
     "1474501": -1
    },
    "_bench": {
@@ -3886,9 +3886,9 @@
    "1541394": 6,
    "3506595": 7,
    "1378937": 8,
-   "4841175": 9,
-   "5489583": 10,
-   "4125292": 10,
+   "4125292": 9,
+   "4841175": 10,
+   "5489583": 11,
    "363548": 12,
    "7273369": 13,
    "4922092": 14,
@@ -3917,9 +3917,9 @@
    "1541394": "silver",
    "3506595": "silver",
    "1378937": "silver",
+   "4125292": null,
    "4841175": null,
    "5489583": null,
-   "4125292": null,
    "363548": null,
    "7273369": null,
    "4922092": null,
@@ -3940,7 +3940,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-03T00:22:13Z",
+ "updated": "2026-12-03T00:32:13Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -10338,8 +10338,8 @@
     "entry_name": "Tonnatus",
     "rank": 4,
     "last_rank": 6,
-    "total": 815,
-    "event_total": 64
+    "total": 817,
+    "event_total": 66
    },
    {
     "entry": 3219276,
@@ -10347,8 +10347,8 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 5,
     "last_rank": 2,
-    "total": 811,
-    "event_total": 37
+    "total": 813,
+    "event_total": 39
    },
    {
     "entry": 1541394,
@@ -10365,8 +10365,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 7,
     "last_rank": 10,
-    "total": 794,
-    "event_total": 79
+    "total": 796,
+    "event_total": 81
    },
    {
     "entry": 1378937,
@@ -10374,14 +10374,23 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 8,
     "last_rank": 7,
-    "total": 779,
-    "event_total": 50
+    "total": 781,
+    "event_total": 52
+   },
+   {
+    "entry": 4125292,
+    "player_name": "Bhavik Desai",
+    "entry_name": "Shawshank Relegation",
+    "rank": 9,
+    "last_rank": 14,
+    "total": 774,
+    "event_total": 64
    },
    {
     "entry": 4841175,
     "player_name": "Maanav Sagar",
     "entry_name": "Brewmore",
-    "rank": 9,
+    "rank": 10,
     "last_rank": 9,
     "total": 773,
     "event_total": 53
@@ -10390,19 +10399,10 @@
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
-    "rank": 10,
+    "rank": 11,
     "last_rank": 8,
     "total": 772,
     "event_total": 44
-   },
-   {
-    "entry": 4125292,
-    "player_name": "Bhavik Desai",
-    "entry_name": "Shawshank Relegation",
-    "rank": 11,
-    "last_rank": 14,
-    "total": 772,
-    "event_total": 62
    },
    {
     "entry": 363548,
@@ -18934,8 +18934,10 @@
   "ts": "2026-12-01T19:32:01Z"
  },
  "checks": {
-  "ts": "2026-12-03T00:22:13Z",
-  "issues": [],
+  "ts": "2026-12-03T00:32:13Z",
+  "issues": [
+   "desk written from older totals (5 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
