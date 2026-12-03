@@ -13042,7 +13042,7 @@
    "6159011": "tinpot"
   }
  },
- "updated": "2026-12-03T08:04:50Z",
+ "updated": "2026-12-03T08:14:50Z",
  "ai": {
   "briefings": {
    "735721": "Your 66-point Free Hit took you to 2nd, 28 behind Matt. Keep an eye on Vuskovic's ankle and whether your Calvert-Lewin armband keeps paying.",
@@ -17461,7 +17461,7 @@
   "ts": "2026-12-01T19:06:30Z"
  },
  "checks": {
-  "ts": "2026-12-03T08:04:50Z",
+  "ts": "2026-12-03T08:14:50Z",
   "issues": [
    "desk written from older totals (16 managers changed since)"
   ],
@@ -17711,7 +17711,7 @@
    "53": "12:up",
    "391": "11:down",
    "346": "13:up",
-   "94": "12:down",
+   "94": "13:down",
    "427": "12:down",
    "165": "12:down",
    "79": "13:up",
@@ -17765,7 +17765,8 @@
    "13": "11:down",
    "57": "11:up",
    "45": "12:down",
-   "627": "12:down"
+   "627": "12:down",
+   "368": "13:up"
   },
   "log": [
    {
@@ -18877,6 +18878,18 @@
     "el": 449,
     "kind": "surge",
     "net": 25190
+   },
+   {
+    "ts": "2026-12-03T08:14:50Z",
+    "el": 368,
+    "kind": "surge",
+    "net": 25071
+   },
+   {
+    "ts": "2026-12-03T08:14:50Z",
+    "el": 94,
+    "kind": "surge",
+    "net": -25118
    }
   ]
  },
