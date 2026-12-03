@@ -11756,7 +11756,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T10:45:45Z",
+ "updated": "2026-12-03T10:56:16Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -11794,13 +11794,13 @@
     "plots": 3
    },
    "13": {
-    "in": 898868,
-    "out": 174522,
-    "calls": 81,
+    "in": 917095,
+    "out": 179902,
+    "calls": 83,
     "refreshes": 13,
-    "desks": 26,
-    "desk_in": 473113,
-    "desk_out": 135493,
+    "desks": 27,
+    "desk_in": 491340,
+    "desk_out": 140873,
     "plots": 4
    }
   },
@@ -11808,9 +11808,134 @@
    "12:6": 1,
    "12:7": 3,
    "12:t:804cf30d6176": 1,
-   "12:t:9f152e837425": 1
+   "12:t:9f152e837425": 1,
+   "13:t:1f48eb0abb64": 1
   },
   "desks": [
+   {
+    "headline": "Tom Preston holds top spot as Van Hecke looms for Fraser",
+    "text": "Tom Preston took **top spot** with 59 points, now **9 points** clear of Fraser, whose only player still to play is Van Hecke. Fraser's hopes rest on Van Hecke, owned by him alone, while Isak's blank wasted 3 armbands.",
+    "you": {
+     "1697954": "Your captain Isak scored 2 points, giving the armband just 4 points.",
+     "1322362": "Isak, your captain, blanked on 2 points, worth 4 with the armband.",
+     "422906": "Jack is 4 points above you in the table.",
+     "592236": "Andrew is 33 points above you.",
+     "467107": "Benching Mbeumo cost you, as he set up a goal for NEWC v MUN.",
+     "3686348": "Your solo captain Tavernier managed just 1 point, worth 2 with the armband.",
+     "1920699": "Joe is level with you, with 0 points separating you.",
+     "1218410": "Barnes, your Wildcard signing, scored 15 points for NEWC v MUN.",
+     "3692278": "Wirtz, bought by 3 managers this week, scored 10 points.",
+     "2283156": "Your captain Palmer scored 2 points, giving the armband 4 points.",
+     "3138956": "Palmer, your captain, scored 2 points, giving the armband 4 points.",
+     "308209": "Only you start Dubravka, who is still to play.",
+     "8678175": "Ryan is 1 point above you in the table.",
+     "3853476": "Your Evanilson armband flopped with 2 points, worth 4 with the armband.",
+     "4015596": "Your Triple Captain on Isak scored 2 points, worth just 6."
+    },
+    "ts": "2026-12-03T10:56:16Z",
+    "gw": 13,
+    "moment": "day_over",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
+    "ranks": {
+     "4933906": 1,
+     "1697954": 2,
+     "1322362": 3,
+     "422906": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 7,
+     "8560172": 8,
+     "4323427": 9,
+     "1920699": 9,
+     "1218410": 11,
+     "3692278": 12,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "308209": 16,
+     "6848931": 17,
+     "7066228": 18,
+     "8678175": 19,
+     "3853476": 20,
+     "3904109": 21,
+     "4015596": 22
+    },
+    "totals": {
+     "4933906": 850,
+     "1697954": 841,
+     "1322362": 832,
+     "422906": 828,
+     "592236": 795,
+     "467107": 790,
+     "3686348": 766,
+     "8560172": 745,
+     "4323427": 740,
+     "1920699": 740,
+     "1218410": 736,
+     "3692278": 729,
+     "1934269": 704,
+     "2283156": 692,
+     "3138956": 684,
+     "308209": 662,
+     "6848931": 655,
+     "7066228": 654,
+     "8678175": 653,
+     "3853476": 642,
+     "3904109": 637,
+     "4015596": 633
+    },
+    "ga": {
+     "32": [
+      0,
+      1
+     ],
+     "553": [
+      1,
+      0
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ],
+     "237": [
+      0,
+      1
+     ],
+     "249": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-03T10:56:16Z",
+    "next": {
+     "ko": "2026-12-03T20:00:00Z",
+     "match": "TOT v FUL"
+    }
+   },
    {
     "headline": "Alex Green's bench call backfires as Barnes scores 15",
     "text": "Barnes scored **15 points** for NEWC v MUN, but Alex Green benched him, making it a costly bench call. Tom Preston still sits **top**, 6 points clear of Fraser, who has Van Hecke, owned by him alone, still to play.",
@@ -12288,150 +12413,36 @@
      "ko": "2026-12-03T20:00:00Z",
      "match": "TOT v FUL"
     }
-   },
-   {
-    "headline": "Barnes scores 9 points as Alex Green's bench call backfires",
-    "text": "**Barnes** has scored for NEWC v MUN, worth **9 points** to the 5 managers who started him, including Alex Whichelo, whose new signing he is. Alex Green benched him and now watches the points land. **Tom Preston** still leads, with Van Hecke, owned by Fraser alone, still to come.",
-    "you": {
-     "4933906": "Fraser, Jack and Andrew have all fallen behind you today.",
-     "1697954": "**Tom Preston** has passed you today. Van Hecke, yours alone, is still to play.",
-     "1322362": "Tom Preston has passed you today. Manzambi, yours alone, is still to play.",
-     "422906": "Tom Preston has passed you today. **Kinsky and Robertson**, yours alone, are still to come.",
-     "467107": "You have passed Hector today. Wirtz, bought by 3 of you this week, has already scored.",
-     "592236": "**James** has passed you today, but Haaland, your armband, is playing now.",
-     "3686348": "James has passed you today. Tavernier, your solo captain, is still on 0 points.",
-     "1218410": "Your Wildcard is paying off: **Barnes**, your new signing, has scored 9 points.",
-     "1920699": "**Wirtz**, your armband, is worth 20 points and is playing now.",
-     "3692278": "You have slipped back today. **Haaland**, your armband, is worth 16 points.",
-     "2283156": "You have slipped back today. Palmer, your captain, is worth 4 points and playing now.",
-     "3138956": "**Kayode** is on the pitch after 3 of you benched him.",
-     "308209": "You have passed Ryan today. **Dubravka**, yours alone, is still to play.",
-     "8678175": "**Wirtz**, your armband, is worth 20 points and is playing now.",
-     "3853476": "You have passed Ben today. Evanilson, your solo captain, is on 1 point.",
-     "3904109": "**Tom Jeffries** has passed you today. Haaland, your captain, is playing now.",
-     "4015596": "Your Triple Captain on Isak is still playing. Ben and Tom Jeffries have passed you today."
-    },
-    "ts": "2026-12-02T20:51:35Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:i:0-1|122:i:0-0|123:i:0-1|124:i:0-1|125:f:2-0|126:i:1-1|127:i:1-1|128:i:2-0|129:i:1-0|130:n:0-0",
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "467107": 5,
-     "592236": 6,
-     "3686348": 7,
-     "8560172": 8,
-     "4323427": 9,
-     "1218410": 10,
-     "1920699": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "7066228": 17,
-     "8678175": 18,
-     "6848931": 19,
-     "3853476": 20,
-     "3904109": 21,
-     "4015596": 22
-    },
-    "totals": {
-     "4933906": 835,
-     "1697954": 826,
-     "1322362": 822,
-     "422906": 817,
-     "467107": 773,
-     "592236": 772,
-     "3686348": 754,
-     "8560172": 732,
-     "4323427": 727,
-     "1218410": 724,
-     "1920699": 722,
-     "3692278": 717,
-     "1934269": 693,
-     "2283156": 682,
-     "3138956": 665,
-     "308209": 654,
-     "7066228": 651,
-     "8678175": 647,
-     "6848931": 639,
-     "3853476": 626,
-     "3904109": 624,
-     "4015596": 617
-    },
-    "ga": {
-     "553": [
-      1,
-      0
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "453": [
-      1,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ],
-     "237": [
-      0,
-      1
-     ],
-     "249": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-02T20:21:37Z",
-    "next": {
-     "ko": "2026-12-03T20:00:00Z",
-     "match": "TOT v FUL"
-    }
    }
   ],
   "desk_day": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "ranks": {
-    "1322362": 1,
+    "4933906": 1,
     "1697954": 2,
-    "422906": 3,
-    "4933906": 4,
+    "1322362": 3,
+    "422906": 4,
     "592236": 5,
-    "3686348": 6,
-    "467107": 7,
-    "4323427": 8,
-    "8560172": 9,
-    "1920699": 10,
+    "467107": 6,
+    "3686348": 7,
+    "8560172": 8,
+    "4323427": 9,
+    "1920699": 9,
     "1218410": 11,
-    "3692278": 11,
+    "3692278": 12,
     "1934269": 13,
     "2283156": 14,
     "3138956": 15,
-    "7066228": 16,
-    "308209": 17,
-    "6848931": 18,
+    "308209": 16,
+    "6848931": 17,
+    "7066228": 18,
     "8678175": 19,
-    "4015596": 20,
+    "3853476": 20,
     "3904109": 21,
-    "3853476": 22
+    "4015596": 22
    }
   },
-  "desk_last_ok": "2026-12-02T22:50:59Z",
+  "desk_last_ok": "2026-12-03T10:56:16Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -14336,7 +14347,7 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 304,
+    "checked": 323,
     "failed": 8,
     "why": [
      "you:4015596: true: Triple Captain named but Tom Jeffries didn't play it this week",
@@ -15218,10 +15229,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-03T10:45:45Z",
-  "issues": [
-   "desk written from older totals (11 managers changed since)"
-  ],
+  "ts": "2026-12-03T10:56:16Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",
