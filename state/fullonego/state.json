@@ -13624,7 +13624,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-03T00:42:57Z",
+ "updated": "2026-12-03T00:52:56Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -16721,7 +16721,7 @@
    "154": "13:down",
    "124": "12:down",
    "166": "13:down",
-   "411": "12:up",
+   "411": "13:up",
    "497": "12:down",
    "334": "13:up",
    "427": "12:down",
@@ -17871,11 +17871,17 @@
     "kind": "price",
     "change": 0.1,
     "price": 6.2
+   },
+   {
+    "ts": "2026-12-03T00:52:56Z",
+    "el": 411,
+    "kind": "surge",
+    "net": 25130
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-03T00:42:57Z",
+  "ts": "2026-12-03T00:52:56Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],
