@@ -360,7 +360,7 @@ footer a{color:rgba(255,255,255,.8)}
   <div class="join-grid">
     <form id="gi-form" data-to="hello@yourmicromanager.com" novalidate>
       <label>FPL league ID<input name="league" inputmode="numeric" pattern="[0-9]*" maxlength="9" placeholder="e.g. 123456" required autocomplete="off"><small>The number in your league's address on the FPL site</small></label>
-      <label><span>Your WhatsApp <small>(optional)</small></span><input name="contact" maxlength="80" placeholder="+44…" autocomplete="tel"></label>
+      <label>Your WhatsApp or email<input name="contact" maxlength="80" placeholder="+44… or you@email.com" required><small>So we can send you your league's link</small></label>
       <label>Roughly how many in your league?<input name="size" inputmode="numeric" maxlength="4" placeholder="e.g. 15"></label>
       <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
       <button class="btn" type="submit">Send request</button>
@@ -393,16 +393,17 @@ footer a{color:rgba(255,255,255,.8)}
         to=gi.getAttribute("data-to")||"hello@yourmicromanager.com";
     function say(t,ok){msg.textContent=t;msg.className="msg "+(ok?"ok":"err");msg.hidden=false;}
     if(league.length<3){say("Add your league ID (numbers only).",false);gi.league.focus();return;}
+    if(contact.length<5){say("Add your WhatsApp or email so we can send you your league's link.",false);gi.contact.focus();return;}
     if(gi.botcheck&&gi.botcheck.checked)return;
     // Only that a request was made is counted; never the ID or the contact.
     try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"home/signup",title:"Sign-up request (front page)",event:true});}catch(err){}
     var subject="MicroManager for league "+league,
-        body="Hi, please set up MicroManager for my FPL league.\n\nLeague ID: "+league+(size?"\nRoughly "+size+" people":"")+(contact?"\nWhatsApp: "+contact:"")+"\n";
+        body="Hi, please set up MicroManager for my FPL league.\n\nLeague ID: "+league+(size?"\nRoughly "+size+" people":"")+(contact?"\nContact: "+contact:"")+"\n";
     function viaEmail(why){location.href="mailto:"+to+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
       say("Couldn't send it from here, so your email app should open with the request ready. Just hit send. Or write to "+to+"."+(why?" ("+why+")":""),false);}
     btn.disabled=true;btn.textContent="Sending…";
     fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body:JSON.stringify({access_key:KEY,subject:subject,from_name:"MicroManager front page",league_id:league,league_size:size||"-",whatsapp:contact||"-"})})
+      body:JSON.stringify({access_key:KEY,subject:subject,from_name:"MicroManager front page",league_id:league,league_size:size||"-",contact:contact,email:(contact.indexOf("@")>0?contact:undefined)})})
       .then(function(r){return r.json().catch(function(){return {message:"HTTP "+r.status};});})
       .then(function(d){if(d&&d.success){try{window.goatcounter.count({path:"home/signup-sent",title:"Sign-up request sent",event:true});}catch(err){}
           gi.reset();btn.textContent="Sent ✓";say("Got it! We'll set up league "+league+" and be in touch soon.",true);}
