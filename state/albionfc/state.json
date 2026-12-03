@@ -11832,7 +11832,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T22:00:12Z",
+ "updated": "2026-12-03T22:09:00Z",
  "ai": {
   "briefings": {},
   "key": "13:live",
@@ -14824,7 +14824,8 @@
    "31": "13:down",
    "346": "13:up",
    "566": "13:up",
-   "385": "13:up"
+   "385": "13:up",
+   "109": "13:up"
   },
   "log": [
    {
@@ -15304,37 +15305,19 @@
     "el": 385,
     "kind": "surge",
     "net": 25192
+   },
+   {
+    "ts": "2026-12-03T22:09:00Z",
+    "el": 109,
+    "kind": "surge",
+    "net": 25224
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-03T22:00:12Z",
+  "ts": "2026-12-03T22:09:00Z",
   "issues": [],
-  "page": [
-   "briefing for Fraser: \"You are 2nd, 1 point behind Jack, after Isak blanked.\" has a gap of 1; the gaps between Fraser / Jack are 6",
-   "briefing for Tom Preston: \"You are 3rd on 791 after a 68-point week that was carried by Haaland's armband.\" has a total of 791; Tom Preston are on 850",
-   "briefing for Andrew: \"You are 4th on 785, 6 behind Tom Preston.\" has a total of 785; Andrew / Tom Preston are on 832, 850",
-   "briefing for Andrew: \"You are 4th on 785, 6 behind Tom Preston.\" has a gap of 6; the gaps between Andrew / Tom Preston are 18",
-   "briefing for Hector: \"You are 5th on 740 after a 53-point week, with 23 points on the bench.\" has a total of 740; Hector are on 795",
-   "briefing for Barnaby: \"You are 6th on 732 after a 54-point week, with Tavernier's armband worth 20.\" has a total of 732; Barnaby are on 766",
-   "briefing for James: \"You are 7th on 726 after a 41-point week that left 29 on the bench.\" has a total of 726; James are on 790",
-   "briefing for Joe: \"You are 8th on 705.\" has a total of 705; Joe are on 740",
-   "briefing for Sam: \"You are 9th on 700 after a 57-point week.\" has a total of 700; Sam are on 745",
-   "briefing for Dan: \"You are 12th on 678, level with Alex Whichelo.\" has a total of 678; Alex Whichelo / Dan are on 729, 737",
-   "briefing for Arsh: \"You are 13th on 662 after a 61-point week.\" has a total of 662; Arsh are on 707",
-   "briefing for Henry: \"You are 14th on 656.\" has a total of 656; Henry are on 692",
-   "briefing for Scott: \"You are 15th on 642 after a 41-point week that left De Cuyper's 2 points a disappointment.\" has a total of 642; Scott are on 684",
-   "briefing for Ryan: \"You are 16th on 627 with a 45-point week and no bench points.\" has a total of 627; Ryan are on 654",
-   "briefing for Tom South: \"You are 17th on 621 after a 58-point week and a Wildcard.\" has a total of 621; Tom South are on 662",
-   "briefing for Ade: \"You are 18th on 611 after a 46-point week.\" has a total of 611; Ade are on 656",
-   "briefing for Cameron: \"You are 19th on 608 after a 45-point week.\" has a total of 608; Cameron are on 655",
-   "briefing for Stewart: \"You are 20th on 603 after a 27-point week that dropped you into Tin Pot trouble.\" has a total of 603; Stewart are on 633",
-   "briefing for Tom Jeffries: \"You are 21st on 591 with a 39-point week.\" has a total of 591; Tom Jeffries are on 642",
-   "briefing for Ben: \"You are 22nd on 590, 1 behind Tom Jeffries.\" has a total of 590; Ben / Tom Jeffries are on 637, 642",
-   "briefing for Ben: \"You are 22nd on 590, 1 behind Tom Jeffries.\" has a gap of 1; the gaps between Ben / Tom Jeffries are 5",
-   "briefing for Jack: \"You sit top on 797, just 1 point ahead of Fraser.\" has a total of 797; Fraser / Jack / Tom Preston are on 835, 841, 850",
-   "briefing for Jack: \"You sit top on 797, just 1 point ahead of Fraser.\" has a gap of 1; the gaps between Fraser / Jack / Tom Preston are 6, 9, 15"
-  ]
+  "page": []
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",

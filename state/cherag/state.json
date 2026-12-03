@@ -70355,7 +70355,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-03T22:01:09Z",
+ "updated": "2026-12-03T22:09:17Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -80390,31 +80390,9 @@
   }
  },
  "checks": {
-  "ts": "2026-12-03T22:01:09Z",
+  "ts": "2026-12-03T22:09:17Z",
   "issues": [],
-  "page": [
-   "line for Akshat: \"Your Triple Captain on Wirtz scored 30 points.\" says Wirtz scored 30; he scored 10",
-   "line for Adrian: \"He is still 2 ahead of you, with Arshad 6 behind.\" has a gap of 2; the gaps between Adrian / Arshad are 6",
-   "line for Vidur: \"Sajeet was directly above you and you still gained 23 points on him this week, so the tie at 739 is \" has a total of 739; Sajeet / Vidur are on 740",
-   "briefing for Yash Bhatia: \"You sit 4th on 797, 4 behind Neol, after a steady 56-point week.\" has a total of 797; Neol / Yash Bhatia are on 834, 849",
-   "briefing for Yash Bhatia: \"You sit 4th on 797, 4 behind Neol, after a steady 56-point week.\" has a gap of 4; the gaps between Neol / Yash Bhatia are 15",
-   "briefing for Utkarsh: \"You climbed from 11th to 6th on 793 points with a 69-point Free Hit week.\" has a total of 793; Utkarsh are on 855",
-   "briefing for Prathap: \"You are 10th on 780 after a 50-point week, with Calvert-Lewin's armband paying 14.\" has a total of 780; Prathap are on 825",
-   "briefing for Kshiteesh: \"You are 11th on 780 after a 51-point week, with De Cuyper's captaincy yielding 4.\" has a total of 780; Kshiteesh are on 824",
-   "briefing for Cherag: \"You are 12th on 778 after a 56-point week, with Calvert-Lewin's armband paying 14.\" has a total of 778; Cherag are on 815",
-   "briefing for Karan Singh: \"You are 15th on 773 after a 43-point week, with 25 points on your bench.\" has a total of 773; Karan Singh are on 814",
-   "briefing for Nanik: \"You are 29th on 754 after a 55-point week, with Muharemović's captaincy paying 16.\" has a total of 754; Nanik are on 805",
-   "briefing for Sikander: \"You are 30th on 753 after a 51-point week, and your captain N.Jackson returned only 4.\" has a total of 753; Sikander are on 792",
-   "briefing for Hitesh: \"You are 31st on 751 after a 45-point week, and N.Jackson's captaincy paid 4.\" has a total of 751; Hitesh are on 793",
-   "briefing for Sahilk: \"You are 32nd on 750 after a 35-point week, and De Cuyper's captaincy paid 4.\" has a total of 750; Sahilk are on 786",
-   "briefing for Krishna: \"You are 109th on 635 after a 48-point week, and your Haaland captaincy paid 18.\" has a total of 635; Krishna are on 684",
-   "briefing for Tanish: \"You are 110th on 627 after a 58-point week, and Haaland's captaincy paid 18.\" has a total of 627; Tanish are on 683",
-   "briefing for Aritra: \"You are 111th on 604 after a 64-point week.\" has a total of 604; Aritra are on 634",
-   "briefing for Neol: \"You are level on points with Biswadeep in 2nd on 801, while Calvert-Lewin's armband paid you 14.\" has a total of 801; Biswadeep / Neol are on 832, 849",
-   "briefing for Clawin: \"You are 7th on 784 after a 62-point week, with Calvert-Lewin's armband paying 14.\" has a total of 784; Clawin are on 837",
-   "briefing for Janit: \"You are 112th on 578 after a 60-point week, and Haaland's captaincy paid 18.\" has a total of 578; Janit are on 609",
-   "briefing for Rohan: \"You are 113th on 578 after a 37-point week, with Isak's captaincy paying 4.\" has a total of 578; Rohan are on 606"
-  ]
+  "page": []
  },
  "phase": "live",
  "plot_log": {
@@ -81086,7 +81064,7 @@
    "68": "13:up",
    "249": "12:down",
    "79": "13:up",
-   "109": "11:up",
+   "109": "13:up",
    "391": "11:down",
    "8": "13:down",
    "40": "13:down",
@@ -82663,6 +82641,12 @@
     "el": 385,
     "kind": "surge",
     "net": 25192
+   },
+   {
+    "ts": "2026-12-03T22:09:17Z",
+    "el": 109,
+    "kind": "surge",
+    "net": 25224
    }
   ]
  },

@@ -13129,7 +13129,7 @@
    "6159011": "tinpot"
   }
  },
- "updated": "2026-12-03T22:06:15Z",
+ "updated": "2026-12-03T22:10:02Z",
  "ai": {
   "briefings": {},
   "key": "13:live",
@@ -13166,14 +13166,14 @@
     "plots": 8
    },
    "13": {
-    "in": 1159816,
-    "out": 270502,
-    "calls": 95,
+    "in": 1164693,
+    "out": 273717,
+    "calls": 97,
     "refreshes": 13,
     "desks": 30,
     "desk_in": 690543,
     "desk_out": 215606,
-    "plots": 5
+    "plots": 6
    }
   },
   "desks": [
@@ -13902,10 +13902,10 @@
   "plots": [
    {
     "id": "chase:3344797",
-    "title": "2 Points Adrift",
+    "title": "Rohan Closes In",
     "status": "Heating up",
-    "text": "Rohan has cut Nikhil's lead from 49 points in GW10 to just 2 in GW13. The gap has shrunk every week since.",
-    "next": "2 points. That's all.",
+    "text": "Rohan has cut Nikhil's lead from 49 after GW10 to just 2 after GW13, so the chase is now down to a whisker. Nikhil still sits ahead, but the margin has shrunk every week since.",
+    "next": "Will Rohan get past Nikhil before the season ends?",
     "who": [
      3344797,
      2321301
@@ -13913,7 +13913,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T22:06:15Z",
+    "ts": "2026-12-03T22:10:02Z",
     "question": "Can Rohan catch Nikhil?",
     "line": [
      [
@@ -13938,10 +13938,10 @@
    },
    {
     "id": "title",
-    "title": "Matt's Fragile Crown",
+    "title": "Matt Holds, Narrowly",
     "status": "Building",
-    "text": "Matt still holds the crown on 872, 26 clear of Deepak's 846. The lead has changed hands 4 times this season, and Matt's margin shrank from 28 this week.",
-    "next": "Does Deepak have one more push in him?",
+    "text": "Matt still leads Deepak 872 to 846 after GW13, with the gap trimmed from 28 to 26. Sunny sits third, 42 points off the top, and the crown has changed hands 4 times this season.",
+    "next": "26 points. Can Deepak cut that further?",
     "who": [
      3029346,
      735721
@@ -13949,7 +13949,7 @@
     "kind": "title race",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-03T22:06:15Z",
+    "ts": "2026-12-03T22:10:02Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -13974,9 +13974,9 @@
    },
    {
     "id": "bench:7043406",
-    "title": "The Bench Bleeds On",
+    "title": "Bench Costs Mount",
     "status": "Building",
-    "text": "Rajiv has left 210 points on the bench this season, against a league average of 121. That total has climbed from 197 since the last episode.",
+    "text": "Rajiv has now left 210 points on the bench this season, against a league average of 121. That is up from 197 at GW12, and the gap to the rest of the league keeps widening.",
     "next": "",
     "who": [
      7043406
@@ -13984,43 +13984,25 @@
     "kind": "bench curse",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T22:06:15Z",
+    "ts": "2026-12-03T22:10:02Z",
     "question": "Will Rajiv ever pick the right 11?",
     "line": [],
     "since": 12,
     "streak": null
    },
    {
-    "id": "award:captain:3344797",
-    "title": "Rohan's Captaincy Standard",
-    "status": "Building",
-    "text": "Rohan has won Captain of the Week 5 times this season, and the rest of the league is still chasing that record. His count has stayed at 5 since the last episode.",
-    "next": "5 wins is the target. Who gets there first?",
-    "who": [
-     3344797
-    ],
-    "kind": "repeat glory",
-    "episode": 3,
-    "gw": 13,
-    "ts": "2026-12-03T22:06:15Z",
-    "question": "Can anyone match Rohan?",
-    "line": [],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "hot:2934546",
-    "title": "Naresh Cools Off",
+    "title": "Naresh Still Scorching",
     "status": "Building",
-    "text": "Naresh has stayed above the league average for 6 weeks in a row, though his points have slipped from 73 in GW8 to 47 in GW13.",
-    "next": "If the points keep falling, the streak could end soon.",
+    "text": "Naresh has finished above the league average for 6 weeks in a row, with 47 points in GW13. Scores have drifted down from 73 in GW8, so the streak is alive but cooling.",
+    "next": "If the dip continues, the streak could finally be tested.",
     "who": [
      2934546
     ],
     "kind": "hot streak",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T22:06:15Z",
+    "ts": "2026-12-03T22:10:02Z",
     "question": "How long can Naresh stay hot?",
     "line": [
      [
@@ -14046,9 +14028,27 @@
     ],
     "since": 13,
     "streak": 6
+   },
+   {
+    "id": "award:captain:3344797",
+    "title": "Record Still Standing",
+    "status": "Building",
+    "text": "Rohan remains on 5 Captain of the Week wins, and the count has not moved since GW12. The rest of the league is still chasing that mark.",
+    "next": "5 wins. Who will be the first to match them?",
+    "who": [
+     3344797
+    ],
+    "kind": "repeat glory",
+    "episode": 3,
+    "gw": 13,
+    "ts": "2026-12-03T22:10:02Z",
+    "question": "Can anyone match Rohan?",
+    "line": [],
+    "since": 10,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-03T22:06:15Z",
+  "plots_ts": "2026-12-03T22:10:02Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -14111,7 +14111,8 @@
    "acb84faef835": 1,
    "12:n:acb84faef835": 2,
    "8f38a6640718": 1,
-   "82fd3f4ca396": 1
+   "82fd3f4ca396": 1,
+   "13:n:82fd3f4ca396": 1
   },
   "gaffer_draft": {
    "gw": 12,
@@ -16133,7 +16134,7 @@
    "GW11 between: Matt holds the summit as Haaland blanks again. Matt's Lammo's Lads sit top after collecting 52, with Nikhil now 17 points back at Umm Suqeim FC. Haaland's armband returned just 2 points, which means 4 for each of his 22 captains, a blank that cost most of the league. Sunny's Bench Boost hauled 67 to climb from 8th to 4th, the standout week of the season so far. Ravin, Deepak and Chandru are still within touching distance, so the chase is far from over. Haaland blanking again is starting to look like a running joke, and not a funny one for most of you."
   ],
   "plots_scores": {
-   "ts": "2026-12-03T22:06:15Z",
+   "ts": "2026-12-03T22:10:02Z",
    "gw": 13,
    "top": [
     [
@@ -16155,6 +16156,12 @@
      true
     ],
     [
+     "hot:2934546",
+     "hot streak",
+     82,
+     true
+    ],
+    [
      "award:captain:3344797",
      "repeat glory",
      78,
@@ -16167,18 +16174,6 @@
      true
     ],
     [
-     "hot:2934546",
-     "hot streak",
-     74,
-     true
-    ],
-    [
-     "tinpot",
-     "zone line",
-     73,
-     false
-    ],
-    [
      "slump:6159011",
      "slump",
      67,
@@ -16186,6 +16181,12 @@
     ],
     [
      "gold",
+     "zone line",
+     65,
+     false
+    ],
+    [
+     "tinpot",
      "zone line",
      65,
      false
@@ -16230,8 +16231,7 @@
    "ts": "2026-12-03T22:06:15Z",
    "draft": "Hishaan's Bench Boost 81 points climbs 8 places | Hishaan's **Bench Boost** delivered **81 points** and rocketed from 17th to 9th. Matt still tops the table, 26 clear of Deepak, after Ravin's 25 was the week's lowest score. We said a Haaland haul could send Sunil past Prem, but Haaland only got 8 points.",
    "why": "fact-check: ['headline']"
-  },
-  "plots_recheck": "13:n:82fd3f4ca396"
+  }
  },
  "plot_log": {
   "gamble:3506595:10": [
@@ -16267,9 +16267,9 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Matt's Fragile Crown",
-    "text": "Matt still holds the crown on 872, 26 clear of Deepak's 846. The lead has changed hands 4 times this season, and Matt's margin shrank from 28 this week.",
-    "next": "Does Deepak have one more push in him?"
+    "title": "Matt Holds, Narrowly",
+    "text": "Matt still leads Deepak 872 to 846 after GW13, with the gap trimmed from 28 to 26. Sunny sits third, 42 points off the top, and the crown has changed hands 4 times this season.",
+    "next": "26 points. Can Deepak cut that further?"
    }
   ],
   "rivalry:4922092-5682768": [
@@ -16382,9 +16382,9 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Rohan's Captaincy Standard",
-    "text": "Rohan has won Captain of the Week 5 times this season, and the rest of the league is still chasing that record. His count has stayed at 5 since the last episode.",
-    "next": "5 wins is the target. Who gets there first?"
+    "title": "Record Still Standing",
+    "text": "Rohan remains on 5 Captain of the Week wins, and the count has not moved since GW12. The rest of the league is still chasing that mark.",
+    "next": "5 wins. Who will be the first to match them?"
    }
   ],
   "rise:2934546": [
@@ -16425,8 +16425,8 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "The Bench Bleeds On",
-    "text": "Rajiv has left 210 points on the bench this season, against a league average of 121. That total has climbed from 197 since the last episode.",
+    "title": "Bench Costs Mount",
+    "text": "Rajiv has now left 210 points on the bench this season, against a league average of 121. That is up from 197 at GW12, and the gap to the rest of the league keeps widening.",
     "next": ""
    }
   ],
@@ -16452,18 +16452,18 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "2 Points Adrift",
-    "text": "Rohan has cut Nikhil's lead from 49 points in GW10 to just 2 in GW13. The gap has shrunk every week since.",
-    "next": "2 points. That's all."
+    "title": "Rohan Closes In",
+    "text": "Rohan has cut Nikhil's lead from 49 after GW10 to just 2 after GW13, so the chase is now down to a whisker. Nikhil still sits ahead, but the margin has shrunk every week since.",
+    "next": "Will Rohan get past Nikhil before the season ends?"
    }
   ],
   "hot:2934546": [
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Naresh Cools Off",
-    "text": "Naresh has stayed above the league average for 6 weeks in a row, though his points have slipped from 73 in GW8 to 47 in GW13.",
-    "next": "If the points keep falling, the streak could end soon."
+    "title": "Naresh Still Scorching",
+    "text": "Naresh has finished above the league average for 6 weeks in a row, with 47 points in GW13. Scores have drifted down from 73 in GW8, so the streak is alive but cooling.",
+    "next": "If the dip continues, the streak could finally be tested."
    }
   ]
  },
@@ -17779,42 +17779,11 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-03T22:06:15Z",
+  "ts": "2026-12-03T22:10:02Z",
   "issues": [
    "desk written from older totals (7 managers changed since)"
   ],
-  "page": [
-   "briefing for Deepak: \"Your 66-point Free Hit took you to 2nd, 28 behind Matt.\" has a gap of 28; the gaps between Deepak / Matt are 26",
-   "briefing for Chandru: \"You moved up to 4th on 786, level with Nikhil on points and 3 ahead of Sunny's chasing pack.\" has a total of 786; Chandru / Nikhil / Sunny are on 819, 827, 830",
-   "briefing for Ravin: \"You dropped to 6th on 777 after being in the Gold spots, and your Ice Cold tag is biting.\" has a total of 777; Ravin are on 802",
-   "briefing for Rohan: \"You are joint 6th on 777 after a 59-point week, with Calvert-Lewin captaincy paying 14.\" has a total of 777; Rohan are on 825",
-   "briefing for Amit: \"You sit 8th on 767 after a strong 60-point week, with Calvert-Lewin again paying off.\" has a total of 767; Amit are on 816",
-   "briefing for Aashiv: \"You are 9th on 740 after a 53-point week, with Calvert-Lewin's armband paying 14.\" has a total of 740; Aashiv are on 780",
-   "briefing for Vanessa: \"You are 12th on 736 after a 59-point week, level with Prem.\" has a total of 736; Prem / Vanessa are on 774, 789",
-   "briefing for Sunil: \"You are 13th on 734 after a 47-point week, with Isak's armband paying just 4.\" has a total of 734; Sunil are on 782",
-   "briefing for Marcel: \"You are 15th on 727 after a 46-point week, with Calvert-Lewin's armband paying 14.\" has a total of 727; Marcel are on 788",
-   "briefing for Inesh: \"You climbed to 16th on 725 after a 54-point week, with a 2-point gap to Marcel above.\" has a total of 725; Inesh / Marcel are on 767, 788",
-   "briefing for Ravi Mahtani: \"You are 18th on 715 after a 41-point week, with Isak's armband paying just 4.\" has a total of 715; Ravi Mahtani are on 759",
-   "briefing for Poonam: \"You are 19th on 712 after a 37-point week, with N.Jackson's armband paying just 4.\" has a total of 712; Poonam are on 751",
-   "briefing for Rajiv: \"You are 21st on 699 after a 54-point week, with Evanilson's armband paying 14.\" has a total of 699; Rajiv are on 747",
-   "briefing for Lakshay: \"You are 22nd on 694 after a 49-point week, 5 behind Rajiv.\" has a total of 694; Lakshay / Rajiv are on 747",
-   "briefing for Lakshay: \"You are 22nd on 694 after a 49-point week, 5 behind Rajiv.\" has a gap of 5; the gaps between Lakshay / Rajiv are 0",
-   "briefing for Vinesh: \"You sit 23rd on 688 after a 47-point week, with N.Jackson's armband paying 4.\" has a total of 688; Vinesh are on 718",
-   "briefing for Ravi Bhojwani: \"You are 24th on 684 after a 40-point week, with Haaland's armband paying 18.\" has a total of 684; Ravi Bhojwani are on 734",
-   "briefing for Alia: \"You are 25th on 673 after a 60-point week, 11 behind Ravi Bhojwani.\" has a total of 673; Alia / Ravi Bhojwani are on 728, 734",
-   "briefing for Alia: \"You are 25th on 673 after a 60-point week, 11 behind Ravi Bhojwani.\" has a gap of 11; the gaps between Alia / Ravi Bhojwani are 6",
-   "briefing for Bella: \"You are 26th on 661 after a 44-point week, with Wirtz's armband paying 14.\" has a total of 661; Bella are on 725",
-   "briefing for Matt: \"You still lead on 826, 28 clear of Deepak, but your Free Hit rival is hunting you down.\" has a total of 826; Deepak / Matt are on 846, 872",
-   "briefing for Matt: \"You still lead on 826, 28 clear of Deepak, but your Free Hit rival is hunting you down.\" has a gap of 28; the gaps between Deepak / Matt are 26",
-   "briefing for Sunny: \"You hold 3rd on 789, 9 behind Deepak and 3 clear of Chandru.\" has a total of 789; Chandru / Deepak / Sunny are on 819, 830, 846",
-   "briefing for Sunny: \"You hold 3rd on 789, 9 behind Deepak and 3 clear of Chandru.\" has a gap of 9; the gaps between Chandru / Deepak / Sunny are 11, 16, 27",
-   "briefing for Sunny: \"You hold 3rd on 789, 9 behind Deepak and 3 clear of Chandru.\" has a gap of 3; the gaps between Chandru / Deepak / Sunny are 11, 16, 27",
-   "briefing for Nikhil: \"You are 4th on 786, level with Chandru, after a 29-point week that dropped you from 2nd.\" has a total of 786; Chandru / Nikhil are on 819, 827",
-   "briefing for Sahil: \"You sit 10th on 737 after a 40-point week, with De Cuyper's armband flopping for 4.\" has a total of 737; Sahil are on 786",
-   "briefing for Prem: \"You are 11th on 736 after a 40-point week, 1 behind Sahil.\" has a total of 736; Prem / Sahil are on 774, 786",
-   "briefing for Prem: \"You are 11th on 736 after a 40-point week, 1 behind Sahil.\" has a gap of 1; the gaps between Prem / Sahil are 12",
-   "briefing for Naresh: \"You hold 14th on 729 after a 51-point week, with Isak's armband blanking for 4.\" has a total of 729; Naresh are on 776"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
