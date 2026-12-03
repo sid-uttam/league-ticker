@@ -2488,8 +2488,8 @@
     "entry_name": "Brahmachari Sena",
     "rank": 1,
     "last_rank": 1,
-    "total": 846,
-    "event_total": 49
+    "total": 845,
+    "event_total": 48
    },
    {
     "entry": 6543415,
@@ -2497,8 +2497,8 @@
     "entry_name": "Skylark",
     "rank": 2,
     "last_rank": 2,
-    "total": 828,
-    "event_total": 53
+    "total": 827,
+    "event_total": 52
    },
    {
     "entry": 8849458,
@@ -2506,8 +2506,8 @@
     "entry_name": "Pain in Dias",
     "rank": 3,
     "last_rank": 3,
-    "total": 808,
-    "event_total": 36
+    "total": 807,
+    "event_total": 35
    },
    {
     "entry": 3504829,
@@ -2515,8 +2515,8 @@
     "entry_name": "Recky RaGers",
     "rank": 4,
     "last_rank": 4,
-    "total": 790,
-    "event_total": 47
+    "total": 789,
+    "event_total": 46
    },
    {
     "entry": 2994764,
@@ -2555,22 +2555,22 @@
     "event_total": 49
    },
    {
-    "entry": 3234443,
-    "player_name": "Aditya Dharap",
-    "entry_name": "darp.",
-    "rank": 9,
-    "last_rank": 10,
-    "total": 737,
-    "event_total": 44
-   },
-   {
     "entry": 5703947,
     "player_name": "Arya Kulkarni",
     "entry_name": "Jhallawallah 11",
-    "rank": 10,
+    "rank": 9,
     "last_rank": 7,
     "total": 736,
     "event_total": 28
+   },
+   {
+    "entry": 3234443,
+    "player_name": "Aditya Dharap",
+    "entry_name": "darp.",
+    "rank": 10,
+    "last_rank": 10,
+    "total": 736,
+    "event_total": 43
    },
    {
     "entry": 8893621,
@@ -2605,8 +2605,8 @@
     "entry_name": "Singh is King",
     "rank": 14,
     "last_rank": 12,
-    "total": 717,
-    "event_total": 30
+    "total": 716,
+    "event_total": 29
    },
    {
     "entry": 6519111,
@@ -2623,8 +2623,8 @@
     "entry_name": "MeMyselfNdiaye",
     "rank": 16,
     "last_rank": 17,
-    "total": 693,
-    "event_total": 52
+    "total": 692,
+    "event_total": 51
    },
    {
     "entry": 7244060,
@@ -2650,8 +2650,8 @@
     "entry_name": "Raimon Eleven",
     "rank": 19,
     "last_rank": 19,
-    "total": 671,
-    "event_total": 47
+    "total": 670,
+    "event_total": 46
    },
    {
     "entry": 8824397,
@@ -2686,8 +2686,8 @@
     "entry_name": "Blackpearl",
     "rank": 23,
     "last_rank": 24,
-    "total": 597,
-    "event_total": 55
+    "total": 596,
+    "event_total": 54
    },
    {
     "entry": 3188980,
@@ -2695,8 +2695,8 @@
     "entry_name": "GP",
     "rank": 24,
     "last_rank": 23,
-    "total": 585,
-    "event_total": 36
+    "total": 583,
+    "event_total": 34
    }
   ]
  },
@@ -12471,7 +12471,7 @@
     1,
     0,
     0,
-    8,
+    16,
     0,
     0,
     0
@@ -13029,10 +13029,10 @@
    "112": [
     0,
     0,
-    1,
     0,
     0,
-    8,
+    0,
+    16,
     0,
     0,
     0
@@ -13406,7 +13406,7 @@
     1,
     0,
     0,
-    8,
+    16,
     0,
     0,
     0
@@ -13505,7 +13505,7 @@
     1,
     0,
     0,
-    8,
+    16,
     0,
     0,
     0
@@ -13527,7 +13527,7 @@
     1,
     0,
     0,
-    8,
+    16,
     0,
     0,
     0
@@ -13580,8 +13580,8 @@
    "1310155": 6,
    "224457": 7,
    "2784861": 8,
-   "3234443": 8,
-   "5703947": 10,
+   "5703947": 9,
+   "3234443": 9,
    "8893621": 11,
    "748886": 12,
    "1979363": 13,
@@ -13606,8 +13606,8 @@
    "1310155": "silver",
    "224457": "silver",
    "2784861": "silver",
-   "3234443": "silver",
    "5703947": null,
+   "3234443": null,
    "8893621": null,
    "748886": null,
    "1979363": null,
@@ -13624,7 +13624,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-03T20:10:21Z",
+ "updated": "2026-12-03T20:17:41Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -18001,8 +18001,10 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-03T20:10:21Z",
-  "issues": [],
+  "ts": "2026-12-03T20:17:41Z",
+  "issues": [
+   "desk written from older totals (10 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -18776,8 +18778,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Van Hecke"
      }
     ]
