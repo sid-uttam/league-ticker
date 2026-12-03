@@ -362,14 +362,15 @@ footer a{color:rgba(255,255,255,.8)}
       <label>FPL league ID<input name="league" inputmode="numeric" pattern="[0-9]*" maxlength="9" placeholder="e.g. 123456" required autocomplete="off"><small>The number in your league's address on the FPL site</small></label>
       <label><span>Your WhatsApp <small>(optional)</small></span><input name="contact" maxlength="80" placeholder="+44…" autocomplete="tel"></label>
       <label>Roughly how many in your league?<input name="size" inputmode="numeric" maxlength="4" placeholder="e.g. 15"></label>
-      <button class="btn" type="submit">Email us the request</button>
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <button class="btn" type="submit">Send request</button>
       <p class="msg" id="gi-msg" role="status" hidden></p>
     </form>
     <div class="help">
       <h3>Where's my league ID?</h3>
       <p>Open your league on the FPL website. It's the number in the address:</p>
       <code>fantasy.premierleague.com/leagues/<u>123456</u>/standings/c</code>
-      <p class="small">No app, no accounts: your league just opens a link. Sending the form opens your email with the request filled in. Or write to <a href="mailto:hello@yourmicromanager.com">hello@yourmicromanager.com</a>.</p>
+      <p class="small">No app, no accounts: your league just opens a link. Or write to <a href="mailto:hello@yourmicromanager.com">hello@yourmicromanager.com</a>.</p>
     </div>
   </div>
 </div></section>
@@ -383,18 +384,31 @@ footer a{color:rgba(255,255,255,.8)}
 <script>
 (function(){
   var gi=document.getElementById("gi-form");if(!gi)return;
+  // 3 Dec: the form used to open the visitor's email app, and a request was lost when they never hit send.
+  // It now sends straight to hello@ through Web3Forms (the key below is public by design); email is only the fallback.
+  var KEY="8baaccc2-7aed-46c8-9777-8cb272ecdedf";
   gi.addEventListener("submit",function(e){e.preventDefault();
-    var msg=document.getElementById("gi-msg"),league=(gi.league.value||"").replace(/[^0-9]/g,""),
+    var msg=document.getElementById("gi-msg"),btn=gi.querySelector("button"),league=(gi.league.value||"").replace(/[^0-9]/g,""),
         contact=(gi.contact.value||"").trim().slice(0,80),size=(gi.size.value||"").replace(/[^0-9]/g,""),
         to=gi.getAttribute("data-to")||"hello@yourmicromanager.com";
     function say(t,ok){msg.textContent=t;msg.className="msg "+(ok?"ok":"err");msg.hidden=false;}
     if(league.length<3){say("Add your league ID (numbers only).",false);gi.league.focus();return;}
+    if(gi.botcheck&&gi.botcheck.checked)return;
     // Only that a request was made is counted; never the ID or the contact.
     try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"home/signup",title:"Sign-up request (front page)",event:true});}catch(err){}
-    var body="Hi, please set up MicroManager for my FPL league.\n\nLeague ID: "+league+(size?"\nRoughly "+size+" people":"")+
-      (contact?"\nWhatsApp: "+contact:"")+"\n";
-    location.href="mailto:"+to+"?subject="+encodeURIComponent("MicroManager for league "+league)+"&body="+encodeURIComponent(body);
-    say("Your email app should open with the request ready. Just hit send. No email app? Write to "+to+".",true);});
+    var subject="MicroManager for league "+league,
+        body="Hi, please set up MicroManager for my FPL league.\n\nLeague ID: "+league+(size?"\nRoughly "+size+" people":"")+(contact?"\nWhatsApp: "+contact:"")+"\n";
+    function viaEmail(){location.href="mailto:"+to+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+      say("Couldn't send it from here, so your email app should open with the request ready. Just hit send. Or write to "+to+".",false);}
+    btn.disabled=true;btn.textContent="Sending…";
+    fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify({access_key:KEY,subject:subject,from_name:"MicroManager front page",league_id:league,league_size:size||"-",whatsapp:contact||"-"})})
+      .then(function(r){return r.json();})
+      .then(function(d){if(d&&d.success){try{window.goatcounter.count({path:"home/signup-sent",title:"Sign-up request sent",event:true});}catch(err){}
+          gi.reset();btn.textContent="Sent ✓";say("Got it! We'll set up league "+league+" and be in touch soon.",true);}
+        else{btn.disabled=false;btn.textContent="Send request";viaEmail();}})
+      .catch(function(){btn.disabled=false;btn.textContent="Send request";viaEmail();});
+  });
 })();
 </script>
 </body></html>
