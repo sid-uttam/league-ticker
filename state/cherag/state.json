@@ -70366,7 +70366,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-03T13:25:59Z",
+ "updated": "2026-12-03T13:36:00Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -80459,7 +80459,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-03T13:25:59Z",
+  "ts": "2026-12-03T13:36:00Z",
   "issues": [],
   "page": []
  },
@@ -80802,7 +80802,7 @@
    "453": "a|None|",
    "368": "a|100|",
    "469": "a|100|",
-   "552": "i|0|Muscular injury - Unknown return date",
+   "552": "d|50|Muscular injury - 50% chance of playing",
    "94": "a|100|",
    "305": "a|100|",
    "82": "a|None|",
@@ -80918,7 +80918,7 @@
   },
   "changed": {
    "356": "2026-11-20T15:36:56Z",
-   "552": "2026-11-19T14:16:19Z",
+   "552": "2026-12-03T13:36:00Z",
    "286": "2026-11-20T15:05:43Z",
    "418": "2026-12-02T22:32:11Z",
    "53": "2026-11-20T15:05:43Z",
@@ -81118,7 +81118,7 @@
    "1": "11:down",
    "31": "13:down",
    "112": "13:up",
-   "115": "12:up",
+   "115": "13:up",
    "427": "12:down",
    "124": "12:down",
    "68": "13:up",
@@ -82701,6 +82701,20 @@
     "el": 379,
     "kind": "surge",
     "net": -25057
+   },
+   {
+    "ts": "2026-12-03T13:36:00Z",
+    "el": 115,
+    "kind": "surge",
+    "net": 25068
+   },
+   {
+    "ts": "2026-12-03T13:36:00Z",
+    "el": 552,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Muscular injury - 50% chance of playing"
    }
   ]
  },

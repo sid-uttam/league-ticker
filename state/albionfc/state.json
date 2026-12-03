@@ -11756,7 +11756,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T13:25:45Z",
+ "updated": "2026-12-03T13:35:46Z",
  "ai": {
   "briefings": {
    "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
@@ -14611,7 +14611,7 @@
    "542": "i|0|Knee injury - Expected back 13 Dec",
    "449": "a|100|",
    "286": "a|100|",
-   "552": "i|0|Muscular injury - Unknown return date",
+   "552": "d|50|Muscular injury - 50% chance of playing",
    "237": "a|None|",
    "144": "a|100|",
    "226": "a|None|",
@@ -14647,7 +14647,8 @@
    "13": "2026-12-02T19:31:28Z",
    "504": "2026-12-02T20:01:40Z",
    "330": "2026-12-02T22:01:21Z",
-   "106": "2026-12-02T22:31:26Z"
+   "106": "2026-12-02T22:31:26Z",
+   "552": "2026-12-03T13:35:46Z"
   },
   "price": {
    "496": 4.5,
@@ -14779,7 +14780,7 @@
    "138": "12:down",
    "124": "12:down",
    "449": "13:up",
-   "115": "12:up",
+   "115": "13:up",
    "496": "12:up",
    "53": "12:up",
    "542": "12:down",
@@ -15243,11 +15244,25 @@
     "el": 379,
     "kind": "surge",
     "net": -25057
+   },
+   {
+    "ts": "2026-12-03T13:35:46Z",
+    "el": 115,
+    "kind": "surge",
+    "net": 25068
+   },
+   {
+    "ts": "2026-12-03T13:35:46Z",
+    "el": 552,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Muscular injury - 50% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-03T13:25:45Z",
+  "ts": "2026-12-03T13:35:46Z",
   "issues": [],
   "page": []
  },
