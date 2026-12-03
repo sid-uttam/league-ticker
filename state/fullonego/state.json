@@ -10213,6 +10213,91 @@
     "name": "Nihar",
     "stat": "35 pts"
    }
+  ],
+  "13": [
+   {
+    "key": "motw",
+    "title": "Manager of the Week",
+    "who": [
+     6543415
+    ],
+    "name": "Aditya Dalal",
+    "stat": "54 pts"
+   },
+   {
+    "key": "captain",
+    "title": "Captain of the Week",
+    "who": [
+     3234443,
+     3504829,
+     4875847
+    ],
+    "name": "Aditya Dharap, Aryamann and Pradnyesh",
+    "stat": "20 pts"
+   },
+   {
+    "key": "genius",
+    "title": "Transfer Genius",
+    "who": [
+     6543415
+    ],
+    "name": "Aditya Dalal",
+    "stat": "+17 on the swap"
+   },
+   {
+    "key": "rocket",
+    "title": "Rocket",
+    "who": [
+     2784861
+    ],
+    "name": "Atharva Kshirsagar",
+    "stat": "Up 3"
+   },
+   {
+    "key": "bench",
+    "title": "Bench Disaster",
+    "who": [
+     6519111
+    ],
+    "name": "Parth",
+    "stat": "25 pts on the bench"
+   },
+   {
+    "key": "armband",
+    "title": "Armband Agony",
+    "who": [
+     3188980
+    ],
+    "name": "Aary",
+    "stat": "0 pts"
+   },
+   {
+    "key": "gotaway",
+    "title": "The One That Got Away",
+    "who": [
+     3188980
+    ],
+    "name": "Aary",
+    "stat": "8 pts missed"
+   },
+   {
+    "key": "fall",
+    "title": "Free Fall",
+    "who": [
+     8893621
+    ],
+    "name": "Pruthviraj",
+    "stat": "Down 3"
+   },
+   {
+    "key": "spoon",
+    "title": "The Doghouse",
+    "who": [
+     8893621
+    ],
+    "name": "Pruthviraj",
+    "stat": "21 pts"
+   }
   ]
  },
  "awards_full": [
@@ -10226,9 +10311,41 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
  "stories": [
+  {
+   "key": "d13:capflop:112",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Aary's armband flops: Van Hecke gets 0",
+   "body": "That captaincy call will be discussed in the group chat.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    3188980
+   ],
+   "ts": "2026-12-03T22:04:53Z",
+   "gw": 13,
+   "img": "share/live/gw13-p112-7cd1833313.png"
+  },
+  {
+   "key": "d13:dnp:497",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Dubravka didn't play. Autosubs incoming for 3 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "3 started him",
+   "score": 40,
+   "who": [
+    5733897,
+    5772383,
+    9004622
+   ],
+   "ts": "2026-12-03T22:04:53Z",
+   "gw": 13
+  },
   {
    "key": "d13:capflop:79",
    "kind": "live",
@@ -10477,8 +10594,7 @@
     5772383
    ],
    "ts": "2026-12-02T21:34:42Z",
-   "gw": 13,
-   "img": "share/live/gw13-p334-3ecb136820.png"
+   "gw": 13
   },
   {
    "key": "d13:capflop:379",
@@ -12398,7 +12514,9 @@
   "l13:cs-lost:Arsenal",
   "d13:dnp:8",
   "d13:dnp:31",
-  "d13:capflop:79"
+  "d13:capflop:79",
+  "d13:capflop:112",
+  "d13:dnp:497"
  ],
  "done": [
   "deadline:11",
@@ -13406,7 +13524,7 @@
     4,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -13505,7 +13623,7 @@
     3,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -13538,7 +13656,7 @@
     1,
     0,
     0,
-    15,
+    17,
     0,
     0,
     0
@@ -13624,7 +13742,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-03T21:49:14Z",
+ "updated": "2026-12-03T22:04:53Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -13657,34 +13775,9 @@
    "gw": 13,
    "ts": "2026-12-01T15:39:54Z"
   },
-  "briefings": {
-   "6543415": "Aditya Dalal, you are 22 behind Sukrut on 775 with Haaland as captain too. Your bench boost and wildcard are still available, so watch for chances to close the gap.",
-   "8849458": "You matched the 57-point week and sit 25 behind the leader while flying under the radar. Your Haaland captaincy paid 18, so keep backing him.",
-   "3504829": "Aryamann, you hold 4th on 743 with Wirtz as captain. Liverpool v Sunderland on Wednesday decides whether you hold off Anuj, who is 7 behind.",
-   "2994764": "Anuj, you sit 5th on 736, 7 behind Aryamann, with Haaland as captain. A Haaland haul would close the gap quickly.",
-   "1310155": "Aryan, you are 6th on 714 and captain Haaland, with Arya 6 behind. Keep an eye on Haaland against Leeds.",
-   "5703947": "Arya, you are 7th on 708 with Tavernier as captain, and Tavernier faces Brighton on Wednesday. Your wildcard and bench boost are still available.",
-   "8893621": "Pruthviraj, you are 8th on 705 with N.Jackson as captain, who plays Everton on Wednesday. Arya sits 3 ahead, so that is the gap to chase.",
-   "224457": "Kalash, you are 9th on 698 and a ghost, so you are outside the crowd stats. Haaland is your captain, and Pruthviraj is 7 ahead.",
-   "3234443": "Aditya Dharap, you are 10th on 693 with Wirtz as captain, and you have only your wildcard left. Your maverick style could pay off this gameweek.",
-   "2784861": "Atharva Kshirsagar, you are 11th on 688 with Haaland as captain. Atharva Singh is 1 behind, so watch that close battle.",
-   "5772383": "Atharva Singh, you are 12th on 687 with Muharemović as captain. You are just 1 behind Atharva Kshirsagar, so a strong gameweek could move you up.",
-   "1979363": "Sujal, you are 13th on 678 with Haaland as captain, and Aarin sits 1 behind. Your chip stack is full, so there is room to make a move.",
-   "748886": "Aarin, you are 14th on 677 with Haaland as captain, and Sujal is 1 ahead. Your only chip left is the triple captain.",
-   "6519111": "Parth, you are 15th on 665 with Palmer as captain. You are a ghost, so you are out of the crowd stats, and Aarin is 12 ahead.",
-   "5781412": "Nihar, you are 18th on 637 with Haaland as captain and an Ice Cold tag. Sudev is 4 ahead, so there is ground to make up.",
-   "4875847": "Pradnyesh, you are 19th on 624 with Wirtz as captain. Nihar is 13 ahead, and Shantanu is 14 behind.",
-   "8824397": "Shantanu, you are a ghost on 610 in 20th with Cherki as captain. Pradnyesh is 14 ahead.",
-   "5733897": "Omkar, you are 21st on 587 as a ghost with Haaland as captain. Shantanu is 23 ahead.",
-   "9004622": "Sahil Gore, you are 22nd on 569 with Isak as captain. Omkar is 18 ahead, and Aary is 20 behind.",
-   "3188980": "Aary, you are 23rd on 549 with Van Hecke as captain, and you have already taken a wildcard and free hit. Sahil Gore is 20 ahead.",
-   "10320954": "Rushikesh, you are bottom on 542 after a -4 hit, with Haaland as captain. Aary is 7 ahead.",
-   "3991082": "Sukrut, you lead on 797 with Haaland as captain, and Aditya Dalal sits 22 back. Watch Haaland's Wednesday kick-off against Leeds, because a blank would hand the top spot to the chasing pack.",
-   "7244060": "Sahil Phadnis, you are 16th on 652 with Evanilson as captain. You are 11 ahead of Sudev, and your bench boost and triple captain remain.",
-   "4979869": "Sudev, you are 17th on 641 after a -4 hit, with N.Jackson as captain. Sahil Phadnis is 11 ahead."
-  },
+  "briefings": {},
   "key": "13:live",
-  "ts": "2026-12-02T22:42:18Z",
+  "ts": "2026-12-03T22:04:53Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -13704,14 +13797,14 @@
     "plots": 8
    },
    "13": {
-    "in": 1091415,
-    "out": 224968,
-    "calls": 93,
-    "refreshes": 14,
-    "desks": 31,
-    "desk_in": 591884,
-    "desk_out": 177693,
-    "plots": 4
+    "in": 1156188,
+    "out": 238355,
+    "calls": 99,
+    "refreshes": 15,
+    "desks": 32,
+    "desk_in": 617107,
+    "desk_out": 185395,
+    "plots": 5
    }
   },
   "plots_v_tries": {
@@ -13724,15 +13817,15 @@
     "id": "bench:2784861",
     "title": "Bench Losses Keep Piling Up",
     "status": "Building",
-    "text": "Atharva Kshirsagar has left 244 points on the bench this season, more than double the league average of 93. The team sheet is still the problem, and no fix has shown up yet.",
-    "next": "244 points on the bench, and counting.",
+    "text": "Atharva Kshirsagar's bench losses have risen from 244 to 263 points since GW12, against a league average now of 103. The team sheet is still the story, and the bench keeps filling.",
+    "next": "263 points left out, and the team sheet is still wrong.",
     "who": [
      2784861
     ],
     "kind": "bench curse",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-03T07:25:18Z",
+    "ts": "2026-12-03T22:04:53Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -13740,23 +13833,19 @@
    },
    {
     "id": "hot:6543415",
-    "title": "Streak Still Breathing Live",
-    "status": "Heating up",
-    "text": "Aditya Dalal's run above the league average stands at 9 weeks, and live they have 51 points in GW13 against an average of 41. The streak could reach 10 if the last 2 players deliver.",
-    "next": "2 players still to play. Does the streak hold?",
+    "title": "Streak Stretches to 10",
+    "status": "Building",
+    "text": "Aditya Dalal's run above the league average now stands at 10 weeks, after 54 points in GW13 followed 57 in GW12. The streak is still alive despite the bumps.",
+    "next": "",
     "who": [
      6543415
     ],
     "kind": "hot streak",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-03T07:25:18Z",
+    "ts": "2026-12-03T22:04:53Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
-     [
-      "GW8",
-      "55 pts"
-     ],
      [
       "GW9",
       "60 pts"
@@ -13772,17 +13861,21 @@
      [
       "GW12",
       "57 pts"
+     ],
+     [
+      "GW13",
+      "54 pts"
      ]
     ],
     "since": 11,
-    "streak": 9
+    "streak": 10
    },
    {
     "id": "title",
     "title": "Sukrut's Lead Narrows",
     "status": "Heating up",
-    "text": "Sukrut leads Aditya Dalal 844 to 826 live, a gap of 18 that has shrunk from 22. Sukrut has topped the table for 5 weeks, and the lead has changed hands 5 times this season.",
-    "next": "Can Aditya Dalal turn 18 points into a lead?",
+    "text": "Sukrut leads Aditya Dalal 847 to 829, a gap of 18 that shrank from 22 last week. Sukrut has been top for 5 weeks in this run, and the lead has changed hands 5 times this season.",
+    "next": "18 points is the gap to watch next week.",
     "who": [
      3991082,
      6543415
@@ -13790,7 +13883,7 @@
     "kind": "title race",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T07:25:18Z",
+    "ts": "2026-12-03T22:04:53Z",
     "question": "Can anyone stop Sukrut?",
     "line": [
      [
@@ -13815,10 +13908,10 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Aryamann Holds 4th Live",
+    "title": "Aryamann Holds 4th",
     "status": "Building",
-    "text": "Aryamann sits 4th of 24 live, with no places moved so far this week and one player still to play. The climb from 20th in GW2 has covered 16 places, and 3rd is now one place away.",
-    "next": "One place from 3rd. Will the climb stall?",
+    "text": "Aryamann stayed 4th of 24 this week, having climbed 16 places from 20th in GW2. The next rung up is 3rd, and the climb has not stalled yet.",
+    "next": "Can the climb continue past 4th?",
     "low": [
      20,
      "GW2"
@@ -13829,16 +13922,12 @@
     "kind": "underdog",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-03T07:25:18Z",
+    "ts": "2026-12-03T22:04:53Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
       "GW2",
       "20th"
-     ],
-     [
-      "GW4",
-      "16th"
      ],
      [
       "GW6",
@@ -13855,6 +13944,10 @@
      [
       "GW12",
       "4th"
+     ],
+     [
+      "GW13",
+      "4th"
      ]
     ],
     "since": 11,
@@ -13862,23 +13955,19 @@
    },
    {
     "id": "slump:3188980",
-    "title": "Aary's Dip Goes On",
+    "title": "Aary's Slump Deepens",
     "status": "Building",
-    "text": "Aary has been below the league average for 7 weeks in a row, and live they have 34 points in GW13 against an average of 41. The slump is real, but GW13 is not finished yet.",
-    "next": "34 points so far. One player to go.",
+    "text": "Aary has now finished below the league average for 8 weeks in a row, with 34 points in GW13 after 44 in GW12. The slump has lasted since GW6 and shows no sign of breaking yet.",
+    "next": "",
     "who": [
      3188980
     ],
     "kind": "slump",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T07:25:18Z",
+    "ts": "2026-12-03T22:04:53Z",
     "question": "Can Aary snap out of it?",
     "line": [
-     [
-      "GW8",
-      "26 pts"
-     ],
      [
       "GW9",
       "34 pts"
@@ -13894,17 +13983,21 @@
      [
       "GW12",
       "44 pts"
+     ],
+     [
+      "GW13",
+      "34 pts"
      ]
     ],
     "since": 13,
-    "streak": 7
+    "streak": 8
    },
    {
     "id": "rivalry:2784861-5703947",
-    "title": "Rivalry Flips Again",
+    "title": "Atharva Flips the Rivalry",
     "status": "Twist",
-    "text": "Atharva Kshirsagar moved ahead of Arya live by 1 point, after Arya led by 20 at the end of GW12. The 2 have swapped places 6 times this season, and neither has held a clear grip for long.",
-    "next": "1 point between them. Who blinks first?",
+    "text": "Arya led Atharva Kshirsagar by 20 points in GW12, but Atharva is now ahead by 1 in GW13. The pair have swapped places 6 times this season, so nothing is settled.",
+    "next": "If Arya closes the 1-point gap, expect swap number 7.",
     "who": [
      2784861,
      5703947
@@ -13912,7 +14005,7 @@
     "kind": "rivalry",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T07:25:18Z",
+    "ts": "2026-12-03T22:04:53Z",
     "question": "Atharva Kshirsagar v Arya: who blinks first?",
     "line": [
      [
@@ -13936,10 +14029,10 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-03T07:25:18Z",
+  "plots_ts": "2026-12-03T22:04:53Z",
   "plots_key": "13:live",
   "plots_v": 10,
-  "plots_sig": "bf28cae8f094",
+  "plots_sig": "60549cc33dbd",
   "gaffer_draft": {
    "gw": 12,
    "v": 4,
@@ -14695,7 +14788,8 @@
    "16e8795e3e88": 1,
    "3988d915093d": 1,
    "12:n:3988d915093d": 2,
-   "05f27c746ebb": 1
+   "05f27c746ebb": 1,
+   "60549cc33dbd": 1
   },
   "gaffer_candidate": {
    "gw": 12,
@@ -15459,6 +15553,152 @@
   },
   "desks": [
    {
+    "headline": "Aditya Dalal wins the week with 54 points",
+    "text": "**Aditya Dalal** won the week with **54 points**, cutting the gap to Sukrut from 22 to **18**, though Sukrut still leads at the top. Haaland's armband paid 16 for both, while Rushikesh climbed to 23rd. Our Cherki call landed, as he got 0.",
+    "you": {
+     "3991082": "Aditya Dalal outscored you by 4 points this week, but you still lead them by 18.",
+     "6543415": "Your 54 points won Manager of the Week, and you cut Sukrut's lead to 18.",
+     "3504829": "Captain of the Week: Wirtz paid 20 points on your armband, keeping Anuj 11 behind.",
+     "2994764": "Aryamann outscored you by 4 points this week, leaving you 11 behind them.",
+     "1310155": "Thomas-Asante scored 13 after you benched him, a call that cost you dearly.",
+     "2784861": "Rocket of the Week, up 3 places to 8th, with Aditya Dharap just 1 behind.",
+     "3234443": "Wirtz's armband won you Captain of the Week, though Atharva Kshirsagar gained 6 on you.",
+     "5703947": "Tavernier's armband paid only 2 points, dropping you 2 places to 9th.",
+     "8893621": "The Doghouse with 21 points, the week's lowest, after falling 3 places to 11th.",
+     "748886": "Your 48 points, with Haaland's armband, lifted you 2 places to 12th.",
+     "1979363": "You outscored Atharva Singh by 13 points this week, holding 13th place.",
+     "5772383": "Down 2 places to 14th, with Muharemović's armband paying just 2 points.",
+     "4979869": "Benching Verbruggen backfired, as he scored 10 points while you watched.",
+     "7244060": "Your Evanilson armband paid just 4 points, while Haaland scored 8 on your bench.",
+     "5781412": "You outscored Sahil Phadnis by 11 points, though benching Mendy hurt.",
+     "4875847": "Wirtz's armband won you Captain of the Week, paying 20 points.",
+     "9004622": "Rushikesh outscored you by 16 points, leaving you in the Tin Pot spots.",
+     "10320954": "Outscoring Sahil Gore by 16 points lifted you 1 place to 23rd.",
+     "3188980": "Your Van Hecke armband scored nothing, and White scored 8 after you sold him."
+    },
+    "ts": "2026-12-03T22:04:53Z",
+    "gw": 13,
+    "moment": "gameweek_over",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:f:1-1",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "224457": 7,
+     "2784861": 8,
+     "5703947": 9,
+     "3234443": 9,
+     "8893621": 11,
+     "748886": 12,
+     "1979363": 13,
+     "5772383": 14,
+     "6519111": 15,
+     "4979869": 16,
+     "7244060": 17,
+     "5781412": 18,
+     "4875847": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "9004622": 22,
+     "10320954": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "3991082": 847,
+     "6543415": 829,
+     "8849458": 809,
+     "3504829": 789,
+     "2994764": 778,
+     "1310155": 752,
+     "224457": 746,
+     "2784861": 737,
+     "5703947": 736,
+     "3234443": 736,
+     "8893621": 726,
+     "748886": 725,
+     "1979363": 720,
+     "5772383": 716,
+     "6519111": 703,
+     "4979869": 692,
+     "7244060": 691,
+     "5781412": 687,
+     "4875847": 670,
+     "8824397": 632,
+     "5733897": 620,
+     "9004622": 603,
+     "10320954": 596,
+     "3188980": 583
+    },
+    "ga": {
+     "295": [
+      1,
+      0
+     ],
+     "586": [
+      0,
+      1
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "151": [
+      0,
+      1
+     ],
+     "155": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "423": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "445": [
+      0,
+      1
+     ],
+     "194": [
+      2,
+      0
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ],
+     "237": [
+      0,
+      1
+     ],
+     "249": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-03T22:04:53Z",
+    "v": 7,
+    "deadline": "2026-12-05T11:00:00Z"
+   },
+   {
     "headline": "Sukrut holds top spot as Haaland's armband stays level",
     "text": "**Sukrut** still leads **Aditya Dalal** at the top, with Haaland's armband worth **16 points** to both after he scored 8. Neither has any players left to play, so TOT v FUL, 1-1 at 71 minutes, decides it, with Aary's solo captain Van Hecke still waiting on a goal.",
     "you": {
@@ -16031,158 +16271,9 @@
      ]
     },
     "you_full_ts": "2026-12-03T20:10:21Z"
-   },
-   {
-    "headline": "Sukrut leads, Aditya Dalal chasing, 2 players still to come",
-    "text": "**Sukrut** still leads the table, while **Aditya Dalal** keeps chasing with both managers on 2 players still to play. Haaland has already played as the captain for both of them, worth 16 points on the armband, so nothing is decided yet.",
-    "you": {
-     "3991082": "3 managers benched Groß this gameweek, a call that has already played out for you.",
-     "6543415": "Mbeumo's assist, which you and Rushikesh sold this week, is worth 4 points to other managers.",
-     "3504829": "Wirtz, your differential captain, has scored 10 points, worth **20 points** on your armband.",
-     "2994764": "Aryamann is just ahead of you, with one player still to come for him while yours are done.",
-     "1310155": "Benching Thomas-Asante cost you when he scored, a call you will remember.",
-     "2784861": "Aditya Dharap is just behind you, with Van Hecke still to come for him.",
-     "3234443": "Atharva Kshirsagar is just ahead of you, and Van Hecke still to play could settle it.",
-     "5703947": "Tavernier's armband paid only 2 points, leaving you level with Aditya Dharap, who has Van Hecke still to come.",
-     "8893621": "Aarin is just behind you, and neither of you has a player left to play that can change it.",
-     "748886": "Pruthviraj is just ahead of you, and no one left to play can change that.",
-     "1979363": "3 managers benched Diop this gameweek, a call that has already played out.",
-     "5772383": "Muharemović, your differential captain, has scored 1 point, paying 2 points on your armband.",
-     "4979869": "Sahil Phadnis is just behind you, with one player still to come for you.",
-     "7244060": "Sudev is just ahead of you, with one player still to come for him.",
-     "5781412": "Only you in the league start Solanke, who is still to play, so he's your swing.",
-     "4875847": "Wirtz scored 10 points, paying 20 on your armband, which keeps you in the fight.",
-     "9004622": "Your Isak armband paid 4 points, a differential that did not lift you out of the Tin Pot spots.",
-     "10320954": "Your Mbeumo sale with Aditya Dalal stung, since his assist is worth 4 points to other managers.",
-     "3188980": "Van Hecke, your differential captain, is still to play when TOT v FUL kicks off."
-    },
-    "ts": "2026-12-03T17:00:00Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "1310155": 6,
-     "224457": 7,
-     "2784861": 8,
-     "5703947": 9,
-     "3234443": 9,
-     "8893621": 11,
-     "748886": 12,
-     "1979363": 13,
-     "5772383": 14,
-     "6519111": 15,
-     "4979869": 16,
-     "7244060": 17,
-     "5781412": 18,
-     "4875847": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "9004622": 22,
-     "10320954": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "3991082": 844,
-     "6543415": 826,
-     "8849458": 806,
-     "3504829": 789,
-     "2994764": 778,
-     "1310155": 752,
-     "224457": 746,
-     "2784861": 737,
-     "5703947": 736,
-     "3234443": 736,
-     "8893621": 726,
-     "748886": 725,
-     "1979363": 720,
-     "5772383": 716,
-     "6519111": 700,
-     "4979869": 692,
-     "7244060": 691,
-     "5781412": 687,
-     "4875847": 670,
-     "8824397": 631,
-     "5733897": 619,
-     "9004622": 603,
-     "10320954": 596,
-     "3188980": 583
-    },
-    "ga": {
-     "295": [
-      1,
-      0
-     ],
-     "586": [
-      0,
-      1
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "627": [
-      1,
-      0
-     ],
-     "151": [
-      0,
-      1
-     ],
-     "155": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "423": [
-      1,
-      0
-     ],
-     "427": [
-      0,
-      1
-     ],
-     "445": [
-      0,
-      1
-     ],
-     "194": [
-      2,
-      0
-     ],
-     "453": [
-      2,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ],
-     "237": [
-      0,
-      1
-     ],
-     "249": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-03T17:00:00Z",
-    "next": {
-     "ko": "2026-12-03T20:00:00Z",
-     "match": "TOT v FUL"
-    },
-    "buildup_for": 130
    }
   ],
-  "desk_last_ok": "2026-12-03T21:31:51Z",
+  "desk_last_ok": "2026-12-03T22:04:53Z",
   "desk_day": {
    "date": "2026-12-03",
    "ranks": {
@@ -16217,22 +16308,23 @@
    "12:t:3988d915093d": 1,
    "12:7": 2,
    "12:t:05f27c746ebb": 1,
-   "13:t:bf28cae8f094": 1
+   "13:t:bf28cae8f094": 1,
+   "13:7": 1
   },
   "plots_scores": {
-   "ts": "2026-12-03T07:25:18Z",
+   "ts": "2026-12-03T22:04:53Z",
    "gw": 13,
    "top": [
     [
      "bench:2784861",
      "bench curse",
-     113.7,
+     117.8,
      true
     ],
     [
      "hot:6543415",
      "hot streak",
-     103,
+     110,
      true
     ],
     [
@@ -16250,7 +16342,7 @@
     [
      "slump:3188980",
      "slump",
-     89,
+     96,
      true
     ],
     [
@@ -16278,32 +16370,33 @@
      false
     ],
     [
+     "award:rocket:2784861",
+     "repeat glory",
+     62,
+     false
+    ],
+    [
      "gold",
      "zone line",
      61,
      false
     ],
     [
-     "fall:5781412",
-     "fall",
-     56.0,
-     false
-    ],
-    [
-     "award:rocket:2784861",
-     "repeat glory",
-     54,
+     "tinpot",
+     "zone line",
+     53,
      false
     ]
    ]
   },
   "fact_gate": {
    "13": {
-    "checked": 425,
+    "checked": 452,
     "failed": 0,
     "why": []
    }
-  }
+  },
+  "plots_recheck": "13:n:60549cc33dbd"
  },
  "plot_log": {
   "hot:6543415": [
@@ -16324,9 +16417,9 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Streak Still Breathing Live",
-    "text": "Aditya Dalal's run above the league average stands at 9 weeks, and live they have 51 points in GW13 against an average of 41. The streak could reach 10 if the last 2 players deliver.",
-    "next": "2 players still to play. Does the streak hold?"
+    "title": "Streak Stretches to 10",
+    "text": "Aditya Dalal's run above the league average now stands at 10 weeks, after 54 points in GW13 followed 57 in GW12. The streak is still alive despite the bumps.",
+    "next": ""
    }
   ],
   "bench:2784861": [
@@ -16348,8 +16441,8 @@
     "gw": 13,
     "day": "2026-12-03",
     "title": "Bench Losses Keep Piling Up",
-    "text": "Atharva Kshirsagar has left 244 points on the bench this season, more than double the league average of 93. The team sheet is still the problem, and no fix has shown up yet.",
-    "next": "244 points on the bench, and counting."
+    "text": "Atharva Kshirsagar's bench losses have risen from 244 to 263 points since GW12, against a league average now of 103. The team sheet is still the story, and the bench keeps filling.",
+    "next": "263 points left out, and the team sheet is still wrong."
    }
   ],
   "underdog:3504829": [
@@ -16370,9 +16463,9 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Aryamann Holds 4th Live",
-    "text": "Aryamann sits 4th of 24 live, with no places moved so far this week and one player still to play. The climb from 20th in GW2 has covered 16 places, and 3rd is now one place away.",
-    "next": "One place from 3rd. Will the climb stall?"
+    "title": "Aryamann Holds 4th",
+    "text": "Aryamann stayed 4th of 24 this week, having climbed 16 places from 20th in GW2. The next rung up is 3rd, and the climb has not stalled yet.",
+    "next": "Can the climb continue past 4th?"
    }
   ],
   "chase:3234443": [
@@ -16389,8 +16482,8 @@
     "gw": 13,
     "day": "2026-12-03",
     "title": "Sukrut's Lead Narrows",
-    "text": "Sukrut leads Aditya Dalal 844 to 826 live, a gap of 18 that has shrunk from 22. Sukrut has topped the table for 5 weeks, and the lead has changed hands 5 times this season.",
-    "next": "Can Aditya Dalal turn 18 points into a lead?"
+    "text": "Sukrut leads Aditya Dalal 847 to 829, a gap of 18 that shrank from 22 last week. Sukrut has been top for 5 weeks in this run, and the lead has changed hands 5 times this season.",
+    "next": "18 points is the gap to watch next week."
    }
   ],
   "gold": [
@@ -16415,9 +16508,9 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Aary's Dip Goes On",
-    "text": "Aary has been below the league average for 7 weeks in a row, and live they have 34 points in GW13 against an average of 41. The slump is real, but GW13 is not finished yet.",
-    "next": "34 points so far. One player to go."
+    "title": "Aary's Slump Deepens",
+    "text": "Aary has now finished below the league average for 8 weeks in a row, with 34 points in GW13 after 44 in GW12. The slump has lasted since GW6 and shows no sign of breaking yet.",
+    "next": ""
    }
   ],
   "rivalry:1979363-2784861": [
@@ -16433,25 +16526,26 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Rivalry Flips Again",
-    "text": "Atharva Kshirsagar moved ahead of Arya live by 1 point, after Arya led by 20 at the end of GW12. The 2 have swapped places 6 times this season, and neither has held a clear grip for long.",
-    "next": "1 point between them. Who blinks first?"
+    "title": "Atharva Flips the Rivalry",
+    "text": "Arya led Atharva Kshirsagar by 20 points in GW12, but Atharva is now ahead by 1 in GW13. The pair have swapped places 6 times this season, so nothing is settled.",
+    "next": "If Arya closes the 1-point gap, expect swap number 7."
    }
   ]
  },
  "share": {
-  "key": "bdf2ad5d4e81",
-  "gw": 12,
+  "key": "203009df8462",
+  "gw": 13,
   "files": {
-   "week": "share/gw12-bdf2ad5d4e81-week.png",
-   "motw": "share/gw12-bdf2ad5d4e81-motw.png",
-   "captain": "share/gw12-bdf2ad5d4e81-captain.png",
-   "genius": "share/gw12-bdf2ad5d4e81-genius.png",
-   "bench": "share/gw12-bdf2ad5d4e81-bench.png",
-   "flop": "share/gw12-bdf2ad5d4e81-flop.png",
-   "gotaway": "share/gw12-bdf2ad5d4e81-gotaway.png",
-   "fall": "share/gw12-bdf2ad5d4e81-fall.png",
-   "spoon": "share/gw12-bdf2ad5d4e81-spoon.png"
+   "week": "share/gw13-203009df8462-week.png",
+   "motw": "share/gw13-203009df8462-motw.png",
+   "captain": "share/gw13-203009df8462-captain.png",
+   "genius": "share/gw13-203009df8462-genius.png",
+   "rocket": "share/gw13-203009df8462-rocket.png",
+   "bench": "share/gw13-203009df8462-bench.png",
+   "armband": "share/gw13-203009df8462-armband.png",
+   "gotaway": "share/gw13-203009df8462-gotaway.png",
+   "fall": "share/gw13-203009df8462-fall.png",
+   "spoon": "share/gw13-203009df8462-spoon.png"
   }
  },
  "moment_imgs": {
@@ -16482,11 +16576,6 @@
     "sig": "1cc5492171",
     "file": "share/live/gw13-p366-1cc5492171.png"
    },
-   "p334": {
-    "key": "d13:capflop:334",
-    "sig": "3ecb136820",
-    "file": "share/live/gw13-p334-3ecb136820.png"
-   },
    "p427": {
     "key": "d13:sold:427:0:1",
     "sig": "e6bb7da2dc",
@@ -16506,6 +16595,11 @@
     "key": "d13:capflop:79",
     "sig": "ef803abac2",
     "file": "share/live/gw13-p79-ef803abac2.png"
+   },
+   "p112": {
+    "key": "d13:capflop:112",
+    "sig": "7cd1833313",
+    "file": "share/live/gw13-p112-7cd1833313.png"
    }
   }
  },
@@ -18005,11 +18099,39 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-03T21:49:14Z",
-  "issues": [
-   "desk written from older totals (4 managers changed since)"
-  ],
-  "page": []
+  "ts": "2026-12-03T22:04:53Z",
+  "issues": [],
+  "page": [
+   "briefing for Aditya Dalal: \"Aditya Dalal, you are 22 behind Sukrut on 775 with Haaland as captain too.\" has a total of 775; Aditya Dalal / Sukrut are on 829, 847",
+   "briefing for Aditya Dalal: \"Aditya Dalal, you are 22 behind Sukrut on 775 with Haaland as captain too.\" has a gap of 22; the gaps between Aditya Dalal / Sukrut are 18",
+   "briefing for Prerana: \"You matched the 57-point week and sit 25 behind the leader while flying under the radar.\" has a gap of 25; the gaps between Prerana / Sukrut are 38",
+   "briefing for Aryamann: \"Aryamann, you hold 4th on 743 with Wirtz as captain.\" has a total of 743; Aryamann are on 789",
+   "briefing for Anuj: \"Anuj, you sit 5th on 736, 7 behind Aryamann, with Haaland as captain.\" has a total of 736; Anuj / Aryamann are on 778, 789",
+   "briefing for Anuj: \"Anuj, you sit 5th on 736, 7 behind Aryamann, with Haaland as captain.\" has a gap of 7; the gaps between Anuj / Aryamann are 11",
+   "briefing for Aryan: \"Aryan, you are 6th on 714 and captain Haaland, with Arya 6 behind.\" has a total of 714; Arya / Aryan are on 736, 752",
+   "briefing for Arya: \"Arya, you are 7th on 708 with Tavernier as captain, and Tavernier faces Brighton on Wednesday.\" has a total of 708; Arya are on 736",
+   "briefing for Pruthviraj: \"Pruthviraj, you are 8th on 705 with N.Jackson as captain, who plays Everton on Wednesday.\" has a total of 705; Pruthviraj are on 726",
+   "briefing for Kalash: \"Kalash, you are 9th on 698 and a ghost, so you are outside the crowd stats.\" has a total of 698; Kalash are on 746",
+   "briefing for Aditya Dharap: \"Aditya Dharap, you are 10th on 693 with Wirtz as captain, and you have only your wildcard left.\" has a total of 693; Aditya Dharap are on 736",
+   "briefing for Atharva Kshirsagar: \"Atharva Kshirsagar, you are 11th on 688 with Haaland as captain.\" has a total of 688; Atharva Kshirsagar are on 737",
+   "briefing for Atharva Singh: \"Atharva Singh, you are 12th on 687 with Muharemović as captain.\" has a total of 687; Atharva Singh are on 716",
+   "briefing for Atharva Singh: \"You are just 1 behind Atharva Kshirsagar, so a strong gameweek could move you up.\" has a gap of 1; the gaps between Atharva Kshirsagar / Atharva Singh are 21",
+   "briefing for Sujal: \"Sujal, you are 13th on 678 with Haaland as captain, and Aarin sits 1 behind.\" has a total of 678; Aarin / Sujal are on 720, 725",
+   "briefing for Aarin: \"Aarin, you are 14th on 677 with Haaland as captain, and Sujal is 1 ahead.\" has a total of 677; Aarin / Sujal are on 720, 725",
+   "briefing for Parth: \"Parth, you are 15th on 665 with Palmer as captain.\" has a total of 665; Parth are on 703",
+   "briefing for Nihar: \"Nihar, you are 18th on 637 with Haaland as captain and an Ice Cold tag.\" has a total of 637; Nihar are on 687",
+   "briefing for Pradnyesh: \"Pradnyesh, you are 19th on 624 with Wirtz as captain.\" has a total of 624; Pradnyesh are on 670",
+   "briefing for Shantanu: \"Shantanu, you are a ghost on 610 in 20th with Cherki as captain.\" has a total of 610; Shantanu are on 632",
+   "briefing for Omkar: \"Omkar, you are 21st on 587 as a ghost with Haaland as captain.\" has a total of 587; Omkar are on 620",
+   "briefing for Sahil Gore: \"Sahil Gore, you are 22nd on 569 with Isak as captain.\" has a total of 569; Sahil Gore are on 603",
+   "briefing for Aary: \"Aary, you are 23rd on 549 with Van Hecke as captain, and you have already taken a wildcard and free \" has a total of 549; Aary are on 583",
+   "briefing for Rushikesh: \"Rushikesh, you are bottom on 542 after a -4 hit, with Haaland as captain.\" has a total of 542; Rushikesh are on 596",
+   "briefing for Sukrut: \"Sukrut, you lead on 797 with Haaland as captain, and Aditya Dalal sits 22 back.\" has a total of 797; Aditya Dalal / Sukrut are on 829, 847",
+   "briefing for Sahil Phadnis: \"Sahil Phadnis, you are 16th on 652 with Evanilson as captain.\" has a total of 652; Sahil Phadnis are on 691",
+   "briefing for Sahil Phadnis: \"You are 11 ahead of Sudev, and your bench boost and triple captain remain.\" has a gap of 11; the gaps between Sahil Phadnis / Sudev are 1",
+   "briefing for Sudev: \"Sudev, you are 17th on 641 after a -4 hit, with N.Jackson as captain.\" has a total of 641; Sudev are on 692",
+   "storyline \"How high can Aryamann go?\": \"Aryamann stayed 4th of 24 this week, having climbed 16 places from 20th in GW2.\" has a week score of 24; Aryamann scored 46"
+  ]
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",
@@ -18088,6 +18210,11 @@
      "state": "blank",
      "pts": 0,
      "label": "Blanked · 0"
+    },
+    "grade": {
+     "result": "half right",
+     "pts": 0,
+     "what": "Calafiori got 0. Kalash still finished ahead of Atharva Singh."
     }
    },
    {
@@ -18119,6 +18246,11 @@
      "state": "neither",
      "pts": 8,
      "label": "Returned · 8"
+    },
+    "grade": {
+     "result": "didn't happen",
+     "pts": 8,
+     "what": "Haaland got 8."
     }
    },
    {
@@ -18150,6 +18282,11 @@
      "state": "blank",
      "pts": 0,
      "label": "Blanked · 0"
+    },
+    "grade": {
+     "result": "half right",
+     "pts": 0,
+     "what": "Konsa got 0. Aditya Dharap still finished ahead of Arya."
     }
    },
    {
@@ -18203,6 +18340,11 @@
      "state": "blank",
      "pts": 0,
      "label": "Blanked · 0"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 0,
+     "what": "Cherki got 0."
     }
    }
   ],
@@ -18231,12 +18373,20 @@
       "player": "Barry"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Kinsky"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Barry": 5,
+      "Kinsky": 3
+     },
+     "rank": 1
+    }
    },
    "3504829": {
     "els": [
@@ -18265,7 +18415,15 @@
       "label": "Quiet · 3",
       "player": "Hall"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Szoboszlai": 2,
+      "Hall": 3
+     },
+     "rank": 4
+    }
    },
    "5703947": {
     "els": [
@@ -18296,7 +18454,15 @@
       "label": "Blanked · 2",
       "player": "Ødegaard"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Muharemović": 1,
+      "Ødegaard": 2
+     },
+     "rank": 9
+    }
    },
    "8893621": {
     "els": [
@@ -18327,7 +18493,15 @@
       "label": "Blanked · 2",
       "player": "Ajer"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Szoboszlai": 2,
+      "Ajer": 2
+     },
+     "rank": 11
+    }
    },
    "3234443": {
     "els": [
@@ -18356,7 +18530,15 @@
       "label": "Blanked · 2",
       "player": "Manzambi"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Jacquet": 4,
+      "Manzambi": 2
+     },
+     "rank": 9
+    }
    },
    "2784861": {
     "els": [
@@ -18385,7 +18567,15 @@
       "label": "Returned · 8",
       "player": "Gvardiol"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Verbruggen": 10,
+      "Gvardiol": 8
+     },
+     "rank": 8
+    }
    },
    "5772383": {
     "els": [
@@ -18414,7 +18604,15 @@
       "label": "Blanked · 2",
       "player": "Gabriel"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Muharemović": 1,
+      "Gabriel": 2
+     },
+     "rank": 14
+    }
    },
    "748886": {
     "els": [
@@ -18443,7 +18641,15 @@
       "label": "Blanked · 2",
       "player": "Isak"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Hill": 8,
+      "Isak": 2
+     },
+     "rank": 12
+    }
    },
    "7244060": {
     "els": [
@@ -18464,7 +18670,14 @@
       "label": "Hauled · 10",
       "player": "Verbruggen"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Verbruggen": 10
+     },
+     "rank": 17
+    }
    },
    "4979869": {
     "els": [
@@ -18495,7 +18708,15 @@
       "label": "Returned · 8",
       "player": "Hill"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "McBurnie": 6,
+      "Hill": 8
+     },
+     "rank": 16
+    }
    },
    "4875847": {
     "els": [
@@ -18526,7 +18747,15 @@
       "label": "Quiet · 3",
       "player": "Tzolakis"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Calvert-Lewin": 2,
+      "Tzolakis": 3
+     },
+     "rank": 19
+    }
    },
    "9004622": {
     "els": [
@@ -18557,7 +18786,15 @@
       "label": "Blanked · 2",
       "player": "M.Sangaré"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Isak": 2,
+      "M.Sangaré": 2
+     },
+     "rank": 22
+    }
    },
    "3188980": {
     "els": [
@@ -18588,7 +18825,15 @@
       "label": "Blanked · 0",
       "player": "Cherki"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Thiaw": 5,
+      "Cherki": 0
+     },
+     "rank": 24
+    }
    }
   },
   "rivals": {
@@ -18608,7 +18853,13 @@
       "label": "Blanked · 1",
       "player": "Tavernier"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Tavernier": 1
+     }
+    }
    },
    "5703947": {
     "rival": 8893621,
@@ -18626,7 +18877,13 @@
       "label": "Blanked · 2",
       "player": "N.Jackson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "N.Jackson": 2
+     }
+    }
    },
    "224457": {
     "rival": 3234443,
@@ -18644,7 +18901,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "2784861": {
     "rival": 5772383,
@@ -18662,7 +18925,13 @@
       "label": "Blanked · 1",
       "player": "Muharemović"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Muharemović": 1
+     }
+    }
    },
    "1979363": {
     "rival": 748886,
@@ -18680,7 +18949,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "called it",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "6519111": {
     "rival": 7244060,
@@ -18698,7 +18973,13 @@
       "label": "Blanked · 2",
       "player": "Evanilson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Evanilson": 2
+     }
+    }
    },
    "7244060": {
     "rival": 4979869,
@@ -18724,7 +19005,14 @@
       "label": "Returned · 8",
       "player": "Hill"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "McBurnie": 6,
+      "Hill": 8
+     }
+    }
    },
    "5781412": {
     "rival": 4875847,
@@ -18742,7 +19030,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "5733897": {
     "rival": 9004622,
@@ -18768,7 +19062,14 @@
       "label": "Blanked · 1",
       "player": "Tavernier"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Isak": 2,
+      "Tavernier": 1
+     }
+    }
    },
    "9004622": {
     "rival": 3188980,
@@ -18781,12 +19082,18 @@
     "text": "Aary's dream week: if Van Hecke hauls, Aary could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Van Hecke"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Van Hecke": 0
+     }
+    }
    },
    "3188980": {
     "rival": 10320954,
@@ -18804,11 +19111,19 @@
       "label": "Returned · 8",
       "player": "Haaland"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Haaland": 8
+     }
+    }
    }
   },
   "midweek": false,
-  "ts": "2026-12-01T19:05:30Z"
+  "ts": "2026-12-01T19:05:30Z",
+  "called": 1,
+  "graded": 4
  },
  "league_card": {
   "file": "share/card/league-c38c4526ce.jpg"

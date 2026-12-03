@@ -9554,6 +9554,81 @@
     "name": "Tom Jeffries",
     "stat": "19 pts"
    }
+  ],
+  "13": [
+   {
+    "key": "motw",
+    "title": "Manager of the Week",
+    "who": [
+     467107
+    ],
+    "name": "James",
+    "stat": "64 pts"
+   },
+   {
+    "key": "captain",
+    "title": "Captain of the Week",
+    "who": [
+     1920699,
+     8678175
+    ],
+    "name": "Ade and Alex Green",
+    "stat": "20 pts"
+   },
+   {
+    "key": "rocket",
+    "title": "Rocket",
+    "who": [
+     4933906
+    ],
+    "name": "Tom Preston",
+    "stat": "Up 2"
+   },
+   {
+    "key": "bench",
+    "title": "Bench Disaster",
+    "who": [
+     3686348
+    ],
+    "name": "Barnaby",
+    "stat": "21 pts on the bench"
+   },
+   {
+    "key": "armband",
+    "title": "Armband Agony",
+    "who": [
+     3686348
+    ],
+    "name": "Barnaby",
+    "stat": "2 pts"
+   },
+   {
+    "key": "flop",
+    "title": "Transfer Flop",
+    "who": [
+     4015596
+    ],
+    "name": "Stewart",
+    "stat": "0 pts from the new signing"
+   },
+   {
+    "key": "fall",
+    "title": "Free Fall",
+    "who": [
+     7066228
+    ],
+    "name": "Ryan",
+    "stat": "Down 3"
+   },
+   {
+    "key": "spoon",
+    "title": "The Doghouse",
+    "who": [
+     4015596
+    ],
+    "name": "Stewart",
+    "stat": "30 pts"
+   }
   ]
  },
  "awards_full": [
@@ -9567,7 +9642,8 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
  "stories": [
   {
@@ -10918,7 +10994,7 @@
     1,
     0,
     0,
-    24,
+    26,
     0,
     0,
     0
@@ -10929,7 +11005,7 @@
     1,
     0,
     0,
-    17,
+    19,
     0,
     0,
     0
@@ -11644,7 +11720,7 @@
     3,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -11666,7 +11742,7 @@
     1,
     0,
     0,
-    15,
+    17,
     0,
     0,
     0
@@ -11696,10 +11772,10 @@
    "250": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -11756,30 +11832,9 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-03T21:48:52Z",
+ "updated": "2026-12-03T22:00:12Z",
  "ai": {
-  "briefings": {
-   "1697954": "You are 2nd, 1 point behind Jack, after Isak blanked. Watch whether Jack's lead holds and keep an eye on your Free Hit.",
-   "4933906": "You are 3rd on 791 after a 68-point week that was carried by Haaland's armband. Watch whether Fraser's gap stays at 5 points.",
-   "422906": "You are 4th on 785, 6 behind Tom Preston. You played your Free Hit this week, so watch whether it pays off in the next gameweek.",
-   "592236": "You are 5th on 740 after a 53-point week, with 23 points on the bench. Andrew is 45 ahead, while Barnaby is 8 behind, so guard that gap.",
-   "3686348": "You are 6th on 732 after a 54-point week, with Tavernier's armband worth 20. Watch whether Hector stays within reach.",
-   "467107": "You are 7th on 726 after a 41-point week that left 29 on the bench. Watch the chase from Barnaby and keep an eye on your chips.",
-   "4323427": "You are 8th on 705. Haaland's armband was yours, but your captain was Haaland and you are inactive, so watch your 21 points gap to James.",
-   "8560172": "You are 9th on 700 after a 57-point week. Joe is 5 ahead and Alex Green is 19 behind, so keep an eye on your chip plans.",
-   "3692278": "You are 12th on 678, level with Alex Whichelo. Watch the threat from Arsh and whether your Risk Taker style keeps paying.",
-   "1934269": "You are 13th on 662 after a 61-point week. Watch Henry's 6-point gap and whether Haaland's armband keeps you in the chase.",
-   "2283156": "You are 14th on 656. Watch Arsh's 6-point gap and whether Calvert-Lewin keeps you in the hunt.",
-   "3138956": "You are 15th on 642 after a 41-point week that left De Cuyper's 2 points a disappointment. Watch Ryan's 15-point gap.",
-   "7066228": "You are 16th on 627 with a 45-point week and no bench points. Watch Scott's gap and Tom South's chase.",
-   "308209": "You are 17th on 621 after a 58-point week and a Wildcard. Watch Ryan's 6-point gap and Ade's 10-point gap.",
-   "8678175": "You are 18th on 611 after a 46-point week. Watch Tom South's 10-point gap and Cameron's 3-point chase.",
-   "6848931": "You are 19th on 608 after a 45-point week. Watch Ade's 3-point gap and Stewart's 5-point chase.",
-   "4015596": "You are 20th on 603 after a 27-point week that dropped you into Tin Pot trouble. Watch Tom Jeffries's 12-point gap.",
-   "3853476": "You are 21st on 591 with a 39-point week. Watch Stewart's 12-point gap and Ben's 1-point chase.",
-   "3904109": "You are 22nd on 590, 1 behind Tom Jeffries. Watch the Tin Pot race and whether Haaland's armband keeps paying.",
-   "1322362": "You sit top on 797, just 1 point ahead of Fraser. Watch Fraser's move and whether Isak's blank changes your captaincy next time."
-  },
+  "briefings": {},
   "key": "13:live",
   "ts": "2026-12-02T22:31:26Z",
   "usage": {
@@ -11794,14 +11849,14 @@
     "plots": 3
    },
    "13": {
-    "in": 995784,
-    "out": 205838,
-    "calls": 93,
+    "in": 1023390,
+    "out": 214298,
+    "calls": 97,
     "refreshes": 13,
-    "desks": 32,
-    "desk_in": 570029,
-    "desk_out": 166809,
-    "plots": 4
+    "desks": 33,
+    "desk_in": 592880,
+    "desk_out": 172336,
+    "plots": 5
    }
   },
   "verdict_tries": {
@@ -11809,9 +11864,132 @@
    "12:7": 3,
    "12:t:804cf30d6176": 1,
    "12:t:9f152e837425": 1,
-   "13:t:1f48eb0abb64": 1
+   "13:t:1f48eb0abb64": 1,
+   "13:7": 1
   },
   "desks": [
+   {
+    "headline": "Tom Preston takes top spot as James wins the week",
+    "text": "**Tom Preston** took top spot with 59 points, passing Jack, and now leads **Fraser** by 9. James won the week with 64 points, a Manager of the Week haul. We said Van Hecke could decide it, and he got 0 while Tom Preston finished top.",
+    "you": {
+     "4933906": "Top of the league for the first time this season, thanks to Haaland's 16-point armband.",
+     "1697954": "Tom Preston outscored you by 14 this week, leaving you 9 behind him at the top.",
+     "1322362": "Tom Preston passed you for 1st, leaving you 15 behind the leader now.",
+     "592236": "James outscored you by 9 this week, the rival battle that cost you most.",
+     "467107": "Manager of the Week with 64 points, the best score of the gameweek.",
+     "3686348": "21 points sat on your bench, the wrong 11 picked on your watch.",
+     "1920699": "Wirtz's armband gave you 20 points, the best captain pick of the week.",
+     "1218410": "Joe is 3 above you now, after you cut 24 points off him this week.",
+     "3692278": "Alex Whichelo outscored you by 8 this week, the gap that matters now.",
+     "2283156": "Arsh outscored you by 9 this week, a rival fight you lost.",
+     "3138956": "You outscored Henry by 6 this week, your best rival win of the gameweek.",
+     "308209": "Ade outscored you by 4 this week, the closest rival battle of your gameweek.",
+     "8678175": "Your Wirtz armband won Captain of the Week, leaving Cameron just 1 behind.",
+     "3853476": "You outscored Ryan by 24 this week, your biggest rival win.",
+     "3904109": "You outscored Stewart by 17 this week, a big win in the Tin Pot fight."
+    },
+    "ts": "2026-12-03T22:00:12Z",
+    "gw": 13,
+    "moment": "gameweek_over",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:f:1-1",
+    "ranks": {
+     "4933906": 1,
+     "1697954": 2,
+     "1322362": 3,
+     "422906": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 7,
+     "8560172": 8,
+     "4323427": 9,
+     "1920699": 9,
+     "1218410": 11,
+     "3692278": 12,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "308209": 16,
+     "8678175": 17,
+     "6848931": 18,
+     "7066228": 19,
+     "3853476": 20,
+     "3904109": 21,
+     "4015596": 22
+    },
+    "totals": {
+     "4933906": 850,
+     "1697954": 841,
+     "1322362": 835,
+     "422906": 832,
+     "592236": 795,
+     "467107": 790,
+     "3686348": 766,
+     "8560172": 745,
+     "4323427": 740,
+     "1920699": 740,
+     "1218410": 737,
+     "3692278": 729,
+     "1934269": 707,
+     "2283156": 692,
+     "3138956": 684,
+     "308209": 662,
+     "8678175": 656,
+     "6848931": 655,
+     "7066228": 654,
+     "3853476": 642,
+     "3904109": 637,
+     "4015596": 633
+    },
+    "ga": {
+     "32": [
+      0,
+      1
+     ],
+     "553": [
+      1,
+      0
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ],
+     "237": [
+      0,
+      1
+     ],
+     "249": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-03T22:00:12Z",
+    "v": 7,
+    "deadline": "2026-12-05T11:00:00Z"
+   },
    {
     "headline": "Tom Preston leads as TOT v FUL levels at 1-1",
     "text": "**Tom Preston** still leads with **Haaland's armband** worth **16 points**, but TOT v FUL is level at 1-1 and Fraser needs Tottenham's players to rescue his blanking Isak. Van Hecke, started by 6 managers, is still waiting for his first points.",
@@ -12296,133 +12474,6 @@
      ]
     },
     "you_full_ts": "2026-12-03T20:07:53Z"
-   },
-   {
-    "headline": "Tom Preston leads as Fraser's hopes rest on Van Hecke",
-    "text": "Tom Preston holds **top spot** with Haaland's armband already banked, and Fraser's hopes rest on **Van Hecke**, owned by him alone, when TOT v FUL kicks off. Fraser needs his lone remaining player to deliver, while Jack and Andrew have Kinsky and Robertson still to come in the Gold fight.",
-    "you": {
-     "4933906": "Your Haaland armband is worth 16 points, so the top spot is yours to defend when TOT v FUL kicks off.",
-     "1697954": "Van Hecke is yours alone and still to play when TOT v FUL kicks off.",
-     "1322362": "Isak only managed 2 points for you, a captain-sized disappointment with one player still to play.",
-     "422906": "Your 2 players still to play, Kinsky and Robertson, are the hopes for your Gold spot.",
-     "592236": "Your Haaland armband paid 16 points, and no players of yours are left to play.",
-     "467107": "Mbeumo set up a goal after you and Scott benched him, a costly call.",
-     "3686348": "Your solo captain Tavernier managed just 1 point, worth 2 with the armband.",
-     "1920699": "Wirtz's armband paid 20 points, while Joe is level with you in a close battle.",
-     "1218410": "Barnes, your Wildcard signing, scored 15 points for NEWC v MUN.",
-     "3692278": "Wirtz, bought by 3 of you this week, scored 10 points.",
-     "2283156": "Your captain Palmer scored 2 points, giving the armband 4 points.",
-     "3138956": "Palmer, your captain, scored 2 points, giving the armband 4 points.",
-     "308209": "Only you start Dubravka, who is still to play when TOT v FUL kicks off.",
-     "8678175": "Kinsky, one of your starters, is still to play when TOT v FUL kicks off.",
-     "3853476": "Evanilson's armband only gave 4 points, a flop for you.",
-     "3904109": "Your Haaland armband paid 16 points for you this week.",
-     "4015596": "Your Triple Captain on Isak scored 2 points, worth just 6."
-    },
-    "ts": "2026-12-03T16:57:57Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:n:0-0",
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "592236": 5,
-     "467107": 6,
-     "3686348": 7,
-     "8560172": 8,
-     "4323427": 9,
-     "1920699": 9,
-     "1218410": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "6848931": 17,
-     "7066228": 18,
-     "8678175": 19,
-     "3853476": 20,
-     "3904109": 21,
-     "4015596": 22
-    },
-    "totals": {
-     "4933906": 850,
-     "1697954": 841,
-     "1322362": 832,
-     "422906": 828,
-     "592236": 795,
-     "467107": 790,
-     "3686348": 766,
-     "8560172": 745,
-     "4323427": 740,
-     "1920699": 740,
-     "1218410": 736,
-     "3692278": 729,
-     "1934269": 704,
-     "2283156": 692,
-     "3138956": 684,
-     "308209": 662,
-     "6848931": 655,
-     "7066228": 654,
-     "8678175": 653,
-     "3853476": 642,
-     "3904109": 637,
-     "4015596": 633
-    },
-    "ga": {
-     "32": [
-      0,
-      1
-     ],
-     "553": [
-      1,
-      0
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "627": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "427": [
-      0,
-      1
-     ],
-     "453": [
-      2,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ],
-     "237": [
-      0,
-      1
-     ],
-     "249": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-03T16:57:57Z",
-    "next": {
-     "ko": "2026-12-03T20:00:00Z",
-     "match": "TOT v FUL"
-    },
-    "buildup_for": 130
    }
   ],
   "desk_day": {
@@ -12452,7 +12503,7 @@
     "4015596": 22
    }
   },
-  "desk_last_ok": "2026-12-03T21:29:36Z",
+  "desk_last_ok": "2026-12-03T22:00:12Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -12463,8 +12514,8 @@
     "id": "title",
     "title": "Tom Preston Seizes Top",
     "status": "Twist",
-    "text": "Tom Preston moved 9 ahead of Fraser live in GW13, 850 to 841, after Fraser led by 5 at GW12. Jack sits third, 18 behind the leader, and the lead has changed hands 8 times this season.",
-    "next": "Does Tom Preston's lead survive the final whistle?",
+    "text": "Tom Preston has moved 9 ahead of Fraser, 850 to 841, after Jack's one-week lead in GW12. Jack sits 15 behind the leader in third, with the lead having changed hands 8 times this season.",
+    "next": "9 points. Can Fraser respond?",
     "who": [
      4933906,
      1697954
@@ -12472,7 +12523,7 @@
     "kind": "title race",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T07:24:28Z",
+    "ts": "2026-12-03T22:00:12Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -12499,8 +12550,8 @@
     "id": "chase:1920699",
     "title": "Green Draws Level",
     "status": "Heating up",
-    "text": "Alex Green has cut Joe's lead from 54 in GW10 to 41, then 24, and is now level with him live in GW13. The chase has narrowed every week so far.",
-    "next": "If Alex Green edges ahead, the chase flips for the first time.",
+    "text": "Alex Green has closed a 54-point gap on Joe from GW10 to GW13, and the pair are now level. The chase has shifted from a long deficit to a dead heat.",
+    "next": "Will Joe's lead survive another week?",
     "who": [
      1920699,
      4323427
@@ -12508,7 +12559,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T07:24:28Z",
+    "ts": "2026-12-03T22:00:12Z",
     "question": "Can Alex Green catch Joe?",
     "line": [
      [
@@ -12533,10 +12584,10 @@
    },
    {
     "id": "underdog:1697954",
-    "title": "Fraser's Climb Continues",
+    "title": "Fraser's Long Climb",
     "status": "Building",
-    "text": "Fraser sits 2nd live in GW13 with no places moved yet this week, after climbing 18 places from 20th in GW1. He held first for 3 weeks in GW9 to GW11 before slipping.",
-    "next": "One player still to play.",
+    "text": "Fraser has risen 18 places from 20th in GW1 to 2nd of 22. He held first from GW9 to GW11 before slipping to second in GW13.",
+    "next": "",
     "low": [
      20,
      "GW1"
@@ -12547,7 +12598,7 @@
     "kind": "underdog",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T07:24:28Z",
+    "ts": "2026-12-03T22:00:12Z",
     "question": "How high can Fraser go?",
     "line": [
      [
@@ -12571,7 +12622,7 @@
       "1st"
      ],
      [
-      "GW12",
+      "GW13",
       "2nd"
      ]
     ],
@@ -12579,50 +12630,11 @@
     "streak": null
    },
    {
-    "id": "hot:1322362",
-    "title": "Jack's Streak in Danger",
-    "status": "Heating up",
-    "text": "Jack has 35 points live in GW13 against a league average of 47 so far, with one player still to play. His run of 6 weeks in a row above average now depends on that final score.",
-    "next": "Can that last player rescue Jack's streak?",
-    "who": [
-     1322362
-    ],
-    "kind": "hot streak",
-    "episode": 2,
-    "gw": 13,
-    "ts": "2026-12-03T07:24:28Z",
-    "question": "How long can Jack stay hot?",
-    "line": [
-     [
-      "GW8",
-      "56 pts"
-     ],
-     [
-      "GW9",
-      "55 pts"
-     ],
-     [
-      "GW10",
-      "67 pts"
-     ],
-     [
-      "GW11",
-      "37 pts"
-     ],
-     [
-      "GW12",
-      "62 pts"
-     ]
-    ],
-    "since": 12,
-    "streak": 6
-   },
-   {
     "id": "rivalry:1218410-3692278",
-    "title": "Alex Whichelo Pulls Clear",
+    "title": "Alex Pulls Clear",
     "status": "Twist",
-    "text": "Alex Whichelo is 7 ahead of Dan live in GW13, after the pair were level at GW12. They have swapped places 6 times this season, so this lead may not last.",
-    "next": "",
+    "text": "Alex Whichelo has moved 8 ahead of Dan after the pair were level in GW12. They have swapped places 6 times this season, so the lead has never stayed put for long.",
+    "next": "Can Dan answer before the gap grows?",
     "who": [
      1218410,
      3692278
@@ -12630,7 +12642,7 @@
     "kind": "rivalry",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T07:24:28Z",
+    "ts": "2026-12-03T22:00:12Z",
     "question": "Alex Whichelo v Dan: who blinks first?",
     "line": [
      [
@@ -12647,7 +12659,7 @@
      ],
      [
       "GW13",
-      "Alex +7"
+      "Alex +8"
      ]
     ],
     "since": 12,
@@ -12655,46 +12667,46 @@
    },
    {
     "id": "tinpot",
-    "title": "Ryan Eyes Escape",
+    "title": "Cameron Waits Above",
     "status": "Building",
-    "text": "Ryan sits first in the Tin Pot spots, just 1 behind Cameron in the last safe place. Tom South has been in the zone more than anyone this season, spending 11 of 13 weeks there.",
-    "next": "11 of 13 weeks in the zone. Who gets out first?",
+    "text": "Ade is the last safe spot, with Cameron first in the Tin Pot zone just 1 place below. Tom South has spent 11 of 13 weeks in the zone, the most of anyone.",
+    "next": "11 of 13 weeks. Can Tom South finally escape?",
     "who": [
+     8678175,
      6848931,
-     7066228,
      308209
     ],
     "kind": "zone line",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T07:24:28Z",
+    "ts": "2026-12-03T22:00:12Z",
     "question": "Who escapes the Tin Pot spots?",
     "line": [
      [
       "GW10",
-      "Ryan +20"
+      "Cameron +16"
      ],
      [
       "GW11",
-      "Ryan +19"
+      "Ade +2"
      ],
      [
       "GW12",
-      "Ryan +19"
+      "Ade +3"
      ],
      [
       "GW13",
-      "Cameron +1"
+      "Ade +1"
      ]
     ],
     "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-03T07:24:28Z",
+  "plots_ts": "2026-12-03T22:00:12Z",
   "plots_key": "13:live",
   "plots_v": 10,
-  "plots_sig": "1f48eb0abb64",
+  "plots_sig": "cf592b00e53a",
   "column": {
    "headline": "Jack holds on by a point as Tom Preston's Haaland armband rolls on",
    "text": "Jack took top spot with 62 and sits 1 point clear of Fraser, who finished 50 on the night. Tom Preston was the week's standout with 68, carried by Haaland's armband, which returned 18 for him and lifted him to 3rd. The Haaland story keeps running: 9 managers captained him and returned 9 points, while 6 rebels ignored the armband altogether. Isak blanked as captain for Jack and Fraser, a reminder that armbands can backfire. Stewart's 27 dropped him into the Tin Pot spots, with Tom Jeffries just 12 back.",
@@ -12759,7 +12771,8 @@
   ],
   "plots_sig_tries": {
    "804cf30d6176": 1,
-   "9f152e837425": 1
+   "9f152e837425": 1,
+   "cf592b00e53a": 1
   },
   "gaffer_draft": {
    "gw": 12,
@@ -14278,7 +14291,7 @@
    "gw": 12
   },
   "plots_scores": {
-   "ts": "2026-12-03T07:24:28Z",
+   "ts": "2026-12-03T22:00:12Z",
    "gw": 13,
    "top": [
     [
@@ -14300,12 +14313,6 @@
      true
     ],
     [
-     "hot:1322362",
-     "hot streak",
-     82,
-     true
-    ],
-    [
      "rivalry:1218410-3692278",
      "rivalry",
      78,
@@ -14318,10 +14325,10 @@
      true
     ],
     [
-     "bench:592236",
-     "bench curse",
-     63.2,
-     false
+     "award:spoon:4015596",
+     "repeat shame",
+     70,
+     true
     ],
     [
      "award:motw:4933906",
@@ -14330,9 +14337,15 @@
      false
     ],
     [
-     "award:spoon:4015596",
-     "repeat shame",
-     61,
+     "bench:592236",
+     "bench curse",
+     60.6,
+     false
+    ],
+    [
+     "hot:4933906",
+     "hot streak",
+     60,
      false
     ],
     [
@@ -14342,14 +14355,14 @@
      false
     ],
     [
-     "slump:467107",
+     "slump:2283156",
      "slump",
      53,
      false
     ],
     [
-     "fall:3904109",
-     "fall",
+     "rise:4933906",
+     "rise",
      50.0,
      false
     ]
@@ -14357,9 +14370,10 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 405,
-    "failed": 8,
+    "checked": 427,
+    "failed": 9,
     "why": [
+     "you:422906: true: Andrew is 3 behind of Jack, not 9 off",
      "you:4015596: true: Triple Captain named but Tom Jeffries didn't play it this week",
      "you:4015596: true: Triple Captain named but Ben didn't play it this week",
      "you:422906: true: Tom Preston has 6 players still to play, not one",
@@ -14385,8 +14399,8 @@
     "gw": 13,
     "day": "2026-12-03",
     "title": "Tom Preston Seizes Top",
-    "text": "Tom Preston moved 9 ahead of Fraser live in GW13, 850 to 841, after Fraser led by 5 at GW12. Jack sits third, 18 behind the leader, and the lead has changed hands 8 times this season.",
-    "next": "Does Tom Preston's lead survive the final whistle?"
+    "text": "Tom Preston has moved 9 ahead of Fraser, 850 to 841, after Jack's one-week lead in GW12. Jack sits 15 behind the leader in third, with the lead having changed hands 8 times this season.",
+    "next": "9 points. Can Fraser respond?"
    }
   ],
   "underdog:1697954": [
@@ -14400,9 +14414,9 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Fraser's Climb Continues",
-    "text": "Fraser sits 2nd live in GW13 with no places moved yet this week, after climbing 18 places from 20th in GW1. He held first for 3 weeks in GW9 to GW11 before slipping.",
-    "next": "One player still to play."
+    "title": "Fraser's Long Climb",
+    "text": "Fraser has risen 18 places from 20th in GW1 to 2nd of 22. He held first from GW9 to GW11 before slipping to second in GW13.",
+    "next": ""
    }
   ],
   "chase:4933906": [
@@ -14457,18 +14471,18 @@
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Alex Whichelo Pulls Clear",
-    "text": "Alex Whichelo is 7 ahead of Dan live in GW13, after the pair were level at GW12. They have swapped places 6 times this season, so this lead may not last.",
-    "next": ""
+    "title": "Alex Pulls Clear",
+    "text": "Alex Whichelo has moved 8 ahead of Dan after the pair were level in GW12. They have swapped places 6 times this season, so the lead has never stayed put for long.",
+    "next": "Can Dan answer before the gap grows?"
    }
   ],
   "tinpot": [
    {
     "gw": 13,
     "day": "2026-12-03",
-    "title": "Ryan Eyes Escape",
-    "text": "Ryan sits first in the Tin Pot spots, just 1 behind Cameron in the last safe place. Tom South has been in the zone more than anyone this season, spending 11 of 13 weeks there.",
-    "next": "11 of 13 weeks in the zone. Who gets out first?"
+    "title": "Cameron Waits Above",
+    "text": "Ade is the last safe spot, with Cameron first in the Tin Pot zone just 1 place below. Tom South has spent 11 of 13 weeks in the zone, the most of anyone.",
+    "next": "11 of 13 weeks. Can Tom South finally escape?"
    }
   ],
   "chase:1920699": [
@@ -14476,24 +14490,24 @@
     "gw": 13,
     "day": "2026-12-03",
     "title": "Green Draws Level",
-    "text": "Alex Green has cut Joe's lead from 54 in GW10 to 41, then 24, and is now level with him live in GW13. The chase has narrowed every week so far.",
-    "next": "If Alex Green edges ahead, the chase flips for the first time."
+    "text": "Alex Green has closed a 54-point gap on Joe from GW10 to GW13, and the pair are now level. The chase has shifted from a long deficit to a dead heat.",
+    "next": "Will Joe's lead survive another week?"
    }
   ]
  },
  "share": {
-  "key": "e756bacdb00d",
-  "gw": 12,
+  "key": "f4d8b38b91ca",
+  "gw": 13,
   "files": {
-   "week": "share/gw12-e756bacdb00d-week.png",
-   "motw": "share/gw12-e756bacdb00d-motw.png",
-   "captain": "share/gw12-e756bacdb00d-captain.png",
-   "genius": "share/gw12-e756bacdb00d-genius.png",
-   "rocket": "share/gw12-e756bacdb00d-rocket.png",
-   "bench": "share/gw12-e756bacdb00d-bench.png",
-   "gotaway": "share/gw12-e756bacdb00d-gotaway.png",
-   "fall": "share/gw12-e756bacdb00d-fall.png",
-   "spoon": "share/gw12-e756bacdb00d-spoon.png"
+   "week": "share/gw13-f4d8b38b91ca-week.png",
+   "motw": "share/gw13-f4d8b38b91ca-motw.png",
+   "captain": "share/gw13-f4d8b38b91ca-captain.png",
+   "rocket": "share/gw13-f4d8b38b91ca-rocket.png",
+   "bench": "share/gw13-f4d8b38b91ca-bench.png",
+   "armband": "share/gw13-f4d8b38b91ca-armband.png",
+   "flop": "share/gw13-f4d8b38b91ca-flop.png",
+   "fall": "share/gw13-f4d8b38b91ca-fall.png",
+   "spoon": "share/gw13-f4d8b38b91ca-spoon.png"
   }
  },
  "moment_imgs": {
@@ -15294,11 +15308,33 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-03T21:48:52Z",
-  "issues": [
-   "desk written from older totals (5 managers changed since)"
-  ],
-  "page": []
+  "ts": "2026-12-03T22:00:12Z",
+  "issues": [],
+  "page": [
+   "briefing for Fraser: \"You are 2nd, 1 point behind Jack, after Isak blanked.\" has a gap of 1; the gaps between Fraser / Jack are 6",
+   "briefing for Tom Preston: \"You are 3rd on 791 after a 68-point week that was carried by Haaland's armband.\" has a total of 791; Tom Preston are on 850",
+   "briefing for Andrew: \"You are 4th on 785, 6 behind Tom Preston.\" has a total of 785; Andrew / Tom Preston are on 832, 850",
+   "briefing for Andrew: \"You are 4th on 785, 6 behind Tom Preston.\" has a gap of 6; the gaps between Andrew / Tom Preston are 18",
+   "briefing for Hector: \"You are 5th on 740 after a 53-point week, with 23 points on the bench.\" has a total of 740; Hector are on 795",
+   "briefing for Barnaby: \"You are 6th on 732 after a 54-point week, with Tavernier's armband worth 20.\" has a total of 732; Barnaby are on 766",
+   "briefing for James: \"You are 7th on 726 after a 41-point week that left 29 on the bench.\" has a total of 726; James are on 790",
+   "briefing for Joe: \"You are 8th on 705.\" has a total of 705; Joe are on 740",
+   "briefing for Sam: \"You are 9th on 700 after a 57-point week.\" has a total of 700; Sam are on 745",
+   "briefing for Dan: \"You are 12th on 678, level with Alex Whichelo.\" has a total of 678; Alex Whichelo / Dan are on 729, 737",
+   "briefing for Arsh: \"You are 13th on 662 after a 61-point week.\" has a total of 662; Arsh are on 707",
+   "briefing for Henry: \"You are 14th on 656.\" has a total of 656; Henry are on 692",
+   "briefing for Scott: \"You are 15th on 642 after a 41-point week that left De Cuyper's 2 points a disappointment.\" has a total of 642; Scott are on 684",
+   "briefing for Ryan: \"You are 16th on 627 with a 45-point week and no bench points.\" has a total of 627; Ryan are on 654",
+   "briefing for Tom South: \"You are 17th on 621 after a 58-point week and a Wildcard.\" has a total of 621; Tom South are on 662",
+   "briefing for Ade: \"You are 18th on 611 after a 46-point week.\" has a total of 611; Ade are on 656",
+   "briefing for Cameron: \"You are 19th on 608 after a 45-point week.\" has a total of 608; Cameron are on 655",
+   "briefing for Stewart: \"You are 20th on 603 after a 27-point week that dropped you into Tin Pot trouble.\" has a total of 603; Stewart are on 633",
+   "briefing for Tom Jeffries: \"You are 21st on 591 with a 39-point week.\" has a total of 591; Tom Jeffries are on 642",
+   "briefing for Ben: \"You are 22nd on 590, 1 behind Tom Jeffries.\" has a total of 590; Ben / Tom Jeffries are on 637, 642",
+   "briefing for Ben: \"You are 22nd on 590, 1 behind Tom Jeffries.\" has a gap of 1; the gaps between Ben / Tom Jeffries are 5",
+   "briefing for Jack: \"You sit top on 797, just 1 point ahead of Fraser.\" has a total of 797; Fraser / Jack / Tom Preston are on 835, 841, 850",
+   "briefing for Jack: \"You sit top on 797, just 1 point ahead of Fraser.\" has a gap of 1; the gaps between Fraser / Jack / Tom Preston are 6, 9, 15"
+  ]
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",
@@ -15336,9 +15372,14 @@
     "label": "Title race",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "state": "blank",
+     "pts": 0,
+     "label": "Blanked · 0"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 0,
+     "what": "Van Hecke got 0. Tom Preston finished top."
     }
    },
    {
@@ -15378,6 +15419,11 @@
      "state": "blank",
      "pts": 2,
      "label": "Blanked · 2"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 2,
+     "what": "Isak got 2. Ryan finished ahead of Stewart."
     }
    },
    {
@@ -15412,6 +15458,11 @@
      "state": "haul",
      "pts": 10,
      "label": "Hauled · 10"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 10,
+     "what": "Wirtz got 10. Fraser finished ahead of Jack."
     }
    },
    {
@@ -15443,6 +15494,11 @@
      "state": "haul",
      "pts": 15,
      "label": "Hauled · 15"
+    },
+    "grade": {
+     "result": "half right",
+     "pts": 15,
+     "what": "Barnes got 15. Joe still finished ahead of Alex Whichelo."
     }
    },
    {
@@ -15502,6 +15558,11 @@
      "state": "blank",
      "pts": 2,
      "label": "Blanked · 2"
+    },
+    "grade": {
+     "result": "called it",
+     "pts": 2,
+     "what": "Isak got 2."
     }
    }
   ],
@@ -15522,9 +15583,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Kinsky"
      },
      {
@@ -15533,7 +15594,15 @@
       "label": "Quiet · 5",
       "player": "Vuskovic"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Kinsky": 3,
+      "Vuskovic": 5
+     },
+     "rank": 3
+    }
    },
    "1697954": {
     "els": [
@@ -15554,7 +15623,14 @@
       "label": "Blanked · 2",
       "player": "Ødegaard"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Ødegaard": 2
+     },
+     "rank": 2
+    }
    },
    "4933906": {
     "els": [
@@ -15583,7 +15659,15 @@
       "label": "Quiet · 4",
       "player": "Jacquet"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Barnes": 15,
+      "Jacquet": 4
+     },
+     "rank": 1
+    }
    },
    "467107": {
     "els": [
@@ -15612,7 +15696,15 @@
       "label": "Hauled · 15",
       "player": "Barnes"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Barry": 5,
+      "Barnes": 15
+     },
+     "rank": 6
+    }
    },
    "8560172": {
     "els": [
@@ -15644,7 +15736,15 @@
       "label": "Quiet · 4",
       "player": "Ampadu"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Szoboszlai": 2,
+      "Ampadu": 4
+     },
+     "rank": 8
+    }
    },
    "1920699": {
     "els": [
@@ -15675,7 +15775,15 @@
       "label": "Blanked · 1",
       "player": "Muharemović"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gibbs-White": 8,
+      "Muharemović": 1
+     },
+     "rank": 9
+    }
    },
    "1218410": {
     "els": [
@@ -15699,12 +15807,20 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Maddison"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gibbs-White": 8,
+      "Maddison": 0
+     },
+     "rank": 11
+    }
    },
    "3692278": {
     "els": [
@@ -15733,7 +15849,15 @@
       "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gibbs-White": 8,
+      "Calvert-Lewin": 2
+     },
+     "rank": 12
+    }
    },
    "2283156": {
     "els": [
@@ -15762,7 +15886,15 @@
       "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gibbs-White": 8,
+      "Calvert-Lewin": 2
+     },
+     "rank": 14
+    }
    },
    "3138956": {
     "els": [
@@ -15791,7 +15923,15 @@
       "label": "Blanked · 2",
       "player": "Gabriel"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Ødegaard": 2,
+      "Gabriel": 2
+     },
+     "rank": 15
+    }
    },
    "308209": {
     "els": [
@@ -15818,12 +15958,20 @@
       "player": "Virgil"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Dubravka"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Virgil": 2,
+      "Dubravka": 0
+     },
+     "rank": 16
+    }
    },
    "8678175": {
     "els": [
@@ -15843,9 +15991,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Kinsky"
      },
      {
@@ -15854,7 +16002,15 @@
       "label": "Blanked · 2",
       "player": "Araujo"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Kinsky": 3,
+      "Araujo": 2
+     },
+     "rank": 17
+    }
    },
    "4015596": {
     "els": [
@@ -15872,9 +16028,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Maddison"
      },
      {
@@ -15883,7 +16039,15 @@
       "label": "Quiet · 3",
       "player": "Tzolakis"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Maddison": 0,
+      "Tzolakis": 3
+     },
+     "rank": 22
+    }
    },
    "3853476": {
     "els": [
@@ -15912,7 +16076,15 @@
       "label": "Quiet · 3",
       "player": "Tzolakis"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Barry": 5,
+      "Tzolakis": 3
+     },
+     "rank": 20
+    }
    }
   },
   "rivals": {
@@ -15932,7 +16104,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "called it",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "1697954": {
     "rival": 4933906,
@@ -15958,7 +16136,14 @@
       "label": "Hauled · 15",
       "player": "Barnes"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Tavernier": 1,
+      "Barnes": 15
+     }
+    }
    },
    "3686348": {
     "rival": 467107,
@@ -15976,7 +16161,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "called it",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "4323427": {
     "rival": 8560172,
@@ -15994,7 +16185,13 @@
       "label": "Blanked · 2",
       "player": "Szoboszlai"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Szoboszlai": 2
+     }
+    }
    },
    "8560172": {
     "rival": 1920699,
@@ -16012,7 +16209,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "1218410": {
     "rival": 3692278,
@@ -16030,7 +16233,13 @@
       "label": "Blanked · 1",
       "player": "Tavernier"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Tavernier": 1
+     }
+    }
    },
    "1934269": {
     "rival": 2283156,
@@ -16056,7 +16265,14 @@
       "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Gibbs-White": 8,
+      "Calvert-Lewin": 2
+     }
+    }
    },
    "2283156": {
     "rival": 3138956,
@@ -16082,7 +16298,14 @@
       "label": "Blanked · 2",
       "player": "Evanilson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Wirtz": 10,
+      "Evanilson": 2
+     }
+    }
    },
    "7066228": {
     "rival": 308209,
@@ -16100,7 +16323,13 @@
       "label": "Hauled · 10",
       "player": "Wirtz"
      }
-    ]
+    ],
+    "grade": {
+     "result": "called it",
+     "pts": {
+      "Wirtz": 10
+     }
+    }
    },
    "308209": {
     "rival": 8678175,
@@ -16121,12 +16350,19 @@
       "player": "Wirtz"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Kinsky"
      }
-    ]
+    ],
+    "grade": {
+     "result": "half right",
+     "pts": {
+      "Wirtz": 10,
+      "Kinsky": 3
+     }
+    }
    },
    "6848931": {
     "rival": 4015596,
@@ -16144,7 +16380,13 @@
       "label": "Blanked · 2",
       "player": "Isak"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Isak": 2
+     }
+    }
    },
    "4015596": {
     "rival": 3853476,
@@ -16162,11 +16404,19 @@
       "label": "Blanked · 2",
       "player": "Evanilson"
      }
-    ]
+    ],
+    "grade": {
+     "result": "didn't happen",
+     "pts": {
+      "Evanilson": 2
+     }
+    }
    }
   },
   "midweek": false,
-  "ts": "2026-12-01T19:02:46Z"
+  "ts": "2026-12-01T19:02:46Z",
+  "called": 4,
+  "graded": 5
  },
  "league_card": {
   "file": "share/card/league-09d588e11d.jpg"
