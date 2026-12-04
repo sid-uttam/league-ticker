@@ -1,6 +1,105 @@
 {
  "stories": [
   {
+   "key": "w13",
+   "kind": "wrap",
+   "tag": "Wrap",
+   "head": "Hishaan wins gameweek 13 with 81 points",
+   "body": "Hishaan's Bench Boost produced 81 points, the best of the week. Ayodele still leads the table, with Sid and Nihal chasing.",
+   "stat": "Top: 1 Ayodele · 2 Sid · 3 Nihal",
+   "score": 95,
+   "who": [
+    3506595
+   ],
+   "ts": "2026-12-04T12:32:31Z",
+   "gw": 13,
+   "plain": {
+    "head": "GW13 wrap: Hishaan wins the week with 81",
+    "body": "Manager of the week: Hishaan · 81 pts\nCaptain call: Maanav's Wirtz · 30\nTransfer of the week: Sid's Wirtz · 10\nThe one that got away: Tomisin sold van Ewijk · 8\nBench Disaster: Ravi · 25 pts on the bench\nClimber of the week: Bhavik · up 5 to 9th\nThe Doghouse: Iain · 28 pts"
+   },
+   "ai": true
+  },
+  {
+   "key": "w13:hit:3219276",
+   "kind": "wrap",
+   "tag": "Transfers",
+   "head": "Cherag's -4 hit backfires",
+   "body": "Cherag's new signings scored 6, but the players he sold scored 4, so the -4 cost him more than it earned.",
+   "stat": "6 for -4",
+   "score": 40,
+   "who": [
+    3219276
+   ],
+   "ts": "2026-12-04T12:32:31Z",
+   "gw": 13,
+   "plain": {
+    "head": "The -4 backfires on Cherag",
+    "body": "New signings scored 6, the players sold 4: 2 up, not enough to cover the -4."
+   },
+   "ai": true
+  },
+  {
+   "key": "w13:hit:1474501",
+   "kind": "wrap",
+   "tag": "Transfers",
+   "head": "Dinesh's -4 hit backfires",
+   "body": "Dinesh's new signings scored 2, and the players he sold also scored 2, so the -4 was wasted.",
+   "stat": "2 for -4",
+   "score": 40,
+   "who": [
+    1474501
+   ],
+   "ts": "2026-12-04T12:32:31Z",
+   "gw": 13,
+   "plain": {
+    "head": "The -4 backfires on Dinesh",
+    "body": "New signings scored 2, the players sold 2."
+   },
+   "ai": true
+  },
+  {
+   "key": "w13:zones",
+   "kind": "wrap",
+   "tag": "Table",
+   "head": "Tonna breaks into the Gold spots",
+   "body": "Tonna's 70 has taken him into the Gold spots, while Cherag dropped out. Tobi escaped the Tin Pot spots, with Saurabh moving in.",
+   "stat": "GW13 table zones",
+   "score": 80,
+   "who": [
+    383423,
+    3219276,
+    3552160,
+    7471754
+   ],
+   "ts": "2026-12-04T12:32:31Z",
+   "gw": 13,
+   "plain": {
+    "head": "Tonna breaks into the Gold spots",
+    "body": "Into the Gold spots: Tonna\nOut of the Gold spots: Cherag\nEscaped the Tin Pot spots: Tobi\nInto the Tin Pot spots: Saurabh"
+   },
+   "ai": true
+  },
+  {
+   "key": "news:282:Thigh injury - 75% chance of playing",
+   "kind": "news",
+   "tag": "News",
+   "head": "Giles's thigh injury is a worry",
+   "body": "Giles is 75% to play after a thigh injury, and 2 of you own him. Keep an eye on his fitness before the deadline.",
+   "stat": "75% to play",
+   "score": 37,
+   "who": [
+    3359227,
+    6619523
+   ],
+   "ts": "2026-12-04T12:32:31Z",
+   "gw": 13,
+   "plain": {
+    "head": "Injury watch: Giles",
+    "body": "Thigh injury - 75% chance of playing. 2 of you own him."
+   },
+   "ai": true
+  },
+  {
    "key": "l13:shuffle:2026-12-04T10",
    "kind": "live",
    "tag": "Table",
@@ -2321,79 +2420,6 @@
    ],
    "ts": "2026-11-21T17:34:56Z",
    "gw": 11
-  },
-  {
-   "key": "d11:capflop:166",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Raushan and Naishadh's armband flops: N.Jackson gets 2",
-   "body": "Not the return the armband was meant for.",
-   "stat": "2 captained him",
-   "score": 66,
-   "who": [
-    1457736,
-    3359227
-   ],
-   "ts": "2026-11-21T16:58:45Z",
-   "gw": 11
-  },
-  {
-   "key": "d11:sold:346:1:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Dinesh sold Calvert-Lewin this week. Calvert-Lewin scores",
-   "body": "That one is going to sting.",
-   "stat": "Sold by 1 manager",
-   "score": 80,
-   "who": [
-    1474501
-   ],
-   "ts": "2026-11-21T16:19:52Z",
-   "gw": 11
-  },
-  {
-   "key": "d11:regret:330:0:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Ayodele and Tobi benched Bogle. Bogle sets one up",
-   "body": "That's one for the receipts.",
-   "stat": "Benched by 2 managers",
-   "score": 76,
-   "who": [
-    383423,
-    1092588
-   ],
-   "ts": "2026-11-21T16:19:52Z",
-   "gw": 11
-  },
-  {
-   "key": "d11:regret:346:1:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Cherag and Saurabh benched Calvert-Lewin. Calvert-Lewin scores",
-   "body": "Somewhere, a bench is getting very expensive.",
-   "stat": "Benched by 2 managers",
-   "score": 76,
-   "who": [
-    3219276,
-    3552160
-   ],
-   "ts": "2026-11-21T16:19:52Z",
-   "gw": 11
-  },
-  {
-   "key": "z11:3552160:tin",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Saurabh drops into the Tin Pot",
-   "body": "Down to 25th.",
-   "stat": "25th (live)",
-   "score": 60,
-   "who": [
-    3552160
-   ],
-   "ts": "2026-11-21T16:19:52Z",
-   "gw": 11
   }
  ],
  "seen": [
@@ -2677,7 +2703,12 @@
   "d13:capflop:166",
   "d13:dnp:229",
   "l13:ret:401:0:1",
-  "l13:shuffle:2026-12-04T10"
+  "l13:shuffle:2026-12-04T10",
+  "w13",
+  "w13:hit:3219276",
+  "w13:hit:1474501",
+  "w13:zones",
+  "news:282:Thigh injury - 75% chance of playing"
  ],
  "done": [
   "deadline:10",
@@ -2688,6 +2719,7 @@
   "wrap:10",
   "wrap:11",
   "wrap:12",
+  "wrap:13",
   "wrap:9"
  ],
  "snap": {
@@ -3943,9 +3975,9 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-04T12:22:32Z",
+ "updated": "2026-12-04T12:32:31Z",
  "hist": {
-  "key": "13:live",
+  "key": "13:between",
   "data": {
    "1092588": {
     "past": 7,
@@ -4036,10 +4068,10 @@
      ],
      [
       13,
-      0,
+      53,
       1,
       0,
-      0
+      13
      ]
     ],
     "chips": [
@@ -4054,230 +4086,6 @@
      [
       "3xc",
       7
-     ]
-    ]
-   },
-   "3219276": {
-    "past": 20,
-    "cur": [
-     [
-      1,
-      68,
-      0,
-      0,
-      0
-     ],
-     [
-      2,
-      110,
-      0,
-      0,
-      11
-     ],
-     [
-      3,
-      46,
-      0,
-      0,
-      7
-     ],
-     [
-      4,
-      103,
-      1,
-      0,
-      15
-     ],
-     [
-      5,
-      58,
-      0,
-      0,
-      14
-     ],
-     [
-      6,
-      84,
-      1,
-      0,
-      4
-     ],
-     [
-      7,
-      61,
-      0,
-      0,
-      14
-     ],
-     [
-      8,
-      57,
-      3,
-      0,
-      6
-     ],
-     [
-      9,
-      54,
-      1,
-      0,
-      18
-     ],
-     [
-      10,
-      51,
-      1,
-      0,
-      24
-     ],
-     [
-      11,
-      30,
-      1,
-      0,
-      12
-     ],
-     [
-      12,
-      56,
-      1,
-      0,
-      4
-     ],
-     [
-      13,
-      0,
-      2,
-      4,
-      0
-     ]
-    ],
-    "chips": [
-     [
-      "bboost",
-      1
-     ],
-     [
-      "wildcard",
-      3
-     ],
-     [
-      "3xc",
-      4
-     ],
-     [
-      "freehit",
-      5
-     ]
-    ]
-   },
-   "573491": {
-    "past": 4,
-    "cur": [
-     [
-      1,
-      43,
-      0,
-      0,
-      7
-     ],
-     [
-      2,
-      105,
-      1,
-      0,
-      16
-     ],
-     [
-      3,
-      43,
-      0,
-      0,
-      6
-     ],
-     [
-      4,
-      103,
-      1,
-      0,
-      5
-     ],
-     [
-      5,
-      40,
-      2,
-      4,
-      20
-     ],
-     [
-      6,
-      79,
-      1,
-      0,
-      7
-     ],
-     [
-      7,
-      75,
-      1,
-      0,
-      1
-     ],
-     [
-      8,
-      47,
-      1,
-      0,
-      12
-     ],
-     [
-      9,
-      72,
-      1,
-      0,
-      20
-     ],
-     [
-      10,
-      67,
-      1,
-      0,
-      14
-     ],
-     [
-      11,
-      50,
-      1,
-      0,
-      0
-     ],
-     [
-      12,
-      56,
-      2,
-      4,
-      19
-     ],
-     [
-      13,
-      0,
-      1,
-      0,
-      0
-     ]
-    ],
-    "chips": [
-     [
-      "wildcard",
-      3
-     ],
-     [
-      "3xc",
-      4
-     ],
-     [
-      "bboost",
-      11
      ]
     ]
    },
@@ -4370,10 +4178,10 @@
      ],
      [
       13,
-      0,
+      67,
       1,
       0,
-      0
+      6
      ]
     ],
     "chips": [
@@ -4395,117 +4203,113 @@
      ]
     ]
    },
-   "1541394": {
-    "past": 0,
+   "573491": {
+    "past": 4,
     "cur": [
      [
       1,
-      61,
+      43,
       0,
       0,
-      0
+      7
      ],
      [
       2,
-      114,
+      105,
+      1,
       0,
-      0,
-      2
+      16
      ],
      [
       3,
-      45,
+      43,
       0,
       0,
-      17
+      6
      ],
      [
       4,
-      90,
+      103,
+      1,
       0,
-      0,
-      18
+      5
      ],
      [
       5,
-      48,
+      40,
       2,
-      0,
-      13
-     ],
-     [
-      6,
-      68,
-      1,
-      0,
+      4,
       20
      ],
      [
-      7,
-      67,
+      6,
+      79,
       1,
       0,
       7
      ],
      [
-      8,
-      53,
+      7,
+      75,
       1,
       0,
-      10
+      1
+     ],
+     [
+      8,
+      47,
+      1,
+      0,
+      12
      ],
      [
       9,
-      56,
-      2,
-      4,
-      28
-     ],
-     [
-      10,
-      65,
-      1,
-      0,
-      15
-     ],
-     [
-      11,
-      36,
-      1,
-      0,
-      18
-     ],
-     [
-      12,
-      55,
+      72,
       1,
       0,
       20
      ],
      [
-      13,
+      10,
+      67,
+      1,
       0,
+      14
+     ],
+     [
+      11,
+      50,
       1,
       0,
       0
+     ],
+     [
+      12,
+      56,
+      2,
+      4,
+      19
+     ],
+     [
+      13,
+      55,
+      1,
+      0,
+      10
      ]
     ],
     "chips": [
-     [
-      "bboost",
-      1
-     ],
      [
       "wildcard",
       3
      ],
      [
-      "freehit",
+      "3xc",
       4
      ],
      [
-      "3xc",
-      5
+      "bboost",
+      11
      ]
     ]
    },
@@ -4598,13 +4402,351 @@
      ],
      [
       13,
-      0,
+      70,
       2,
       0,
       0
      ]
     ],
     "chips": [
+     [
+      "bboost",
+      13
+     ]
+    ]
+   },
+   "3219276": {
+    "past": 20,
+    "cur": [
+     [
+      1,
+      68,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      110,
+      0,
+      0,
+      11
+     ],
+     [
+      3,
+      46,
+      0,
+      0,
+      7
+     ],
+     [
+      4,
+      103,
+      1,
+      0,
+      15
+     ],
+     [
+      5,
+      58,
+      0,
+      0,
+      14
+     ],
+     [
+      6,
+      84,
+      1,
+      0,
+      4
+     ],
+     [
+      7,
+      61,
+      0,
+      0,
+      14
+     ],
+     [
+      8,
+      57,
+      3,
+      0,
+      6
+     ],
+     [
+      9,
+      54,
+      1,
+      0,
+      18
+     ],
+     [
+      10,
+      51,
+      1,
+      0,
+      24
+     ],
+     [
+      11,
+      30,
+      1,
+      0,
+      12
+     ],
+     [
+      12,
+      56,
+      1,
+      0,
+      4
+     ],
+     [
+      13,
+      41,
+      2,
+      4,
+      6
+     ]
+    ],
+    "chips": [
+     [
+      "bboost",
+      1
+     ],
+     [
+      "wildcard",
+      3
+     ],
+     [
+      "3xc",
+      4
+     ],
+     [
+      "freehit",
+      5
+     ]
+    ]
+   },
+   "1541394": {
+    "past": 0,
+    "cur": [
+     [
+      1,
+      61,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      114,
+      0,
+      0,
+      2
+     ],
+     [
+      3,
+      45,
+      0,
+      0,
+      17
+     ],
+     [
+      4,
+      90,
+      0,
+      0,
+      18
+     ],
+     [
+      5,
+      48,
+      2,
+      0,
+      13
+     ],
+     [
+      6,
+      68,
+      1,
+      0,
+      20
+     ],
+     [
+      7,
+      67,
+      1,
+      0,
+      7
+     ],
+     [
+      8,
+      53,
+      1,
+      0,
+      10
+     ],
+     [
+      9,
+      56,
+      2,
+      4,
+      28
+     ],
+     [
+      10,
+      65,
+      1,
+      0,
+      15
+     ],
+     [
+      11,
+      36,
+      1,
+      0,
+      18
+     ],
+     [
+      12,
+      55,
+      1,
+      0,
+      20
+     ],
+     [
+      13,
+      57,
+      1,
+      0,
+      5
+     ]
+    ],
+    "chips": [
+     [
+      "bboost",
+      1
+     ],
+     [
+      "wildcard",
+      3
+     ],
+     [
+      "freehit",
+      4
+     ],
+     [
+      "3xc",
+      5
+     ]
+    ]
+   },
+   "3506595": {
+    "past": 8,
+    "cur": [
+     [
+      1,
+      48,
+      0,
+      0,
+      11
+     ],
+     [
+      2,
+      96,
+      0,
+      0,
+      5
+     ],
+     [
+      3,
+      70,
+      1,
+      0,
+      10
+     ],
+     [
+      4,
+      76,
+      2,
+      0,
+      8
+     ],
+     [
+      5,
+      53,
+      0,
+      0,
+      2
+     ],
+     [
+      6,
+      55,
+      2,
+      0,
+      7
+     ],
+     [
+      7,
+      57,
+      0,
+      0,
+      4
+     ],
+     [
+      8,
+      37,
+      1,
+      0,
+      9
+     ],
+     [
+      9,
+      68,
+      2,
+      0,
+      9
+     ],
+     [
+      10,
+      74,
+      0,
+      0,
+      1
+     ],
+     [
+      11,
+      39,
+      0,
+      0,
+      2
+     ],
+     [
+      12,
+      42,
+      0,
+      0,
+      9
+     ],
+     [
+      13,
+      81,
+      1,
+      0,
+      0
+     ]
+    ],
+    "chips": [
+     [
+      "3xc",
+      2
+     ],
+     [
+      "wildcard",
+      12
+     ],
      [
       "bboost",
       13
@@ -4700,16 +4842,126 @@
      ],
      [
       13,
-      0,
+      55,
       1,
       0,
-      0
+      12
      ]
     ],
     "chips": [
      [
       "bboost",
       1
+     ],
+     [
+      "3xc",
+      3
+     ],
+     [
+      "wildcard",
+      6
+     ]
+    ]
+   },
+   "4125292": {
+    "past": 17,
+    "cur": [
+     [
+      1,
+      58,
+      0,
+      0,
+      11
+     ],
+     [
+      2,
+      124,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      55,
+      2,
+      0,
+      12
+     ],
+     [
+      4,
+      81,
+      1,
+      0,
+      11
+     ],
+     [
+      5,
+      46,
+      1,
+      0,
+      8
+     ],
+     [
+      6,
+      81,
+      0,
+      0,
+      10
+     ],
+     [
+      7,
+      57,
+      0,
+      0,
+      11
+     ],
+     [
+      8,
+      36,
+      0,
+      0,
+      10
+     ],
+     [
+      9,
+      45,
+      3,
+      0,
+      14
+     ],
+     [
+      10,
+      51,
+      1,
+      0,
+      10
+     ],
+     [
+      11,
+      35,
+      0,
+      0,
+      12
+     ],
+     [
+      12,
+      41,
+      1,
+      0,
+      12
+     ],
+     [
+      13,
+      72,
+      2,
+      0,
+      21
+     ]
+    ],
+    "chips": [
+     [
+      "bboost",
+      2
      ],
      [
       "3xc",
@@ -4810,10 +5062,10 @@
      ],
      [
       13,
-      0,
+      52,
       1,
       0,
-      0
+      4
      ]
     ],
     "chips": [
@@ -4920,244 +5172,24 @@
      ],
      [
       13,
+      56,
       0,
       0,
-      0,
-      0
-     ]
-    ],
-    "chips": [
-     [
-      "wildcard",
-      4
-     ],
-     [
-      "bboost",
-      11
-     ],
-     [
-      "3xc",
-      13
-     ]
-    ]
-   },
-   "3506595": {
-    "past": 8,
-    "cur": [
-     [
-      1,
-      48,
-      0,
-      0,
-      11
-     ],
-     [
-      2,
-      96,
-      0,
-      0,
-      5
-     ],
-     [
-      3,
-      70,
-      1,
-      0,
-      10
-     ],
-     [
-      4,
-      76,
-      2,
-      0,
-      8
-     ],
-     [
-      5,
-      53,
-      0,
-      0,
-      2
-     ],
-     [
-      6,
-      55,
-      2,
-      0,
-      7
-     ],
-     [
-      7,
-      57,
-      0,
-      0,
-      4
-     ],
-     [
-      8,
-      37,
-      1,
-      0,
-      9
-     ],
-     [
-      9,
-      68,
-      2,
-      0,
-      9
-     ],
-     [
-      10,
-      74,
-      0,
-      0,
-      1
-     ],
-     [
-      11,
-      39,
-      0,
-      0,
-      2
-     ],
-     [
-      12,
-      42,
-      0,
-      0,
-      9
-     ],
-     [
-      13,
-      0,
-      1,
-      0,
-      0
-     ]
-    ],
-    "chips": [
-     [
-      "3xc",
-      2
-     ],
-     [
-      "wildcard",
       12
-     ],
-     [
-      "bboost",
-      13
-     ]
-    ]
-   },
-   "4922092": {
-    "past": 8,
-    "cur": [
-     [
-      1,
-      68,
-      0,
-      0,
-      0
-     ],
-     [
-      2,
-      71,
-      0,
-      0,
-      2
-     ],
-     [
-      3,
-      68,
-      2,
-      0,
-      13
-     ],
-     [
-      4,
-      79,
-      1,
-      0,
-      23
-     ],
-     [
-      5,
-      53,
-      0,
-      0,
-      16
-     ],
-     [
-      6,
-      68,
-      2,
-      0,
-      13
-     ],
-     [
-      7,
-      63,
-      1,
-      0,
-      5
-     ],
-     [
-      8,
-      54,
-      1,
-      0,
-      3
-     ],
-     [
-      9,
-      58,
-      0,
-      0,
-      23
-     ],
-     [
-      10,
-      47,
-      1,
-      0,
-      7
-     ],
-     [
-      11,
-      45,
-      0,
-      0,
-      26
-     ],
-     [
-      12,
-      41,
-      1,
-      0,
-      6
-     ],
-     [
-      13,
-      0,
-      1,
-      0,
-      0
      ]
     ],
     "chips": [
      [
-      "bboost",
-      1
-     ],
-     [
-      "freehit",
-      9
-     ],
-     [
       "wildcard",
+      4
+     ],
+     [
+      "bboost",
       11
+     ],
+     [
+      "3xc",
+      13
      ]
     ]
    },
@@ -5250,10 +5282,10 @@
      ],
      [
       13,
-      0,
+      52,
       2,
       0,
-      0
+      2
      ]
     ],
     "chips": [
@@ -5268,6 +5300,218 @@
      [
       "wildcard",
       7
+     ]
+    ]
+   },
+   "4922092": {
+    "past": 8,
+    "cur": [
+     [
+      1,
+      68,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      71,
+      0,
+      0,
+      2
+     ],
+     [
+      3,
+      68,
+      2,
+      0,
+      13
+     ],
+     [
+      4,
+      79,
+      1,
+      0,
+      23
+     ],
+     [
+      5,
+      53,
+      0,
+      0,
+      16
+     ],
+     [
+      6,
+      68,
+      2,
+      0,
+      13
+     ],
+     [
+      7,
+      63,
+      1,
+      0,
+      5
+     ],
+     [
+      8,
+      54,
+      1,
+      0,
+      3
+     ],
+     [
+      9,
+      58,
+      0,
+      0,
+      23
+     ],
+     [
+      10,
+      47,
+      1,
+      0,
+      7
+     ],
+     [
+      11,
+      45,
+      0,
+      0,
+      26
+     ],
+     [
+      12,
+      41,
+      1,
+      0,
+      6
+     ],
+     [
+      13,
+      44,
+      1,
+      0,
+      25
+     ]
+    ],
+    "chips": [
+     [
+      "bboost",
+      1
+     ],
+     [
+      "freehit",
+      9
+     ],
+     [
+      "wildcard",
+      11
+     ]
+    ]
+   },
+   "7273369": {
+    "past": 15,
+    "cur": [
+     [
+      1,
+      59,
+      0,
+      0,
+      15
+     ],
+     [
+      2,
+      86,
+      0,
+      0,
+      8
+     ],
+     [
+      3,
+      75,
+      3,
+      4,
+      10
+     ],
+     [
+      4,
+      80,
+      1,
+      0,
+      12
+     ],
+     [
+      5,
+      41,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      68,
+      3,
+      4,
+      18
+     ],
+     [
+      7,
+      70,
+      1,
+      0,
+      7
+     ],
+     [
+      8,
+      35,
+      1,
+      0,
+      6
+     ],
+     [
+      9,
+      56,
+      2,
+      4,
+      26
+     ],
+     [
+      10,
+      61,
+      1,
+      0,
+      8
+     ],
+     [
+      11,
+      35,
+      0,
+      0,
+      7
+     ],
+     [
+      12,
+      43,
+      2,
+      0,
+      25
+     ],
+     [
+      13,
+      61,
+      1,
+      0,
+      15
+     ]
+    ],
+    "chips": [
+     [
+      "3xc",
+      3
      ]
     ]
    },
@@ -5360,123 +5604,13 @@
      ],
      [
       13,
+      46,
       0,
       0,
-      0,
-      0
+      5
      ]
     ],
     "chips": []
-   },
-   "4125292": {
-    "past": 17,
-    "cur": [
-     [
-      1,
-      58,
-      0,
-      0,
-      11
-     ],
-     [
-      2,
-      124,
-      0,
-      0,
-      0
-     ],
-     [
-      3,
-      55,
-      2,
-      0,
-      12
-     ],
-     [
-      4,
-      81,
-      1,
-      0,
-      11
-     ],
-     [
-      5,
-      46,
-      1,
-      0,
-      8
-     ],
-     [
-      6,
-      81,
-      0,
-      0,
-      10
-     ],
-     [
-      7,
-      57,
-      0,
-      0,
-      11
-     ],
-     [
-      8,
-      36,
-      0,
-      0,
-      10
-     ],
-     [
-      9,
-      45,
-      3,
-      0,
-      14
-     ],
-     [
-      10,
-      51,
-      1,
-      0,
-      10
-     ],
-     [
-      11,
-      35,
-      0,
-      0,
-      12
-     ],
-     [
-      12,
-      41,
-      1,
-      0,
-      12
-     ],
-     [
-      13,
-      0,
-      2,
-      0,
-      0
-     ]
-    ],
-    "chips": [
-     [
-      "bboost",
-      2
-     ],
-     [
-      "3xc",
-      3
-     ],
-     [
-      "wildcard",
-      6
-     ]
-    ]
    },
    "5873092": {
     "past": 10,
@@ -5567,113 +5701,125 @@
      ],
      [
       13,
+      44,
       0,
       0,
-      0,
-      0
+      5
      ]
     ],
     "chips": []
    },
-   "7273369": {
+   "75187": {
     "past": 15,
     "cur": [
      [
       1,
-      59,
+      70,
       0,
       0,
-      15
+      13
      ],
      [
       2,
-      86,
-      0,
-      0,
-      8
-     ],
-     [
-      3,
-      75,
-      3,
-      4,
-      10
-     ],
-     [
-      4,
-      80,
+      88,
       1,
+      0,
+      0
+     ],
+     [
+      3,
+      51,
+      0,
+      0,
+      7
+     ],
+     [
+      4,
+      69,
+      0,
       0,
       12
      ],
      [
       5,
-      41,
+      53,
+      1,
       0,
-      0,
-      6
+      10
      ],
      [
       6,
-      68,
-      3,
-      4,
-      18
+      30,
+      0,
+      0,
+      17
      ],
      [
       7,
-      70,
-      1,
+      65,
+      2,
       0,
-      7
+      9
      ],
      [
       8,
-      35,
+      67,
       1,
       0,
-      6
+      2
      ],
      [
       9,
-      56,
-      2,
-      4,
-      26
+      44,
+      1,
+      0,
+      9
      ],
      [
       10,
-      61,
+      75,
       1,
       0,
-      8
+      9
      ],
      [
       11,
-      35,
+      30,
       0,
       0,
-      7
+      4
      ],
      [
       12,
-      43,
+      51,
       2,
       0,
-      25
+      16
      ],
      [
       13,
-      0,
+      49,
       1,
       0,
-      0
+      1
      ]
     ],
     "chips": [
      [
+      "bboost",
+      2
+     ],
+     [
       "3xc",
       3
+     ],
+     [
+      "wildcard",
+      4
+     ],
+     [
+      "freehit",
+      6
      ]
     ]
    },
@@ -5766,10 +5912,10 @@
      ],
      [
       13,
-      0,
+      47,
       1,
       0,
-      0
+      12
      ]
     ],
     "chips": [
@@ -5783,96 +5929,96 @@
      ]
     ]
    },
-   "75187": {
-    "past": 15,
+   "3359227": {
+    "past": 16,
     "cur": [
      [
       1,
-      70,
+      48,
       0,
       0,
-      13
+      8
      ],
      [
       2,
       88,
+      0,
+      0,
+      2
+     ],
+     [
+      3,
+      74,
+      2,
+      0,
+      9
+     ],
+     [
+      4,
+      46,
       1,
+      0,
+      4
+     ],
+     [
+      5,
+      47,
+      0,
       0,
       0
      ],
      [
-      3,
-      51,
+      6,
+      65,
       0,
       0,
       7
      ],
      [
-      4,
-      69,
-      0,
-      0,
-      12
-     ],
-     [
-      5,
-      53,
-      1,
-      0,
-      10
-     ],
-     [
-      6,
-      30,
-      0,
-      0,
-      17
-     ],
-     [
       7,
-      65,
-      2,
+      80,
       0,
-      9
+      0,
+      5
      ],
      [
       8,
-      67,
+      59,
       1,
       0,
-      2
+      3
      ],
      [
       9,
-      44,
+      60,
       1,
       0,
-      9
+      3
      ],
      [
       10,
-      75,
+      59,
       1,
+      0,
+      3
+     ],
+     [
+      11,
+      25,
+      0,
       0,
       9
      ],
      [
-      11,
-      30,
-      0,
-      0,
-      4
-     ],
-     [
       12,
-      51,
-      2,
-      0,
-      16
+      41,
+      4,
+      4,
+      5
      ],
      [
       13,
-      0,
+      50,
       1,
       0,
       0
@@ -5880,22 +6026,119 @@
     ],
     "chips": [
      [
-      "bboost",
-      2
-     ],
-     [
       "3xc",
       3
      ],
      [
+      "freehit",
+      5
+     ],
+     [
       "wildcard",
+      6
+     ],
+     [
+      "bboost",
+      13
+     ]
+    ]
+   },
+   "5028423": {
+    "past": 3,
+    "cur": [
+     [
+      1,
+      63,
+      0,
+      0,
+      11
+     ],
+     [
+      2,
+      73,
+      0,
+      0,
+      7
+     ],
+     [
+      3,
+      48,
+      2,
+      0,
+      6
+     ],
+     [
+      4,
+      75,
+      1,
+      0,
+      3
+     ],
+     [
+      5,
+      44,
+      0,
+      0,
+      0
+     ],
+     [
+      6,
+      62,
+      2,
+      0,
+      18
+     ],
+     [
+      7,
+      60,
+      1,
+      0,
+      8
+     ],
+     [
+      8,
+      42,
+      0,
+      0,
+      6
+     ],
+     [
+      9,
+      50,
+      2,
+      0,
+      6
+     ],
+     [
+      10,
+      62,
+      0,
+      0,
       4
      ],
      [
-      "freehit",
-      6
+      11,
+      34,
+      0,
+      0,
+      3
+     ],
+     [
+      12,
+      57,
+      3,
+      0,
+      14
+     ],
+     [
+      13,
+      66,
+      1,
+      0,
+      2
      ]
-    ]
+    ],
+    "chips": []
    },
    "6341709": {
     "past": 13,
@@ -5986,10 +6229,10 @@
      ],
      [
       13,
+      40,
       0,
       0,
-      0,
-      0
+      14
      ]
     ],
     "chips": [
@@ -6092,10 +6335,10 @@
      ],
      [
       13,
+      36,
       0,
       0,
-      0,
-      0
+      3
      ]
     ],
     "chips": [
@@ -6106,120 +6349,6 @@
      [
       "wildcard",
       6
-     ]
-    ]
-   },
-   "3359227": {
-    "past": 16,
-    "cur": [
-     [
-      1,
-      48,
-      0,
-      0,
-      8
-     ],
-     [
-      2,
-      88,
-      0,
-      0,
-      2
-     ],
-     [
-      3,
-      74,
-      2,
-      0,
-      9
-     ],
-     [
-      4,
-      46,
-      1,
-      0,
-      4
-     ],
-     [
-      5,
-      47,
-      0,
-      0,
-      0
-     ],
-     [
-      6,
-      65,
-      0,
-      0,
-      7
-     ],
-     [
-      7,
-      80,
-      0,
-      0,
-      5
-     ],
-     [
-      8,
-      59,
-      1,
-      0,
-      3
-     ],
-     [
-      9,
-      60,
-      1,
-      0,
-      3
-     ],
-     [
-      10,
-      59,
-      1,
-      0,
-      3
-     ],
-     [
-      11,
-      25,
-      0,
-      0,
-      9
-     ],
-     [
-      12,
-      41,
-      4,
-      4,
-      5
-     ],
-     [
-      13,
-      0,
-      1,
-      0,
-      0
-     ]
-    ],
-    "chips": [
-     [
-      "3xc",
-      3
-     ],
-     [
-      "freehit",
-      5
-     ],
-     [
-      "wildcard",
-      6
-     ],
-     [
-      "bboost",
-      13
      ]
     ]
    },
@@ -6312,10 +6441,10 @@
      ],
      [
       13,
-      0,
+      46,
       2,
       4,
-      0
+      16
      ]
     ],
     "chips": [
@@ -6336,200 +6465,6 @@
       7
      ]
     ]
-   },
-   "5028423": {
-    "past": 3,
-    "cur": [
-     [
-      1,
-      63,
-      0,
-      0,
-      11
-     ],
-     [
-      2,
-      73,
-      0,
-      0,
-      7
-     ],
-     [
-      3,
-      48,
-      2,
-      0,
-      6
-     ],
-     [
-      4,
-      75,
-      1,
-      0,
-      3
-     ],
-     [
-      5,
-      44,
-      0,
-      0,
-      0
-     ],
-     [
-      6,
-      62,
-      2,
-      0,
-      18
-     ],
-     [
-      7,
-      60,
-      1,
-      0,
-      8
-     ],
-     [
-      8,
-      42,
-      0,
-      0,
-      6
-     ],
-     [
-      9,
-      50,
-      2,
-      0,
-      6
-     ],
-     [
-      10,
-      62,
-      0,
-      0,
-      4
-     ],
-     [
-      11,
-      34,
-      0,
-      0,
-      3
-     ],
-     [
-      12,
-      57,
-      3,
-      0,
-      14
-     ],
-     [
-      13,
-      0,
-      1,
-      0,
-      0
-     ]
-    ],
-    "chips": []
-   },
-   "3552160": {
-    "past": 5,
-    "cur": [
-     [
-      1,
-      66,
-      0,
-      0,
-      3
-     ],
-     [
-      2,
-      85,
-      0,
-      0,
-      23
-     ],
-     [
-      3,
-      60,
-      0,
-      0,
-      7
-     ],
-     [
-      4,
-      64,
-      0,
-      0,
-      15
-     ],
-     [
-      5,
-      46,
-      0,
-      0,
-      4
-     ],
-     [
-      6,
-      54,
-      0,
-      0,
-      2
-     ],
-     [
-      7,
-      63,
-      0,
-      0,
-      6
-     ],
-     [
-      8,
-      55,
-      0,
-      0,
-      1
-     ],
-     [
-      9,
-      40,
-      0,
-      0,
-      3
-     ],
-     [
-      10,
-      48,
-      0,
-      0,
-      10
-     ],
-     [
-      11,
-      42,
-      0,
-      0,
-      10
-     ],
-     [
-      12,
-      43,
-      0,
-      0,
-      0
-     ],
-     [
-      13,
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
-    "chips": []
    },
    "383423": {
     "past": 14,
@@ -6620,7 +6555,7 @@
      ],
      [
       13,
-      0,
+      55,
       1,
       0,
       0
@@ -6632,6 +6567,103 @@
       3
      ]
     ]
+   },
+   "3552160": {
+    "past": 5,
+    "cur": [
+     [
+      1,
+      66,
+      0,
+      0,
+      3
+     ],
+     [
+      2,
+      85,
+      0,
+      0,
+      23
+     ],
+     [
+      3,
+      60,
+      0,
+      0,
+      7
+     ],
+     [
+      4,
+      64,
+      0,
+      0,
+      15
+     ],
+     [
+      5,
+      46,
+      0,
+      0,
+      4
+     ],
+     [
+      6,
+      54,
+      0,
+      0,
+      2
+     ],
+     [
+      7,
+      63,
+      0,
+      0,
+      6
+     ],
+     [
+      8,
+      55,
+      0,
+      0,
+      1
+     ],
+     [
+      9,
+      40,
+      0,
+      0,
+      3
+     ],
+     [
+      10,
+      48,
+      0,
+      0,
+      10
+     ],
+     [
+      11,
+      42,
+      0,
+      0,
+      10
+     ],
+     [
+      12,
+      43,
+      0,
+      0,
+      0
+     ],
+     [
+      13,
+      39,
+      0,
+      0,
+      5
+     ]
+    ],
+    "chips": []
    },
    "3375627": {
     "past": 8,
@@ -6722,10 +6754,10 @@
      ],
      [
       13,
-      0,
+      55,
       2,
       0,
-      0
+      3
      ]
     ],
     "chips": [
@@ -6836,7 +6868,7 @@
      ],
      [
       13,
-      0,
+      28,
       0,
       0,
       0
@@ -6938,10 +6970,10 @@
      ],
      [
       13,
+      28,
       0,
       0,
-      0,
-      0
+      11
      ]
     ],
     "chips": [
@@ -7040,7 +7072,7 @@
      ],
      [
       13,
-      0,
+      49,
       0,
       0,
       0
@@ -7063,7 +7095,7 @@
    "GW12 between: Ayodele's lead survives as Edd and Maanav surge. Edd took gameweek 12 with 58 points, climbing from 10th to 7th, while Ayodele's lead shrank to 6 over Cherag after Ayodele scored 51. Maanav's 57 has him up to 9th from 14th, and Lavesh's 54 lifted him to 17th. Haaland continues to cause misery: 5 managers sold him, and he scored 9, with 18 for the 5 managers who captained him. The title race is tight at the top, and the chase is well and truly on.",
    "GW11 between: Maanav's bench-boosted 58 still ripples through the top half. Maanav took gameweek 11 with 58 points on a Bench Boost, climbing from 19th to 14th, and the Haaland armband bloc is still bleeding: 22 managers captained him for just 2 points, so 4 each. Ayodele holds the summit on 733, 11 clear of Cherag, while Nihal's Bench Boost took him to 50 and into 3rd. Tarkowski's red card and Raya's injury doubt add jeopardy for those who own them. The chase is on."
   ],
-  "ts": "2026-12-04T10:22:30Z",
+  "ts": "2026-12-04T12:32:31Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7107,38 +7139,46 @@
    "gw": 12
   },
   "briefings": {
-   "4841175": "You climbed from 14th to 9th with 57 points, and Rogers' captain return was just 4. Omar is 8 ahead, while Hishaan is 5 behind, so keep pressing.",
-   "6619523": "You surged from 21st to 17th with 54 points, and your Calvert-Lewin armband returned 14. Will is 2 ahead, while Dominic is 2 behind, so keep up the pressure."
+   "4841175": "You're 11th after a 56, and your Wirtz triple captain paid off with 30. You're 4 behind Omar, so keep that momentum going.",
+   "3323262": "You're 2nd on 828 after a strong 67, just 9 behind Ayodele. Keep an eye on Ayodele's lead and your Mendy and Hall pairing as the gap is still manageable.",
+   "573491": "You're 3rd on 827 after a 55, just 1 behind Sid and 10 behind Ayodele. Your Free Hit is still in reserve, so consider it if Tonna keeps climbing.",
+   "7471754": "You rose from 6th to 4th with 70 points, your best of the week, and your Bench Boost worked well. You're 6 behind Nihal, so keep pushing before your chips run out.",
+   "3219276": "You dropped from 2nd to 5th after 37 points and a -4 hit that cost more than it earned. Pav Bhaji is 4 ahead of Nanik, so tighten up your transfers before the deadline.",
+   "1541394": "You're 6th on 811 after a steady 57, and Hishaan is 15 points behind you. Keep an eye on Cherag ahead, as the gap is small.",
+   "3506595": "You're 7th after a huge 81 on Bench Boost, the week's best score. You're 15 clear of Nanik, but your Free Hit may be your next weapon.",
+   "1378937": "You're 8th on 784 after a 55, with Wirtz's armband bringing in 20. Bhavik is only 2 behind you, so guard your position.",
+   "4125292": "You climbed from 14th to 9th with 72 points and 21 on the bench, your best week yet. Edd is 2 ahead, so the chase is on.",
+   "5489583": "You're 10th on 780 after a 52, and Bhavik is 2 ahead of you. Maanav is just 4 behind, so push for a better week.",
+   "363548": "You're 12th on 764 after a 52, with Ravi 5 behind you. Your new Wirtz signing might help you catch the group above.",
+   "4922092": "You fell from 10th to 13th after a 44 and 25 points on the bench, the most of anyone. Isak blanked your armband, so review your bench before the deadline.",
+   "7273369": "You're 14th on 758 after a 61, and Ravi is 1 ahead of you. Simon sits just 1 behind, so keep your position.",
+   "962024": "You're 15th on 757 after a 46, with Will 1 ahead and Justin 9 behind. Your unused chips give you options, so use them wisely.",
+   "5873092": "You're 16th on 748 after a 44, with Simon 9 ahead and Dominic 6 behind. Your bench held 5, so consider a stronger lineup.",
+   "75187": "You climbed to 17th on 742 after a 49, and Lavesh is level with you. Keep an eye on Justin, who is 6 ahead.",
+   "3359227": "You're 19th on 738 after a 50, with Lavesh 4 ahead and Isaiah 2 behind. Your Bench Boost is already used.",
+   "5028423": "You climbed from 23rd to 20th with 66 points, a strong week. Raushan is 2 ahead, so keep your momentum going.",
+   "6341709": "You dropped to 21st after a 40 gameweek, despite using your Free Hit. Naishadh is 9 behind, so review your squad.",
+   "1457736": "You're 22nd on 724 after a 36, and Tomisin is 9 ahead of you. Your Free Hit is still available if you need it.",
+   "1474501": "You're 23rd after a 42 and a -4 hit that didn't pay off. Naishadh is 7 ahead, so tighten up your squad.",
+   "383423": "You rose to 24th with 55 points, and Dinesh is 6 ahead of you. Your chips are still available.",
+   "3552160": "You're 25th after a 39 gameweek, a ghost account not counted in the crowd stats. Tobi is 6 ahead, so catch up while you can.",
+   "3375627": "You're 26th on 699 after a 55, with Saurabh 6 ahead and Elvin 50 behind. Your squad may need a lift.",
+   "8316989": "You're 27th after a 28 gameweek, and your squad looks in need of a boost. IB is 50 ahead of you.",
+   "3591460": "You're 28th on 637 after a 28, and Sasha is 60 behind you. Your Bench Boost is still in reserve.",
+   "5706920": "You're 29th after 49 points, with Iain 60 ahead and no one behind you. You are a ghost account not counted in the crowd stats."
   },
   "storylines": [
    {
-    "title": "The Ayodele-Cherag chase",
-    "text": "Ayodele leads Cherag by 6 points, 784 to 778, and Cherag's 56 this week keeps the pressure on at the top.",
+    "title": "The Ayodele chase",
+    "text": "Ayodele leads Sid by 9 and Nihal by 10 on the table, so the chasers have some ground to make up.",
     "who": [
      1092588,
-     3219276
-    ]
-   },
-   {
-    "title": "Edd's climb",
-    "text": "Edd jumped from 10th to 7th with the week's best score of 58, and his Free Hit is still in reserve.",
-    "who": [
-     1378937
-    ]
-   },
-   {
-    "title": "Haaland's armband curse",
-    "text": "Haaland scored 9 and gave 18 to each of the 5 managers who captained him, while 5 managers sold him this week.",
-    "who": [
-     3219276,
-     1474501,
-     5028423,
-     6341709,
-     3375627
+     3323262,
+     573491
     ]
    }
   ],
-  "key": "13:live",
+  "key": "13:between",
   "usage": {
    "10": {
     "in": 2190294,
@@ -7171,17 +7211,159 @@
     "plots": 8
    },
    "13": {
-    "in": 1394697,
-    "out": 310416,
-    "calls": 111,
-    "refreshes": 14,
-    "desks": 34,
-    "desk_in": 825226,
-    "desk_out": 248601,
-    "plots": 9
+    "in": 1465934,
+    "out": 328242,
+    "calls": 117,
+    "refreshes": 15,
+    "desks": 35,
+    "desk_in": 856460,
+    "desk_out": 256874,
+    "plots": 10
    }
   },
   "desks": [
+   {
+    "headline": "Hishaan's Bench Boost 81 wins the week; Ayodele tops",
+    "text": "**Hishaan** won the week on a Bench Boost, banking **81 points** and climbing 3 places to 7th. **Ayodele** still tops the table, **9 clear of Sid**, while Cherag slid to 5th. We warned a Haaland blank could let Lavesh pass Bhavik, but Haaland managed 8 and Bhavik kept climbing.",
+    "you": {
+     "1092588": "Sid outscored you by 14 points this week, yet you still lead him by 9 at the top.",
+     "3323262": "Your 14-point gain on Ayodele shrank the top gap to 9, with Nihal 1 behind you.",
+     "573491": "Sid gained 12 points on you, leaving you 1 behind him in third.",
+     "7471754": "Your Bench Boost returned 8 points, lifting you 2 places to 4th above Cherag.",
+     "3219276": "Tonna out-gained you by 33 points, dropping you from 2nd to 5th.",
+     "1541394": "Hishaan outscored you by 24 points on his Bench Boost, but you still sit 15 ahead of him.",
+     "3506595": "Your Bench Boost returned 22 points, helping you win Manager of the Week with 81.",
+     "1378937": "Bhavik gained 17 points on you, so you now hold 8th by just 2 points.",
+     "4125292": "Your 72 points lifted you 5 places to 9th, earning the Rocket award.",
+     "5489583": "Bhavik gained 20 points on you, leaving you 2 behind him in 10th.",
+     "4841175": "Captain of the Week: your **Triple Captain** on Wirtz returned 30 points.",
+     "363548": "You outscored Ravi by 8 points, though Maanav stays 12 ahead of you.",
+     "4922092": "Bench Disaster: 25 points sat unused on your bench, leaving Will 1 behind you.",
+     "7273369": "Your 17-point gain on Ravi put you 1 behind him after a 2-place climb.",
+     "962024": "Will gained 15 points on you, so you sit 1 behind him in 15th.",
+     "5873092": "Dominic outscored you by 5 points, though you still lead him by 6.",
+     "75187": "Your 49 points left you level with Lavesh, tied for 17th.",
+     "6619523": "Dominic gained 2 points on you, leaving you level with him in 17th.",
+     "3359227": "Your Bench Boost returned just 3 points, while Isaiah gained 16 on you.",
+     "5028423": "Selling Barcola cost you 7 points, yet you still climbed 3 places to 20th.",
+     "1457736": "You slipped 2 places to 22nd, with Tomisin 9 points ahead of you.",
+     "1474501": "Tobi outscored you by 13 points, leaving you 6 ahead of him.",
+     "383423": "You outscored Saurabh by 16 points, lifting you a place to 24th.",
+     "3375627": "Your Transfer Genius swap bringing in Wirtz and Hill was worth 17 points.",
+     "3591460": "The Doghouse: your 28 points were the week's fewest, leaving you in the Tin Pot spots."
+    },
+    "ts": "2026-12-04T12:32:31Z",
+    "gw": 13,
+    "moment": "gameweek_over",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:f:1-1",
+    "ranks": {
+     "1092588": 1,
+     "3323262": 2,
+     "573491": 3,
+     "7471754": 4,
+     "3219276": 5,
+     "1541394": 6,
+     "3506595": 7,
+     "1378937": 8,
+     "4125292": 9,
+     "5489583": 10,
+     "4841175": 11,
+     "363548": 12,
+     "4922092": 13,
+     "7273369": 14,
+     "962024": 15,
+     "5873092": 16,
+     "75187": 17,
+     "6619523": 17,
+     "3359227": 19,
+     "5028423": 20,
+     "6341709": 21,
+     "1457736": 22,
+     "1474501": 23,
+     "383423": 24,
+     "3552160": 25,
+     "3375627": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 837,
+     "3323262": 828,
+     "573491": 827,
+     "7471754": 821,
+     "3219276": 815,
+     "1541394": 811,
+     "3506595": 796,
+     "1378937": 784,
+     "4125292": 782,
+     "5489583": 780,
+     "4841175": 776,
+     "363548": 764,
+     "4922092": 759,
+     "7273369": 758,
+     "962024": 757,
+     "5873092": 748,
+     "75187": 742,
+     "6619523": 742,
+     "3359227": 738,
+     "5028423": 736,
+     "6341709": 733,
+     "1457736": 724,
+     "1474501": 717,
+     "383423": 711,
+     "3552160": 705,
+     "3375627": 699,
+     "8316989": 649,
+     "3591460": 637,
+     "5706920": 577
+    },
+    "ga": {
+     "586": [
+      0,
+      1
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "401": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "183": [
+      0,
+      1
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-04T12:32:31Z",
+    "v": 7,
+    "deadline": "2026-12-05T11:00:00Z"
+   },
    {
     "headline": "Hishaan's Bench Boost haul of 81 wins the week",
     "text": "**Hishaan** banked **81 points** on a Bench Boost to win the week, with the bench alone returning 22. **Ayodele** still tops the table, **9 clear of Sid**, and Iain's 28 points made him the week's Doghouse resident. We warned Palmer could shake the top, but his 2 points changed nothing.",
@@ -7741,142 +7923,6 @@
      ]
     },
     "you_full_ts": "2026-12-03T20:07:01Z"
-   },
-   {
-    "headline": "Ayodele leads Nihal as Haaland's armband holds top spot",
-    "text": "**Ayodele** leads the top spot with Haaland, the armband 17 managers share, on 8 points. **Nihal** is still hunting him, and Tottenham v Fulham is in play at 0-1, with **Kinsky** on 1 point, benched by Simon. If the match turns, that could be Nihal's route back.",
-    "you": {
-     "5873092": "Raushan is just behind you, with Pedro Porro still to come, owned only by you.",
-     "3359227": "Your Bench Boost is in play, while Doku, whom you sold, has set one up.",
-     "6619523": "Gibbs-White, bought by 3 of you this week, has set one up.",
-     "6341709": "Gibbs-White, whom you benched, has set one up during your Free Hit week.",
-     "3375627": "Tin Pot spots are still in play, with Elvin just below you.",
-     "3591460": "Isak, your differential captain, is on 2 points, so your armband is worth 4.",
-     "1092588": "Silva is on the pitch, and 2 managers who benched him could regret it while you lead.",
-     "573491": "Gibbs-White, bought by 3 managers this week, has set one up, a useful lift for your chase.",
-     "3323262": "You benched Mendy, and he has set one up for someone else.",
-     "7471754": "Your Bench Boost is in play, and the Mbeumo you sold has set one up.",
-     "3219276": "Your week has slipped 3 places, and Mbeumo, sold this week, is now setting up goals.",
-     "1541394": "Cherag is just above you, and Gold is within reach if Tonna's Bench Boost falters.",
-     "3506595": "Rudoni, owned only by you and Ravi, has set one up for your week.",
-     "1378937": "Your differential captain Wirtz is on 10 points, which is worth 20 on your armband.",
-     "4125292": "Marmoush, owned only by you, is in action in TOT v FUL and could keep Maanav at bay.",
-     "4841175": "Your Triple Captain on Wirtz is worth 30 points, a big return on a chip.",
-     "5489583": "The Mbeumo you sold has set one up, so the sale has backfired.",
-     "363548": "Belloumi is on the pitch, where 2 managers who benched him could regret it, and Will is just behind you.",
-     "7273369": "Haaland, your new signing, has scored, a useful return from a deadline move.",
-     "4922092": "Isak blanked, wasting 3 armbands, which is a painful one for your gameweek.",
-     "962024": "Kinsky, benched by you, is on the pitch in TOT v FUL, a call that could cost you.",
-     "5028423": "The Barcola you sold this week has scored, which could sting.",
-     "1457736": "Palmer, your differential captain, is on 2 points, and his armband flop is yours to carry.",
-     "1474501": "Naishadh is just above you, and the match ahead could shift this battle.",
-     "383423": "Saurabh is just below you, and Dinesh is the manager above you to chase."
-    },
-    "ts": "2026-12-03T20:27:02Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:i:0-1",
-    "ranks": {
-     "1092588": 1,
-     "573491": 2,
-     "3323262": 3,
-     "7471754": 4,
-     "3219276": 5,
-     "1541394": 6,
-     "3506595": 7,
-     "1378937": 8,
-     "4125292": 9,
-     "4841175": 10,
-     "5489583": 11,
-     "363548": 12,
-     "7273369": 13,
-     "4922092": 14,
-     "962024": 15,
-     "5873092": 16,
-     "3359227": 17,
-     "75187": 18,
-     "6619523": 19,
-     "6341709": 20,
-     "5028423": 21,
-     "1457736": 22,
-     "1474501": 23,
-     "383423": 24,
-     "3552160": 25,
-     "3375627": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 828,
-     "573491": 824,
-     "3323262": 822,
-     "7471754": 819,
-     "3219276": 813,
-     "1541394": 803,
-     "3506595": 796,
-     "1378937": 781,
-     "4125292": 776,
-     "4841175": 774,
-     "5489583": 772,
-     "363548": 759,
-     "7273369": 758,
-     "4922092": 757,
-     "962024": 754,
-     "5873092": 740,
-     "3359227": 738,
-     "75187": 737,
-     "6619523": 736,
-     "6341709": 733,
-     "5028423": 728,
-     "1457736": 721,
-     "1474501": 715,
-     "383423": 707,
-     "3552160": 698,
-     "3375627": 691,
-     "8316989": 643,
-     "3591460": 633,
-     "5706920": 567
-    },
-    "ga": {
-     "586": [
-      0,
-      1
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "627": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "427": [
-      0,
-      1
-     ],
-     "183": [
-      0,
-      1
-     ],
-     "453": [
-      2,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-03T20:07:01Z"
    }
   ],
   "desk_day": {
@@ -7913,14 +7959,14 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-04T10:42:31Z",
+  "desk_last_ok": "2026-12-04T12:32:31Z",
   "plots": [
    {
     "id": "title",
-    "title": "Ayodele's Lead Nearly Gone",
+    "title": "Lead Shrinks to 9",
     "status": "Heating up",
-    "text": "Ayodele still leads Sid by 9 after the gap collapsed from 23 to 9 in a single week. Ayodele has been on top for 4 straight weeks, and Nihal sits 10 points behind the leader.",
-    "next": "9 points. That's all that separates the top 2.",
+    "text": "Ayodele still leads on 837, but Sid is on 828 after the gap fell from 23 to 9 this week. Ayodele has been top for 4 weeks in this run, and the lead has changed hands 4 times this season.",
+    "next": "",
     "who": [
      1092588,
      3323262
@@ -7928,7 +7974,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 13,
-    "ts": "2026-12-04T10:52:31Z",
+    "ts": "2026-12-04T12:32:31Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -7953,10 +7999,10 @@
    },
    {
     "id": "underdog:573491",
-    "title": "Nihal's Long Climb Stalls",
+    "title": "Nihal Holds Third",
     "status": "Building",
-    "text": "Nihal has climbed 23 places from 26th in GW1 and has held 3rd for 3 weeks running. He is now the league's most surprising contender, sitting 10 points off the lead.",
-    "next": "Does Nihal's climb stall at third or push higher?",
+    "text": "Nihal has climbed 23 places from 26th in GW1 and sits third, where he has been since GW11. He has not moved since, and the top 2 are the next test.",
+    "next": "Can Nihal's climb go any higher?",
     "low": [
      26,
      "GW1"
@@ -7967,7 +8013,7 @@
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-04T10:52:31Z",
+    "ts": "2026-12-04T12:32:31Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -8000,10 +8046,10 @@
    },
    {
     "id": "chase:4841175",
-    "title": "Maanav Keeps Closing In",
+    "title": "Maanav Closes In",
     "status": "Heating up",
-    "text": "Omar still leads Maanav, but the gap has fallen from 8 to 4 this week. Maanav was 56 behind at GW9, so the chase has come a long way.",
-    "next": "If Maanav closes the final 4 points, Omar's lead ends.",
+    "text": "Omar still leads Maanav, but the gap has fallen from 39 at GW10 to just 4 now. Maanav has cut it every week since.",
+    "next": "4 points. That's all.",
     "who": [
      4841175,
      5489583
@@ -8011,7 +8057,7 @@
     "kind": "chaser",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:52:31Z",
+    "ts": "2026-12-04T12:32:31Z",
     "question": "Can Maanav catch Omar?",
     "line": [
      [
@@ -8036,17 +8082,17 @@
    },
    {
     "id": "rise:4841175",
-    "title": "Maanav's Climb Hits a Bump",
+    "title": "Maanav's Slide",
     "status": "Twist",
-    "text": "Maanav slipped from 9th to 11th this week, ending a run of rises that had taken him from 22nd at GW9. He is still well up on where he started.",
-    "next": "Will the slide to 11th last?",
+    "text": "Maanav has dropped from 9th to 11th this week, ending a run of weekly climbs from 22nd at GW9. The rise that carried him into the top 10 has stalled.",
+    "next": "Will the slide stop at 11th?",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:52:31Z",
+    "ts": "2026-12-04T12:32:31Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8075,18 +8121,17 @@
    },
    {
     "id": "award:spoon:3591460",
-    "title": "The Doghouse Strikes Again",
+    "title": "Iain's Doghouse Habit",
     "status": "Building",
-    "text": "Iain has won The Doghouse 4 times this season, making it the spoon he cannot shake. Each win adds to a habit that the rest of the league is now watching closely.",
-    "next": "Can Iain shake the habit before the season ends?",
-    "kept": true,
+    "text": "Iain has won The Doghouse 4 times this season, making it the award he keeps coming back to. The habit is now a league-wide talking point.",
+    "next": "",
     "who": [
      3591460
     ],
     "kind": "repeat shame",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-04T10:52:31Z",
+    "ts": "2026-12-04T12:32:31Z",
     "question": "Can Iain shake off the The Doghouse habit?",
     "line": [],
     "since": 13,
@@ -8094,10 +8139,10 @@
    },
    {
     "id": "gold",
-    "title": "Tonna Snatches Gold",
+    "title": "Tonna Takes Gold",
     "status": "Twist",
-    "text": "Tonna has taken the last Gold spot from Cherag this week, moving into the zone for the first time in the last 5 weeks. Cherag had spent 4 of those 5 weeks inside it, and is now 6 points out.",
-    "next": "",
+    "text": "Tonna has taken the last Gold spot this week, pushing Cherag out after he spent 4 of the last 5 weeks in the zone. Tonna has spent just 1 of those weeks inside it.",
+    "next": "6 points. Cherag needs them.",
     "who": [
      7471754,
      3219276
@@ -8105,7 +8150,7 @@
     "kind": "zone line",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:52:31Z",
+    "ts": "2026-12-04T12:32:31Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -8129,8 +8174,8 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-04T10:52:31Z",
-  "plots_key": "13:live",
+  "plots_ts": "2026-12-04T12:32:31Z",
+  "plots_key": "13:between",
   "verdict_tries": {
    "10:2": 1,
    "10:3": 1,
@@ -8145,9 +8190,10 @@
    "12:t:0785d32303c7": 1,
    "12:7": 1,
    "13:t:83e4747951d1": 1,
-   "13:7": 4,
+   "13:7": 5,
    "13:t:ddca594654ec": 1,
-   "13:t:5d1101777531": 2
+   "13:t:5d1101777531": 2,
+   "13:n:5d1101777531": 1
   },
   "plots_v_tries": {
    "2": 1,
@@ -8186,310 +8232,277 @@
    "ts": "2026-12-01T15:38:10Z"
   },
   "gaffer_draft": {
-   "gw": 12,
+   "gw": 13,
    "v": 4,
-   "ts": "2026-11-30T14:56:51Z",
+   "ts": "2026-12-04T12:32:31Z",
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "Ayodele still leads, but Cherag is 6 behind",
-    "standfirst": "Ayodele leads for a third week running, but Cherag has cut the gap from 11 to 6. Edd won the week.",
-    "big_picture": "Cherag ran the table alone for 6 weeks, lost the crown in GW10 and has spent the time since in second place. Ayodele has now led for 3 weeks running, but the lead is down from 11 to 6. Cherag outscored him this week. The leader's problem is that the chase is now about nerve, not just points.",
-    "decision_of_the_week": "Will's bench held 25 points, the most in the league. The squad did its job; the team sheet let it down.",
-    "one_to_watch": "Nanik is 7 points behind Sid at the Gold line. Sid played the Free Hit this week, and the gap could close if Nanik's form holds.",
+    "headline": "Cherag slips, Sid sneaks: Ayodele's lead is tested",
+    "standfirst": "Ayodele's lead is down to 9, Cherag drops out of the top 3, and Maanav's Wirtz armband returned 30.",
+    "big_picture": "Ayodele has led alone for 4 weeks, and this week he only matched the league average. The lead is down to 9. Sid went past Nihal and Cherag to take 2nd. Cherag was 2nd for 3 weeks, then fell to 5th. The chase has a new face.",
+    "best_call": "IB brought in Wirtz and Hill for Ayari and Tarkowski. It was worth 17 points on the swap. Credit where it's due: a sharp double move.",
+    "worst_call": "Ravi picked the wrong 11. That left 25 points on the bench. The numbers were there, and the selection simply missed them.",
+    "one_to_watch": "Ayodele leads Sid by 9. Sid has outscored him in 6 of 13 weeks, so if the leader posts another average week, the gap could shrink quickly.",
     "winners": [
      {
-      "name": "Isaiah",
-      "verdict": "Haaland as captain and Wirtz in did the damage. Passed Saurabh, but still 23rd, so this is a jolt, not an escape."
+      "name": "Hishaan",
+      "verdict": "Lowest place of the season was 20th in GW8. Now 7th, the highest yet. The Bench Boost landed exactly when it was needed."
      },
      {
-      "name": "Cherag",
-      "verdict": "Kinsky came in and the points followed. Cherag has outscored Ayodele in 6 of 12 weeks, so this chase is real."
-     },
-     {
-      "name": "Lavesh",
-      "verdict": "4 weeks above average, and 4 places gained. Dominic, Tomisin, Naishadh and Raushan all got passed, which is how you leave the bottom pack."
+      "name": "Sid",
+      "verdict": "3 weeks above average in a row. The Wirtz swap scored 8 more than the player sold, no hit taken. Mendy, started by nobody else, added 6."
      }
     ],
     "losers": [
      {
-      "name": "Ravi",
-      "verdict": "9 points of hits for Ngumoha, and the season's worst week followed. Down 2 places to 10th."
+      "name": "Iain",
+      "verdict": "The Doghouse for the 4th time this season. Isak's armband gave 4 and 11 more sat on the bench. The one savage line of the week: this is now a habit."
      },
      {
-      "name": "Bhavik",
-      "verdict": "6 weeks below the league average now. Cunha was the armband, and nobody else backed him. Sometimes lone faith isn't brave, it's lonely."
+      "name": "Naishadh",
+      "verdict": "Sole believer in Palmer, who returned 4. A slide from 20th to 22nd over 3 weeks follows. Lone picks need to pay, and this one did not."
      }
     ]
    },
    "ratings": [
     {
-     "name": "Isaiah",
-     "rating": 9,
-     "points": 57,
-     "line": "Passed Saurabh. Dinesh is the next name above.",
+     "name": "Hishaan",
+     "rating": 10,
+     "points": 81,
+     "line": "A season-high 7th, up from a 20th low in GW8.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "57 points, 9 above the league average",
-        1.7
+        "81 points, 28 above the league average",
+        2.8
        ],
        [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
-       ],
-       [
-        "Transfers: new players +8 points on the ones sold",
-        1.0
-       ],
-       [
-        "14 points left on the bench",
-        -0.8
-       ],
-       [
-        "Up 1 place in the table, 24th to 23rd",
-        0.2
-       ]
-      ],
-      "total": 9.0,
-      "note": ""
-     }
-    },
-    {
-     "name": "Cherag",
-     "rating": 9,
-     "points": 56,
-     "line": "Dethroned in GW10, but Kinsky's arrival keeps the chase alive.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "56 points, 8 above the league average",
-        1.6
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +6 points on the ones sold",
-        1.0
-       ]
-      ],
-      "total": 8.8,
-      "note": ""
-     }
-    },
-    {
-     "name": "Lavesh",
-     "rating": 9,
-     "points": 54,
-     "line": "4th straight week above average, and 17th is the reward.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "54 points, 6 above the league average",
-        1.2
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +5 points on the ones sold",
-        0.8
-       ],
-       [
-        "Up 4 places in the table, 21st to 17th",
-        0.5
-       ]
-      ],
-      "total": 8.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Nanik",
-     "rating": 8,
-     "points": 55,
-     "line": "Parked in 5th for a month. Muharemović delivered, and the bench absorbed 20.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "55 points, 7 above the league average",
-        1.4
-       ],
-       [
-        "Captain Muharemović: 16 points (captains here averaged 10)",
-        1.1
-       ],
-       [
-        "Transfers: new players +8 points on the ones sold",
-        1.0
-       ],
-       [
-        "20 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 7.5,
-      "note": ""
-     }
-    },
-    {
-     "name": "Edd",
-     "rating": 7,
-     "points": 58,
-     "line": "Manager of the Week, and up to 7th. Selling Gibbs-White is the only dent.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "58 points, 10 above the league average",
-        1.9
-       ],
-       [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
-       ],
-       [
-        "Transfers: new players +4 points on the ones sold",
-        0.7
-       ],
-       [
-        "10 points left on the bench",
-        -0.8
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
         "Up 3 places in the table, 10th to 7th",
         0.5
+       ],
+       [
+        "Bench Boost worth 22 points",
+        0.5
        ]
       ],
-      "total": 6.6,
+      "total": 9.7,
       "note": ""
      }
     },
     {
-     "name": "Maanav",
-     "rating": 7,
-     "points": 57,
-     "line": "Up again, from 14th to 9th. Omar is 8 clear and watching.",
+     "name": "Sid",
+     "rating": 9,
+     "points": 67,
+     "line": "Mendy, started by nobody else, backed a climb to 2nd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "57 points, 9 above the league average",
-        1.7
+        "67 points, 14 above the league average",
+        1.4
        ],
        [
-        "Captain Rogers: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
-        "Transfers: new players +7 points on the ones sold",
+        "Transfers: new players +8 points on the ones sold",
         1.0
        ],
        [
-        "14 points left on the bench",
-        -0.8
+        "Up 2 places in the table, 4th to 2nd",
+        0.3
+       ]
+      ],
+      "total": 8.6,
+      "note": ""
+     }
+    },
+    {
+     "name": "Bhavik",
+     "rating": 8,
+     "points": 72,
+     "line": "6 weeks below average ended. The comeback from 14th is real, bench regrets aside.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "72 points, 19 above the league average",
+        1.9
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +13 points on the ones sold",
+        1.0
+       ],
+       [
+        "21 points left on the bench",
+        -1.5
        ],
        [
         "Up 5 places in the table, 14th to 9th",
         0.5
        ]
       ],
-      "total": 6.7,
+      "total": 7.8,
       "note": ""
      }
     },
     {
-     "name": "Nihal",
-     "rating": 7,
-     "points": 52,
-     "line": "7 weeks above average, and Muharemović and Wirtz made the hit worth it.",
+     "name": "Tonna",
+     "rating": 8,
+     "points": 70,
+     "line": "8 weeks above average and a season-high 4th. Bench Boost helped.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "52 points, 4 above the league average",
-        0.8
+        "70 points, 17 above the league average",
+        1.7
        ],
        [
-        "Captain Muharemović: 16 points (captains here averaged 10)",
-        1.1
-       ],
-       [
-        "Transfers: new players +15 points on the ones sold",
-        1.0
-       ],
-       [
-        "19 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 6.9,
-      "note": ""
-     }
-    },
-    {
-     "name": "IB",
-     "rating": 7,
-     "points": 51,
-     "line": "Haaland on the armband paid off. Still 26th, which is where this season keeps pointing.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
-       ],
-       [
-        "11 points left on the bench",
-        -0.8
-       ]
-      ],
-      "total": 6.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Omar",
-     "rating": 7,
-     "points": 50,
-     "line": "A 4-week dip ended. Edd went past, though.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "50 points, 2 above the league average",
+        "Captain Haaland: 16 points (captains here averaged 14)",
         0.4
        ],
        [
-        "Captain Evanilson: 14 points (captains here averaged 10)",
-        0.7
+        "Up 2 places in the table, 6th to 4th",
+        0.3
+       ]
+      ],
+      "total": 7.9,
+      "note": ""
+     }
+    },
+    {
+     "name": "Isaiah",
+     "rating": 7,
+     "points": 66,
+     "line": "20th is the highest place of the season so far.",
+     "plain": true,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "66 points, 13 above the league average",
+        1.3
        ],
        [
-        "Transfers: new players +7 points on the ones sold",
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players -6 points on the ones sold",
+        -1.0
+       ],
+       [
+        "Up 3 places in the table, 23rd to 20th",
+        0.5
+       ]
+      ],
+      "total": 6.7,
+      "note": ""
+     }
+    },
+    {
+     "name": "Will",
+     "rating": 7,
+     "points": 61,
+     "line": "The Haaland swap worked. Ravi is one point ahead and in sight.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "61 points, 8 above the league average",
+        0.8
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +6 points on the ones sold",
         1.0
        ],
        [
-        "10 points left on the bench",
+        "15 points left on the bench",
+        -1.5
+       ],
+       [
+        "Up 2 places in the table, 16th to 14th",
+        0.3
+       ]
+      ],
+      "total": 6.5,
+      "note": ""
+     }
+    },
+    {
+     "name": "Nanik",
+     "rating": 7,
+     "points": 57,
+     "line": "Wirtz swap worked, yet Tonna went past. Cherag is 4 clear above.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "57 points, 4 above the league average",
+        0.4
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +10 points on the ones sold",
+        1.0
+       ],
+       [
+        "Down 1 place in the table, 5th to 6th",
+        -0.2
+       ]
+      ],
+      "total": 7.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Edd",
+     "rating": 7,
+     "points": 55,
+     "line": "Hishaan went past. The Jacquet swap helped, 12 benched points did not.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "55 points, 2 above the league average",
+        0.2
+       ],
+       [
+        "Captain Wirtz: 20 points (captains here averaged 14)",
+        1.1
+       ],
+       [
+        "Transfers: new players +4 points on the ones sold",
+        0.7
+       ],
+       [
+        "12 points left on the bench",
         -0.8
        ],
        [
@@ -8497,63 +8510,201 @@
         -0.2
        ]
       ],
-      "total": 6.6,
+      "total": 6.5,
       "note": ""
      }
     },
     {
-     "name": "Tomisin",
+     "name": "IB",
      "rating": 7,
-     "points": 44,
-     "line": "Haaland's armband helped, yet 44 was still the season's lowest. Passed Raushan.",
+     "points": 55,
+     "line": "Transfer Genius, yet still stuck deep in the table. More weeks like this, please.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "44 points, 4 below the league average",
-        -0.7
+        "55 points, 2 above the league average",
+        0.2
        ],
        [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +17 points on the ones sold",
+        1.0
+       ]
+      ],
+      "total": 7.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Ahmad",
+     "rating": 7,
+     "points": 52,
+     "line": "Stuck in 12th for 4 weeks. Comfortable, or going nowhere?",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "52 points, 1 below the league average",
+        -0.1
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
         "Transfers: new players +4 points on the ones sold",
         0.7
        ]
       ],
-      "total": 6.9,
+      "total": 6.5,
       "note": ""
      }
     },
     {
-     "name": "Dinesh",
-     "rating": 6,
-     "points": 57,
-     "line": "Armband paid, and Saurabh was passed. O'Nien cost 6 on transfers.",
+     "name": "Omar",
+     "rating": 7,
+     "points": 52,
+     "line": "Down in 3 of 4 weeks. Hishaan and Bhavik went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "57 points, 9 above the league average",
-        1.7
+        "52 points, 1 below the league average",
+        -0.1
        ],
        [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
-        "Transfers: new players -6 points on the ones sold",
-        -1.0
+        "Transfers: new players +6 points on the ones sold",
+        1.0
        ],
        [
-        "16 points left on the bench",
-        -1.5
+        "Down 2 places in the table, 8th to 10th",
+        -0.3
+       ]
+      ],
+      "total": 6.5,
+      "note": ""
+     }
+    },
+    {
+     "name": "Dominic",
+     "rating": 7,
+     "points": 49,
+     "line": "Gvardiol swap paid. Climbed from a 20th low to 17th.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "49 points, 4 below the league average",
+        -0.4
        ],
        [
-        "Up 1 place in the table, 23rd to 22nd",
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +8 points on the ones sold",
+        1.0
+       ],
+       [
+        "Up 1 place in the table, 18th to 17th",
+        0.2
+       ]
+      ],
+      "total": 6.7,
+      "note": ""
+     }
+    },
+    {
+     "name": "Maanav",
+     "rating": 6,
+     "points": 56,
+     "line": "Triple Captain on Wirtz landed. The climb stalled, but Omar is only 4 away.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "56 points, 3 above the league average",
+        0.3
+       ],
+       [
+        "Captain Wirtz: 30 points (captains here averaged 14)",
+        1.5
+       ],
+       [
+        "12 points left on the bench",
+        -0.8
+       ],
+       [
+        "Down 2 places in the table, 9th to 11th",
+        -0.3
+       ]
+      ],
+      "total": 6.2,
+      "note": ""
+     }
+    },
+    {
+     "name": "Nihal",
+     "rating": 6,
+     "points": 55,
+     "line": "8 weeks above average, yet Sid went past. Stuck on third.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "55 points, 2 above the league average",
+        0.2
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +6 points on the ones sold",
+        1.0
+       ],
+       [
+        "10 points left on the bench",
+        -0.8
+       ]
+      ],
+      "total": 6.3,
+      "note": ""
+     }
+    },
+    {
+     "name": "Tobi",
+     "rating": 6,
+     "points": 55,
+     "line": "55 points, 2 above the league average.",
+     "plain": true,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "55 points, 2 above the league average",
+        0.2
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Up 1 place in the table, 25th to 24th",
         0.2
        ]
       ],
@@ -8562,111 +8713,29 @@
      }
     },
     {
-     "name": "Tonna",
+     "name": "Lavesh",
      "rating": 6,
-     "points": 55,
-     "line": "Parked in 6th for a month, 3 points off Nanik.",
+     "points": 47,
+     "line": "4-week run above average ended. Gibbs-White swap paid, level with Dominic.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "55 points, 7 above the league average",
-        1.4
+        "47 points, 6 below the league average",
+        -0.6
        ],
        [
-        "Captain B.Fernandes: 8 points (captains here averaged 10)",
-        -0.4
+        "Captain Wirtz: 20 points (captains here averaged 14)",
+        1.1
        ],
        [
-        "13 points left on the bench",
-        -0.8
-       ]
-      ],
-      "total": 5.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Ayodele",
-     "rating": 6,
-     "points": 51,
-     "line": "Still top. 23 points sat on the bench while Cherag closed in.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain Wirtz: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +7 points on the ones sold",
-        1.0
-       ],
-       [
-        "23 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 6.3,
-      "note": ""
-     }
-    },
-    {
-     "name": "Naishadh",
-     "rating": 6,
-     "points": 44,
-     "line": "Calvert-Lewin and Okafor in, but 20th came anyway. Lavesh and Dominic went past.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "44 points, 4 below the league average",
-        -0.7
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +10 points on the ones sold",
+        "Transfers: new players +6 points on the ones sold",
         1.0
        ],
        [
         "12 points left on the bench",
         -0.8
-       ],
-       [
-        "Down 1 place in the table, 19th to 20th",
-        -0.2
-       ]
-      ],
-      "total": 5.5,
-      "note": ""
-     }
-    },
-    {
-     "name": "Tobi",
-     "rating": 6,
-     "points": 44,
-     "line": "Haaland captained properly. Still 25th, with Saurabh 10 above.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "44 points, 4 below the league average",
-        -0.7
-       ],
-       [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
        ]
       ],
       "total": 6.2,
@@ -8674,202 +8743,132 @@
      }
     },
     {
-     "name": "Sid",
+     "name": "Ayodele",
      "rating": 5,
-     "points": 51,
-     "line": "Free Hit played, 4th place held. Nihal still sits 11 points ahead.",
+     "points": 53,
+     "line": "Still top, but 13 benched points mean the lead is shrinking.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain Isak: 4 points (captains here averaged 10)",
-        -1.2
-       ]
-      ],
-      "total": 4.9,
-      "note": ""
-     }
-    },
-    {
-     "name": "Iain",
-     "rating": 5,
-     "points": 50,
-     "line": "5 signings, and still 28th. Same address all season.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "50 points, 2 above the league average",
+        "Captain Haaland: 16 points (captains here averaged 14)",
         0.4
-       ],
-       [
-        "Captain Isak: 4 points (captains here averaged 10)",
-        -1.2
-       ],
-       [
-        "Transfers: new players +7 points on the ones sold",
-        1.0
        ],
        [
         "13 points left on the bench",
         -0.8
        ]
       ],
-      "total": 4.9,
+      "total": 5.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Cherag",
+     "rating": 4,
+     "points": 37,
+     "line": "Down 3 places in the table, 2nd to 5th.",
+     "plain": true,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "37 points, 16 below the league average",
+        -1.5
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Down 3 places in the table, 2nd to 5th",
+        -0.5
+       ]
+      ],
+      "total": 3.9,
+      "note": ""
+     }
+    },
+    {
+     "name": "Raushan",
+     "rating": 3,
+     "points": 50,
+     "line": "Bench Boost worth only 3. Chip timing missed, slide continues.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "50 points, 3 below the league average",
+        -0.3
+       ],
+       [
+        "Captain Isak: 4 points (captains here averaged 14)",
+        -1.5
+       ],
+       [
+        "Transfers: new players -5 points on the ones sold",
+        -0.8
+       ],
+       [
+        "Up 1 place in the table, 20th to 19th",
+        0.2
+       ],
+       [
+        "Bench Boost worth 3 points",
+        -0.5
+       ]
+      ],
+      "total": 2.6,
       "note": ""
      }
     },
     {
      "name": "Simon",
-     "rating": 5,
-     "points": 45,
-     "line": "Passed Bhavik, got passed by Maanav. Hall was a pick nobody else had.",
+     "rating": 3,
+     "points": 46,
+     "line": "Lone Evanilson captain. The idea stayed lonely.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "45 points, 3 below the league average",
-        -0.6
+        "46 points, 7 below the league average",
+        -0.7
        ],
        [
-        "Captain Evanilson: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "11 points left on the bench",
-        -0.8
-       ]
-      ],
-      "total": 4.8,
-      "note": ""
-     }
-    },
-    {
-     "name": "Dominic",
-     "rating": 4,
-     "points": 51,
-     "line": "16 benched points hurt, though 2 places were still gained.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
-       ],
-       [
-        "16 points left on the bench",
+        "Captain Evanilson: 4 points (captains here averaged 14)",
         -1.5
        ],
        [
-        "Up 2 places in the table, 20th to 18th",
-        0.3
+        "Down 2 places in the table, 13th to 15th",
+        -0.3
        ]
       ],
-      "total": 3.7,
+      "total": 3.0,
       "note": ""
      }
     },
     {
      "name": "Justin",
-     "rating": 4,
-     "points": 45,
-     "line": "Back up from 18th at GW9. N.Jackson's armband brought only 4.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "45 points, 3 below the league average",
-        -0.6
-       ],
-       [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
-       ]
-      ],
-      "total": 3.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Ahmad",
-     "rating": 4,
-     "points": 44,
-     "line": "Only one to captain De Cuyper, and it returned 4. Passed Bhavik.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "44 points, 4 below the league average",
-        -0.7
-       ],
-       [
-        "Captain De Cuyper: 4 points (captains here averaged 10)",
-        -1.2
-       ]
-      ],
-      "total": 3.6,
-      "note": ""
-     }
-    },
-    {
-     "name": "Will",
-     "rating": 4,
-     "points": 43,
-     "line": "Won Bench Disaster: 25 points sat unused.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "43 points, 5 below the league average",
-        -0.9
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "25 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 3.8,
-      "note": ""
-     }
-    },
-    {
-     "name": "Hishaan",
      "rating": 3,
-     "points": 42,
-     "line": "Wildcard played, and a 3-week good run ended. Back to 10th.",
+     "points": 44,
+     "line": "Lone N.Jackson captain again. Will went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "42 points, 6 below the league average",
-        -1.1
+        "44 points, 9 below the league average",
+        -0.8
        ],
        [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain N.Jackson: 4 points (captains here averaged 14)",
+        -1.5
        ],
        [
-        "Down 1 place in the table, 9th to 10th",
+        "Down 1 place in the table, 15th to 16th",
         -0.2
        ]
       ],
@@ -8878,356 +8877,548 @@
      }
     },
     {
-     "name": "Bhavik",
-     "rating": 2,
-     "points": 41,
-     "line": "6 weeks below the league average, and Simon is 1 point up the road.",
+     "name": "Dinesh",
+     "rating": 3,
+     "points": 42,
+     "line": "Donnarumma, picked by nobody else, scored 6. The good run still ended.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "41 points, 7 below the league average",
-        -1.3
+        "42 points, 11 below the league average",
+        -1.0
        ],
        [
-        "Captain Cunha: 2 points (captains here averaged 10)",
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "16 points left on the bench",
         -1.5
        ],
        [
-        "12 points left on the bench",
+        "Down 1 place in the table, 22nd to 23rd",
+        -0.2
+       ]
+      ],
+      "total": 3.2,
+      "note": ""
+     }
+    },
+    {
+     "name": "Tomisin",
+     "rating": 3,
+     "points": 40,
+     "line": "Free Hit played, season's worst week arrived. The chip rescued nothing.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "40 points, 13 below the league average",
+        -1.2
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "14 points left on the bench",
         -0.8
        ],
        [
-        "Down 3 places in the table, 11th to 14th",
+        "Down 3 places in the table, 18th to 21st",
         -0.5
        ]
       ],
-      "total": 1.4,
-      "note": "Kept above 1: only the week's lowest score can get a 1"
+      "total": 3.4,
+      "note": ""
      }
     },
     {
      "name": "Ravi",
      "rating": 2,
-     "points": 41,
-     "line": "The season's worst week. Hits for Ngumoha didn't help the comeback.",
+     "points": 44,
+     "line": "Won Bench Disaster. A sound Gvardiol swap buried by the wrong 11.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "41 points, 7 below the league average",
-        -1.3
+        "44 points, 9 below the league average",
+        -0.8
        ],
        [
-        "Captain Isak: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain Isak: 4 points (captains here averaged 14)",
+        -1.5
        ],
        [
-        "Transfers: new players -9 points on the ones sold",
-        -1.0
+        "Transfers: new players +8 points on the ones sold",
+        1.0
        ],
        [
-        "Down 2 places in the table, 8th to 10th",
-        -0.3
+        "25 points left on the bench",
+        -1.5
+       ],
+       [
+        "Down 3 places in the table, 10th to 13th",
+        -0.5
        ]
       ],
-      "total": 1.7,
+      "total": 2.2,
       "note": ""
      }
     },
     {
-     "name": "Raushan",
-     "rating": 1,
-     "points": 37,
-     "line": "Doghouse and Free Fall double. Barnes, started by nobody else, was the lone bright spot.",
+     "name": "Naishadh",
+     "rating": 2,
+     "points": 36,
+     "line": "Palmer armband, lone gamble, no payoff. The slide from 16th continues.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "37 points, 11 below the league average",
-        -2.1
+        "36 points, 17 below the league average",
+        -1.6
        ],
        [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain Palmer: 4 points (captains here averaged 14)",
+        -1.5
        ],
        [
-        "Transfers: new players -9 points on the ones sold",
-        -1.0
-       ],
-       [
-        "Down 3 places in the table, 17th to 20th",
-        -0.5
+        "Down 2 places in the table, 20th to 22nd",
+        -0.3
        ]
       ],
-      "total": 0.7,
+      "total": 2.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Iain",
+     "rating": 1,
+     "points": 28,
+     "line": "The Doghouse again. Same address, new low.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "28 points, 25 below the league average",
+        -2.4
+       ],
+       [
+        "Captain Isak: 4 points (captains here averaged 14)",
+        -1.5
+       ],
+       [
+        "11 points left on the bench",
+        -0.8
+       ]
+      ],
+      "total": 0.8,
       "note": ""
      }
     }
    ],
    "editor": [
-    {
-     "item": "decision_of_the_week",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "Will picked the wrong 11. 25 points sat on his bench, the biggest waste in the league. Not a bad squad, just a bad selection. Costly for someone who was one place off the middle.",
-     "after": "Will's bench held 25 points, the most in the league. The squad did its job; the team sheet let it down."
-    },
-    {
-     "item": "losers:0",
-     "reason": "numbers: 4 numbers, at most 3",
-     "before": "From 12th to 20th in 4 weeks. A 9-point hit on transfers didn't buy anything, and the armband on N.Jackson gave only 4. The slump is a habit now.",
-     "after": null,
-     "still": "true: 14th to 20th isn't a real move (it was 17th to 20th)"
-    },
-    {
-     "item": "rating:Lavesh",
-     "reason": "fresh: copies an example or an earlier line; true: Lavesh's time at the bottom was no weeks, not 4 weeks",
-     "before": "4 weeks above average is how you climb out of the bottom pack.",
-     "after": "4th straight week above average, and 17th is the reward."
-    },
-    {
-     "item": "rating:Nanik",
-     "reason": "numbers: 3 numbers, at most 2; fresh: copies an example or an earlier line",
-     "before": "5 fixed in 5th for a month, with 20 points rotting on the bench.",
-     "after": "Parked in 5th for a month. Muharemović delivered, and the bench absorbed 20."
-    },
-    {
-     "item": "rating:Edd",
-     "reason": "true: numbers not in the sheet ['13']",
-     "before": "Manager of the Week after the Doghouse. Gibbs-White sold, 13 points missed, still a big recovery.",
-     "after": "Manager of the Week, and up to 7th. Selling Gibbs-White is the only dent."
-    },
-    {
-     "item": "rating:Maanav",
-     "reason": "true: 23rd to 9th isn't a real move (it was 14th to 9th)",
-     "before": "4 straight climbs now, from 23rd to 9th. Omar's lead is being eaten.",
-     "after": "Up again, from 14th to 9th. Omar is 8 clear and watching."
-    },
-    {
-     "item": "rating:Tonna",
-     "reason": "true: numbers not in the sheet ['5']; numbers: 3 numbers, at most 2",
-     "before": "5th fixed in 6th. 13 benched points are the difference to Nanik.",
-     "after": "Parked in 6th for a month, 3 points off Nanik."
-    },
-    {
-     "item": "rating:Iain",
-     "reason": "numbers: 3 numbers, at most 2",
-     "before": "5 signings, 28th again. 12 weeks of the same address.",
-     "after": "5 signings, and still 28th. Same address all season."
-    },
-    {
-     "item": "rating:Hishaan",
-     "reason": "numbers: 3 numbers, at most 2",
-     "before": "Wildcard played, a 3-week good run ended. 10th is still better than 14th.",
-     "after": "Wildcard played, and a 3-week good run ended. Back to 10th."
-    },
-    {
-     "item": "rating:Isaiah",
-     "reason": "fresh: \"haaland\" is already in their verdict above; make a different point",
-     "before": "Haaland armband finally paid. Tin Pot line looks a bit further away.",
-     "after": "Passed Saurabh. Dinesh is the next name above."
-    },
-    {
-     "item": "rating:Bhavik",
-     "reason": "fresh: \"cunha\" is already in their verdict above; make a different point",
-     "before": "Down 4 weeks in a row. Cunha armband was the lone gamble that missed.",
-     "after": "6 weeks below the league average, and Simon is 1 point up the road."
-    },
-    {
-     "item": "rating:Ravi",
-     "reason": "fresh: \"comeback\" is already in their verdict above; make a different point",
-     "before": "The season's worst week. Hits for Ngumoha didn't help the comeback.",
-     "after": "(kept: the rewrite was worse)",
-     "still": "fresh: copies an example or an earlier line"
-    },
-    {
-     "item": "headline",
-     "reason": "fresh: 'clings on' and 'keeps knocking' are stock phrases; weak, unsourced verdict tone",
-     "before": "Ayodele clings on as Cherag keeps knocking",
-     "after": "Ayodele still leads, but Cherag is 6 behind"
-    },
+    "rewrite skipped: no JSON in reply",
     {
      "item": "standfirst",
-     "reason": "true: 'after Haaland finally delivered for everyone else' is unsupported; SHEET has no such comparison",
-     "before": "Ayodele stays top for a third week, but the gap to Cherag is down to 6 after Haaland finally delivered for everyone else.",
-     "after": "Ayodele leads for a third week running, but Cherag has cut the gap from 11 to 6. Edd won the week."
-    },
-    {
-     "item": "one_to_watch",
-     "reason": "true: 'could pounce' is speculation about Nanik's 5th-place run; no SHEET claim it is 'exposed' by Free Hit",
-     "before": "Sid and Nanik are separated by 7 points at the Gold line. If Sid's Free Hit left him exposed, Nanik, who has sat 5th for 4 weeks, could pounce.",
-     "after": "Nanik is 7 points behind Sid at the Gold line. Sid played the Free Hit this week, and the gap could close if Nanik's form holds."
+     "reason": "numbers: 4 numbers, at most 3",
+     "before": "Cherag tumbles to 5th, Sid climbs to 2nd, and Maanav's Wirtz armband returns 30 while 17 captains back Haaland.",
+     "after": null,
+     "still": "empty"
     },
     {
      "item": "winners:0",
-     "reason": "true: 'Saurabh now has footsteps behind him' is unsupported; Saurabh is not in SHEET winners data and 'around 23rd' misreads Isaiah's 23rd placing",
-     "before": "Haaland as captain did the heavy lifting, and Wirtz backed it up. Still around 23rd, so this is a jolt rather than an escape, but Saurabh now has footsteps behind him.",
-     "after": "Haaland as captain and Wirtz in did the damage. Passed Saurabh, but still 23rd, so this is a jolt, not an escape."
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "From 20th in GW8 to 7th, the highest place of the season. The Bench Boost was well timed, so call it nerve with a bit of luck.",
+     "after": null,
+     "still": "empty"
     },
     {
-     "item": "winners:1",
-     "reason": "true: 'Outscoring the leader in 6 of 12 weeks' misattributes Cherag's stat; Kinsky claim is only 'transfers +6'",
-     "before": "Kinsky came in and the points followed. Outscoring the leader in 6 of 12 weeks says this is a real title chase, not a hanger-on.",
-     "after": "Kinsky came in and the points followed. Cherag has outscored Ayodele in 6 of 12 weeks, so this chase is real."
+     "item": "winners:2",
+     "reason": "numbers: 4 numbers, at most 3",
+     "before": "A 6-week run below average is over. Down to 14th by GW12, back to 9th now. The 21 benched points show how much bigger this comeback could have been.",
+     "after": null,
+     "still": "empty"
     },
     {
      "item": "losers:1",
-     "reason": "true: 'worst week of the season' is supported, but 'comeback from 13th has stalled' is unsupported for Ngumoha",
-     "before": "9 points of hits for Ngumoha, and the week turned out to be the worst of the season. The comeback from 13th has stalled.",
-     "after": "9 points of hits for Ngumoha, and the season's worst week followed. Down 2 places to 10th."
-    },
-    {
-     "item": "rating:Cherag",
-     "reason": "true: 'back within one good week of the lead' is a fair read of 778 vs 784, but reads as a tagline, not a verdict on the week",
-     "before": "The dethroned champion is back within one good week of the lead.",
-     "after": "Dethroned in GW10, but Kinsky's arrival keeps the chase alive."
-    },
-    {
-     "item": "rating:Nihal",
-     "reason": "true: 'best transfers of the week' is unsupported; Nihal's +11 swap is the Transfer Genius, and 7 weeks above average is correct",
-     "before": "7 weeks above average and the best transfers of the week. Quietly dangerous.",
-     "after": "7 weeks above average, and Muharemović and Wirtz made the hit worth it."
-    },
-    {
-     "item": "rating:IB",
-     "reason": "true: 'deep in the basement' is unsupported as a claim; IB sits 26th-27th trend, but 'the rest of the week' is vague filler",
-     "before": "Haaland armband worked, though the rest of the week stayed deep in the basement.",
+     "reason": "true: 16th to 22nd isn't a real move (it was 20th to 22nd)",
+     "before": "The only captain of Palmer, who returned 4. That gamble sits inside a slide from 16th to 22nd. Backing a lone pick is brave, but it needs to pay.",
      "after": null,
-     "still": "fresh: copies an example or an earlier line"
+     "still": "empty"
     },
     {
-     "item": "rating:Omar",
-     "reason": "true: 'Edd went past, so the repair is half done' is unsupported as a repair narrative",
-     "before": "4 weeks of decline ended. Edd went past, so the repair is half done.",
-     "after": "A 4-week dip ended. Edd went past, though."
-    },
-    {
-     "item": "rating:Tomisin",
-     "reason": "true: 'Haaland captain rescued a week that was still the season's lowest' is contradictory: SHEET says 44 is worst week of season, not that captain rescued it",
-     "before": "Haaland captain rescued a week that was still the season's lowest.",
+     "item": "losers:2",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Down in 3 of the last 4 weeks, from 10th to 13th, and passed by Bhavik and Ahmad. The Gvardiol swap was a good move that got buried.",
      "after": null,
-     "still": "fresh: copies an example or an earlier line; clear: \"Isak and Petrović in, Raushan passed\" reads as if they passed Tomisin; say \"Passed Raushan\""
+     "still": "empty"
     },
     {
-     "item": "rating:Dinesh",
-     "reason": "true: 'Hit for O'Nien' is unsupported; SHEET shows transfers -6 (in: O'Nien) but no claim it was a hit",
-     "before": "Hit for O'Nien, but the armband paid. Saurabh is behind now.",
-     "after": "Armband paid, and Saurabh was passed. O'Nien cost 6 on transfers."
-    },
-    {
-     "item": "rating:Ayodele",
-     "reason": "true: '23 benched points are why the gap is shrinking' is an unsupported causal claim",
-     "before": "Still leading, but 23 benched points are why the gap is shrinking.",
+     "item": "rating:Isaiah",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Highest place of the season, even with Barcola still stinging.",
      "after": null,
-     "still": "fresh: copies an example or an earlier line"
-    },
-    {
-     "item": "rating:Naishadh",
-     "reason": "true: '10 points on transfers' is inaccurate (+10 is a gain, not a loss), and 'slide to 20th' is supported",
-     "before": "10 points on transfers and a slide to 20th. Calvert-Lewin was not the answer.",
-     "after": "Calvert-Lewin and Okafor in, but 20th came anyway. Lavesh and Dominic went past."
+     "still": "empty"
     },
     {
      "item": "rating:Tobi",
-     "reason": "true: 'Better days ahead' is speculation; 'Haaland was captained properly' is supported",
-     "before": "Haaland was captained properly, though 25th stays stubborn. Better days ahead.",
-     "after": "Haaland captained properly. Still 25th, with Saurabh 10 above."
+     "reason": "fresh: copies an example or an earlier line; clear: \"Saurabh passed\" reads as if they passed Tobi; say \"Passed Saurabh\"",
+     "before": "Petrović, picked by nobody else, returned 7. Saurabh passed, and 24th is a step.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Ayodele",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "13 points sat on the bench. Leaders who can afford that are rare.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Cherag",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "6 weeks alone on top this season, now out of the Gold spots.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Raushan",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "4 weeks below average and a Bench Boost worth only 3. Chip timing missed.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Dinesh",
+     "reason": "fresh: \"by nobody else\" is already in 2 other lines; find this manager's own story",
+     "before": "Donnarumma, picked by nobody else, scored 6. The good run still ended.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "rating:Ravi",
+     "reason": "numbers: 3 numbers, at most 2",
+     "before": "Down 3 of 4 weeks. Benching 25 points hurts any comeback.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "best_call",
+     "reason": "fresh: repeats 17 from standfirst; say something new",
+     "before": "IB brought in Wirtz and Hill for Ayari and Tarkowski. It was worth 17 points on the swap. Credit where it's due: a sharp double move.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "worst_call",
+     "reason": "fresh: repeats 11 from losers:0; say something new",
+     "before": "Ravi picked the wrong 11. That left 25 points on the bench. The numbers were there, and the selection simply missed them.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "rating:Bhavik",
+     "reason": "fresh: \"average\" is already in their verdict above; make a different point",
+     "before": "6 weeks below average ended. The comeback from 14th is real, bench regrets aside.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "rating:Naishadh",
+     "reason": "fresh: \"gamble\" is already in their verdict above; make a different point",
+     "before": "Palmer armband, lone gamble, no payoff. The slide from 16th continues.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "rating:Iain",
+     "reason": "fresh: \"doghouse\" is already in their verdict above; make a different point",
+     "before": "The Doghouse again. Same address, new low.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "headline",
+     "reason": "fresh: 'Cherag slips' recycles the old 'Cherag' chase framing; minor, but okay",
+     "before": "Cherag slips, Sid sneaks: Ayodele's lead is tested",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "big_picture",
+     "reason": "true: 'Ayodele has led alone for 4 weeks' is supported, but 'That used to be enough' is an unsupported claim",
+     "before": "Ayodele has led alone for 4 weeks running, and this week the league average was all he managed. That used to be enough because Cherag kept chasing. Cherag was 2nd for 3 weeks, then dropped to 5th. Sid went past Nihal and Cherag to take 2nd. The chase has a new face, and the leader's quiet weeks are now a risk.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "one_to_watch",
+     "reason": "fun: reads as a stats sheet, no verdict or sting",
+     "before": "Ayodele leads Sid by 9. Sid has outscored him in 6 of 13 weeks, so if the leader posts another average week, the gap could shrink quickly.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "winners:1",
+     "reason": "true: 'The Wirtz swap scored 8 more than the players sold' is wrong; SHEET shows Sid's Wirtz swap at +8, not Bhavik's; 'main threat' unsupported",
+     "before": "3 weeks above average in a row. The Wirtz swap scored 8 more than the players sold, with no hit taken. Calm, clever and now the main threat.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Hishaan",
+     "reason": "true: 'a season-high 7th' is supported, but 'Last week looked like a dip' is unsupported by sheet",
+     "before": "Last week looked like a dip. This week says otherwise: a season-high 7th.",
+     "after": null,
+     "still": "empty"
     },
     {
      "item": "rating:Sid",
-     "reason": "true: 'Gold spot lead stayed intact' is unsupported; Sid is 4th, and Nanik is 7 points back",
-     "before": "Free Hit played and the Gold spot lead stayed intact. Quietly fine.",
+     "reason": "true: 'Mendy, started by nobody else' is supported; fine",
+     "before": "Mendy, started by nobody else, backed up a quiet climb to 2nd.",
      "after": null,
-     "still": "true: numbers not in the sheet ['7']"
+     "still": "empty"
     },
     {
-     "item": "rating:Justin",
-     "reason": "true: 'Climbing back from 18th' is supported; 'N.Jackson's armband gave only 4' is supported",
-     "before": "Climbing back from 18th, but N.Jackson's armband gave only 4.",
+     "item": "rating:Tonna",
+     "reason": "true: 'a first taste of 4th' is unsupported; SHEET says 4th is season high but 'first taste' is a claim not shown",
+     "before": "8 weeks above average, and a first taste of 4th. Bench Boost helped.",
      "after": null,
-     "still": "numbers: 3 numbers, at most 2"
+     "still": "empty"
     },
     {
-     "item": "rating:Ahmad",
-     "reason": "true: 'De Cuyper as captain, alone' is supported; 'bold, but a bit costly' is mild but fine",
-     "before": "De Cuyper as captain, alone, and no payoff. Bold, but a bit costly.",
-     "after": "Only one to captain De Cuyper, and it returned 4. Passed Bhavik."
-    },
-    {
-     "item": "rating:Will",
-     "reason": "true: 'Selection, not squad, is the issue' is a judgement beyond the sheet; the 25 bench points are supported",
-     "before": "Bench Disaster: the wrong 11 cost 25 points. Selection, not squad, is the issue.",
-     "after": "Won Bench Disaster: 25 points sat unused."
+     "item": "rating:Nanik",
+     "reason": "true: 'Parked just below the podium' is unsupported as a claim about the past",
+     "before": "Wirtz swap worked, yet Tonna still went past. Parked just below the podium.",
+     "after": null,
+     "still": "empty"
     },
     {
      "item": "rating:IB",
-     "reason": "second try",
-     "before": "Haaland armband worked, though the rest of the week stayed deep in the basement.",
-     "after": "Haaland on the armband paid off. Still 26th, which is where this season keeps pointing."
+     "reason": "fun: reads like filler, no verdict beyond a wish",
+     "before": "Transfer Genius, yet still stuck deep in the table. More weeks like this, please.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "empty"
+    },
+    {
+     "item": "rating:Ahmad",
+     "reason": "true: '12th for 4 weeks running' is supported, but the question framing is weak; fresh enough",
+     "before": "12th for 4 weeks running. Consistent, or parked?",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Omar",
+     "reason": "true: 'Down in 3 of 4 weeks' is supported; 'Bhavik both went past' is accurate",
+     "before": "Down in 3 of 4 weeks. Hishaan and Bhavik both went past.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Dominic",
+     "reason": "true: 'Back up to 17th from the 20th low' is supported",
+     "before": "Gvardiol swap paid. Back up to 17th from the 20th low.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Nihal",
+     "reason": "true: 'Third is starting to feel like a ceiling' is editorial, fine; 'Sid went past' is supported",
+     "before": "8 weeks above average, yet Sid went past. Third is starting to feel like a ceiling.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Lavesh",
+     "reason": "true: 'A 4-week good run ended' is supported; fresh",
+     "before": "A 4-week good run ended. Level with Dominic, with a Gibbs-White swap that paid.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Simon",
+     "reason": "true: 'Only one to captain Evanilson' is supported; fresh",
+     "before": "Only one to captain Evanilson. The idea stayed lonely.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "rating:Justin",
+     "reason": "true: 'Will went past' is supported; 'luck wasn't shared' is editorial",
+     "before": "Lone captain of N.Jackson again. Will went past, and the luck wasn't shared.",
+     "after": null,
+     "still": "empty"
     },
     {
      "item": "rating:Tomisin",
+     "reason": "true: 'Free Hit played, season's worst week' is supported; 'did not rescue it' is editorial",
+     "before": "Free Hit played, season's worst week arrived. The chip did not rescue it.",
+     "after": null,
+     "still": "empty"
+    },
+    {
+     "item": "standfirst",
      "reason": "second try",
-     "before": "Haaland captain rescued a week that was still the season's lowest.",
-     "after": "Haaland's armband helped, yet 44 was still the season's lowest. Passed Raushan."
+     "before": "Cherag tumbles to 5th, Sid climbs to 2nd, and Maanav's Wirtz armband returns 30 while 17 captains back Haaland.",
+     "after": "Ayodele's lead is down to 9, Cherag drops out of the top 3, and Maanav's Wirtz armband returned 30."
+    },
+    {
+     "item": "winners:0",
+     "reason": "second try",
+     "before": "From 20th in GW8 to 7th, the highest place of the season. The Bench Boost was well timed, so call it nerve with a bit of luck.",
+     "after": "Lowest place of the season was 20th in GW8. Now 7th, the highest yet. The Bench Boost landed exactly when it was needed."
+    },
+    {
+     "item": "losers:1",
+     "reason": "second try",
+     "before": "The only captain of Palmer, who returned 4. That gamble sits inside a slide from 16th to 22nd. Backing a lone pick is brave, but it needs to pay.",
+     "after": "Sole believer in Palmer, who returned 4. A slide from 20th to 22nd over 3 weeks follows. Lone picks need to pay, and this one did not."
     },
     {
      "item": "rating:Ayodele",
      "reason": "second try",
-     "before": "Still leading, but 23 benched points are why the gap is shrinking.",
-     "after": "Still top. 23 points sat on the bench while Cherag closed in."
+     "before": "13 points sat on the bench. Leaders who can afford that are rare.",
+     "after": "Still top, but 13 benched points mean the lead is shrinking."
+    },
+    {
+     "item": "rating:Raushan",
+     "reason": "second try",
+     "before": "4 weeks below average and a Bench Boost worth only 3. Chip timing missed.",
+     "after": "Bench Boost worth only 3. Chip timing missed, slide continues."
+    },
+    {
+     "item": "rating:Ravi",
+     "reason": "second try",
+     "before": "Down 3 of 4 weeks. Benching 25 points hurts any comeback.",
+     "after": "Won Bench Disaster. A sound Gvardiol swap buried by the wrong 11."
+    },
+    {
+     "item": "big_picture",
+     "reason": "second try",
+     "before": "Ayodele has led alone for 4 weeks running, and this week the league average was all he managed. That used to be enough because Cherag kept chasing. Cherag was 2nd for 3 weeks, then dropped to 5th. Sid went past Nihal and Cherag to take 2nd. The chase has a new face, and the leader's quiet weeks are now a risk.",
+     "after": "Ayodele has led alone for 4 weeks, and this week he only matched the league average. The lead is down to 9. Sid went past Nihal and Cherag to take 2nd. Cherag was 2nd for 3 weeks, then fell to 5th. The chase has a new face."
+    },
+    {
+     "item": "winners:1",
+     "reason": "second try",
+     "before": "3 weeks above average in a row. The Wirtz swap scored 8 more than the players sold, with no hit taken. Calm, clever and now the main threat.",
+     "after": "3 weeks above average in a row. The Wirtz swap scored 8 more than the player sold, no hit taken. Mendy, started by nobody else, added 6."
+    },
+    {
+     "item": "rating:Hishaan",
+     "reason": "second try",
+     "before": "Last week looked like a dip. This week says otherwise: a season-high 7th.",
+     "after": "A season-high 7th, up from a 20th low in GW8."
     },
     {
      "item": "rating:Sid",
      "reason": "second try",
-     "before": "Free Hit played and the Gold spot lead stayed intact. Quietly fine.",
-     "after": "Free Hit played, 4th place held. Nihal still sits 11 points ahead."
+     "before": "Mendy, started by nobody else, backed up a quiet climb to 2nd.",
+     "after": "Mendy, started by nobody else, backed a climb to 2nd."
+    },
+    {
+     "item": "rating:Tonna",
+     "reason": "second try",
+     "before": "8 weeks above average, and a first taste of 4th. Bench Boost helped.",
+     "after": "8 weeks above average and a season-high 4th. Bench Boost helped."
+    },
+    {
+     "item": "rating:Nanik",
+     "reason": "second try",
+     "before": "Wirtz swap worked, yet Tonna still went past. Parked just below the podium.",
+     "after": "Wirtz swap worked, yet Tonna went past. Cherag is 4 clear above."
+    },
+    {
+     "item": "rating:Ahmad",
+     "reason": "second try",
+     "before": "12th for 4 weeks running. Consistent, or parked?",
+     "after": "Stuck in 12th for 4 weeks. Comfortable, or going nowhere?"
+    },
+    {
+     "item": "rating:Omar",
+     "reason": "second try",
+     "before": "Down in 3 of 4 weeks. Hishaan and Bhavik both went past.",
+     "after": "Down in 3 of 4 weeks. Hishaan and Bhavik went past."
+    },
+    {
+     "item": "rating:Dominic",
+     "reason": "second try",
+     "before": "Gvardiol swap paid. Back up to 17th from the 20th low.",
+     "after": "Gvardiol swap paid. Climbed from a 20th low to 17th."
+    },
+    {
+     "item": "rating:Nihal",
+     "reason": "second try",
+     "before": "8 weeks above average, yet Sid went past. Third is starting to feel like a ceiling.",
+     "after": "8 weeks above average, yet Sid went past. Stuck on third."
+    },
+    {
+     "item": "rating:Lavesh",
+     "reason": "second try",
+     "before": "A 4-week good run ended. Level with Dominic, with a Gibbs-White swap that paid.",
+     "after": "4-week run above average ended. Gibbs-White swap paid, level with Dominic."
+    },
+    {
+     "item": "rating:Simon",
+     "reason": "second try",
+     "before": "Only one to captain Evanilson. The idea stayed lonely.",
+     "after": "Lone Evanilson captain. The idea stayed lonely."
     },
     {
      "item": "rating:Justin",
      "reason": "second try",
-     "before": "Climbing back from 18th, but N.Jackson's armband gave only 4.",
-     "after": "Back up from 18th at GW9. N.Jackson's armband brought only 4."
+     "before": "Lone captain of N.Jackson again. Will went past, and the luck wasn't shared.",
+     "after": "Lone N.Jackson captain again. Will went past."
+    },
+    {
+     "item": "rating:Tomisin",
+     "reason": "second try",
+     "before": "Free Hit played, season's worst week arrived. The chip did not rescue it.",
+     "after": "Free Hit played, season's worst week arrived. The chip rescued nothing."
     }
    ],
    "usage": {
-    "in": 68141,
-    "out": 7660,
+    "in": 73486,
+    "out": 12566,
     "calls": 4
    },
-   "sent_back": 31,
+   "sent_back": 34,
    "unknown_names": [],
    "top_3": [
     {
      "name": "Ayodele",
-     "total": 784,
+     "total": 837,
      "rank": 1
     },
     {
-     "name": "Cherag",
-     "total": 778,
+     "name": "Sid",
+     "total": 828,
      "rank": 2
     },
     {
      "name": "Nihal",
-     "total": 772,
+     "total": 827,
      "rank": 3
     }
    ],
-   "week_average": 48,
+   "week_average": 53,
    "not_rated": [
     "Elvin",
     "Sasha",
     "Saurabh"
    ],
    "tries": 1,
-   "sig": "0785d32303c7",
+   "sig": "5d1101777531",
    "resigned": false,
    "bd": "ok",
-   "published": "2026-11-30T14:56:51Z"
+   "published": "2026-12-04T12:32:31Z"
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -9241,314 +9432,285 @@
    "9": 1
   },
   "gaffer_candidate": {
-   "gw": 12,
+   "gw": 13,
    "v": 4,
-   "ts": "2026-11-30T14:56:51Z",
+   "ts": "2026-12-04T12:32:31Z",
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "Ayodele's crown wobbles but holds firm",
-    "standfirst": "Ayodele stays top with 6 to spare, Cherag keeps the chase honest and Edd takes the week.",
-    "big_picture": "Ayodele has been alone on top for 3 weeks, and this week he left 23 points on the bench. Cherag, who held the top for 6 weeks before losing it, was the one who scored and cut the gap from 11 to 6. The lead is still Ayodele's. It no longer looks safe, and a dethroned Cherag with a score to match could turn it into a proper race.",
-    "decision_of_the_week": "Ayodele and Nanik also left a fortune on the bench, so Will wasn't alone. Selection, not squad, is the problem. The league will remember.",
-    "one_to_watch": "Ayodele leads Cherag by 6. If Ayodele's bench cooperates and Cherag keeps landing transfers, the gap could go either way. Behind them, Sid sits 7 clear of Nanik for the Gold spots.",
+    "headline": "Ayodele coasts on an average week as Cherag tumbles out of the Gold spots",
+    "standfirst": "Ayodele posted an average week and still leads, as Cherag drops out of the top 3.",
+    "big_picture": "Ayodele has now led alone for 4 weeks, and this one was the least convincing. An average score was enough because the chasers stumbled. Cherag fell from 2nd to 5th, and Sid went past him into second. Sid is 9 behind and has the look of a proper threat. The leader is not looking back, but the gap says he should.",
+    "best_call": "IB's Wirtz and Hill for Ayari and Tarkowski gained 17, with no hit taken. Best swap of the week by a distance.",
+    "worst_call": "Ravi left 25 points on the bench, the week's biggest waste. Pick the 11 first, then admire the squad.",
+    "one_to_watch": "Ayodele leads by 9. Sid has beaten him on the week in 6 of 13, so that gap is no safe cushion.",
     "winners": [
      {
-      "name": "Isaiah",
-      "verdict": "18 armband points from Haaland, plus Wirtz coming in. Isaiah has hovered around 23rd for a month. One good week is a start, not a rescue."
+      "name": "Hishaan",
+      "verdict": "7th is the highest place of his season, and the Bench Boost's 22 points did the lifting. Edd, Omar and Maanav were passed on the way."
      },
      {
-      "name": "Cherag",
-      "verdict": "Kinsky came in and the dethroned leader got a response. Outscoring Ayodele in 6 of 12 weeks says this chase is no fluke."
+      "name": "Sid",
+      "verdict": "3 weeks above average, and Wirtz on the swap paid 8 more than the players sold. Mendy, started by nobody else, chipped in 6. Quiet, tidy chasing."
      },
      {
-      "name": "Lavesh",
-      "verdict": "Calvert-Lewin and Wirtz were the right swaps. Lavesh went past Dominic, Tomisin, Naishadh and Raushan on the way to 17th."
+      "name": "Bhavik",
+      "verdict": "Jacquet and Wirtz outscored the players sold by 13. The 6-week run below average is finally over."
      }
     ],
     "losers": [
      {
-      "name": "Raushan",
-      "verdict": "A -9 hit bought 4 new faces and the week's lowest score. Raushan has gone 17th, then 20th, and the slide is a habit now."
+      "name": "Iain",
+      "verdict": "The Doghouse for the 4th time this season, and the worst week of his campaign. Isak on the armband returned 4. The habit is now a league talking point."
+     },
+     {
+      "name": "Naishadh",
+      "verdict": "Palmer, the lone captain pick, returned 4. 3 weeks below average and down to 22nd is a pattern, not bad luck."
      },
      {
       "name": "Ravi",
-      "verdict": "The worst week of Ravi's season, and a -9 hit for Ngumoha made it worse. A comeback from 13th has stalled at 10th."
-     },
-     {
-      "name": "Bhavik",
-      "verdict": "Cunha on the armband was a lone gamble that didn't land. Down 4 weeks running, and Maanav, Ahmad and Simon all went past."
+      "verdict": "Gvardiol's swap paid off, but Isak's armband gave it back. Bhavik and Ahmad went past, and 10th became 13th."
      }
     ]
    },
    "ratings": [
     {
-     "name": "Isaiah",
-     "rating": 9,
-     "points": 57,
-     "line": "Last week the Tin Pot line looked close. This week, breathing space.",
+     "name": "Hishaan",
+     "rating": 10,
+     "points": 81,
+     "line": "Manager of the Week after a 3 last week. Short memory, big haul.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "57 points, 9 above the league average",
-        1.7
+        "81 points, 28 above the league average",
+        2.8
        ],
        [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
-       ],
-       [
-        "Transfers: new players +8 points on the ones sold",
-        1.0
-       ],
-       [
-        "14 points left on the bench",
-        -0.8
-       ],
-       [
-        "Up 1 place in the table, 24th to 23rd",
-        0.2
-       ]
-      ],
-      "total": 9.0,
-      "note": ""
-     }
-    },
-    {
-     "name": "Cherag",
-     "rating": 9,
-     "points": 56,
-     "line": "Back within reach of the crown after 6 weeks alone at the top earlier.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "56 points, 8 above the league average",
-        1.6
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +6 points on the ones sold",
-        1.0
-       ]
-      ],
-      "total": 8.8,
-      "note": ""
-     }
-    },
-    {
-     "name": "Lavesh",
-     "rating": 9,
-     "points": 54,
-     "line": "4 weeks above average, and Will is next in the sights, 2 points up the road.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "54 points, 6 above the league average",
-        1.2
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +5 points on the ones sold",
-        0.8
-       ],
-       [
-        "Up 4 places in the table, 21st to 17th",
-        0.5
-       ]
-      ],
-      "total": 8.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Nanik",
-     "rating": 8,
-     "points": 55,
-     "line": "Muharemović paid off, but 20 on the bench kept a 5th place from improving.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "55 points, 7 above the league average",
-        1.4
-       ],
-       [
-        "Captain Muharemović: 16 points (captains here averaged 10)",
-        1.1
-       ],
-       [
-        "Transfers: new players +8 points on the ones sold",
-        1.0
-       ],
-       [
-        "20 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 7.5,
-      "note": ""
-     }
-    },
-    {
-     "name": "Edd",
-     "rating": 7,
-     "points": 58,
-     "line": "From a Doghouse trophy last week to Manager of the Week. Manzambi helped, alone.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "58 points, 10 above the league average",
-        1.9
-       ],
-       [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
-       ],
-       [
-        "Transfers: new players +4 points on the ones sold",
-        0.7
-       ],
-       [
-        "10 points left on the bench",
-        -0.8
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
         "Up 3 places in the table, 10th to 7th",
         0.5
+       ],
+       [
+        "Bench Boost worth 22 points",
+        0.5
        ]
       ],
-      "total": 6.6,
+      "total": 9.7,
       "note": ""
      }
     },
     {
-     "name": "Maanav",
-     "rating": 7,
-     "points": 57,
-     "line": "Rogers on the armband alone, still climbing. Up 4 weeks running, from 23rd.",
+     "name": "Sid",
+     "rating": 9,
+     "points": 67,
+     "line": "Passed Nihal and Cherag. Ayodele is now in range.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "57 points, 9 above the league average",
-        1.7
+        "67 points, 14 above the league average",
+        1.4
        ],
        [
-        "Captain Rogers: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
-        "Transfers: new players +7 points on the ones sold",
+        "Transfers: new players +8 points on the ones sold",
         1.0
        ],
        [
-        "14 points left on the bench",
-        -0.8
+        "Up 2 places in the table, 4th to 2nd",
+        0.3
+       ]
+      ],
+      "total": 8.6,
+      "note": ""
+     }
+    },
+    {
+     "name": "Bhavik",
+     "rating": 8,
+     "points": 72,
+     "line": "Comeback complete: the 6-week run below average is over, and Edd is 2 away.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "72 points, 19 above the league average",
+        1.9
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +13 points on the ones sold",
+        1.0
+       ],
+       [
+        "21 points left on the bench",
+        -1.5
        ],
        [
         "Up 5 places in the table, 14th to 9th",
         0.5
        ]
       ],
-      "total": 6.7,
+      "total": 7.8,
       "note": ""
      }
     },
     {
-     "name": "Nihal",
-     "rating": 7,
-     "points": 52,
-     "line": "7 weeks above average and the best transfers of the week. Quietly dangerous.",
+     "name": "Tonna",
+     "rating": 8,
+     "points": 70,
+     "line": "8 weeks above average, and the reward is the highest place yet.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "52 points, 4 above the league average",
-        0.8
+        "70 points, 17 above the league average",
+        1.7
        ],
        [
-        "Captain Muharemović: 16 points (captains here averaged 10)",
-        1.1
-       ],
-       [
-        "Transfers: new players +15 points on the ones sold",
-        1.0
-       ],
-       [
-        "19 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 6.9,
-      "note": ""
-     }
-    },
-    {
-     "name": "IB",
-     "rating": 7,
-     "points": 51,
-     "line": "Haaland on the armband at last. Still stuck near the bottom of the table.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
-       ],
-       [
-        "11 points left on the bench",
-        -0.8
-       ]
-      ],
-      "total": 6.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Omar",
-     "rating": 7,
-     "points": 50,
-     "line": "4 weeks below average ended, but Edd went past. Hold on, Omar.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "50 points, 2 above the league average",
+        "Captain Haaland: 16 points (captains here averaged 14)",
         0.4
        ],
        [
-        "Captain Evanilson: 14 points (captains here averaged 10)",
-        0.7
+        "Up 2 places in the table, 6th to 4th",
+        0.3
+       ]
+      ],
+      "total": 7.9,
+      "note": ""
+     }
+    },
+    {
+     "name": "Isaiah",
+     "rating": 7,
+     "points": 66,
+     "line": "Passed Tomisin, Naishadh and Dinesh for a season high, Alysson swap notwithstanding.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "66 points, 13 above the league average",
+        1.3
        ],
        [
-        "Transfers: new players +7 points on the ones sold",
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players -6 points on the ones sold",
+        -1.0
+       ],
+       [
+        "Up 3 places in the table, 23rd to 20th",
+        0.5
+       ]
+      ],
+      "total": 6.7,
+      "note": ""
+     }
+    },
+    {
+     "name": "Will",
+     "rating": 7,
+     "points": 61,
+     "line": "Haaland swap paid. Passed Simon and Justin, with Ravi one point ahead.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "61 points, 8 above the league average",
+        0.8
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +6 points on the ones sold",
         1.0
        ],
        [
-        "10 points left on the bench",
+        "15 points left on the bench",
+        -1.5
+       ],
+       [
+        "Up 2 places in the table, 16th to 14th",
+        0.3
+       ]
+      ],
+      "total": 6.5,
+      "note": ""
+     }
+    },
+    {
+     "name": "Nanik",
+     "rating": 7,
+     "points": 57,
+     "line": "5 weeks in the top 6, Wirtz paid off, and Tonna still went past.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "57 points, 4 above the league average",
+        0.4
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +10 points on the ones sold",
+        1.0
+       ],
+       [
+        "Down 1 place in the table, 5th to 6th",
+        -0.2
+       ]
+      ],
+      "total": 7.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Edd",
+     "rating": 7,
+     "points": 55,
+     "line": "Hishaan went past. 12 points on the bench made it easy.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "55 points, 2 above the league average",
+        0.2
+       ],
+       [
+        "Captain Wirtz: 20 points (captains here averaged 14)",
+        1.1
+       ],
+       [
+        "Transfers: new players +4 points on the ones sold",
+        0.7
+       ],
+       [
+        "12 points left on the bench",
         -0.8
        ],
        [
@@ -9556,63 +9718,201 @@
         -0.2
        ]
       ],
-      "total": 6.6,
+      "total": 6.5,
       "note": ""
      }
     },
     {
-     "name": "Tomisin",
+     "name": "IB",
      "rating": 7,
-     "points": 44,
-     "line": "Season's worst week, softened by a Haaland armband. Passed Raushan on the way.",
+     "points": 55,
+     "line": "Wirtz and Hill paid 17, yet 26th has been home for weeks.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "44 points, 4 below the league average",
-        -0.7
+        "55 points, 2 above the league average",
+        0.2
        ],
        [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +17 points on the ones sold",
+        1.0
+       ]
+      ],
+      "total": 7.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Ahmad",
+     "rating": 7,
+     "points": 52,
+     "line": "Passed Ravi, passed by Bhavik, still 12th. 4 weeks parked.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "52 points, 1 below the league average",
+        -0.1
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
         "Transfers: new players +4 points on the ones sold",
         0.7
        ]
       ],
-      "total": 6.9,
+      "total": 6.5,
       "note": ""
      }
     },
     {
-     "name": "Dinesh",
-     "rating": 6,
-     "points": 57,
-     "line": "Haaland paid off but a -6 hit and 16 on the bench cost plenty.",
+     "name": "Omar",
+     "rating": 7,
+     "points": 52,
+     "line": "Hishaan and Bhavik went past. Maanav, 4 behind, has cut the gap every week.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "57 points, 9 above the league average",
-        1.7
+        "52 points, 1 below the league average",
+        -0.1
        ],
        [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
        ],
        [
-        "Transfers: new players -6 points on the ones sold",
-        -1.0
+        "Transfers: new players +6 points on the ones sold",
+        1.0
        ],
        [
-        "16 points left on the bench",
-        -1.5
+        "Down 2 places in the table, 8th to 10th",
+        -0.3
+       ]
+      ],
+      "total": 6.5,
+      "note": ""
+     }
+    },
+    {
+     "name": "Dominic",
+     "rating": 7,
+     "points": 49,
+     "line": "Outscored Justin in 8 of 13 weeks yet sits behind him. Time to prove it.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "49 points, 4 below the league average",
+        -0.4
        ],
        [
-        "Up 1 place in the table, 23rd to 22nd",
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +8 points on the ones sold",
+        1.0
+       ],
+       [
+        "Up 1 place in the table, 18th to 17th",
+        0.2
+       ]
+      ],
+      "total": 6.7,
+      "note": ""
+     }
+    },
+    {
+     "name": "Maanav",
+     "rating": 6,
+     "points": 56,
+     "line": "Triple Captain on Wirtz landed, yet 11th is down 2. Climb stalled.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "56 points, 3 above the league average",
+        0.3
+       ],
+       [
+        "Captain Wirtz: 30 points (captains here averaged 14)",
+        1.5
+       ],
+       [
+        "12 points left on the bench",
+        -0.8
+       ],
+       [
+        "Down 2 places in the table, 9th to 11th",
+        -0.3
+       ]
+      ],
+      "total": 6.2,
+      "note": ""
+     }
+    },
+    {
+     "name": "Nihal",
+     "rating": 6,
+     "points": 55,
+     "line": "Sid went past by a single point. Nihal has outscored him in 8 of 13 weeks.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "55 points, 2 above the league average",
+        0.2
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Transfers: new players +6 points on the ones sold",
+        1.0
+       ],
+       [
+        "10 points left on the bench",
+        -0.8
+       ]
+      ],
+      "total": 6.3,
+      "note": ""
+     }
+    },
+    {
+     "name": "Tobi",
+     "rating": 6,
+     "points": 55,
+     "line": "Escaped 25th by passing Saurabh. Dinesh is 6 up the road.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "55 points, 2 above the league average",
+        0.2
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Up 1 place in the table, 25th to 24th",
         0.2
        ]
       ],
@@ -9621,111 +9921,29 @@
      }
     },
     {
-     "name": "Tonna",
+     "name": "Lavesh",
      "rating": 6,
-     "points": 55,
-     "line": "Solid week, but the bench ate 13. Parked in 6th again.",
+     "points": 47,
+     "line": "Level with Dominic on points, with 12 benched points to explain the stall.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "55 points, 7 above the league average",
-        1.4
+        "47 points, 6 below the league average",
+        -0.6
        ],
        [
-        "Captain B.Fernandes: 8 points (captains here averaged 10)",
-        -0.4
+        "Captain Wirtz: 20 points (captains here averaged 14)",
+        1.1
        ],
        [
-        "13 points left on the bench",
-        -0.8
-       ]
-      ],
-      "total": 5.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Ayodele",
-     "rating": 6,
-     "points": 51,
-     "line": "Still top, but a lot of points sat benched. The lead shrank to 6.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain Wirtz: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +7 points on the ones sold",
-        1.0
-       ],
-       [
-        "23 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 6.3,
-      "note": ""
-     }
-    },
-    {
-     "name": "Naishadh",
-     "rating": 6,
-     "points": 44,
-     "line": "Calvert-Lewin and Okafor arrived, and the points didn't follow. Level with Raushan now.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "44 points, 4 below the league average",
-        -0.7
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "Transfers: new players +10 points on the ones sold",
+        "Transfers: new players +6 points on the ones sold",
         1.0
        ],
        [
         "12 points left on the bench",
         -0.8
-       ],
-       [
-        "Down 1 place in the table, 19th to 20th",
-        -0.2
-       ]
-      ],
-      "total": 5.5,
-      "note": ""
-     }
-    },
-    {
-     "name": "Tobi",
-     "rating": 6,
-     "points": 44,
-     "line": "Haaland on the armband delivered. Still 25th, but a good week to enjoy.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "44 points, 4 below the league average",
-        -0.7
-       ],
-       [
-        "Captain Haaland: 18 points (captains here averaged 10)",
-        1.4
        ]
       ],
       "total": 6.2,
@@ -9733,202 +9951,132 @@
      }
     },
     {
-     "name": "Sid",
+     "name": "Ayodele",
      "rating": 5,
-     "points": 51,
-     "line": "Played the Free Hit and Isak on the armband. 4th place felt a little thinner.",
+     "points": 53,
+     "line": "13 benched points and still top. The rivals' stumbles did the rest.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain Isak: 4 points (captains here averaged 10)",
-        -1.2
-       ]
-      ],
-      "total": 4.9,
-      "note": ""
-     }
-    },
-    {
-     "name": "Iain",
-     "rating": 5,
-     "points": 50,
-     "line": "5 new faces in, same 28th place. Parked for the whole season.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "50 points, 2 above the league average",
+        "Captain Haaland: 16 points (captains here averaged 14)",
         0.4
-       ],
-       [
-        "Captain Isak: 4 points (captains here averaged 10)",
-        -1.2
-       ],
-       [
-        "Transfers: new players +7 points on the ones sold",
-        1.0
        ],
        [
         "13 points left on the bench",
         -0.8
        ]
       ],
-      "total": 4.9,
+      "total": 5.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Cherag",
+     "rating": 4,
+     "points": 37,
+     "line": "Sid, Nihal and Tonna all went past. The weeks alone on top feel distant now.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "37 points, 16 below the league average",
+        -1.5
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "Down 3 places in the table, 2nd to 5th",
+        -0.5
+       ]
+      ],
+      "total": 3.9,
+      "note": ""
+     }
+    },
+    {
+     "name": "Raushan",
+     "rating": 3,
+     "points": 50,
+     "line": "4 weeks below average. The Bench Boost brought just 3, a damp squib.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "50 points, 3 below the league average",
+        -0.3
+       ],
+       [
+        "Captain Isak: 4 points (captains here averaged 14)",
+        -1.5
+       ],
+       [
+        "Transfers: new players -5 points on the ones sold",
+        -0.8
+       ],
+       [
+        "Up 1 place in the table, 20th to 19th",
+        0.2
+       ],
+       [
+        "Bench Boost worth 3 points",
+        -0.5
+       ]
+      ],
+      "total": 2.6,
       "note": ""
      }
     },
     {
      "name": "Simon",
-     "rating": 5,
-     "points": 45,
-     "line": "Hall was the lone pick and returned 10. Passed Bhavik, passed by Maanav.",
+     "rating": 3,
+     "points": 46,
+     "line": "Sole Evanilson captain, and it didn't land. Will and Bhavik went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "45 points, 3 below the league average",
-        -0.6
+        "46 points, 7 below the league average",
+        -0.7
        ],
        [
-        "Captain Evanilson: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "11 points left on the bench",
-        -0.8
-       ]
-      ],
-      "total": 4.8,
-      "note": ""
-     }
-    },
-    {
-     "name": "Dominic",
-     "rating": 4,
-     "points": 51,
-     "line": "Alysson, a pick nobody else made, was the lone bright spot. 16 points sat idle.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "51 points, 3 above the league average",
-        0.6
-       ],
-       [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
-       ],
-       [
-        "16 points left on the bench",
+        "Captain Evanilson: 4 points (captains here averaged 14)",
         -1.5
        ],
        [
-        "Up 2 places in the table, 20th to 18th",
-        0.3
+        "Down 2 places in the table, 13th to 15th",
+        -0.3
        ]
       ],
-      "total": 3.7,
+      "total": 3.0,
       "note": ""
      }
     },
     {
      "name": "Justin",
-     "rating": 4,
-     "points": 45,
-     "line": "Back up from the dip to 15th. Bhavik is now only 6 points ahead, and in range.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "45 points, 3 below the league average",
-        -0.6
-       ],
-       [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
-       ]
-      ],
-      "total": 3.7,
-      "note": ""
-     }
-    },
-    {
-     "name": "Ahmad",
-     "rating": 4,
-     "points": 44,
-     "line": "De Cuyper on the armband, alone. Once 1st in GW3, now 12th.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "44 points, 4 below the league average",
-        -0.7
-       ],
-       [
-        "Captain De Cuyper: 4 points (captains here averaged 10)",
-        -1.2
-       ]
-      ],
-      "total": 3.6,
-      "note": ""
-     }
-    },
-    {
-     "name": "Will",
-     "rating": 4,
-     "points": 43,
-     "line": "25 on the bench. The wrong 11, picked with confidence.",
-     "plain": false,
-     "breakdown": {
-      "start": 5.5,
-      "parts": [
-       [
-        "43 points, 5 below the league average",
-        -0.9
-       ],
-       [
-        "Captain Calvert-Lewin: 14 points (captains here averaged 10)",
-        0.7
-       ],
-       [
-        "25 points left on the bench",
-        -1.5
-       ]
-      ],
-      "total": 3.8,
-      "note": ""
-     }
-    },
-    {
-     "name": "Hishaan",
      "rating": 3,
-     "points": 42,
-     "line": "Wildcard played and the 3-week run above average ended. Edd and Maanav passed.",
+     "points": 44,
+     "line": "Lone N.Jackson armband gave 4. Will went past, and Simon is 9 up the road.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "42 points, 6 below the league average",
-        -1.1
+        "44 points, 9 below the league average",
+        -0.8
        ],
        [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain N.Jackson: 4 points (captains here averaged 14)",
+        -1.5
        ],
        [
-        "Down 1 place in the table, 9th to 10th",
+        "Down 1 place in the table, 15th to 16th",
         -0.2
        ]
       ],
@@ -9937,240 +10085,374 @@
      }
     },
     {
-     "name": "Bhavik",
-     "rating": 2,
-     "points": 41,
-     "line": "6 weeks below average, and Simon is just 1 point ahead. Spot the chance.",
+     "name": "Dinesh",
+     "rating": 3,
+     "points": 42,
+     "line": "3 good weeks ended. Donnarumma, started by nobody else, gave 6.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "41 points, 7 below the league average",
-        -1.3
+        "42 points, 11 below the league average",
+        -1.0
        ],
        [
-        "Captain Cunha: 2 points (captains here averaged 10)",
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "16 points left on the bench",
         -1.5
        ],
        [
-        "12 points left on the bench",
+        "Down 1 place in the table, 22nd to 23rd",
+        -0.2
+       ]
+      ],
+      "total": 3.2,
+      "note": ""
+     }
+    },
+    {
+     "name": "Tomisin",
+     "rating": 3,
+     "points": 40,
+     "line": "Free Hit played and the season's lowest score followed. The chip backfired.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "40 points, 13 below the league average",
+        -1.2
+       ],
+       [
+        "Captain Haaland: 16 points (captains here averaged 14)",
+        0.4
+       ],
+       [
+        "14 points left on the bench",
         -0.8
        ],
        [
-        "Down 3 places in the table, 11th to 14th",
+        "Down 3 places in the table, 18th to 21st",
         -0.5
        ]
       ],
-      "total": 1.4,
-      "note": "Kept above 1: only the week's lowest score can get a 1"
+      "total": 3.4,
+      "note": ""
      }
     },
     {
      "name": "Ravi",
      "rating": 2,
-     "points": 41,
-     "line": "A -9 hit for Ngumoha, and the season's lowest score. The comeback has hit a wall.",
+     "points": 44,
+     "line": "Bench Disaster winner, and the third drop in 4 weeks.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "41 points, 7 below the league average",
-        -1.3
+        "44 points, 9 below the league average",
+        -0.8
        ],
        [
-        "Captain Isak: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain Isak: 4 points (captains here averaged 14)",
+        -1.5
        ],
        [
-        "Transfers: new players -9 points on the ones sold",
-        -1.0
+        "Transfers: new players +8 points on the ones sold",
+        1.0
        ],
        [
-        "Down 2 places in the table, 8th to 10th",
-        -0.3
+        "25 points left on the bench",
+        -1.5
+       ],
+       [
+        "Down 3 places in the table, 10th to 13th",
+        -0.5
        ]
       ],
-      "total": 1.7,
+      "total": 2.2,
       "note": ""
      }
     },
     {
-     "name": "Raushan",
-     "rating": 1,
-     "points": 37,
-     "line": "Barnes, started by nobody else, scored 9. Everything else went wrong.",
+     "name": "Naishadh",
+     "rating": 2,
+     "points": 36,
+     "line": "Passed by Isaiah, and the slide from 16th has not stopped.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
        [
-        "37 points, 11 below the league average",
-        -2.1
+        "36 points, 17 below the league average",
+        -1.6
        ],
        [
-        "Captain N.Jackson: 4 points (captains here averaged 10)",
-        -1.2
+        "Captain Palmer: 4 points (captains here averaged 14)",
+        -1.5
        ],
        [
-        "Transfers: new players -9 points on the ones sold",
-        -1.0
-       ],
-       [
-        "Down 3 places in the table, 17th to 20th",
-        -0.5
+        "Down 2 places in the table, 20th to 22nd",
+        -0.3
        ]
       ],
-      "total": 0.7,
+      "total": 2.1,
+      "note": ""
+     }
+    },
+    {
+     "name": "Iain",
+     "rating": 1,
+     "points": 28,
+     "line": "4th Doghouse of the season, and 28th remains home.",
+     "plain": false,
+     "breakdown": {
+      "start": 5.5,
+      "parts": [
+       [
+        "28 points, 25 below the league average",
+        -2.4
+       ],
+       [
+        "Captain Isak: 4 points (captains here averaged 14)",
+        -1.5
+       ],
+       [
+        "11 points left on the bench",
+        -0.8
+       ]
+      ],
+      "total": 0.8,
       "note": ""
      }
     }
    ],
    "editor": [
     {
-     "item": "winners:0",
+     "item": "big_picture",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "Haaland's armband did the heavy lifting and Wirtz backed it up. Still 23rd for a month, so this is a rescue job, not a revival. Yet.",
-     "after": "18 armband points from Haaland, plus Wirtz coming in. Isaiah has hovered around 23rd for a month. One good week is a start, not a rescue."
+     "before": "Ayodele has been alone on top for 4 weeks, and this was the quietest of them: an average score and 13 points left on the bench. It was enough because Cherag fell from 2nd to 5th and Sid went past him. Sid is now 9 behind, the clear challenger. The leader looks less like a runaway and more like a man being followed.",
+     "after": "Ayodele has now led alone for 4 weeks, and this one was the least convincing. An average score was enough because the chasers stumbled. Cherag fell from 2nd to 5th, and Sid went past him into second. Sid is 9 behind and has the look of a proper threat. The leader is not looking back, but the gap says he should."
+    },
+    {
+     "item": "one_to_watch",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Sid has outscored Ayodele in 6 of 13 weeks. If that run continues, the gap could shrink fast. One big armband week from either of them could decide it.",
+     "after": "Ayodele leads by 9. Sid has beaten him on the week in 6 of 13, so that gap is no safe cushion."
     },
     {
      "item": "winners:2",
-     "reason": "numbers: 4 numbers, at most 3",
-     "before": "4 weeks above average and 4 places gained. Calvert-Lewin and Wirtz were the right swaps, and Lavesh passed 4 managers on the way to 17th.",
-     "after": "Calvert-Lewin and Wirtz were the right swaps. Lavesh went past Dominic, Tomisin, Naishadh and Raushan on the way to 17th."
+     "reason": "numbers: 4 numbers, at most 3; fresh: copies an example or an earlier line",
+     "before": "3rd in GW6, 14th by GW12, now 9th. The Jacquet and Wirtz swap ended a 6-week dip. Skill, with a bit of luck.",
+     "after": "Jacquet and Wirtz outscored the players sold by 13. The 6-week run below average is finally over."
     },
     {
-     "item": "losers:0",
-     "reason": "numbers: 5 numbers, at most 3",
-     "before": "A -9 hit bought 4 new faces and the week's lowest score. A captain on 4 didn't help, and Raushan slid again, from 14th to 20th in 4 weeks.",
-     "after": null,
-     "still": "true: 14th to 20th isn't a real move (it was 17th to 20th)"
+     "item": "losers:1",
+     "reason": "numbers: 4 numbers, at most 3",
+     "before": "Palmer, a captain pick nobody else shared, returned 4. 3 weeks below average, 16th down to 22nd. That's a slide, not bad luck.",
+     "after": "Palmer, the lone captain pick, returned 4. 3 weeks below average and down to 22nd is a pattern, not bad luck."
     },
     {
      "item": "losers:2",
-     "reason": "true: 5th to 14th isn't a real move (it was 11th to 14th)",
-     "before": "6 weeks below average now, and Cunha on the armband was a lone gamble that didn't land. The slide from 5th to 14th is the story now.",
-     "after": "Cunha on the armband was a lone gamble that didn't land. Down 4 weeks running, and Maanav, Ahmad and Simon all went past."
-    },
-    {
-     "item": "rating:Tonna",
-     "reason": "numbers: 3 numbers, at most 2",
-     "before": "6th for 4 weeks running. Solid score, yet 13 sat on the bench.",
-     "after": "Solid week, but the bench ate 13. Parked in 6th again."
-    },
-    {
-     "item": "rating:Ayodele",
-     "reason": "numbers: 3 numbers, at most 2",
-     "before": "Still top, but 23 points benched is how a lead shrinks from 11 to 6.",
+     "reason": "numbers: 4 numbers, at most 3",
+     "before": "Gvardiol's swap paid 8, then the Isak armband gave some back. Passed by Bhavik and Ahmad, and down from 10th to 13th across 3 of 4 weeks.",
      "after": null,
      "still": "fresh: copies an example or an earlier line"
     },
     {
+     "item": "rating:Hishaan",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Highest place of the season, and the Bench Boost earned every rung.",
+     "after": "Manager of the Week after a 3 last week. Short memory, big haul."
+    },
+    {
+     "item": "rating:Edd",
+     "reason": "true: \"dozen\" hides a number the sheet can't confirm; use the digit",
+     "before": "Hishaan went past. A dozen benched points made it easy.",
+     "after": "Hishaan went past. 12 points on the bench made it easy."
+    },
+    {
+     "item": "rating:Cherag",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "6 weeks alone on top this season, and now hearing footsteps from Tonna.",
+     "after": "Sid, Nihal and Tonna all went past. The weeks alone on top feel distant now."
+    },
+    {
+     "item": "rating:Dinesh",
+     "reason": "fresh: \"by nobody else\" is already in 2 other lines; find this manager's own story",
+     "before": "3 good weeks ended. Donnarumma, started by nobody else, gave 6.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "fresh: copies an example or an earlier line"
+    },
+    {
      "item": "rating:Iain",
-     "reason": "numbers: 3 numbers, at most 2",
-     "before": "5 new faces in, same 28th place. 12 weeks and counting.",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Worst week of the season, and 28th remains home.",
+     "after": "4th Doghouse of the season, and 28th remains home."
+    },
+    {
+     "item": "rating:Sid",
+     "reason": "fresh: \"above\" is already in their verdict above; make a different point",
+     "before": "3 weeks above average, quietly. The chase has a proper challenger now.",
+     "after": "Passed Nihal and Cherag. Ayodele is now in range."
+    },
+    {
+     "item": "rating:Ravi",
+     "reason": "fresh: \"ahmad\" is already in their verdict above; make a different point",
+     "before": "Slid from 10th to 13th while Bhavik and Ahmad overtook.",
+     "after": "Bench Disaster winner, and the third drop in 4 weeks."
+    },
+    {
+     "item": "rating:Naishadh",
+     "reason": "fresh: \"palmer\" is already in their verdict above; make a different point",
+     "before": "Lone Palmer armband did not rescue a slide now 3 weeks long.",
+     "after": "Passed by Isaiah, and the slide from 16th has not stopped."
+    },
+    {
+     "item": "headline",
+     "reason": "fresh: 'Ayodele survives' echoes the earlier 'Ayodele still leads' headline pattern; weak, no real sting",
+     "before": "Quiet Ayodele survives as Sid closes in",
+     "after": "Ayodele coasts on an average week as Cherag tumbles out of the Gold spots"
+    },
+    {
+     "item": "winners:0",
+     "reason": "true: 'The Bench Boost brought 22 points' is supported, but 'the timing was spot on' is unsupported claim about intent",
+     "before": "From 20th in GW8 to 7th, the highest place of his season. The Bench Boost brought 22 points off the bench. That's timing, and the timing was spot on.",
+     "after": "7th is the highest place of his season, and the Bench Boost's 22 points did the lifting. Edd, Omar and Maanav were passed on the way."
+    },
+    {
+     "item": "rating:Bhavik",
+     "reason": "true: 'Last week looked grim' is unsupported; his last rating was 2 and the line was about 6 weeks below average, not grim",
+     "before": "Rocket from 14th to 9th. Last week looked grim; this week says otherwise.",
+     "after": "Comeback complete: the 6-week run below average is over, and Edd is 2 away."
+    },
+    {
+     "item": "rating:Isaiah",
+     "reason": "important: misses the obvious story of his season-high 20th and the transfer; fun is adequate, the focus is minor",
+     "before": "Season high of 20th, and Barcola's 7 missed points barely dent it.",
+     "after": "Passed Tomisin, Naishadh and Dinesh for a season high, Alysson swap notwithstanding."
+    },
+    {
+     "item": "rating:Nanik",
+     "reason": "true: 'Parked near the top 5 for a month' is supported, but 'then Tonna went past' is correct; fails on fun as a stats-style line",
+     "before": "Parked near the top 5 for a month, then Tonna went past.",
      "after": null,
      "still": "numbers: 3 numbers, at most 2"
     },
     {
+     "item": "rating:IB",
+     "reason": "fun: 'Transfer Genius, yet 26th stays home' lacks a clear verdict beyond restating the sheet",
+     "before": "Transfer Genius, yet 26th stays home. Best swap of the week, same address.",
+     "after": "Wirtz and Hill paid 17, yet 26th has been home for weeks."
+    },
+    {
+     "item": "rating:Ahmad",
+     "reason": "fun: 'Consistent, or parked?' is a question without a verdict; reads like filler",
+     "before": "Stuck on 12th for 4 weeks. Consistent, or parked?",
+     "after": "Passed Ravi, passed by Bhavik, still 12th. 4 weeks parked."
+    },
+    {
+     "item": "rating:Omar",
+     "reason": "true: 'Maanav is now 4 points behind and closing' is supported, but 'closing' is a claim not shown in the 1-week trend only",
+     "before": "Hishaan and Bhavik went past. Maanav is now 4 points behind and closing.",
+     "after": "Hishaan and Bhavik went past. Maanav, 4 behind, has cut the gap every week."
+    },
+    {
      "item": "rating:Dominic",
-     "reason": "numbers: 3 numbers, at most 2",
-     "before": "16 benched points and Alysson alone. Still, 2 places up to 18th.",
-     "after": "Alysson, a pick nobody else made, was the lone bright spot. 16 points sat idle."
+     "reason": "true: 'The Gvardiol swap helped the climb' is supported, but 'up from 20th in GW11' is accurate; fails on fresh as stock 'helped the climb' phrasing",
+     "before": "Up from 20th in GW11 to 17th. The Gvardiol swap helped the climb.",
+     "after": "Outscored Justin in 8 of 13 weeks yet sits behind him. Time to prove it."
     },
     {
-     "item": "rating:Justin",
-     "reason": "true: 18th to 15th isn't a real move (it was 15th to 15th)",
-     "before": "Climbed from 18th to 15th earlier. Now idling just above Bhavik's slide.",
-     "after": "Back up from the dip to 15th. Bhavik is now only 6 points ahead, and in range."
-    },
-    {
-     "item": "rating:Ravi",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "Worst week of the season, and a -9 hit started it.",
-     "after": "A -9 hit for Ngumoha, and the season's lowest score. The comeback has hit a wall."
-    },
-    {
-     "item": "decision_of_the_week",
-     "reason": "fresh: repeats 11 from big_picture; say something new",
-     "before": "Will picked the wrong 11 and left 25 points on the bench, the biggest bench bill in the league. Not a bad week for his squad, just a bad week for his selection. Painful.",
-     "after": "Ayodele and Nanik also left a fortune on the bench, so Will wasn't alone. Selection, not squad, is the problem. The league will remember."
-    },
-    {
-     "item": "rating:Isaiah",
-     "reason": "fresh: \"haaland\" is already in their verdict above; make a different point",
-     "before": "Escaped the basement pack for a week. Haaland did the work.",
-     "after": "Last week the Tin Pot line looked close. This week, breathing space."
-    },
-    {
-     "item": "rating:Lavesh",
-     "reason": "fresh: \"above\" is already in their verdict above; make a different point",
-     "before": "Climbing out of 24th, one above-average week at a time. 4 now.",
-     "after": "4 weeks above average, and Will is next in the sights, 2 points up the road."
-    },
-    {
-     "item": "rating:Bhavik",
-     "reason": "fresh: \"cunha\" is already in their verdict above; make a different point",
-     "before": "Armband Agony and Free Fall in one week. Cunha was the lone pick.",
-     "after": "6 weeks below average, and Simon is just 1 point ahead. Spot the chance."
+     "item": "rating:Nihal",
+     "reason": "true: 'Third place looks less safe' is an opinion unsupported by the sheet, which shows Nihal holding 3rd since GW11",
+     "before": "Sid went past. Third place looks less safe than it did.",
+     "after": "Sid went past by a single point. Nihal has outscored him in 8 of 13 weeks."
     },
     {
      "item": "rating:Tobi",
-     "reason": "kind: 'league keeps its cheering gentle' is a mild jab at a go_easy manager.",
-     "before": "Haaland on the armband, still 25th. The league keeps its cheering gentle.",
-     "after": "Haaland on the armband delivered. Still 25th, but a good week to enjoy."
+     "reason": "important: misses his 25th-place slump story and focuses on a minor Petrović pick",
+     "before": "Petrović, started by nobody else, gave 7. Passed Saurabh, still near the bottom.",
+     "after": "Escaped 25th by passing Saurabh. Dinesh is 6 up the road."
     },
     {
-     "item": "rating:Naishadh",
-     "reason": "fresh: 'the slide goes on' is a stock phrase, not a verdict on the week.",
-     "before": "10 points of transfers in, nothing back. The slide to 20th goes on.",
-     "after": "Calvert-Lewin and Okafor arrived, and the points didn't follow. Level with Raushan now."
-    },
-    {
-     "item": "losers:0",
-     "reason": "second try",
-     "before": "A -9 hit bought 4 new faces and the week's lowest score. A captain on 4 didn't help, and Raushan slid again, from 14th to 20th in 4 weeks.",
-     "after": "A -9 hit bought 4 new faces and the week's lowest score. Raushan has gone 17th, then 20th, and the slide is a habit now."
+     "item": "rating:Lavesh",
+     "reason": "true: 'with a bench to blame' is supported (12 points benched), but 'Level with Dominic' is supported; fresh: opening mirrors Nanik and Raushan's 'weeks' framin",
+     "before": "4-week run above average ended. Level with Dominic, with a bench to blame.",
+     "after": "Level with Dominic on points, with 12 benched points to explain the stall."
     },
     {
      "item": "rating:Ayodele",
-     "reason": "second try",
-     "before": "Still top, but 23 points benched is how a lead shrinks from 11 to 6.",
-     "after": "Still top, but a lot of points sat benched. The lead shrank to 6."
+     "reason": "fresh: '4th week on top' repeats the headline's leading claim and the standfirst's framing",
+     "before": "4th week on top, held by an average score. A survival act.",
+     "after": "13 benched points and still top. The rivals' stumbles did the rest."
     },
     {
-     "item": "rating:Iain",
+     "item": "rating:Simon",
+     "reason": "kind: 'the bill' mocks the decision too harshly for a go_easy-free manager with a fair point; fun is adequate, borderline fine",
+     "before": "Evanilson on the armband, picked by nobody else. 15th is the bill.",
+     "after": "Sole Evanilson captain, and it didn't land. Will and Bhavik went past."
+    },
+    {
+     "item": "rating:Justin",
+     "reason": "fun: reads like a stats sheet with no verdict beyond 'Will went past'",
+     "before": "Lone N.Jackson armband returned 4. Will went past.",
+     "after": "Lone N.Jackson armband gave 4. Will went past, and Simon is 9 up the road."
+    },
+    {
+     "item": "rating:Tomisin",
+     "reason": "true: 'Free Hit played, season's lowest week arrived' is supported; fun is adequate but 'Gloomy return for the chip' is a stock phrase",
+     "before": "Free Hit played, season's lowest week arrived. Gloomy return for the chip.",
+     "after": "Free Hit played and the season's lowest score followed. The chip backfired."
+    },
+    {
+     "item": "best_call",
+     "reason": "fresh: 'no argument' is a stock phrase reused in the league's flavour; fun is adequate",
+     "before": "IB swapped Ayari and Tarkowski for Wirtz and Hill: +17 on the swap, no hit taken. Best transfer of the week, and no argument.",
+     "after": "IB's Wirtz and Hill for Ayari and Tarkowski gained 17, with no hit taken. Best swap of the week by a distance."
+    },
+    {
+     "item": "losers:2",
      "reason": "second try",
-     "before": "5 new faces in, same 28th place. 12 weeks and counting.",
-     "after": "5 new faces in, same 28th place. Parked for the whole season."
+     "before": "Gvardiol's swap paid 8, then the Isak armband gave some back. Passed by Bhavik and Ahmad, and down from 10th to 13th across 3 of 4 weeks.",
+     "after": "Gvardiol's swap paid off, but Isak's armband gave it back. Bhavik and Ahmad went past, and 10th became 13th."
+    },
+    {
+     "item": "rating:Nanik",
+     "reason": "second try",
+     "before": "Parked near the top 5 for a month, then Tonna went past.",
+     "after": "5 weeks in the top 6, Wirtz paid off, and Tonna still went past."
     }
    ],
    "usage": {
-    "in": 65965,
-    "out": 2832,
+    "in": 70795,
+    "out": 11373,
     "calls": 4
    },
-   "sent_back": 16,
+   "sent_back": 30,
    "unknown_names": [],
    "top_3": [
     {
      "name": "Ayodele",
-     "total": 784,
+     "total": 837,
      "rank": 1
     },
     {
-     "name": "Cherag",
-     "total": 778,
+     "name": "Sid",
+     "total": 828,
      "rank": 2
     },
     {
      "name": "Nihal",
-     "total": 772,
+     "total": 827,
      "rank": 3
     }
    ],
-   "week_average": 48,
+   "week_average": 53,
    "not_rated": [
     "Elvin",
     "Sasha",
@@ -10181,6 +10463,7 @@
    "wtries": 0,
    "wtried": [
     "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 3)",
+    "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)",
     "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)",
     "({'slope': 1.15, 'cap': 1.5, 'tr': 1.0, 'bench': (0.75, 1.5), 'chip': 0.5, 'top': (2.5, 1.0)}, 4)"
    ]
@@ -10199,7 +10482,7 @@
    "13:n:5d1101777531": 2
   },
   "plots_scores": {
-   "ts": "2026-12-04T10:52:31Z",
+   "ts": "2026-12-04T12:32:31Z",
    "gw": 13,
    "top": [
     [
@@ -10278,9 +10561,10 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 705,
-    "failed": 21,
+    "checked": 775,
+    "failed": 22,
     "why": [
+     "brief:1092588: true: Bench Boost named but Ayodele didn't play it this week",
      "you:6341709: true: Free Hit named but Isaiah didn't play it this week",
      "you:75187: true: Justin is 6 ahead of Lavesh, not level",
      "story:column: true: Nihal has 2 players still to play, not one",
@@ -10291,13 +10575,10 @@
      "you:3506595: true: Hishaan has 13 players still to play, not one",
      "you:1378937: true: Edd has 11 players still to play, not one",
      "you:4922092: true: Omar has 11 players still to play, not one",
-     "you:962024: true: Bhavik has 11 players still to play, not one",
-     "you:5873092: true: Justin has 11 players still to play, not one"
+     "you:962024: true: Bhavik has 11 players still to play, not one"
     ]
    }
-  },
-  "desk_recheck": "13:n:5d1101777531",
-  "_replaced_ts": "2026-12-04T10:22:30Z"
+  }
  },
  "league": {
   "gw": 13,
@@ -10600,7 +10881,7 @@
    "5706920": 528
   }
  },
- "phase": "live",
+ "phase": "between",
  "picks_xi": {
   "9": {
    "3219276": [
@@ -16599,6 +16880,675 @@
      25
     ]
    ]
+  },
+  "13": {
+   "1092588": [
+    411,
+    [
+     1,
+     112,
+     31,
+     115,
+     40,
+     68,
+     366,
+     427,
+     166,
+     79,
+     411
+    ],
+    79,
+    [
+     109,
+     127,
+     566,
+     330
+    ]
+   ],
+   "3323262": [
+    411,
+    [
+     1,
+     8,
+     115,
+     112,
+     366,
+     68,
+     453,
+     480,
+     166,
+     379,
+     411
+    ],
+    166,
+    [
+     497,
+     124,
+     586,
+     449
+    ]
+   ],
+   "573491": [
+    411,
+    [
+     496,
+     31,
+     112,
+     566,
+     154,
+     40,
+     366,
+     480,
+     411,
+     166,
+     79
+    ],
+    154,
+    [
+     1,
+     124,
+     334,
+     115
+    ]
+   ],
+   "7471754": [
+    411,
+    [
+     109,
+     173,
+     362,
+     112,
+     366,
+     426,
+     480,
+     68,
+     79,
+     166,
+     411
+    ],
+    366,
+    [
+     496,
+     286,
+     31,
+     304
+    ]
+   ],
+   "3219276": [
+    411,
+    [
+     496,
+     115,
+     362,
+     112,
+     154,
+     40,
+     67,
+     368,
+     411,
+     346,
+     166
+    ],
+    154,
+    [
+     1,
+     124,
+     8,
+     334
+    ]
+   ],
+   "1541394": [
+    411,
+    [
+     496,
+     8,
+     112,
+     31,
+     366,
+     453,
+     40,
+     68,
+     79,
+     166,
+     411
+    ],
+    366,
+    [
+     1,
+     124,
+     115,
+     334
+    ]
+   ],
+   "3506595": [
+    411,
+    [
+     597,
+     112,
+     362,
+     173,
+     183,
+     40,
+     124,
+     366,
+     166,
+     411,
+     379
+    ],
+    366,
+    [
+     572,
+     286,
+     566,
+     391
+    ]
+   ],
+   "1378937": [
+    366,
+    [
+     496,
+     31,
+     60,
+     362,
+     53,
+     124,
+     366,
+     154,
+     79,
+     166,
+     411
+    ],
+    411,
+    [
+     1,
+     268,
+     334,
+     173
+    ]
+   ],
+   "4125292": [
+    411,
+    [
+     496,
+     115,
+     566,
+     362,
+     40,
+     428,
+     453,
+     366,
+     401,
+     411,
+     166
+    ],
+    40,
+    [
+     109,
+     8,
+     124,
+     173
+    ]
+   ],
+   "5489583": [
+    411,
+    [
+     572,
+     112,
+     31,
+     115,
+     68,
+     40,
+     366,
+     124,
+     411,
+     79,
+     166
+    ],
+    366,
+    [
+     1,
+     8,
+     94,
+     173
+    ]
+   ],
+   "4841175": [
+    366,
+    [
+     496,
+     112,
+     115,
+     31,
+     124,
+     366,
+     68,
+     40,
+     411,
+     79,
+     379
+    ],
+    115,
+    [
+     109,
+     94,
+     332,
+     8
+    ]
+   ],
+   "363548": [
+    411,
+    [
+     1,
+     173,
+     8,
+     112,
+     366,
+     124,
+     40,
+     154,
+     411,
+     79,
+     166
+    ],
+    154,
+    [
+     497,
+     286,
+     115,
+     332
+    ]
+   ],
+   "4922092": [
+    379,
+    [
+     496,
+     112,
+     579,
+     391,
+     369,
+     183,
+     124,
+     40,
+     411,
+     166,
+     379
+    ],
+    411,
+    [
+     109,
+     115,
+     512,
+     566
+    ]
+   ],
+   "7273369": [
+    411,
+    [
+     1,
+     175,
+     566,
+     115,
+     305,
+     40,
+     427,
+     366,
+     166,
+     79,
+     411
+    ],
+    366,
+    [
+     109,
+     124,
+     8,
+     290
+    ]
+   ],
+   "962024": [
+    79,
+    [
+     109,
+     8,
+     449,
+     115,
+     40,
+     15,
+     427,
+     124,
+     411,
+     79,
+     379
+    ],
+    411,
+    [
+     496,
+     31,
+     286,
+     259
+    ]
+   ],
+   "5873092": [
+    166,
+    [
+     109,
+     356,
+     8,
+     499,
+     124,
+     40,
+     368,
+     15,
+     346,
+     166,
+     411
+    ],
+    346,
+    [
+     1,
+     391,
+     649,
+     212
+    ]
+   ],
+   "75187": [
+    411,
+    [
+     385,
+     8,
+     391,
+     305,
+     68,
+     366,
+     40,
+     52,
+     379,
+     411,
+     166
+    ],
+    379,
+    [
+     497,
+     504,
+     399,
+     334
+    ]
+   ],
+   "6619523": [
+    366,
+    [
+     496,
+     31,
+     8,
+     115,
+     15,
+     480,
+     68,
+     40,
+     366,
+     167,
+     79
+    ],
+    79,
+    [
+     109,
+     346,
+     259,
+     282
+    ]
+   ],
+   "3359227": [
+    379,
+    [
+     1,
+     31,
+     115,
+     34,
+     154,
+     40,
+     453,
+     427,
+     166,
+     379,
+     79
+    ],
+    166,
+    [
+     385,
+     52,
+     173,
+     282
+    ]
+   ],
+   "5028423": [
+    411,
+    [
+     109,
+     8,
+     115,
+     391,
+     366,
+     52,
+     68,
+     124,
+     166,
+     411,
+     79
+    ],
+    109,
+    [
+     58,
+     175,
+     87,
+     399
+    ]
+   ],
+   "6341709": [
+    411,
+    [
+     1,
+     4,
+     579,
+     279,
+     115,
+     286,
+     40,
+     68,
+     346,
+     166,
+     411
+    ],
+    40,
+    [
+     623,
+     480,
+     539,
+     124
+    ]
+   ],
+   "1457736": [
+    154,
+    [
+     109,
+     8,
+     31,
+     112,
+     124,
+     53,
+     40,
+     154,
+     166,
+     346,
+     411
+    ],
+    166,
+    [
+     250,
+     336,
+     277,
+     259
+    ]
+   ],
+   "1474501": [
+    411,
+    [
+     384,
+     112,
+     115,
+     31,
+     101,
+     480,
+     68,
+     40,
+     166,
+     411,
+     379
+    ],
+    112,
+    [
+     109,
+     124,
+     87,
+     539
+    ]
+   ],
+   "383423": [
+    411,
+    [
+     57,
+     8,
+     115,
+     391,
+     16,
+     124,
+     68,
+     427,
+     15,
+     411,
+     166
+    ],
+    68,
+    [
+     497,
+     330,
+     279,
+     651
+    ]
+   ],
+   "3552160": [
+    379,
+    [
+     1,
+     10,
+     387,
+     229,
+     480,
+     368,
+     557,
+     427,
+     40,
+     379,
+     165
+    ],
+    1,
+    [
+     412,
+     346,
+     61,
+     533
+    ]
+   ],
+   "3375627": [
+    411,
+    [
+     226,
+     4,
+     31,
+     391,
+     15,
+     94,
+     366,
+     40,
+     346,
+     411,
+     79
+    ],
+    79,
+    [
+     250,
+     60,
+     323,
+     88
+    ]
+   ],
+   "8316989": [
+    399,
+    [
+     1,
+     8,
+     330,
+     229,
+     368,
+     397,
+     40,
+     124,
+     399,
+     411,
+     138
+    ],
+    138,
+    [
+     301,
+     599,
+     31,
+     61
+    ]
+   ],
+   "3591460": [
+    379,
+    [
+     385,
+     87,
+     115,
+     8,
+     124,
+     286,
+     40,
+     129,
+     346,
+     379,
+     79
+    ],
+    346,
+    [
+     226,
+     94,
+     201,
+     175
+    ]
+   ],
+   "5706920": [
+    106,
+    [
+     226,
+     356,
+     498,
+     388,
+     229,
+     480,
+     366,
+     40,
+     400,
+     106,
+     55
+    ],
+    226,
+    [
+     111,
+     581,
+     481,
+     25
+    ]
+   ]
   }
  },
  "awards_hist": {
@@ -17603,17 +18553,17 @@
   ]
  },
  "share": {
-  "key": "5c9f21f8e185",
+  "key": "84438033fb5a",
   "gw": 13,
   "files": {
-   "week": "share/gw13-5c9f21f8e185-week.png",
-   "motw": "share/gw13-5c9f21f8e185-motw.png",
-   "captain": "share/gw13-5c9f21f8e185-captain.png",
-   "genius": "share/gw13-5c9f21f8e185-genius.png",
-   "rocket": "share/gw13-5c9f21f8e185-rocket.png",
-   "bench": "share/gw13-5c9f21f8e185-bench.png",
-   "gotaway": "share/gw13-5c9f21f8e185-gotaway.png",
-   "spoon": "share/gw13-5c9f21f8e185-spoon.png"
+   "week": "share/gw13-84438033fb5a-week.png",
+   "motw": "share/gw13-84438033fb5a-motw.png",
+   "captain": "share/gw13-84438033fb5a-captain.png",
+   "genius": "share/gw13-84438033fb5a-genius.png",
+   "rocket": "share/gw13-84438033fb5a-rocket.png",
+   "bench": "share/gw13-84438033fb5a-bench.png",
+   "gotaway": "share/gw13-84438033fb5a-gotaway.png",
+   "spoon": "share/gw13-84438033fb5a-spoon.png"
   }
  },
  "plot_log": {
@@ -17648,9 +18598,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Ayodele's Lead Nearly Gone",
-    "text": "Ayodele still leads Sid by 9 after the gap collapsed from 23 to 9 in a single week. Ayodele has been on top for 4 straight weeks, and Nihal sits 10 points behind the leader.",
-    "next": "9 points. That's all that separates the top 2."
+    "title": "Lead Shrinks to 9",
+    "text": "Ayodele still leads on 837, but Sid is on 828 after the gap fell from 23 to 9 this week. Ayodele has been top for 4 weeks in this run, and the lead has changed hands 4 times this season.",
+    "next": ""
    }
   ],
   "gamble:3506595:10": [
@@ -17685,9 +18635,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Tonna Snatches Gold",
-    "text": "Tonna has taken the last Gold spot from Cherag this week, moving into the zone for the first time in the last 5 weeks. Cherag had spent 4 of those 5 weeks inside it, and is now 6 points out.",
-    "next": ""
+    "title": "Tonna Takes Gold",
+    "text": "Tonna has taken the last Gold spot this week, pushing Cherag out after he spent 4 of the last 5 weeks in the zone. Tonna has spent just 1 of those weeks inside it.",
+    "next": "6 points. Cherag needs them."
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17723,9 +18673,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Nihal's Long Climb Stalls",
-    "text": "Nihal has climbed 23 places from 26th in GW1 and has held 3rd for 3 weeks running. He is now the league's most surprising contender, sitting 10 points off the lead.",
-    "next": "Does Nihal's climb stall at third or push higher?"
+    "title": "Nihal Holds Third",
+    "text": "Nihal has climbed 23 places from 26th in GW1 and sits third, where he has been since GW11. He has not moved since, and the top 2 are the next test.",
+    "next": "Can Nihal's climb go any higher?"
    }
   ],
   "chase:3506595": [
@@ -17830,9 +18780,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Maanav Keeps Closing In",
-    "text": "Omar still leads Maanav, but the gap has fallen from 8 to 4 this week. Maanav was 56 behind at GW9, so the chase has come a long way.",
-    "next": "If Maanav closes the final 4 points, Omar's lead ends."
+    "title": "Maanav Closes In",
+    "text": "Omar still leads Maanav, but the gap has fallen from 39 at GW10 to just 4 now. Maanav has cut it every week since.",
+    "next": "4 points. That's all."
    }
   ],
   "rise:3506595": [
@@ -17871,9 +18821,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Maanav's Climb Hits a Bump",
-    "text": "Maanav slipped from 9th to 11th this week, ending a run of rises that had taken him from 22nd at GW9. He is still well up on where he started.",
-    "next": "Will the slide to 11th last?"
+    "title": "Maanav's Slide",
+    "text": "Maanav has dropped from 9th to 11th this week, ending a run of weekly climbs from 22nd at GW9. The rise that carried him into the top 10 has stalled.",
+    "next": "Will the slide stop at 11th?"
    }
   ],
   "chase:3323262": [
@@ -17907,9 +18857,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "The Doghouse Strikes Again",
-    "text": "Iain has won The Doghouse 4 times this season, making it the spoon he cannot shake. Each win adds to a habit that the rest of the league is now watching closely.",
-    "next": "Can Iain shake the habit before the season ends?"
+    "title": "Iain's Doghouse Habit",
+    "text": "Iain has won The Doghouse 4 times this season, making it the award he keeps coming back to. The habit is now a league-wide talking point.",
+    "next": ""
    }
   ]
  },
@@ -19304,9 +20254,12 @@
   "graded": 6
  },
  "checks": {
-  "ts": "2026-12-04T12:22:32Z",
+  "ts": "2026-12-04T12:32:31Z",
   "issues": [],
-  "page": []
+  "page": [
+   "line for Tomisin: \"Your Free Hit returned 40 points, though Isaiah pulled 26 clear of you.\" has a gap of 26; the gaps between Isaiah / Tomisin are 3",
+   "briefing for Lavesh: \"Wirtz's armband gave you 20 this week.\" has a week score of 20; Lavesh scored 47"
+  ]
  },
  "pwatch": {
   "seen": {
