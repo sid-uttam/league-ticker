@@ -67882,6 +67882,28 @@
  },
  "stories": [
   {
+   "key": "news:586:Head injury - 75% chance of playing",
+   "kind": "news",
+   "tag": "News",
+   "head": "Injury watch: Mendy",
+   "body": "Mendy has a head injury and is 75% to play. 4 of you own him.",
+   "stat": "75% to play",
+   "score": 39,
+   "who": [
+    675013,
+    3323262,
+    3389995,
+    5640988
+   ],
+   "ts": "2026-12-04T18:35:06Z",
+   "gw": 13,
+   "plain": {
+    "head": "Injury watch: Mendy",
+    "body": "Head injury - 75% chance of playing. 4 of you own him."
+   },
+   "ai": true
+  },
+  {
    "key": "w13",
    "kind": "wrap",
    "tag": "Wrap",
@@ -70657,23 +70679,6 @@
    ],
    "ts": "2026-11-29T15:31:13Z",
    "gw": 12
-  },
-  {
-   "key": "l12:shuffle:2026-11-29T15",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Mayuresh climbs 3 places to 51st",
-   "body": "Up: Mayuresh 51st, Shahan 77th, Tanmay 17th.",
-   "stat": "4 on the move",
-   "score": 30,
-   "who": [
-    249619,
-    1305406,
-    1854010,
-    5640988
-   ],
-   "ts": "2026-11-29T15:00:37Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -71077,7 +71082,8 @@
   "w13:hit:1854010",
   "w13:zones",
   "news:229:Suspended until 13 Dec",
-  "news:295:Suspended until 14 Dec"
+  "news:295:Suspended until 14 Dec",
+  "news:586:Head injury - 75% chance of playing"
  ],
  "done": [
   "deadline:10",
@@ -72987,26 +72993,36 @@
    "6598615": null
   }
  },
- "updated": "2026-12-04T18:05:06Z",
+ "updated": "2026-12-04T18:35:06Z",
  "ai": {
   "briefings": {
-   "573491": "You are 13th on 827 after a 55-point week. Your Freehit is still available. Kshiteesh is 1 behind, so look for a strong bounce in the coming gameweek.",
+   "573491": "You're 13th on 827 after a 55-point week. Kshiteesh is 1 behind, so stay alert to your rivals.",
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
-   "1312692": "You climbed from 8th to 6th with a 63-point week on 846. Sahil is level at 846 and Akshat is 1 ahead. Your Freehit is still unused.",
-   "1325491": "You rose from 9th to 5th with a 65-point week, helped by Wirtz's 30 from the armband. Your Triple Captain is spent. Your bench was quiet at 2, so the next task is keeping up with Neol.",
-   "18991": "You climbed from 19th to 13th with a 64-point Risk Taker week, and your Calvert-Lewin armband paid 14. Cherag is 2 ahead, so keep the risk coming.",
-   "3949616": "You climbed from 6th to 2nd on 855 after your wildcard and a 62-point week. Rajat Arora is 22 ahead, so keep chasing. Your Bboost is still to come.",
+   "1312692": "You're 6th on 846 after a 63-point week. Sahil and Akshat are near you, so monitor the chasing pack.",
+   "1325491": "You're 5th on 847 after a 65-point week, helped by your 3xc on Wirtz. Adrian is only 1 behind, so protect your position.",
+   "18991": "You're 9th on 837 after a 61-point week. Yash Bhatia is 2 behind, so watch your bench and transfers.",
+   "3949616": "You rose to 2nd with 62 points after a Wildcard, 22 behind Rajat Arora. Your bench is short, so watch Mendy's fitness and your Bboost timing.",
    "305234": "You are 4th on 850 after a 49-point week, 2 behind Sukrut and 3 clear of Akshat. Your Freehit is still in reserve, so plan it carefully. Check your Wirtz and Haaland options.",
    "780469": "You surged from 16th to joint 6th on 846 after a 74-point Free Hit gameweek. Your chips are gone, so your squad now depends on form. Adrian is level, so the next gameweek matters.",
-   "2671682": "You sit 8th on 840 after a 56-point week, 6 behind Sahil. Wirtz's 20 armband is a useful return, and you still hold 3xc and Freehit. Watch Arshad, who is 3 behind.",
-   "13978": "You dropped from 4th to 10th with a 38-point week on 835. Your bench scored 16, so the lineup choices hurt. Your Wildcard and Freehit are still unused, so use them wisely.",
-   "263779": "You rose from 43rd to 29th on 806 after a 63-point Free Hit week. Your Triple Captain is still available. Bhavin is level, so the next gameweek matters.",
-   "4722308": "You fell from 2nd to 11th after a 31-point week on 832. Your Isak armband paid just 4, so watch your captain choices. Your Freehit is still in reserve.",
-   "3323262": "You climbed from 22nd to 12th with a 67-point week on 828. Haaland's armband was a useful 16, and your chips are now spent. Nihal is 1 behind, so hold your ground.",
-   "2429776": "You are 14th on 826 after a 46-point week. Your Freehit is still unused, and your bench scored 4. Prathap is just 1 behind, so the next gameweek is tight."
+   "2671682": "You're 8th on 840 after a 56-point week. Sahil is 6 ahead, so your 3xc and Free Hit chips could help you climb.",
+   "13978": "You're 10th on 835 after a 38-point week. Arshad is 2 ahead, so your bench points (16) show room to improve.",
+   "263779": "You climbed to 29th with a 63-point week and a Free Hit. Bhavin is level on 806, so your chip is useful.",
+   "4722308": "You're 11th on 832 after a 31-point week. Sid is 4 behind, so your Freehit could be the swing.",
+   "3323262": "You're 12th on 828 after a 67-point week, rising from 22nd. Nihal is 1 behind, so keep the momentum going.",
+   "2429776": "You are 14th on 826 after a 46-point week. Your Freehit is still unused, and your bench scored 4. Prathap is just 1 behind, so the next gameweek is tight.",
+   "5949580": "You top the table on 877 after a 55-point week, 22 clear of Utkarsh in 2nd. Utkarsh's Wildcard and 62 points are the main threat, so keep an eye on your Free Hit options.",
+   "3991082": "You're 3rd on 852, 3 behind Utkarsh. Neol sits just 2 behind you, so keep your attack sharp for the next deadline.",
+   "1273065": "You're 15th on 825 after a 45-point week. Saeel is 2 behind, so watch your transfers.",
+   "4558790": "You're 31st on 803 after a 42-point week. Eli is 1 behind, so plan your chips carefully.",
+   "6543092": "You're 32nd on 802 as an inactive ghost manager. Raj is level, so check your team before the deadline.",
+   "6571548": "You're 109th on 683 after a 56-point week. Sourabh is 1 behind, so your chips could help you climb.",
+   "4800825": "You're 110th on 682 after a 39-point week. Aritra is 44 behind, so your chips could be your comeback.",
+   "531033": "You're 111th on 638 as an inactive ghost manager. Janit is 17 behind, so check your team.",
+   "9531391": "You're 112th on 621 as an inactive ghost manager. Rohan is level, so review your team.",
+   "6598615": "You're 112th on 621 as an inactive ghost manager. Janit is level, so check your team."
   },
   "key": "13:between",
-  "ts": "2026-12-04T12:39:02Z",
+  "ts": "2026-12-04T18:35:06Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -73039,10 +73055,10 @@
     "plots": 6
    },
    "13": {
-    "in": 3841037,
-    "out": 637330,
-    "calls": 259,
-    "refreshes": 24,
+    "in": 3870591,
+    "out": 641919,
+    "calls": 261,
+    "refreshes": 25,
     "desks": 35,
     "desk_in": 2990034,
     "desk_out": 553082,
@@ -75158,53 +75174,53 @@
    "GW12 between: Rajat holds, Haaland haunts, Adrian rises. Rajat Arora keeps the summit on 822, 21 clear of Biswadeep, after a 56-point week carried by De Cuyper's 4-point captaincy. Biswadeep's 71 was the best return among the leaders, and his Calvert-Lewin armband paid 14 while the Haaland saga keeps rolling. Haaland scored 9, so 18 for each of his 16 captains, and the rebels who ignored him are gloating. Adrian's 72 vaulted him from 20th to 8th, the week's standout climb."
   ],
   "group": {
-   "text": "*Haaland hangs on as Sahil's Free Hit flies*\nRajat Arora holds top on 877, 22 clear of Utkarsh, whose wildcard lifted him to 2nd.\nSahil's Free Hit hauled 74 and Akshat's Wirtz armband paid 30.\nHaaland's 8 means 16 for his 73 captains, and the rebels are gloating.",
-   "ts": "2026-12-04T12:39:02Z",
+   "text": "*Sahil's Free Hit ruins the table*\nSahil hauled 74 and jumped from 16th to joint 6th. Utkarsh's 62 keeps him 2nd, 22 behind Rajat Arora.\nSid (Choke City) is 12th on 67 with no choke yet.",
+   "ts": "2026-12-04T18:35:06Z",
    "gw": 13
   },
   "preview": {
-   "headline": "Rajat's lead under pressure as GW13 looms",
+   "headline": "Gameweek 14: Rajat's lead is under threat",
    "points": [
     {
+     "label": "Title race",
+     "text": "Rajat Arora leads Utkarsh by 22 points. Utkarsh has his Wildcard spent, so the chase is on."
+    },
+    {
      "label": "Armband dilemma",
-     "text": "Calvert-Lewin was captained by 33 managers and scored 7, so 14 each. Haaland's 16 captains went 18 apiece in GW12, so the question is whether to chase him again."
+     "text": "Haaland captaincy divided the league again. 73 of you backed him, and he scored 8 last week."
     },
     {
      "label": "Injury sweat",
-     "text": "Vuskovic, owned by 21 managers, is a 75% doubt with an ankle knock. Check the team news before the deadline in 2.8 hours."
+     "text": "Mendy is 75% to play after a head injury, and 4 of you own him."
     },
     {
      "label": "Chips loaded",
-     "text": "Arshad still holds a 3xc chip, while Sukrut and Cherag have no chips left. Expect some chip gambles from the managers who still have options."
+     "text": "Akshat's 3xc is spent, but Clawin, Tanish and Sourabh still hold chips for a big swing."
     }
    ],
-   "gw": 13,
-   "ts": "2026-12-01T15:39:20Z"
+   "gw": 14,
+   "ts": "2026-12-04T18:35:06Z"
   },
   "storylines": [
    {
     "title": "Haaland armband saga",
-    "text": "Haaland scored 8 this gameweek, so 16 for each of his 74 captains. Rebels who ignored him are gloating.",
+    "text": "Haaland scored 8, so 16 for each of 73 captains. Rebels who ignored him are gloating.",
     "who": [
      5949580,
-     3949616,
-     305234,
-     1325491,
-     780469
+     3949616
     ]
    },
    {
     "title": "Title race at the top",
-    "text": "Rajat Arora leads Utkarsh by 27 with Kinsky still to play for Utkarsh alone.",
+    "text": "Rajat Arora leads Utkarsh by 22 points. Utkarsh's Wildcard and 62 points make it a chase.",
     "who": [
      5949580,
-     3949616,
-     305234
+     3949616
     ]
    },
    {
     "title": "Free Hit surge",
-    "text": "Sahil's Free Hit gameweek has him on 74 and up to joint 4th.",
+    "text": "Sahil's Free Hit hauled 74, lifting him from 16th to joint 6th.",
     "who": [
      780469
     ]
@@ -82611,9 +82627,13 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 838,
-    "failed": 16,
+    "checked": 871,
+    "failed": 20,
     "why": [
+     "brief:305234: true: Free Hit named but Neol didn't play it this week",
+     "brief:780469: true: Free Hit named but Clawin didn't play it this week",
+     "brief:2429776: true: Free Hit named but Kshiteesh didn't play it this week",
+     "brief:42960: true: Free Hit named but Bhavin didn't play it this week",
      "brief:5949580: true: Wildcard named but Rajat Arora didn't play it this week",
      "brief:3991082: true: Wildcard named but Sukrut didn't play it this week",
      "brief:18991: true: Triple Captain named but Arshad didn't play it this week",
@@ -82621,11 +82641,7 @@
      "s:0: true: 16th to 5th isn't a real move",
      "you:1312692: true: Free Hit named but Adrian didn't play it this week",
      "you:3219276: true: Nanik took no hits this week (one swap that didn't pay is not a hit)",
-     "you:4722308: true: Biswadeep is 17 behind Neol, not level",
-     "you:3234577: true: Kaushik is 1 ahead of Aryan Khamankar, not level",
-     "you:1325491: true: Triple Captain named but Sahil didn't play it this week",
-     "you:263779: true: Free Hit named but Sahej didn't play it this week",
-     "you:1273065: true: Arshad is 5 ahead of Biswadeep, not 4 behind"
+     "you:4722308: true: Biswadeep is 17 behind Neol, not level"
     ]
    }
   }
@@ -82645,7 +82661,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-04T18:05:06Z",
+  "ts": "2026-12-04T18:35:06Z",
   "issues": [],
   "page": []
  },
@@ -83013,7 +83029,7 @@
    "385": "a|None|",
    "173": "a|100|",
    "282": "a|None|",
-   "586": "a|100|",
+   "586": "d|75|Head injury - 75% chance of playing",
    "572": "a|None|",
    "268": "a|100|",
    "569": "a|None|",
@@ -83137,7 +83153,8 @@
    "295": "2026-12-02T21:32:49Z",
    "481": "2026-12-04T11:33:07Z",
    "106": "2026-12-02T22:32:11Z",
-   "204": "2026-12-03T17:07:34Z"
+   "204": "2026-12-03T17:07:34Z",
+   "586": "2026-12-04T18:35:06Z"
   },
   "price": {
    "1": 6.2,
@@ -83379,7 +83396,7 @@
    "605": "10:down",
    "572": "11:up",
    "368": "13:up",
-   "367": "12:down",
+   "367": "13:down",
    "400": "12:down",
    "350": "12:up",
    "237": "11:down",
@@ -84937,6 +84954,20 @@
     "el": 445,
     "kind": "surge",
     "net": 25067
+   },
+   {
+    "ts": "2026-12-04T18:35:06Z",
+    "el": 586,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Head injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-04T18:35:06Z",
+    "el": 367,
+    "kind": "surge",
+    "net": -25001
    }
   ]
  },
