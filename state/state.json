@@ -3975,7 +3975,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-04T12:32:31Z",
+ "updated": "2026-12-04T13:02:31Z",
  "hist": {
   "key": "13:between",
   "data": {
@@ -20254,12 +20254,9 @@
   "graded": 6
  },
  "checks": {
-  "ts": "2026-12-04T12:32:31Z",
+  "ts": "2026-12-04T13:02:31Z",
   "issues": [],
-  "page": [
-   "line for Tomisin: \"Your Free Hit returned 40 points, though Isaiah pulled 26 clear of you.\" has a gap of 26; the gaps between Isaiah / Tomisin are 3",
-   "briefing for Lavesh: \"Wirtz's armband gave you 20 this week.\" has a week score of 20; Lavesh scored 47"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
@@ -20609,7 +20606,7 @@
    "87": "13:up",
    "52": "12:up",
    "428": "12:down",
-   "512": "12:down",
+   "512": "13:down",
    "627": "12:down"
   },
   "log": [
@@ -21876,6 +21873,12 @@
     "el": 87,
     "kind": "surge",
     "net": 25019
+   },
+   {
+    "ts": "2026-12-04T13:02:31Z",
+    "el": 512,
+    "kind": "surge",
+    "net": -25462
    }
   ]
  },
