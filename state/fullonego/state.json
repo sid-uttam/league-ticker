@@ -13743,7 +13743,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-04T10:34:20Z",
+ "updated": "2026-12-04T10:44:13Z",
  "ai": {
   "column": {
    "headline": "Sukrut still on top, but Aditya Dalal is breathing down his neck",
@@ -13798,14 +13798,14 @@
     "plots": 8
    },
    "13": {
-    "in": 1197277,
-    "out": 255273,
-    "calls": 107,
+    "in": 1202584,
+    "out": 258177,
+    "calls": 109,
     "refreshes": 15,
     "desks": 33,
     "desk_in": 642461,
     "desk_out": 193128,
-    "plots": 8
+    "plots": 9
    }
   },
   "plots_v_tries": {
@@ -13816,17 +13816,17 @@
   "plots": [
    {
     "id": "bench:2784861",
-    "title": "Bench Bill Keeps Growing",
+    "title": "Bench Losses Keep Climbing",
     "status": "Building",
-    "text": "Atharva Kshirsagar's bench losses have risen to 253 points, while the league average is now 99. The bench keeps filling up, and the team sheet is still costing him points every week.",
-    "next": "253 points and counting. How far does the bill go?",
+    "text": "Atharva Kshirsagar's bench total has risen to 253 points, against a league average of 99. The team sheet is still costing him, and the bench keeps filling up.",
+    "next": "Does the team sheet finally get one right?",
     "who": [
      2784861
     ],
     "kind": "bench curse",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-04T10:34:20Z",
+    "ts": "2026-12-04T10:44:13Z",
     "question": "Will Atharva Kshirsagar ever pick the right 11?",
     "line": [],
     "since": 11,
@@ -13834,17 +13834,17 @@
    },
    {
     "id": "hot:6543415",
-    "title": "Streak Survives at 10",
+    "title": "Streak Stretches to 10",
     "status": "Building",
     "text": "Aditya Dalal's run above the league average now stands at 10 weeks, after 54 points in GW13. The streak has survived a bumpy patch, including the 37 low of GW11.",
-    "next": "Another score like 37 would test the run.",
+    "next": "Watch whether the 37 of GW11 haunts the run again.",
     "who": [
      6543415
     ],
     "kind": "hot streak",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-04T10:34:20Z",
+    "ts": "2026-12-04T10:44:13Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -13873,10 +13873,10 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Climb Stalls at 4th",
-    "status": "Twist",
-    "text": "Aryamann held 4th of 24 in GW13, after climbing from 20th in GW2 and moving up from 7th to 4th since GW10. The climb has paused, with the top 3 still ahead.",
-    "next": "Can the climb resume and pull Aryamann into the top 3?",
+    "title": "Climb Pauses at 4th",
+    "status": "Building",
+    "text": "Aryamann holds 4th of 24 in GW13, having started from 20th in GW2. The climb paused this week after rising from 7th to 4th since GW10.",
+    "next": "",
     "low": [
      20,
      "GW2"
@@ -13887,7 +13887,7 @@
     "kind": "underdog",
     "episode": 3,
     "gw": 13,
-    "ts": "2026-12-04T10:34:20Z",
+    "ts": "2026-12-04T10:44:13Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
@@ -13920,18 +13920,17 @@
    },
    {
     "id": "slump:3188980",
-    "title": "Slump Runs On",
+    "title": "8th Week Under Average",
     "status": "Building",
-    "text": "Aary has now been below the league average for 8 weeks in a row, with scores ranging from 25 to 44. A 39 in GW13 kept the run going rather than breaking it.",
-    "next": "If Aary scores above average, the slump finally ends.",
-    "kept": true,
+    "text": "Aary has now finished below the league average for 8 weeks in a row. A 39 in GW13 followed a 44 in GW12, and there is still no sign of a break.",
+    "next": "Does Aary finally break the run?",
     "who": [
      3188980
     ],
     "kind": "slump",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-04T10:34:20Z",
+    "ts": "2026-12-04T10:44:13Z",
     "question": "Can Aary snap out of it?",
     "line": [
      [
@@ -13962,8 +13961,8 @@
     "id": "title",
     "title": "Sukrut's Lead Widens",
     "status": "Building",
-    "text": "Sukrut leads Aditya Dalal 852 to 829, a gap of 23 points, with Prerana a further 41 back in third. The lead grew from 22 to 23 this week, and Sukrut has been top for 5 weeks.",
-    "next": "If the 23-point gap ever shrinks, the title race reopens.",
+    "text": "Sukrut leads Aditya Dalal 852 to 829, a gap of 23 that has grown from 22 since GW12. Sukrut has now held top spot for 5 weeks in a row.",
+    "next": "Prerana, 41 back in third, is the one to watch.",
     "who": [
      3991082,
      6543415
@@ -13971,7 +13970,7 @@
     "kind": "title race",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-04T10:34:20Z",
+    "ts": "2026-12-04T10:44:13Z",
     "question": "Can anyone stop Sukrut?",
     "line": [
      [
@@ -13996,10 +13995,10 @@
    },
    {
     "id": "rivalry:2784861-8893621",
-    "title": "Atharva Flips the Rivalry",
+    "title": "Rivalry Flips Again",
     "status": "Twist",
-    "text": "Atharva Kshirsagar now leads Pruthviraj by 11 points, after Pruthviraj was 17 ahead in GW12. The pair have swapped places 7 times this season, and this week the advantage changed hands.",
-    "next": "11 points. That's all.",
+    "text": "Atharva Kshirsagar moved ahead of Pruthviraj by 11 in GW13, after Pruthviraj led by 17 the week before. The 2 have swapped places 7 times this season.",
+    "next": "7 swaps so far. Will there be an 8th?",
     "who": [
      2784861,
      8893621
@@ -14007,7 +14006,7 @@
     "kind": "rivalry",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-04T10:34:20Z",
+    "ts": "2026-12-04T10:44:13Z",
     "question": "Atharva Kshirsagar v Pruthviraj: who blinks first?",
     "line": [
      [
@@ -14031,7 +14030,7 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-04T10:34:20Z",
+  "plots_ts": "2026-12-04T10:44:13Z",
   "plots_key": "13:live",
   "plots_v": 10,
   "plots_sig": "133ab8855072",
@@ -14794,7 +14793,7 @@
    "60549cc33dbd": 1,
    "13:n:60549cc33dbd": 1,
    "133ab8855072": 1,
-   "13:n:133ab8855072": 1
+   "13:n:133ab8855072": 2
   },
   "gaffer_candidate": {
    "gw": 12,
@@ -16319,7 +16318,7 @@
    "13:t:133ab8855072": 1
   },
   "plots_scores": {
-   "ts": "2026-12-04T10:34:20Z",
+   "ts": "2026-12-04T10:44:13Z",
    "gw": 13,
    "top": [
     [
@@ -16361,7 +16360,7 @@
     [
      "rivalry:2784861-8893621",
      "rivalry",
-     75,
+     83,
      true
     ],
     [
@@ -16404,8 +16403,7 @@
      "you:8893621: true: Aarin is 3 behind Arya, not level"
     ]
    }
-  },
-  "plots_recheck": "13:n:133ab8855072"
+  }
  },
  "plot_log": {
   "hot:6543415": [
@@ -16426,9 +16424,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Streak Survives at 10",
+    "title": "Streak Stretches to 10",
     "text": "Aditya Dalal's run above the league average now stands at 10 weeks, after 54 points in GW13. The streak has survived a bumpy patch, including the 37 low of GW11.",
-    "next": "Another score like 37 would test the run."
+    "next": "Watch whether the 37 of GW11 haunts the run again."
    }
   ],
   "bench:2784861": [
@@ -16449,9 +16447,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Bench Bill Keeps Growing",
-    "text": "Atharva Kshirsagar's bench losses have risen to 253 points, while the league average is now 99. The bench keeps filling up, and the team sheet is still costing him points every week.",
-    "next": "253 points and counting. How far does the bill go?"
+    "title": "Bench Losses Keep Climbing",
+    "text": "Atharva Kshirsagar's bench total has risen to 253 points, against a league average of 99. The team sheet is still costing him, and the bench keeps filling up.",
+    "next": "Does the team sheet finally get one right?"
    }
   ],
   "underdog:3504829": [
@@ -16472,9 +16470,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Climb Stalls at 4th",
-    "text": "Aryamann held 4th of 24 in GW13, after climbing from 20th in GW2 and moving up from 7th to 4th since GW10. The climb has paused, with the top 3 still ahead.",
-    "next": "Can the climb resume and pull Aryamann into the top 3?"
+    "title": "Climb Pauses at 4th",
+    "text": "Aryamann holds 4th of 24 in GW13, having started from 20th in GW2. The climb paused this week after rising from 7th to 4th since GW10.",
+    "next": ""
    }
   ],
   "chase:3234443": [
@@ -16491,8 +16489,8 @@
     "gw": 13,
     "day": "2026-12-04",
     "title": "Sukrut's Lead Widens",
-    "text": "Sukrut leads Aditya Dalal 852 to 829, a gap of 23 points, with Prerana a further 41 back in third. The lead grew from 22 to 23 this week, and Sukrut has been top for 5 weeks.",
-    "next": "If the 23-point gap ever shrinks, the title race reopens."
+    "text": "Sukrut leads Aditya Dalal 852 to 829, a gap of 23 that has grown from 22 since GW12. Sukrut has now held top spot for 5 weeks in a row.",
+    "next": "Prerana, 41 back in third, is the one to watch."
    }
   ],
   "gold": [
@@ -16517,9 +16515,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Slump Runs On",
-    "text": "Aary has now been below the league average for 8 weeks in a row, with scores ranging from 25 to 44. A 39 in GW13 kept the run going rather than breaking it.",
-    "next": "If Aary scores above average, the slump finally ends."
+    "title": "8th Week Under Average",
+    "text": "Aary has now finished below the league average for 8 weeks in a row. A 39 in GW13 followed a 44 in GW12, and there is still no sign of a break.",
+    "next": "Does Aary finally break the run?"
    }
   ],
   "rivalry:1979363-2784861": [
@@ -16544,9 +16542,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Atharva Flips the Rivalry",
-    "text": "Atharva Kshirsagar now leads Pruthviraj by 11 points, after Pruthviraj was 17 ahead in GW12. The pair have swapped places 7 times this season, and this week the advantage changed hands.",
-    "next": "11 points. That's all."
+    "title": "Rivalry Flips Again",
+    "text": "Atharva Kshirsagar moved ahead of Pruthviraj by 11 in GW13, after Pruthviraj led by 17 the week before. The 2 have swapped places 7 times this season.",
+    "next": "7 swaps so far. Will there be an 8th?"
    }
   ]
  },
@@ -18171,11 +18169,9 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-04T10:34:20Z",
+  "ts": "2026-12-04T10:44:13Z",
   "issues": [],
-  "page": [
-   "storyline \"Can anyone stop Sukrut?\": \"The lead grew from 22 to 23 this week, and Sukrut has been top for 5 weeks.\" has a week score of 23; Sukrut scored 55"
-  ]
+  "page": []
  },
  "phase": "live",
  "next_deadline": "2026-12-05T11:00:00Z",
