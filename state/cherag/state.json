@@ -72987,7 +72987,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-04T13:05:16Z",
+ "updated": "2026-12-04T13:35:14Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 after a 55-point week. Your Freehit is still available. Kshiteesh is 1 behind, so look for a strong bounce in the coming gameweek.",
@@ -82645,7 +82645,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-04T13:05:16Z",
+  "ts": "2026-12-04T13:35:14Z",
   "issues": [],
   "page": []
  },
@@ -83396,7 +83396,7 @@
    "155": "11:down",
    "13": "12:down",
    "57": "11:up",
-   "295": "12:up",
+   "295": "13:down",
    "87": "13:up",
    "52": "12:up",
    "428": "12:down",
@@ -83405,12 +83405,6 @@
    "627": "12:down"
   },
   "log": [
-   {
-    "ts": "2026-11-24T13:26:21Z",
-    "el": 124,
-    "kind": "surge",
-    "net": 25037
-   },
    {
     "ts": "2026-11-24T13:37:16Z",
     "el": 423,
@@ -84912,6 +84906,12 @@
     "el": 512,
     "kind": "surge",
     "net": -25068
+   },
+   {
+    "ts": "2026-12-04T13:35:14Z",
+    "el": 295,
+    "kind": "surge",
+    "net": -25167
    }
   ]
  },
