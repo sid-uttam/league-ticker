@@ -70359,7 +70359,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-04T11:23:07Z",
+ "updated": "2026-12-04T11:33:07Z",
  "ai": {
   "briefings": {
    "573491": "You jumped from 25th to 15th with a 50-point Bboost week. Your Free Hit is still available for another push.",
@@ -80412,11 +80412,9 @@
   }
  },
  "checks": {
-  "ts": "2026-12-04T11:23:07Z",
+  "ts": "2026-12-04T11:33:07Z",
   "issues": [],
-  "page": [
-   "line for Avin: \"Thomas scored 8 on your bench, but a 50-point week kept you steady in 75th.\" says Thomas scored 8; he scored 2"
-  ]
+  "page": []
  },
  "phase": "live",
  "plot_log": {
@@ -80847,7 +80845,7 @@
    "412": "a|None|",
    "101": "a|100|",
    "499": "a|100|",
-   "481": "d|75|Hip injury - 75% chance of playing",
+   "481": "a|100|",
    "455": "a|100|",
    "401": "a|100|",
    "495": "a|None|",
@@ -80911,7 +80909,7 @@
    "280": "2026-12-01T14:06:55Z",
    "422": "2026-11-30T16:57:29Z",
    "295": "2026-12-02T21:32:49Z",
-   "481": "2026-12-02T21:32:49Z",
+   "481": "2026-12-04T11:33:07Z",
    "106": "2026-12-02T22:32:11Z",
    "204": "2026-12-03T17:07:34Z"
   },
@@ -82656,6 +82654,14 @@
     "el": 124,
     "kind": "surge",
     "net": -25176
+   },
+   {
+    "ts": "2026-12-04T11:33:07Z",
+    "el": 481,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
