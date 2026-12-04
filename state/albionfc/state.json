@@ -9560,10 +9560,10 @@
     "key": "motw",
     "title": "Manager of the Week",
     "who": [
-     467107
+     1218410
     ],
-    "name": "James",
-    "stat": "64 pts"
+    "name": "Alex Whichelo",
+    "stat": "70 pts"
    },
    {
     "key": "captain",
@@ -9579,19 +9579,19 @@
     "key": "rocket",
     "title": "Rocket",
     "who": [
-     4933906
+     1218410
     ],
-    "name": "Tom Preston",
-    "stat": "Up 2"
+    "name": "Alex Whichelo",
+    "stat": "Up 3"
    },
    {
     "key": "bench",
     "title": "Bench Disaster",
     "who": [
-     3686348
+     422906
     ],
-    "name": "Barnaby",
-    "stat": "21 pts on the bench"
+    "name": "Andrew",
+    "stat": "18 pts on the bench"
    },
    {
     "key": "armband",
@@ -9615,19 +9615,20 @@
     "key": "fall",
     "title": "Free Fall",
     "who": [
-     7066228
+     1322362,
+     4323427
     ],
-    "name": "Ryan",
-    "stat": "Down 3"
+    "name": "Jack and Joe",
+    "stat": "Down 2"
    },
    {
     "key": "spoon",
     "title": "The Doghouse",
     "who": [
-     4015596
+     2283156
     ],
-    "name": "Stewart",
-    "stat": "30 pts"
+    "name": "Henry",
+    "stat": "37 pts"
    }
   ]
  },
@@ -9647,6 +9648,20 @@
  ],
  "stories": [
   {
+   "key": "l13:climb:1218410:748",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Alex Whichelo climbs 3 places to 8th",
+   "body": "Up from 11th.",
+   "stat": "8th (live)",
+   "score": 40,
+   "who": [
+    1218410
+   ],
+   "ts": "2026-12-04T10:24:01Z",
+   "gw": 13
+  },
+  {
    "key": "d13:dnp:31",
    "kind": "live",
    "tag": "Bench",
@@ -9664,20 +9679,6 @@
     3686348,
     4323427,
     4933906,
-    7066228
-   ],
-   "ts": "2026-12-02T22:21:39Z",
-   "gw": 13
-  },
-  {
-   "key": "z13:7066228:tin",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Ryan drops into the Tin Pot",
-   "body": "Down to 18th.",
-   "stat": "18th (live)",
-   "score": 60,
-   "who": [
     7066228
    ],
    "ts": "2026-12-02T22:21:39Z",
@@ -10681,7 +10682,8 @@
   "l13:cs-lost:Newcastle",
   "d13:dnp:8",
   "d13:dnp:31",
-  "z13:7066228:tin"
+  "z13:7066228:tin",
+  "l13:climb:1218410:748"
  ],
  "done": [
   "deadline:12",
@@ -11792,20 +11794,20 @@
    "467107": 6,
    "3686348": 7,
    "8560172": 8,
-   "4323427": 9,
-   "1920699": 9,
-   "1218410": 11,
+   "4323427": 10,
+   "1920699": 11,
+   "1218410": 8,
    "3692278": 12,
    "1934269": 13,
    "2283156": 14,
    "3138956": 15,
    "308209": 16,
-   "8678175": 17,
+   "8678175": 18,
    "6848931": 18,
-   "7066228": 19,
+   "7066228": 17,
    "3853476": 20,
-   "3904109": 21,
-   "4015596": 22
+   "3904109": 22,
+   "4015596": 21
   },
   "zones": {
    "4933906": "gold",
@@ -11818,25 +11820,25 @@
    "8560172": "silver",
    "4323427": null,
    "1920699": null,
-   "1218410": null,
+   "1218410": "silver",
    "3692278": null,
    "1934269": null,
    "2283156": null,
    "3138956": null,
    "308209": null,
-   "8678175": null,
+   "8678175": "tinpot",
    "6848931": "tinpot",
-   "7066228": "tinpot",
+   "7066228": null,
    "3853476": "tinpot",
    "3904109": "tinpot",
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-04T10:12:50Z",
+ "updated": "2026-12-04T10:24:01Z",
  "ai": {
   "briefings": {},
   "key": "13:live",
-  "ts": "2026-12-02T22:31:26Z",
+  "ts": "2026-12-04T10:24:01Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -11849,14 +11851,14 @@
     "plots": 3
    },
    "13": {
-    "in": 1023390,
-    "out": 214298,
-    "calls": 97,
-    "refreshes": 13,
-    "desks": 33,
-    "desk_in": 592880,
-    "desk_out": 172336,
-    "plots": 5
+    "in": 1082461,
+    "out": 225943,
+    "calls": 103,
+    "refreshes": 14,
+    "desks": 34,
+    "desk_in": 615712,
+    "desk_out": 179156,
+    "plots": 6
    }
   },
   "verdict_tries": {
@@ -11865,9 +11867,133 @@
    "12:t:804cf30d6176": 1,
    "12:t:9f152e837425": 1,
    "13:t:1f48eb0abb64": 1,
-   "13:7": 1
+   "13:7": 2,
+   "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "Alex Whichelo's Wildcard haul crowns the week with 70 points",
+    "text": "**Alex Whichelo** won the gameweek with **70 points** on a Wildcard, and Tom Preston now leads Fraser by 9 after Jack dropped from top to 3rd. We said Barnes hauling could let Alex Whichelo pass Joe, and Barnes scored 15 as Alex Whichelo climbed to 8th.",
+    "you": {
+     "1697954": "Tom Preston outscored you by 14 this week, leaving you 9 behind him at the top.",
+     "1322362": "Tom Preston passed you for top, dropping you to 3rd despite your 40-point week.",
+     "422906": "You outscored Jack by 9 this week, but he's still 3 above you.",
+     "592236": "James outscored you by 9 this week, the rival battle that cost you most.",
+     "467107": "You outscored Barnaby by 15 this week, a rival win that moved you up a place.",
+     "3686348": "Your armband on Tavernier returned just 2 points, the Armband Agony award.",
+     "1218410": "Your 70-point Wildcard week sent you up 3 places and level with Sam.",
+     "1920699": "Wirtz's armband paid 20 points, the best captain pick of the week.",
+     "3692278": "Alex Green outscored you by 6 this week, keeping you 9 behind him.",
+     "2283156": "The Doghouse is yours: fewest points of the week, 14 below the league average.",
+     "3138956": "Tom South outscored you by 11 this week, the rival battle that cost you most.",
+     "308209": "You outscored Ryan by 13 this week, a rival battle you won clearly.",
+     "8678175": "Cameron is level with you after Wirtz's armband won you Captain of the Week.",
+     "3853476": "You outscored Stewart by 15 this week, keeping him 3 behind you.",
+     "4015596": "Your Triple Captain on Isak returned just 6 points, leaving you 3 behind Tom Jeffries.",
+     "3904109": "You outscored Stewart by 6 this week, narrowing your gap to 7 in the Tin Pot fight."
+    },
+    "ts": "2026-12-04T10:24:01Z",
+    "gw": 13,
+    "moment": "gameweek_over",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:f:1-1",
+    "ranks": {
+     "4933906": 1,
+     "1697954": 2,
+     "1322362": 3,
+     "422906": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 7,
+     "8560172": 8,
+     "4323427": 10,
+     "1920699": 11,
+     "1218410": 8,
+     "3692278": 12,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "308209": 16,
+     "8678175": 18,
+     "6848931": 18,
+     "7066228": 17,
+     "3853476": 20,
+     "3904109": 22,
+     "4015596": 21
+    },
+    "totals": {
+     "4933906": 851,
+     "1697954": 842,
+     "1322362": 837,
+     "422906": 834,
+     "592236": 797,
+     "467107": 792,
+     "3686348": 783,
+     "8560172": 748,
+     "4323427": 744,
+     "1920699": 740,
+     "1218410": 748,
+     "3692278": 731,
+     "1934269": 715,
+     "2283156": 693,
+     "3138956": 684,
+     "308209": 674,
+     "8678175": 658,
+     "6848931": 658,
+     "7066228": 667,
+     "3853476": 647,
+     "3904109": 637,
+     "4015596": 644
+    },
+    "ga": {
+     "32": [
+      0,
+      1
+     ],
+     "553": [
+      1,
+      0
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ],
+     "237": [
+      0,
+      1
+     ],
+     "249": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-04T10:24:01Z",
+    "v": 7,
+    "deadline": "2026-12-05T11:00:00Z"
+   },
    {
     "headline": "Tom Preston takes top spot as James wins the week",
     "text": "**Tom Preston** took top spot with 59 points, passing Jack, and now leads **Fraser** by 9. James won the week with 64 points, a Manager of the Week haul. We said Van Hecke could decide it, and he got 0 while Tom Preston finished top.",
@@ -12353,131 +12479,10 @@
      ]
     },
     "you_full_ts": "2026-12-03T20:07:53Z"
-   },
-   {
-    "headline": "Tom Preston holds top spot as Fraser's Isak blanks",
-    "text": "**Tom Preston** holds top spot with Haaland's armband worth **16 points**, while Fraser's Isak blanked and wasted 3 armbands. TOT v FUL is the only match on so far, and Fraser needs it to deliver to rescue his chase.",
-    "you": {
-     "4933906": "Your call to bench Muharemović still stands, as he is on the pitch now, and your Haaland armband is worth 16 points.",
-     "1697954": "Your Isak armband managed just 4 points, so your chase now depends on TOT v FUL.",
-     "422906": "Jack is just ahead of you, with Kinsky and Robertson still to come for your Gold hopes.",
-     "592236": "Andrew is still ahead of you, and your Haaland armband already banked 16 points.",
-     "467107": "Mbeumo set up a goal after you benched him, a costly call.",
-     "3686348": "Your solo captain Tavernier managed just 2 points with the armband, a gamble that flopped.",
-     "1920699": "Your Wirtz armband paid 20 points, with Joe level with you in a close battle.",
-     "1218410": "Barnes, your Wildcard signing, has already scored 15 points for you.",
-     "3692278": "Wirtz, bought by 3 of you this week, scored 10 points, so that buy paid off.",
-     "2283156": "Your Palmer armband managed just 4 points, a captain pick that didn't fly.",
-     "3138956": "Palmer, your captain, scored 2 points, so the armband only gave 4.",
-     "308209": "Your call to bench Calvert-Lewin could still pay off, as he is on the pitch now.",
-     "8678175": "You slipped earlier today before climbing back, helped by Wirtz's armband worth 20 points.",
-     "3853476": "Your Evanilson armband only gave 4 points, a flop for you.",
-     "3904109": "Stewart is right behind you in a close fight for the Tin Pot spots.",
-     "4015596": "Ben is just ahead of you in a close fight for the Tin Pot spots."
-    },
-    "ts": "2026-12-03T20:07:53Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:i:0-0",
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "592236": 5,
-     "467107": 6,
-     "3686348": 7,
-     "8560172": 8,
-     "4323427": 9,
-     "1920699": 9,
-     "1218410": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "6848931": 17,
-     "7066228": 18,
-     "8678175": 18,
-     "3853476": 20,
-     "3904109": 21,
-     "4015596": 22
-    },
-    "totals": {
-     "4933906": 850,
-     "1697954": 842,
-     "1322362": 833,
-     "422906": 829,
-     "592236": 795,
-     "467107": 791,
-     "3686348": 766,
-     "8560172": 746,
-     "4323427": 740,
-     "1920699": 740,
-     "1218410": 736,
-     "3692278": 729,
-     "1934269": 705,
-     "2283156": 692,
-     "3138956": 685,
-     "308209": 663,
-     "6848931": 655,
-     "7066228": 654,
-     "8678175": 654,
-     "3853476": 642,
-     "3904109": 637,
-     "4015596": 634
-    },
-    "ga": {
-     "32": [
-      0,
-      1
-     ],
-     "553": [
-      1,
-      0
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "627": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "427": [
-      0,
-      1
-     ],
-     "453": [
-      2,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ],
-     "237": [
-      0,
-      1
-     ],
-     "249": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-03T20:07:53Z"
    }
   ],
   "desk_day": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "ranks": {
     "4933906": 1,
     "1697954": 2,
@@ -12487,23 +12492,23 @@
     "467107": 6,
     "3686348": 7,
     "8560172": 8,
-    "4323427": 9,
-    "1920699": 9,
-    "1218410": 11,
+    "4323427": 10,
+    "1920699": 11,
+    "1218410": 8,
     "3692278": 12,
     "1934269": 13,
     "2283156": 14,
     "3138956": 15,
     "308209": 16,
-    "6848931": 17,
-    "7066228": 18,
-    "8678175": 19,
+    "8678175": 18,
+    "6848931": 18,
+    "7066228": 17,
     "3853476": 20,
-    "3904109": 21,
-    "4015596": 22
+    "3904109": 22,
+    "4015596": 21
    }
   },
-  "desk_last_ok": "2026-12-03T22:00:12Z",
+  "desk_last_ok": "2026-12-04T10:24:01Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -12512,10 +12517,10 @@
   "plots": [
    {
     "id": "title",
-    "title": "Tom Preston Seizes Top",
+    "title": "Tom Preston Takes the Crown",
     "status": "Twist",
-    "text": "Tom Preston has moved 9 ahead of Fraser, 850 to 841, after Jack's one-week lead in GW12. Jack sits 15 behind the leader in third, with the lead having changed hands 8 times this season.",
-    "next": "9 points. Can Fraser respond?",
+    "text": "Tom Preston has overturned Fraser's lead, moving 9 ahead at 851 to 842 after trailing by 5 last week. Jack is third, 14 behind the leader, and the lead has now changed hands 8 times this season.",
+    "next": "Fraser is 9 behind. Can he respond?",
     "who": [
      4933906,
      1697954
@@ -12523,7 +12528,7 @@
     "kind": "title race",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T22:00:12Z",
+    "ts": "2026-12-04T10:24:01Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -12547,46 +12552,10 @@
     "streak": null
    },
    {
-    "id": "chase:1920699",
-    "title": "Green Draws Level",
-    "status": "Heating up",
-    "text": "Alex Green has closed a 54-point gap on Joe from GW10 to GW13, and the pair are now level. The chase has shifted from a long deficit to a dead heat.",
-    "next": "Will Joe's lead survive another week?",
-    "who": [
-     1920699,
-     4323427
-    ],
-    "kind": "chaser",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-03T22:00:12Z",
-    "question": "Can Alex Green catch Joe?",
-    "line": [
-     [
-      "GW10",
-      "Joe +54"
-     ],
-     [
-      "GW11",
-      "Joe +41"
-     ],
-     [
-      "GW12",
-      "Joe +24"
-     ],
-     [
-      "GW13",
-      "level"
-     ]
-    ],
-    "since": 13,
-    "streak": null
-   },
-   {
     "id": "underdog:1697954",
     "title": "Fraser's Long Climb",
     "status": "Building",
-    "text": "Fraser has risen 18 places from 20th in GW1 to 2nd of 22. He held first from GW9 to GW11 before slipping to second in GW13.",
+    "text": "Fraser has climbed 18 places from 20th in GW1 to second of 22. He held first from GW9 to GW11 before slipping to second, and he is still in the hunt.",
     "next": "",
     "low": [
      20,
@@ -12598,7 +12567,7 @@
     "kind": "underdog",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T22:00:12Z",
+    "ts": "2026-12-04T10:24:01Z",
     "question": "How high can Fraser go?",
     "line": [
      [
@@ -12630,83 +12599,100 @@
     "streak": null
    },
    {
-    "id": "rivalry:1218410-3692278",
-    "title": "Alex Pulls Clear",
-    "status": "Twist",
-    "text": "Alex Whichelo has moved 8 ahead of Dan after the pair were level in GW12. They have swapped places 6 times this season, so the lead has never stayed put for long.",
-    "next": "Can Dan answer before the gap grows?",
+    "id": "chase:1920699",
+    "title": "The Gap Shrinks Fast",
+    "status": "Heating up",
+    "text": "Alex Green's deficit to Joe has fallen from 54 in GW10 to just 4 in GW13. Joe still leads, but the margin has narrowed sharply in 3 weeks.",
+    "next": "Joe is ahead by 4. Does Alex Green finish the job?",
     "who": [
-     1218410,
-     3692278
+     1920699,
+     4323427
     ],
-    "kind": "rivalry",
-    "episode": 2,
-    "gw": 13,
-    "ts": "2026-12-03T22:00:12Z",
-    "question": "Alex Whichelo v Dan: who blinks first?",
-    "line": [
-     [
-      "GW10",
-      "Dan +6"
-     ],
-     [
-      "GW11",
-      "Alex +1"
-     ],
-     [
-      "GW12",
-      "level"
-     ],
-     [
-      "GW13",
-      "Alex +8"
-     ]
-    ],
-    "since": 12,
-    "streak": null
-   },
-   {
-    "id": "tinpot",
-    "title": "Cameron Waits Above",
-    "status": "Building",
-    "text": "Ade is the last safe spot, with Cameron first in the Tin Pot zone just 1 place below. Tom South has spent 11 of 13 weeks in the zone, the most of anyone.",
-    "next": "11 of 13 weeks. Can Tom South finally escape?",
-    "who": [
-     8678175,
-     6848931,
-     308209
-    ],
-    "kind": "zone line",
+    "kind": "chaser",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T22:00:12Z",
-    "question": "Who escapes the Tin Pot spots?",
+    "ts": "2026-12-04T10:24:01Z",
+    "question": "Can Alex Green catch Joe?",
     "line": [
      [
       "GW10",
-      "Cameron +16"
+      "Joe +54"
      ],
      [
       "GW11",
-      "Ade +2"
+      "Joe +41"
      ],
      [
       "GW12",
-      "Ade +3"
+      "Joe +24"
      ],
      [
       "GW13",
-      "Ade +1"
+      "Joe +4"
      ]
     ],
     "since": 13,
     "streak": null
+   },
+   {
+    "id": "rivalry:1322362-1697954",
+    "title": "Fraser and Jack Swap Again",
+    "status": "Twist",
+    "text": "Fraser is ahead of Jack by 5 after Jack led by 1 at GW12. The pair have swapped places 5 times this season, and neither has settled the feud.",
+    "next": "Jack was ahead by 1 at GW12. Who blinks next?",
+    "who": [
+     1697954,
+     1322362
+    ],
+    "kind": "rivalry",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-04T10:24:01Z",
+    "question": "Fraser v Jack: who blinks first?",
+    "line": [
+     [
+      "GW10",
+      "Fraser +8"
+     ],
+     [
+      "GW11",
+      "Fraser +11"
+     ],
+     [
+      "GW12",
+      "Jack +1"
+     ],
+     [
+      "GW13",
+      "Fraser +5"
+     ]
+    ],
+    "since": 13,
+    "streak": null
+   },
+   {
+    "id": "award:motw:4933906",
+    "title": "Tom Preston's Trophy Run",
+    "status": "Building",
+    "text": "Tom Preston has won Manager of the Week 4 times this season. He is also the current leader in the title race, so his form is the one to watch.",
+    "next": "",
+    "who": [
+     4933906
+    ],
+    "kind": "repeat glory",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-04T10:24:01Z",
+    "question": "Can anyone match Tom Preston?",
+    "line": [],
+    "since": 13,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-03T22:00:12Z",
+  "plots_ts": "2026-12-04T10:24:01Z",
   "plots_key": "13:live",
   "plots_v": 10,
-  "plots_sig": "cf592b00e53a",
+  "plots_sig": "776e16103fc2",
   "column": {
    "headline": "Jack holds on by a point as Tom Preston's Haaland armband rolls on",
    "text": "Jack took top spot with 62 and sits 1 point clear of Fraser, who finished 50 on the night. Tom Preston was the week's standout with 68, carried by Haaland's armband, which returned 18 for him and lifted him to 3rd. The Haaland story keeps running: 9 managers captained him and returned 9 points, while 6 rebels ignored the armband altogether. Isak blanked as captain for Jack and Fraser, a reminder that armbands can backfire. Stewart's 27 dropped him into the Tin Pot spots, with Tom Jeffries just 12 back.",
@@ -12772,7 +12758,8 @@
   "plots_sig_tries": {
    "804cf30d6176": 1,
    "9f152e837425": 1,
-   "cf592b00e53a": 1
+   "cf592b00e53a": 1,
+   "776e16103fc2": 1
   },
   "gaffer_draft": {
    "gw": 12,
@@ -14291,7 +14278,7 @@
    "gw": 12
   },
   "plots_scores": {
-   "ts": "2026-12-03T22:00:12Z",
+   "ts": "2026-12-04T10:24:01Z",
    "gw": 13,
    "top": [
     [
@@ -14301,45 +14288,45 @@
      true
     ],
     [
-     "chase:1920699",
-     "chaser",
-     104,
-     true
-    ],
-    [
      "underdog:1697954",
      "underdog",
      102.0,
      true
     ],
     [
-     "rivalry:1218410-3692278",
+     "chase:1920699",
+     "chaser",
+     100,
+     true
+    ],
+    [
+     "rivalry:1322362-1697954",
      "rivalry",
-     78,
-     true
-    ],
-    [
-     "tinpot",
-     "zone line",
-     73,
-     true
-    ],
-    [
-     "award:spoon:4015596",
-     "repeat shame",
-     70,
+     65,
      true
     ],
     [
      "award:motw:4933906",
      "repeat glory",
      62,
-     false
+     true
     ],
     [
      "bench:592236",
      "bench curse",
-     60.6,
+     61.7,
+     true
+    ],
+    [
+     "award:spoon:4015596",
+     "repeat shame",
+     61,
+     false
+    ],
+    [
+     "tinpot",
+     "zone line",
+     61,
      false
     ],
     [
@@ -14355,22 +14342,22 @@
      false
     ],
     [
-     "slump:2283156",
-     "slump",
-     53,
+     "rise:1218410",
+     "rise",
+     53.0,
      false
     ],
     [
-     "rise:4933906",
-     "rise",
-     50.0,
+     "slump:2283156",
+     "slump",
+     53,
      false
     ]
    ]
   },
   "fact_gate": {
    "13": {
-    "checked": 427,
+    "checked": 451,
     "failed": 9,
     "why": [
      "you:422906: true: Andrew is 3 behind of Jack, not 9 off",
@@ -14397,10 +14384,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "Tom Preston Seizes Top",
-    "text": "Tom Preston has moved 9 ahead of Fraser, 850 to 841, after Jack's one-week lead in GW12. Jack sits 15 behind the leader in third, with the lead having changed hands 8 times this season.",
-    "next": "9 points. Can Fraser respond?"
+    "day": "2026-12-04",
+    "title": "Tom Preston Takes the Crown",
+    "text": "Tom Preston has overturned Fraser's lead, moving 9 ahead at 851 to 842 after trailing by 5 last week. Jack is third, 14 behind the leader, and the lead has now changed hands 8 times this season.",
+    "next": "Fraser is 9 behind. Can he respond?"
    }
   ],
   "underdog:1697954": [
@@ -14413,9 +14400,9 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "title": "Fraser's Long Climb",
-    "text": "Fraser has risen 18 places from 20th in GW1 to 2nd of 22. He held first from GW9 to GW11 before slipping to second in GW13.",
+    "text": "Fraser has climbed 18 places from 20th in GW1 to second of 22. He held first from GW9 to GW11 before slipping to second, and he is still in the hunt.",
     "next": ""
    }
   ],
@@ -14488,26 +14475,44 @@
   "chase:1920699": [
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "Green Draws Level",
-    "text": "Alex Green has closed a 54-point gap on Joe from GW10 to GW13, and the pair are now level. The chase has shifted from a long deficit to a dead heat.",
-    "next": "Will Joe's lead survive another week?"
+    "day": "2026-12-04",
+    "title": "The Gap Shrinks Fast",
+    "text": "Alex Green's deficit to Joe has fallen from 54 in GW10 to just 4 in GW13. Joe still leads, but the margin has narrowed sharply in 3 weeks.",
+    "next": "Joe is ahead by 4. Does Alex Green finish the job?"
+   }
+  ],
+  "rivalry:1322362-1697954": [
+   {
+    "gw": 13,
+    "day": "2026-12-04",
+    "title": "Fraser and Jack Swap Again",
+    "text": "Fraser is ahead of Jack by 5 after Jack led by 1 at GW12. The pair have swapped places 5 times this season, and neither has settled the feud.",
+    "next": "Jack was ahead by 1 at GW12. Who blinks next?"
+   }
+  ],
+  "award:motw:4933906": [
+   {
+    "gw": 13,
+    "day": "2026-12-04",
+    "title": "Tom Preston's Trophy Run",
+    "text": "Tom Preston has won Manager of the Week 4 times this season. He is also the current leader in the title race, so his form is the one to watch.",
+    "next": ""
    }
   ]
  },
  "share": {
-  "key": "f4d8b38b91ca",
+  "key": "f1edfba84193",
   "gw": 13,
   "files": {
-   "week": "share/gw13-f4d8b38b91ca-week.png",
-   "motw": "share/gw13-f4d8b38b91ca-motw.png",
-   "captain": "share/gw13-f4d8b38b91ca-captain.png",
-   "rocket": "share/gw13-f4d8b38b91ca-rocket.png",
-   "bench": "share/gw13-f4d8b38b91ca-bench.png",
-   "armband": "share/gw13-f4d8b38b91ca-armband.png",
-   "flop": "share/gw13-f4d8b38b91ca-flop.png",
-   "fall": "share/gw13-f4d8b38b91ca-fall.png",
-   "spoon": "share/gw13-f4d8b38b91ca-spoon.png"
+   "week": "share/gw13-f1edfba84193-week.png",
+   "motw": "share/gw13-f1edfba84193-motw.png",
+   "captain": "share/gw13-f1edfba84193-captain.png",
+   "rocket": "share/gw13-f1edfba84193-rocket.png",
+   "bench": "share/gw13-f1edfba84193-bench.png",
+   "armband": "share/gw13-f1edfba84193-armband.png",
+   "flop": "share/gw13-f1edfba84193-flop.png",
+   "fall": "share/gw13-f1edfba84193-fall.png",
+   "spoon": "share/gw13-f1edfba84193-spoon.png"
   }
  },
  "moment_imgs": {
@@ -15363,7 +15368,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-04T10:12:50Z",
+  "ts": "2026-12-04T10:24:01Z",
   "issues": [],
   "page": []
  },
@@ -15527,9 +15532,9 @@
      "label": "Hauled · 15"
     },
     "grade": {
-     "result": "half right",
+     "result": "called it",
      "pts": 15,
-     "what": "Barnes got 15. Joe still finished ahead of Alex Whichelo."
+     "what": "Barnes got 15. Alex Whichelo finished ahead of Joe."
     }
    },
    {
@@ -15591,7 +15596,7 @@
      "label": "Blanked · 2"
     },
     "grade": {
-     "result": "called it",
+     "result": "half right",
      "pts": 2,
      "what": "Isak got 2."
     }
@@ -15813,7 +15818,7 @@
       "Gibbs-White": 8,
       "Muharemović": 1
      },
-     "rank": 9
+     "rank": 11
     }
    },
    "1218410": {
@@ -15850,7 +15855,7 @@
       "Gibbs-White": 8,
       "Maddison": 0
      },
-     "rank": 11
+     "rank": 8
     }
    },
    "3692278": {
@@ -16040,7 +16045,7 @@
       "Kinsky": 3,
       "Araujo": 2
      },
-     "rank": 17
+     "rank": 18
     }
    },
    "4015596": {
@@ -16077,7 +16082,7 @@
       "Maddison": 0,
       "Tzolakis": 3
      },
-     "rank": 22
+     "rank": 21
     }
    },
    "3853476": {

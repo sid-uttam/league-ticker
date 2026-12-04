@@ -1,6 +1,22 @@
 {
  "stories": [
   {
+   "key": "l13:shuffle:2026-12-04T10",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Dominic climbs 3 places to 16th",
+   "body": "Up: Dominic 16th. Down: Justin 18th, Raushan 19th.",
+   "stat": "3 on the move",
+   "score": 30,
+   "who": [
+    75187,
+    3359227,
+    5873092
+   ],
+   "ts": "2026-12-04T10:22:30Z",
+   "gw": 13
+  },
+  {
    "key": "l13:ret:401:0:1",
    "kind": "live",
    "tag": "Live",
@@ -162,7 +178,7 @@
    ],
    "ts": "2026-12-02T21:40:40Z",
    "gw": 13,
-   "img": "share/live/gw13-lead-6d1968388c.png"
+   "img": "share/live/gw13-lead-8a09c93801.png"
   },
   {
    "key": "l13:lead:573491:817",
@@ -2378,21 +2394,6 @@
    ],
    "ts": "2026-11-21T16:19:52Z",
    "gw": 11
-  },
-  {
-   "key": "l11:shuffle:2026-11-21T16",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Table shuffle",
-   "body": "Up: Justin 16th. Down: Naishadh 18th.",
-   "stat": "2 on the move",
-   "score": 30,
-   "who": [
-    1457736,
-    5873092
-   ],
-   "ts": "2026-11-21T16:19:52Z",
-   "gw": 11
   }
  ],
  "seen": [
@@ -2675,7 +2676,8 @@
   "d13:dnp:31",
   "d13:capflop:166",
   "d13:dnp:229",
-  "l13:ret:401:0:1"
+  "l13:ret:401:0:1",
+  "l13:shuffle:2026-12-04T10"
  ],
  "done": [
   "deadline:10",
@@ -3894,12 +3896,12 @@
    "4922092": 12,
    "7273369": 14,
    "962024": 15,
-   "5873092": 16,
-   "3359227": 17,
-   "6619523": 17,
-   "75187": 19,
-   "6341709": 20,
-   "5028423": 21,
+   "5873092": 18,
+   "3359227": 19,
+   "6619523": 16,
+   "75187": 16,
+   "6341709": 21,
+   "5028423": 20,
    "1457736": 22,
    "1474501": 23,
    "383423": 24,
@@ -3941,7 +3943,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-04T10:12:29Z",
+ "updated": "2026-12-04T10:22:30Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7061,7 +7063,7 @@
    "GW12 between: Ayodele's lead survives as Edd and Maanav surge. Edd took gameweek 12 with 58 points, climbing from 10th to 7th, while Ayodele's lead shrank to 6 over Cherag after Ayodele scored 51. Maanav's 57 has him up to 9th from 14th, and Lavesh's 54 lifted him to 17th. Haaland continues to cause misery: 5 managers sold him, and he scored 9, with 18 for the 5 managers who captained him. The title race is tight at the top, and the chase is well and truly on.",
    "GW11 between: Maanav's bench-boosted 58 still ripples through the top half. Maanav took gameweek 11 with 58 points on a Bench Boost, climbing from 19th to 14th, and the Haaland armband bloc is still bleeding: 22 managers captained him for just 2 points, so 4 each. Ayodele holds the summit on 733, 11 clear of Cherag, while Nihal's Bench Boost took him to 50 and into 3rd. Tarkowski's red card and Raya's injury doubt add jeopardy for those who own them. The chase is on."
   ],
-  "ts": "2026-12-03T21:28:32Z",
+  "ts": "2026-12-04T10:22:30Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7169,17 +7171,158 @@
     "plots": 8
    },
    "13": {
-    "in": 1242210,
-    "out": 267185,
-    "calls": 95,
-    "refreshes": 13,
-    "desks": 31,
-    "desk_in": 732374,
-    "desk_out": 220412,
-    "plots": 5
+    "in": 1316535,
+    "out": 281993,
+    "calls": 101,
+    "refreshes": 14,
+    "desks": 32,
+    "desk_in": 763663,
+    "desk_out": 229104,
+    "plots": 6
    }
   },
   "desks": [
+   {
+    "headline": "Hishaan's Bench Boost haul of 81 wins the week",
+    "text": "**Hishaan** banked **81 points** on a Bench Boost, the week's best score, climbing to 7th. **Ayodele** still leads, 2 clear of Nihal. Our Palmer call said the top spot could shift, but Palmer's 2 points left Ayodele on top.",
+    "you": {
+     "1092588": "You still hold top spot, but Nihal's 54 points cut your lead to 2 points.",
+     "573491": "Your 54 points cut Ayodele's lead to 2 points.",
+     "3323262": "Benching Mendy stung, with Tonna's 70 points now 1 behind you.",
+     "7471754": "Your Bench Boost returned 8 points, lifting you to within 1 of Sid.",
+     "3219276": "Free Fall: you slid from 2nd to 5th, now 6 behind Tonna.",
+     "1541394": "Hishaan's 81 points beat your 51 by 30, the biggest rival gap of your week.",
+     "3506595": "Manager of the Week, your Bench Boost returned 22 points from the bench.",
+     "1378937": "Bhavik's 72 points put him 1 behind you, after Hishaan's 81 pulled away.",
+     "4125292": "The Rocket award is yours, climbing 5 places to 9th with 72 points.",
+     "4841175": "Captain of the Week: your Triple Captain on Wirtz returned 30 points.",
+     "5489583": "You dropped 3 places to 11th after selling Mbeumo, who set up a goal.",
+     "363548": "Level with Ravi on 759 points, your 47 kept the close fight alive.",
+     "4922092": "Bench Disaster: 25 points sat unused on your bench.",
+     "7273369": "Your 61 points pushed you within 1 of Ravi, climbing 2 places.",
+     "75187": "Your 49 points lifted you level with Lavesh, 12 behind Simon.",
+     "6619523": "Wirtz's 20 points on your armband kept you 2 ahead of Justin.",
+     "5873092": "Your 36 points dropped you 3 places to 18th, with Lavesh 2 above.",
+     "3359227": "Your Bench Boost returned 11 points from the bench this week.",
+     "5028423": "The One That Got Away: Barcola, sold by you, scored 7 points after the sale.",
+     "6341709": "Your Free Hit returned 40 points, 3 more than your old team's 37 that week.",
+     "1474501": "Tobi's 55 points beat your 42 by 13 this week.",
+     "383423": "Your 55 points beat Saurabh's 39 by 16 this week.",
+     "3375627": "Transfer Genius: Wirtz and Hill in, Ayari and Tarkowski out, worth 17 points.",
+     "3591460": "The Doghouse: your 28 points were the week's fewest, 23 below the league average."
+    },
+    "ts": "2026-12-04T10:22:30Z",
+    "gw": 13,
+    "moment": "gameweek_over",
+    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:f:1-1",
+    "ranks": {
+     "1092588": 1,
+     "573491": 2,
+     "3323262": 3,
+     "7471754": 4,
+     "3219276": 5,
+     "1541394": 6,
+     "3506595": 7,
+     "1378937": 8,
+     "4125292": 9,
+     "4841175": 10,
+     "5489583": 11,
+     "363548": 12,
+     "4922092": 12,
+     "7273369": 14,
+     "962024": 15,
+     "5873092": 18,
+     "3359227": 19,
+     "6619523": 16,
+     "75187": 16,
+     "6341709": 21,
+     "5028423": 20,
+     "1457736": 22,
+     "1474501": 23,
+     "383423": 24,
+     "3552160": 25,
+     "3375627": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 828,
+     "573491": 826,
+     "3323262": 822,
+     "7471754": 821,
+     "3219276": 815,
+     "1541394": 805,
+     "3506595": 796,
+     "1378937": 783,
+     "4125292": 782,
+     "4841175": 776,
+     "5489583": 772,
+     "363548": 759,
+     "4922092": 759,
+     "7273369": 758,
+     "962024": 754,
+     "5873092": 740,
+     "3359227": 738,
+     "6619523": 742,
+     "75187": 742,
+     "6341709": 733,
+     "5028423": 736,
+     "1457736": 724,
+     "1474501": 717,
+     "383423": 711,
+     "3552160": 705,
+     "3375627": 699,
+     "8316989": 649,
+     "3591460": 637,
+     "5706920": 577
+    },
+    "ga": {
+     "586": [
+      0,
+      1
+     ],
+     "366": [
+      1,
+      0
+     ],
+     "627": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "401": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "427": [
+      0,
+      1
+     ],
+     "183": [
+      0,
+      1
+     ],
+     "453": [
+      2,
+      0
+     ],
+     "480": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-04T10:22:30Z",
+    "v": 7,
+    "deadline": "2026-12-05T11:00:00Z"
+   },
    {
     "headline": "Hishaan's Bench Boost haul rockets him up to 7th",
     "text": "**Hishaan** banked **81 points** on a Bench Boost, the week's best score, and climbed 3 places to 7th. Ayodele still leads, now 2 clear of Nihal, after Haaland's 16 points. We said Wirtz hauling could put Maanav ahead of Omar, and Wirtz's 10 points did exactly that.",
@@ -7733,145 +7876,10 @@
      ]
     },
     "you_full_ts": "2026-12-03T20:07:01Z"
-   },
-   {
-    "headline": "Ayodele holds top spot as Nihal closes in",
-    "text": "**Ayodele** holds top spot with Haaland's 8 points, and 17 managers are riding that armband. **Nihal** is closing in, with Tottenham v Fulham only 5 minutes old at 0-0 and Kinsky among the players still to come. Could Kinsky or another player from that match give Nihal a route back?",
-    "you": {
-     "1092588": "2 managers benched Silva, who is on the pitch now. That call could sting them.",
-     "573491": "Sid is right behind you, the closest chaser for the top spot.",
-     "3323262": "Nihal is just above you, the man you are chasing for the top spot.",
-     "7471754": "Your Bench Boost is in play, with Sid just above you.",
-     "3219276": "Your week has slipped 3 places, with Mbeumo's sale now stinging.",
-     "1541394": "Cherag is just above you, with Gold within reach if Tonna's Bench Boost falters.",
-     "3506595": "Rudoni, owned only by you and Ravi, has set one up.",
-     "1378937": "Wirtz has 10 points, worth 20 on your armband, from your differential captaincy.",
-     "4125292": "Maanav is just behind you, with Marmoush still to come, owned only by you.",
-     "4841175": "Your Triple Captain on Wirtz is worth 30 points, with Bhavik just above you.",
-     "5489583": "Mbeumo's sale has backfired, with Maanav just above you.",
-     "363548": "The chase from below is close, with Ravi just behind you.",
-     "4922092": "Your day has swung up and down since Isak blanked.",
-     "7273369": "Your new signing Haaland has already scored, so the early hit is in.",
-     "962024": "Your Evanilson armband has flopped, with him on just 2 points.",
-     "5873092": "Raushan is just behind you, with Pedro Porro still to come, owned only by you.",
-     "3359227": "Your Bench Boost is in play, while Doku, whom you sold, has set one up.",
-     "6619523": "Gibbs-White, bought by 3 of you this week, has set one up.",
-     "6341709": "Gibbs-White, whom you benched, has set one up during your Free Hit week.",
-     "5028423": "Barcola, whom you sold this week, has scored.",
-     "1457736": "Palmer, your differential captain, is on 2 points, worth 4 on your armband.",
-     "383423": "Dinesh is just above you, with Saurabh sitting just below.",
-     "3375627": "Tin Pot spots are still in play, with Elvin just below you.",
-     "3591460": "Isak, your differential captain, is on 2 points, so your armband is worth 4."
-    },
-    "ts": "2026-12-03T20:07:01Z",
-    "gw": 13,
-    "moment": "matches_on",
-    "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:i:0-0",
-    "ranks": {
-     "1092588": 1,
-     "573491": 2,
-     "3323262": 3,
-     "7471754": 4,
-     "3219276": 5,
-     "1541394": 6,
-     "3506595": 7,
-     "1378937": 8,
-     "4125292": 9,
-     "4841175": 10,
-     "5489583": 11,
-     "363548": 12,
-     "4922092": 13,
-     "7273369": 13,
-     "962024": 15,
-     "5873092": 16,
-     "3359227": 17,
-     "75187": 18,
-     "6619523": 19,
-     "6341709": 20,
-     "5028423": 21,
-     "1457736": 22,
-     "1474501": 23,
-     "383423": 24,
-     "3552160": 25,
-     "3375627": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 829,
-     "573491": 825,
-     "3323262": 823,
-     "7471754": 820,
-     "3219276": 814,
-     "1541394": 804,
-     "3506595": 797,
-     "1378937": 781,
-     "4125292": 776,
-     "4841175": 775,
-     "5489583": 773,
-     "363548": 760,
-     "4922092": 758,
-     "7273369": 758,
-     "962024": 754,
-     "5873092": 740,
-     "3359227": 738,
-     "75187": 737,
-     "6619523": 736,
-     "6341709": 733,
-     "5028423": 728,
-     "1457736": 722,
-     "1474501": 716,
-     "383423": 707,
-     "3552160": 698,
-     "3375627": 691,
-     "8316989": 643,
-     "3591460": 633,
-     "5706920": 567
-    },
-    "ga": {
-     "586": [
-      0,
-      1
-     ],
-     "366": [
-      1,
-      0
-     ],
-     "627": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "427": [
-      0,
-      1
-     ],
-     "183": [
-      0,
-      1
-     ],
-     "453": [
-      2,
-      0
-     ],
-     "480": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-03T20:07:01Z"
    }
   ],
   "desk_day": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "ranks": {
     "1092588": 1,
     "573491": 2,
@@ -7885,15 +7893,15 @@
     "4841175": 10,
     "5489583": 11,
     "363548": 12,
-    "7273369": 13,
-    "4922092": 14,
+    "4922092": 12,
+    "7273369": 14,
     "962024": 15,
-    "5873092": 16,
-    "3359227": 17,
-    "75187": 18,
-    "6619523": 19,
-    "6341709": 20,
-    "5028423": 21,
+    "5873092": 18,
+    "3359227": 19,
+    "6619523": 16,
+    "75187": 16,
+    "6341709": 21,
+    "5028423": 20,
     "1457736": 22,
     "1474501": 23,
     "383423": 24,
@@ -7904,14 +7912,14 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-03T21:58:32Z",
+  "desk_last_ok": "2026-12-04T10:22:30Z",
   "plots": [
    {
     "id": "title",
-    "title": "2 Points Separate Top 2",
+    "title": "Ayodele's Lead Nearly Gone",
     "status": "Heating up",
-    "text": "Ayodele still leads on 828, but only 2 clear of Nihal on 826, down from 12 last week. Sid sits 6 back in third, and Ayodele has held the top spot for 4 weeks this run.",
-    "next": "Can Ayodele hold on for another week?",
+    "text": "Ayodele still leads, 828 to Nihal's 826, but the gap has been cut from 12 to 2 in a week. Sid sits 6 points off the top, and the lead has changed hands 4 times this season.",
+    "next": "2 points. That's all.",
     "who": [
      1092588,
      573491
@@ -7919,7 +7927,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 13,
-    "ts": "2026-12-03T21:58:32Z",
+    "ts": "2026-12-04T10:22:30Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -7944,10 +7952,10 @@
    },
    {
     "id": "underdog:573491",
-    "title": "Nihal's Steady Ascent",
+    "title": "Nihal Reaches Second",
     "status": "Heating up",
-    "text": "Nihal has climbed from 26th in GW1 to 2nd, gaining 24 places and moving up from 3rd this week. He is now one place off the top of the overall table.",
-    "next": "One place separates him from the top.",
+    "text": "Nihal has climbed from 26th in GW1 to 2nd, a rise of 24 places. He was 3rd last week, and his climb has been steady since GW5.",
+    "next": "Can Nihal go all the way to the top?",
     "low": [
      26,
      "GW1"
@@ -7958,7 +7966,7 @@
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-03T21:58:32Z",
+    "ts": "2026-12-04T10:22:30Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -7993,15 +8001,15 @@
     "id": "rise:4841175",
     "title": "Maanav's Climb Stalls",
     "status": "Twist",
-    "text": "Maanav's run of rises ended this week, as he slipped from 9th to 10th after climbing from 22nd at GW9. He is still inside the top 10, but the momentum has paused.",
-    "next": "Will this be a one-week blip?",
+    "text": "Maanav's run of rises has stopped, as he slipped from 9th at GW12 to 10th at GW13. He had climbed from 22nd at GW9, so the 12-place gain is still there.",
+    "next": "Does he bounce back into the top 10?",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T21:58:32Z",
+    "ts": "2026-12-04T10:22:30Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8029,11 +8037,29 @@
     "streak": null
    },
    {
+    "id": "award:spoon:3591460",
+    "title": "Iain's Doghouse Habit",
+    "status": "Building",
+    "text": "Iain has won The Doghouse 4 times this season, making the spoon a regular fixture in his week. Nobody in the league has yet found a way to stop him.",
+    "next": "Will the spoon find a 5th owner?",
+    "who": [
+     3591460
+    ],
+    "kind": "repeat shame",
+    "episode": 1,
+    "gw": 13,
+    "ts": "2026-12-04T10:22:30Z",
+    "question": "Can Iain shake off the The Doghouse habit?",
+    "line": [],
+    "since": 13,
+    "streak": null
+   },
+   {
     "id": "gold",
-    "title": "Tonna Takes the Gold",
+    "title": "Tonna Takes Gold",
     "status": "Twist",
-    "text": "Tonna has taken the last Gold spot this week, pushing Cherag out. Cherag spent 4 of the last 5 weeks in the zone and is now first out, 6 points behind.",
-    "next": "6 points. That's the gap to close.",
+    "text": "Tonna moved into the last Gold spot this week, with Cherag dropping out in first place out, 6 points behind. Cherag had spent 4 of the last 5 weeks inside the zone.",
+    "next": "Can Cherag find a way in?",
     "who": [
      7471754,
      3219276
@@ -8041,7 +8067,7 @@
     "kind": "zone line",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-03T21:58:32Z",
+    "ts": "2026-12-04T10:22:30Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -8065,61 +8091,43 @@
     "streak": null
    },
    {
-    "id": "chase:1474501",
-    "title": "Dinesh Cuts the Gap",
+    "id": "rivalry:75187-6619523",
+    "title": "Lavesh and Dominic Level",
     "status": "Heating up",
-    "text": "Dinesh has cut Naishadh's lead from 37 points at GW10 to just 6 at GW13, closing in fast. Naishadh still leads, but the chase is tightening.",
-    "next": "Does Dinesh make the final push?",
+    "text": "Lavesh and Dominic are level this week, after Lavesh led by 2 in GW12. They have swapped places 5 times this season, so the lead keeps changing hands.",
+    "next": "",
     "who": [
-     1474501,
-     1457736
+     6619523,
+     75187
     ],
-    "kind": "chaser",
+    "kind": "rivalry",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-03T21:58:32Z",
-    "question": "Can Dinesh catch Naishadh?",
+    "ts": "2026-12-04T10:22:30Z",
+    "question": "Lavesh v Dominic: who blinks first?",
     "line": [
      [
       "GW10",
-      "Naishadh +37"
+      "Dominic +12"
      ],
      [
       "GW11",
-      "Naishadh +26"
+      "Dominic +1"
      ],
      [
       "GW12",
-      "Naishadh +13"
+      "Lavesh +2"
      ],
      [
       "GW13",
-      "Naishadh +6"
+      "level"
      ]
     ],
     "since": 13,
     "streak": null
-   },
-   {
-    "id": "award:spoon:3591460",
-    "title": "The Doghouse Habit",
-    "status": "Building",
-    "text": "Iain has won The Doghouse 4 times this season, and the habit is proving hard to shake. Every visit to the bottom seems to bring him back.",
-    "next": "Can Iain finally escape the Doghouse?",
-    "who": [
-     3591460
-    ],
-    "kind": "repeat shame",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-03T21:58:32Z",
-    "question": "Can Iain shake off the The Doghouse habit?",
-    "line": [],
-    "since": 13,
-    "streak": null
    }
   ],
-  "plots_ts": "2026-12-03T21:58:32Z",
+  "plots_ts": "2026-12-04T10:22:30Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -8135,7 +8143,8 @@
    "12:t:0785d32303c7": 1,
    "12:7": 1,
    "13:t:83e4747951d1": 1,
-   "13:7": 1
+   "13:7": 2,
+   "13:t:ddca594654ec": 1
   },
   "plots_v_tries": {
    "2": 1,
@@ -8149,7 +8158,7 @@
    "10": 1
   },
   "plots_v": 10,
-  "plots_sig": "bbea153f3045",
+  "plots_sig": "ddca594654ec",
   "preview": {
    "headline": "What's at stake for gameweek 13",
    "points": [
@@ -10181,10 +10190,11 @@
    "45ad47c7def0": 1,
    "12:n:45ad47c7def0": 1,
    "0785d32303c7": 1,
-   "bbea153f3045": 1
+   "bbea153f3045": 1,
+   "ddca594654ec": 1
   },
   "plots_scores": {
-   "ts": "2026-12-03T21:58:32Z",
+   "ts": "2026-12-04T10:22:30Z",
    "gw": 13,
    "top": [
     [
@@ -10212,39 +10222,45 @@
      true
     ],
     [
+     "award:spoon:3591460",
+     "repeat shame",
+     78,
+     true
+    ],
+    [
      "gold",
      "zone line",
      77,
      true
     ],
     [
-     "chase:1474501",
-     "chaser",
-     73,
-     true
-    ],
-    [
-     "award:spoon:3591460",
-     "repeat shame",
-     70,
-     true
-    ],
-    [
-     "rivalry:75187-3359227",
+     "rivalry:75187-6619523",
      "rivalry",
      65,
-     false
+     true
     ],
     [
      "bench:1092588",
      "bench curse",
-     64.2,
+     65.0,
      false
     ],
     [
-     "fall:1457736",
+     "chase:6619523",
+     "chaser",
+     61,
+     false
+    ],
+    [
+     "slump:3359227",
+     "slump",
+     60,
+     false
+    ],
+    [
+     "fall:3359227",
      "fall",
-     56.0,
+     59.0,
      false
     ],
     [
@@ -10252,18 +10268,12 @@
      "repeat glory",
      54,
      false
-    ],
-    [
-     "tinpot",
-     "zone line",
-     53,
-     false
     ]
    ]
   },
   "fact_gate": {
    "13": {
-    "checked": 609,
+    "checked": 643,
     "failed": 19,
     "why": [
      "story:column: true: Nihal has 2 players still to play, not one",
@@ -17575,39 +17585,28 @@
     "stat": "7 pts missed"
    },
    {
-    "key": "fall",
-    "title": "Free Fall",
-    "who": [
-     3219276,
-     5489583
-    ],
-    "name": "Cherag and Omar",
-    "stat": "Down 3"
-   },
-   {
     "key": "spoon",
     "title": "The Doghouse",
     "who": [
      3591460
     ],
     "name": "Iain",
-    "stat": "24 pts"
+    "stat": "28 pts"
    }
   ]
  },
  "share": {
-  "key": "a0d85236b710",
+  "key": "7ee0769330a0",
   "gw": 13,
   "files": {
-   "week": "share/gw13-a0d85236b710-week.png",
-   "motw": "share/gw13-a0d85236b710-motw.png",
-   "captain": "share/gw13-a0d85236b710-captain.png",
-   "genius": "share/gw13-a0d85236b710-genius.png",
-   "rocket": "share/gw13-a0d85236b710-rocket.png",
-   "bench": "share/gw13-a0d85236b710-bench.png",
-   "gotaway": "share/gw13-a0d85236b710-gotaway.png",
-   "fall": "share/gw13-a0d85236b710-fall.png",
-   "spoon": "share/gw13-a0d85236b710-spoon.png"
+   "week": "share/gw13-7ee0769330a0-week.png",
+   "motw": "share/gw13-7ee0769330a0-motw.png",
+   "captain": "share/gw13-7ee0769330a0-captain.png",
+   "genius": "share/gw13-7ee0769330a0-genius.png",
+   "rocket": "share/gw13-7ee0769330a0-rocket.png",
+   "bench": "share/gw13-7ee0769330a0-bench.png",
+   "gotaway": "share/gw13-7ee0769330a0-gotaway.png",
+   "spoon": "share/gw13-7ee0769330a0-spoon.png"
   }
  },
  "plot_log": {
@@ -17641,10 +17640,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "2 Points Separate Top 2",
-    "text": "Ayodele still leads on 828, but only 2 clear of Nihal on 826, down from 12 last week. Sid sits 6 back in third, and Ayodele has held the top spot for 4 weeks this run.",
-    "next": "Can Ayodele hold on for another week?"
+    "day": "2026-12-04",
+    "title": "Ayodele's Lead Nearly Gone",
+    "text": "Ayodele still leads, 828 to Nihal's 826, but the gap has been cut from 12 to 2 in a week. Sid sits 6 points off the top, and the lead has changed hands 4 times this season.",
+    "next": "2 points. That's all."
    }
   ],
   "gamble:3506595:10": [
@@ -17678,10 +17677,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "Tonna Takes the Gold",
-    "text": "Tonna has taken the last Gold spot this week, pushing Cherag out. Cherag spent 4 of the last 5 weeks in the zone and is now first out, 6 points behind.",
-    "next": "6 points. That's the gap to close."
+    "day": "2026-12-04",
+    "title": "Tonna Takes Gold",
+    "text": "Tonna moved into the last Gold spot this week, with Cherag dropping out in first place out, 6 points behind. Cherag had spent 4 of the last 5 weeks inside the zone.",
+    "next": "Can Cherag find a way in?"
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17716,10 +17715,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "Nihal's Steady Ascent",
-    "text": "Nihal has climbed from 26th in GW1 to 2nd, gaining 24 places and moving up from 3rd this week. He is now one place off the top of the overall table.",
-    "next": "One place separates him from the top."
+    "day": "2026-12-04",
+    "title": "Nihal Reaches Second",
+    "text": "Nihal has climbed from 26th in GW1 to 2nd, a rise of 24 places. He was 3rd last week, and his climb has been steady since GW5.",
+    "next": "Can Nihal go all the way to the top?"
    }
   ],
   "chase:3506595": [
@@ -17857,10 +17856,10 @@
    },
    {
     "gw": 13,
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "title": "Maanav's Climb Stalls",
-    "text": "Maanav's run of rises ended this week, as he slipped from 9th to 10th after climbing from 22nd at GW9. He is still inside the top 10, but the momentum has paused.",
-    "next": "Will this be a one-week blip?"
+    "text": "Maanav's run of rises has stopped, as he slipped from 9th at GW12 to 10th at GW13. He had climbed from 22nd at GW9, so the 12-place gain is still there.",
+    "next": "Does he bounce back into the top 10?"
    }
   ],
   "chase:3323262": [
@@ -17875,10 +17874,10 @@
   "rivalry:75187-6619523": [
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "Dominic Strikes Back",
-    "text": "Dominic and Lavesh have swapped places 6 times this season, and Lavesh edged ahead after GW12. Live in GW13, Dominic has retaken the lead by 2.",
-    "next": "Does Lavesh hit back, or does Dominic hold firm?"
+    "day": "2026-12-04",
+    "title": "Lavesh and Dominic Level",
+    "text": "Lavesh and Dominic are level this week, after Lavesh led by 2 in GW12. They have swapped places 5 times this season, so the lead keeps changing hands.",
+    "next": ""
    }
   ],
   "chase:1474501": [
@@ -17893,10 +17892,10 @@
   "award:spoon:3591460": [
    {
     "gw": 13,
-    "day": "2026-12-03",
-    "title": "The Doghouse Habit",
-    "text": "Iain has won The Doghouse 4 times this season, and the habit is proving hard to shake. Every visit to the bottom seems to bring him back.",
-    "next": "Can Iain finally escape the Doghouse?"
+    "day": "2026-12-04",
+    "title": "Iain's Doghouse Habit",
+    "text": "Iain has won The Doghouse 4 times this season, making the spoon a regular fixture in his week. Nobody in the league has yet found a way to stop him.",
+    "next": "Will the spoon find a 5th owner?"
    }
   ]
  },
@@ -18476,7 +18475,7 @@
       "Szoboszlai": 2,
       "Calvert-Lewin": 2
      },
-     "rank": 16
+     "rank": 18
     }
    },
    "7273369": {
@@ -18552,7 +18551,7 @@
       "Gibbs-White": 8,
       "Delap": 0
      },
-     "rank": 17
+     "rank": 16
     }
    },
    "75187": {
@@ -18589,7 +18588,7 @@
       "Alysson": 1,
       "Trafford": 1
      },
-     "rank": 19
+     "rank": 16
     }
    },
    "6341709": {
@@ -18628,7 +18627,7 @@
       "Calvert-Lewin": 2,
       "Ajayi": 4
      },
-     "rank": 20
+     "rank": 21
     }
    },
    "3359227": {
@@ -18665,7 +18664,7 @@
       "Alysson": 1,
       "Trafford": 1
      },
-     "rank": 17
+     "rank": 19
     }
    },
    "5028423": {
@@ -18702,7 +18701,7 @@
       "Alysson": 1,
       "Verbruggen": 10
      },
-     "rank": 21
+     "rank": 20
     }
    },
    "383423": {
@@ -19291,9 +19290,12 @@
   "graded": 6
  },
  "checks": {
-  "ts": "2026-12-04T10:12:29Z",
+  "ts": "2026-12-04T10:22:30Z",
   "issues": [],
-  "page": []
+  "page": [
+   "line for Simon: \"Down 2 places to 15th, with Evanilson scoring just 4 points as your captain.\" says Evanilson scored 4; he scored 2",
+   "line for Naishadh: \"Down 2 places to 22nd, with differential captain Palmer scoring 4 points.\" says Palmer scored 4; he scored 0"
+  ]
  },
  "pwatch": {
   "seen": {
@@ -20928,8 +20930,8 @@
    },
    "lead": {
     "key": "l13:lead:1092588:829",
-    "sig": "6d1968388c",
-    "file": "share/live/gw13-lead-6d1968388c.png"
+    "sig": "8a09c93801",
+    "file": "share/live/gw13-lead-8a09c93801.png"
    },
    "p627": {
     "key": "d13:sold:627:1:0",
