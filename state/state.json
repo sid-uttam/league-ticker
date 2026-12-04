@@ -178,7 +178,7 @@
    ],
    "ts": "2026-12-02T21:40:40Z",
    "gw": 13,
-   "img": "share/live/gw13-lead-8a09c93801.png"
+   "img": "share/live/gw13-lead-6d1968388c.png"
   },
   {
    "key": "l13:lead:573491:817",
@@ -3882,26 +3882,26 @@
   },
   "ranks": {
    "1092588": 1,
-   "573491": 2,
-   "3323262": 3,
+   "3323262": 2,
+   "573491": 3,
    "7471754": 4,
    "3219276": 5,
    "1541394": 6,
    "3506595": 7,
    "1378937": 8,
    "4125292": 9,
-   "4841175": 10,
-   "5489583": 11,
+   "5489583": 10,
+   "4841175": 11,
    "363548": 12,
-   "4922092": 12,
+   "4922092": 13,
    "7273369": 14,
    "962024": 15,
-   "5873092": 18,
+   "5873092": 16,
+   "75187": 17,
+   "6619523": 17,
    "3359227": 19,
-   "6619523": 16,
-   "75187": 16,
-   "6341709": 21,
    "5028423": 20,
+   "6341709": 21,
    "1457736": 22,
    "1474501": 23,
    "383423": 24,
@@ -3913,26 +3913,26 @@
   },
   "zones": {
    "1092588": "gold",
-   "573491": "gold",
    "3323262": "gold",
+   "573491": "gold",
    "7471754": "gold",
    "3219276": "silver",
    "1541394": "silver",
    "3506595": "silver",
    "1378937": "silver",
    "4125292": null,
-   "4841175": null,
    "5489583": null,
+   "4841175": null,
    "363548": null,
    "4922092": null,
    "7273369": null,
    "962024": null,
    "5873092": null,
-   "3359227": null,
-   "6619523": null,
    "75187": null,
-   "6341709": null,
+   "6619523": null,
+   "3359227": null,
    "5028423": null,
+   "6341709": null,
    "1457736": null,
    "1474501": null,
    "383423": null,
@@ -3943,7 +3943,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-04T10:22:30Z",
+ "updated": "2026-12-04T10:32:30Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7171,14 +7171,14 @@
     "plots": 8
    },
    "13": {
-    "in": 1316535,
-    "out": 281993,
-    "calls": 101,
+    "in": 1352938,
+    "out": 294514,
+    "calls": 105,
     "refreshes": 14,
-    "desks": 32,
-    "desk_in": 763663,
-    "desk_out": 229104,
-    "plots": 6
+    "desks": 33,
+    "desk_in": 794557,
+    "desk_out": 238768,
+    "plots": 7
    }
   },
   "desks": [
@@ -7188,20 +7188,16 @@
     "you": {
      "1092588": "You still hold top spot, but Nihal's 54 points cut your lead to 2 points.",
      "573491": "Your 54 points cut Ayodele's lead to 2 points.",
-     "3323262": "Benching Mendy stung, with Tonna's 70 points now 1 behind you.",
      "7471754": "Your Bench Boost returned 8 points, lifting you to within 1 of Sid.",
      "3219276": "Free Fall: you slid from 2nd to 5th, now 6 behind Tonna.",
      "1541394": "Hishaan's 81 points beat your 51 by 30, the biggest rival gap of your week.",
      "3506595": "Manager of the Week, your Bench Boost returned 22 points from the bench.",
-     "1378937": "Bhavik's 72 points put him 1 behind you, after Hishaan's 81 pulled away.",
      "4125292": "The Rocket award is yours, climbing 5 places to 9th with 72 points.",
      "4841175": "Captain of the Week: your Triple Captain on Wirtz returned 30 points.",
      "5489583": "You dropped 3 places to 11th after selling Mbeumo, who set up a goal.",
      "363548": "Level with Ravi on 759 points, your 47 kept the close fight alive.",
      "4922092": "Bench Disaster: 25 points sat unused on your bench.",
      "7273369": "Your 61 points pushed you within 1 of Ravi, climbing 2 places.",
-     "75187": "Your 49 points lifted you level with Lavesh, 12 behind Simon.",
-     "6619523": "Wirtz's 20 points on your armband kept you 2 ahead of Justin.",
      "5873092": "Your 36 points dropped you 3 places to 18th, with Lavesh 2 above.",
      "3359227": "Your Bench Boost returned 11 points from the bench this week.",
      "5028423": "The One That Got Away: Barcola, sold by you, scored 7 points after the sale.",
@@ -7916,18 +7912,18 @@
   "plots": [
    {
     "id": "title",
-    "title": "Ayodele's Lead Nearly Gone",
+    "title": "Ayodele's Lead Shrinks",
     "status": "Heating up",
-    "text": "Ayodele still leads, 828 to Nihal's 826, but the gap has been cut from 12 to 2 in a week. Sid sits 6 points off the top, and the lead has changed hands 4 times this season.",
-    "next": "2 points. That's all.",
+    "text": "Ayodele still leads 837 to 828, but his lead has shrunk from 23 to 9 in a week. Sid is the danger, and Nihal sits 10 points back in third.",
+    "next": "Sid is 9 points back. Does Ayodele hold on?",
     "who": [
      1092588,
-     573491
+     3323262
     ],
     "kind": "title race",
     "episode": 5,
     "gw": 13,
-    "ts": "2026-12-04T10:22:30Z",
+    "ts": "2026-12-04T10:32:30Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -7952,10 +7948,10 @@
    },
    {
     "id": "underdog:573491",
-    "title": "Nihal Reaches Second",
-    "status": "Heating up",
-    "text": "Nihal has climbed from 26th in GW1 to 2nd, a rise of 24 places. He was 3rd last week, and his climb has been steady since GW5.",
-    "next": "Can Nihal go all the way to the top?",
+    "title": "Nihal Holds Third",
+    "status": "Building",
+    "text": "Nihal has climbed 23 places, from 26th in GW1 to 3rd, and held that spot again this week. Each week the gap to the top keeps the question open.",
+    "next": "Top 2 is the next step. Can he take it?",
     "low": [
      26,
      "GW1"
@@ -7966,7 +7962,7 @@
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-04T10:22:30Z",
+    "ts": "2026-12-04T10:32:30Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -7991,7 +7987,7 @@
      ],
      [
       "GW13",
-      "2nd"
+      "3rd"
      ]
     ],
     "since": 10,
@@ -8001,15 +7997,15 @@
     "id": "rise:4841175",
     "title": "Maanav's Climb Stalls",
     "status": "Twist",
-    "text": "Maanav's run of rises has stopped, as he slipped from 9th at GW12 to 10th at GW13. He had climbed from 22nd at GW9, so the 12-place gain is still there.",
-    "next": "Does he bounce back into the top 10?",
+    "text": "Maanav's run of weekly rises has ended, as he dropped from 9th to 11th this week. He had climbed from 22nd at GW9 before this slip.",
+    "next": "9th is where he has been. Can he get back there?",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:22:30Z",
+    "ts": "2026-12-04T10:32:30Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8030,7 +8026,7 @@
      ],
      [
       "GW13",
-      "10th"
+      "11th"
      ]
     ],
     "since": 12,
@@ -8038,28 +8034,64 @@
    },
    {
     "id": "award:spoon:3591460",
-    "title": "Iain's Doghouse Habit",
+    "title": "The Doghouse Strikes Again",
     "status": "Building",
-    "text": "Iain has won The Doghouse 4 times this season, making the spoon a regular fixture in his week. Nobody in the league has yet found a way to stop him.",
-    "next": "Will the spoon find a 5th owner?",
+    "text": "Iain has won The Doghouse 4 times this season, and the award keeps finding him. Every week it stays in his hands is another chance to escape it.",
+    "next": "4 wins so far. Can he avoid a 5th?",
     "who": [
      3591460
     ],
     "kind": "repeat shame",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-04T10:22:30Z",
+    "ts": "2026-12-04T10:32:30Z",
     "question": "Can Iain shake off the The Doghouse habit?",
     "line": [],
     "since": 13,
     "streak": null
    },
    {
+    "id": "chase:4841175",
+    "title": "Maanav Closes In",
+    "status": "Heating up",
+    "text": "Omar still leads Maanav, but the gap has fallen from 39 at GW10 to just 4 at GW13. Maanav has cut it every single week since then.",
+    "next": "Only 4 points separate them now.",
+    "who": [
+     4841175,
+     5489583
+    ],
+    "kind": "chaser",
+    "episode": 2,
+    "gw": 13,
+    "ts": "2026-12-04T10:32:30Z",
+    "question": "Can Maanav catch Omar?",
+    "line": [
+     [
+      "GW10",
+      "Omar +39"
+     ],
+     [
+      "GW11",
+      "Omar +15"
+     ],
+     [
+      "GW12",
+      "Omar +8"
+     ],
+     [
+      "GW13",
+      "Omar +4"
+     ]
+    ],
+    "since": 12,
+    "streak": null
+   },
+   {
     "id": "gold",
-    "title": "Tonna Takes Gold",
+    "title": "Tonna Takes the Gold",
     "status": "Twist",
-    "text": "Tonna moved into the last Gold spot this week, with Cherag dropping out in first place out, 6 points behind. Cherag had spent 4 of the last 5 weeks inside the zone.",
-    "next": "Can Cherag find a way in?",
+    "text": "Tonna has taken the last Gold spot this week, pushing Cherag out 6 points back. Cherag spent 4 of the last 5 weeks inside the zone before this.",
+    "next": "Can Cherag get it back?",
     "who": [
      7471754,
      3219276
@@ -8067,7 +8099,7 @@
     "kind": "zone line",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:22:30Z",
+    "ts": "2026-12-04T10:32:30Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -8089,45 +8121,9 @@
     ],
     "since": 10,
     "streak": null
-   },
-   {
-    "id": "rivalry:75187-6619523",
-    "title": "Lavesh and Dominic Level",
-    "status": "Heating up",
-    "text": "Lavesh and Dominic are level this week, after Lavesh led by 2 in GW12. They have swapped places 5 times this season, so the lead keeps changing hands.",
-    "next": "",
-    "who": [
-     6619523,
-     75187
-    ],
-    "kind": "rivalry",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-04T10:22:30Z",
-    "question": "Lavesh v Dominic: who blinks first?",
-    "line": [
-     [
-      "GW10",
-      "Dominic +12"
-     ],
-     [
-      "GW11",
-      "Dominic +1"
-     ],
-     [
-      "GW12",
-      "Lavesh +2"
-     ],
-     [
-      "GW13",
-      "level"
-     ]
-    ],
-    "since": 13,
-    "streak": null
    }
   ],
-  "plots_ts": "2026-12-04T10:22:30Z",
+  "plots_ts": "2026-12-04T10:32:30Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -8143,8 +8139,9 @@
    "12:t:0785d32303c7": 1,
    "12:7": 1,
    "13:t:83e4747951d1": 1,
-   "13:7": 2,
-   "13:t:ddca594654ec": 1
+   "13:7": 3,
+   "13:t:ddca594654ec": 1,
+   "13:t:5d1101777531": 1
   },
   "plots_v_tries": {
    "2": 1,
@@ -8158,7 +8155,7 @@
    "10": 1
   },
   "plots_v": 10,
-  "plots_sig": "ddca594654ec",
+  "plots_sig": "5d1101777531",
   "preview": {
    "headline": "What's at stake for gameweek 13",
    "points": [
@@ -10191,10 +10188,11 @@
    "12:n:45ad47c7def0": 1,
    "0785d32303c7": 1,
    "bbea153f3045": 1,
-   "ddca594654ec": 1
+   "ddca594654ec": 1,
+   "5d1101777531": 1
   },
   "plots_scores": {
-   "ts": "2026-12-04T10:22:30Z",
+   "ts": "2026-12-04T10:32:30Z",
    "gw": 13,
    "top": [
     [
@@ -10206,7 +10204,7 @@
     [
      "underdog:573491",
      "underdog",
-     114.0,
+     112.0,
      true
     ],
     [
@@ -10218,13 +10216,19 @@
     [
      "rise:4841175",
      "rise",
-     82.0,
+     79.0,
      true
     ],
     [
      "award:spoon:3591460",
      "repeat shame",
      78,
+     true
+    ],
+    [
+     "chase:4841175",
+     "chaser",
+     77,
      true
     ],
     [
@@ -10236,19 +10240,13 @@
     [
      "rivalry:75187-6619523",
      "rivalry",
-     65,
-     true
-    ],
-    [
-     "bench:1092588",
-     "bench curse",
-     65.0,
+     73,
      false
     ],
     [
-     "chase:6619523",
-     "chaser",
-     61,
+     "bench:6619523",
+     "bench curse",
+     62.9,
      false
     ],
     [
@@ -10273,9 +10271,10 @@
   },
   "fact_gate": {
    "13": {
-    "checked": 643,
-    "failed": 19,
+    "checked": 674,
+    "failed": 20,
     "why": [
+     "you:75187: true: Justin is 6 ahead of Lavesh, not level",
      "story:column: true: Nihal has 2 players still to play, not one",
      "you:1378937: true: Triple Captain named but Edd didn't play it this week",
      "you:3506595: true: Bench Boost named but Edd didn't play it this week",
@@ -10286,11 +10285,18 @@
      "you:4922092: true: Omar has 11 players still to play, not one",
      "you:962024: true: Bhavik has 11 players still to play, not one",
      "you:5873092: true: Justin has 11 players still to play, not one",
-     "you:6619523: true: Raushan has 14 players still to play, not one",
-     "you:3375627: true: IB has 11 players still to play, not one"
+     "you:6619523: true: Raushan has 14 players still to play, not one"
     ]
    }
-  }
+  },
+  "desk_try": {
+   "sig": "121:f:2-1|122:f:0-0|123:f:1-1|124:f:2-1|125:f:2-0|126:f:1-1|127:f:2-1|128:f:2-0|129:f:2-1|130:f:1-1",
+   "ts": "2026-12-04T10:32:30Z",
+   "draft": "Hishaan's Bench Boost haul of 81 wins the gameweek | **Hishaan** won the week with **81 points**, his Bench Boost returning 22 from the bench, and climbed 3 places to 7th. **Ayodele** still tops the table, 9 clear of Sid in second. We said Haaland blanking could let Lavesh pass Bhavik, but Haaland got 8 and it never happened.",
+   "why": "fact-check: ['headline', 'you:5028423', 'you:5489583', 'you:5873092']"
+  },
+  "desk_recheck": "13:n:5d1101777531",
+  "plots_recheck": "13:n:5d1101777531"
  },
  "league": {
   "gw": 13,
@@ -10302,26 +10308,26 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 828,
-    "event_total": 44
-   },
-   {
-    "entry": 573491,
-    "player_name": "nihal shetty",
-    "entry_name": "Saka Senapati XI",
-    "rank": 2,
-    "last_rank": 3,
-    "total": 826,
-    "event_total": 54
+    "total": 837,
+    "event_total": 53
    },
    {
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
-    "rank": 3,
+    "rank": 2,
     "last_rank": 4,
-    "total": 822,
-    "event_total": 61
+    "total": 828,
+    "event_total": 67
+   },
+   {
+    "entry": 573491,
+    "player_name": "nihal shetty",
+    "entry_name": "Saka Senapati XI",
+    "rank": 3,
+    "last_rank": 3,
+    "total": 827,
+    "event_total": 55
    },
    {
     "entry": 7471754,
@@ -10347,8 +10353,8 @@
     "entry_name": "Red Devils",
     "rank": 6,
     "last_rank": 5,
-    "total": 805,
-    "event_total": 51
+    "total": 811,
+    "event_total": 57
    },
    {
     "entry": 3506595,
@@ -10365,8 +10371,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 8,
     "last_rank": 7,
-    "total": 783,
-    "event_total": 54
+    "total": 784,
+    "event_total": 55
    },
    {
     "entry": 4125292,
@@ -10378,22 +10384,22 @@
     "event_total": 72
    },
    {
-    "entry": 4841175,
-    "player_name": "Maanav Sagar",
-    "entry_name": "Brewmore",
-    "rank": 10,
-    "last_rank": 9,
-    "total": 776,
-    "event_total": 56
-   },
-   {
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
-    "rank": 11,
+    "rank": 10,
     "last_rank": 8,
-    "total": 772,
-    "event_total": 44
+    "total": 780,
+    "event_total": 52
+   },
+   {
+    "entry": 4841175,
+    "player_name": "Maanav Sagar",
+    "entry_name": "Brewmore",
+    "rank": 11,
+    "last_rank": 9,
+    "total": 776,
+    "event_total": 56
    },
    {
     "entry": 363548,
@@ -10401,14 +10407,14 @@
     "entry_name": "Crème De La Prèm",
     "rank": 12,
     "last_rank": 12,
-    "total": 759,
-    "event_total": 47
+    "total": 764,
+    "event_total": 52
    },
    {
     "entry": 4922092,
     "player_name": "Ravi Mahtani",
     "entry_name": "Ravi's Team",
-    "rank": 12,
+    "rank": 13,
     "last_rank": 11,
     "total": 759,
     "event_total": 44
@@ -10428,8 +10434,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 15,
     "last_rank": 13,
-    "total": 754,
-    "event_total": 43
+    "total": 757,
+    "event_total": 46
    },
    {
     "entry": 5873092,
@@ -10437,53 +10443,53 @@
     "entry_name": "The Bench",
     "rank": 16,
     "last_rank": 15,
-    "total": 740,
-    "event_total": 36
-   },
-   {
-    "entry": 3359227,
-    "player_name": "Raushan Uttamchandani",
-    "entry_name": "Raus' XV",
-    "rank": 17,
-    "last_rank": 20,
-    "total": 738,
-    "event_total": 50
-   },
-   {
-    "entry": 6619523,
-    "player_name": "Lavesh Sakhrani",
-    "entry_name": "Lav's Elite",
-    "rank": 17,
-    "last_rank": 17,
-    "total": 738,
-    "event_total": 43
+    "total": 748,
+    "event_total": 44
    },
    {
     "entry": 75187,
     "player_name": "Dominic Hagerty",
     "entry_name": "Enzo in the City",
-    "rank": 19,
+    "rank": 17,
     "last_rank": 18,
-    "total": 737,
-    "event_total": 44
+    "total": 742,
+    "event_total": 49
    },
    {
-    "entry": 6341709,
-    "player_name": "Tomisin Adeshiyan",
-    "entry_name": "Chalupa Batmen 3.0�",
-    "rank": 20,
-    "last_rank": 19,
-    "total": 733,
-    "event_total": 40
+    "entry": 6619523,
+    "player_name": "Lavesh Sakhrani",
+    "entry_name": "Lav's Elite",
+    "rank": 18,
+    "last_rank": 17,
+    "total": 742,
+    "event_total": 47
+   },
+   {
+    "entry": 3359227,
+    "player_name": "Raushan Uttamchandani",
+    "entry_name": "Raus' XV",
+    "rank": 19,
+    "last_rank": 20,
+    "total": 738,
+    "event_total": 50
    },
    {
     "entry": 5028423,
     "player_name": "Isaiah page",
     "entry_name": "Kolo's sidepiece",
-    "rank": 21,
+    "rank": 20,
     "last_rank": 23,
-    "total": 728,
-    "event_total": 58
+    "total": 736,
+    "event_total": 66
+   },
+   {
+    "entry": 6341709,
+    "player_name": "Tomisin Adeshiyan",
+    "entry_name": "Chalupa Batmen 3.0�",
+    "rank": 21,
+    "last_rank": 19,
+    "total": 733,
+    "event_total": 40
    },
    {
     "entry": 1457736,
@@ -10491,8 +10497,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 22,
     "last_rank": 20,
-    "total": 721,
-    "event_total": 33
+    "total": 724,
+    "event_total": 36
    },
    {
     "entry": 1474501,
@@ -10500,8 +10506,8 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 23,
     "last_rank": 22,
-    "total": 715,
-    "event_total": 44
+    "total": 717,
+    "event_total": 46
    },
    {
     "entry": 383423,
@@ -10509,8 +10515,8 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 24,
     "last_rank": 25,
-    "total": 707,
-    "event_total": 51
+    "total": 711,
+    "event_total": 55
    },
    {
     "entry": 3552160,
@@ -10518,8 +10524,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 25,
     "last_rank": 24,
-    "total": 698,
-    "event_total": 32
+    "total": 705,
+    "event_total": 39
    },
    {
     "entry": 3375627,
@@ -10527,8 +10533,8 @@
     "entry_name": "Maximus",
     "rank": 26,
     "last_rank": 26,
-    "total": 691,
-    "event_total": 47
+    "total": 699,
+    "event_total": 55
    },
    {
     "entry": 8316989,
@@ -10536,8 +10542,8 @@
     "entry_name": "EA FC",
     "rank": 27,
     "last_rank": 27,
-    "total": 641,
-    "event_total": 20
+    "total": 649,
+    "event_total": 28
    },
    {
     "entry": 3591460,
@@ -10545,8 +10551,8 @@
     "entry_name": "GoonerVision",
     "rank": 28,
     "last_rank": 28,
-    "total": 633,
-    "event_total": 24
+    "total": 637,
+    "event_total": 28
    },
    {
     "entry": 5706920,
@@ -10554,8 +10560,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 567,
-    "event_total": 39
+    "total": 577,
+    "event_total": 49
    }
   ]
  },
@@ -17596,17 +17602,17 @@
   ]
  },
  "share": {
-  "key": "7ee0769330a0",
+  "key": "5c9f21f8e185",
   "gw": 13,
   "files": {
-   "week": "share/gw13-7ee0769330a0-week.png",
-   "motw": "share/gw13-7ee0769330a0-motw.png",
-   "captain": "share/gw13-7ee0769330a0-captain.png",
-   "genius": "share/gw13-7ee0769330a0-genius.png",
-   "rocket": "share/gw13-7ee0769330a0-rocket.png",
-   "bench": "share/gw13-7ee0769330a0-bench.png",
-   "gotaway": "share/gw13-7ee0769330a0-gotaway.png",
-   "spoon": "share/gw13-7ee0769330a0-spoon.png"
+   "week": "share/gw13-5c9f21f8e185-week.png",
+   "motw": "share/gw13-5c9f21f8e185-motw.png",
+   "captain": "share/gw13-5c9f21f8e185-captain.png",
+   "genius": "share/gw13-5c9f21f8e185-genius.png",
+   "rocket": "share/gw13-5c9f21f8e185-rocket.png",
+   "bench": "share/gw13-5c9f21f8e185-bench.png",
+   "gotaway": "share/gw13-5c9f21f8e185-gotaway.png",
+   "spoon": "share/gw13-5c9f21f8e185-spoon.png"
   }
  },
  "plot_log": {
@@ -17641,9 +17647,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Ayodele's Lead Nearly Gone",
-    "text": "Ayodele still leads, 828 to Nihal's 826, but the gap has been cut from 12 to 2 in a week. Sid sits 6 points off the top, and the lead has changed hands 4 times this season.",
-    "next": "2 points. That's all."
+    "title": "Ayodele's Lead Shrinks",
+    "text": "Ayodele still leads 837 to 828, but his lead has shrunk from 23 to 9 in a week. Sid is the danger, and Nihal sits 10 points back in third.",
+    "next": "Sid is 9 points back. Does Ayodele hold on?"
    }
   ],
   "gamble:3506595:10": [
@@ -17678,9 +17684,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Tonna Takes Gold",
-    "text": "Tonna moved into the last Gold spot this week, with Cherag dropping out in first place out, 6 points behind. Cherag had spent 4 of the last 5 weeks inside the zone.",
-    "next": "Can Cherag find a way in?"
+    "title": "Tonna Takes the Gold",
+    "text": "Tonna has taken the last Gold spot this week, pushing Cherag out 6 points back. Cherag spent 4 of the last 5 weeks inside the zone before this.",
+    "next": "Can Cherag get it back?"
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17716,9 +17722,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Nihal Reaches Second",
-    "text": "Nihal has climbed from 26th in GW1 to 2nd, a rise of 24 places. He was 3rd last week, and his climb has been steady since GW5.",
-    "next": "Can Nihal go all the way to the top?"
+    "title": "Nihal Holds Third",
+    "text": "Nihal has climbed 23 places, from 26th in GW1 to 3rd, and held that spot again this week. Each week the gap to the top keeps the question open.",
+    "next": "Top 2 is the next step. Can he take it?"
    }
   ],
   "chase:3506595": [
@@ -17819,6 +17825,13 @@
     "title": "Maanav Cuts the Gap",
     "text": "Omar still leads Maanav, but the gap has fallen from 56 at GW9 to 8 now. Maanav has cut it every week since GW9.",
     "next": "8 points. One good week could settle it."
+   },
+   {
+    "gw": 13,
+    "day": "2026-12-04",
+    "title": "Maanav Closes In",
+    "text": "Omar still leads Maanav, but the gap has fallen from 39 at GW10 to just 4 at GW13. Maanav has cut it every single week since then.",
+    "next": "Only 4 points separate them now."
    }
   ],
   "rise:3506595": [
@@ -17858,8 +17871,8 @@
     "gw": 13,
     "day": "2026-12-04",
     "title": "Maanav's Climb Stalls",
-    "text": "Maanav's run of rises has stopped, as he slipped from 9th at GW12 to 10th at GW13. He had climbed from 22nd at GW9, so the 12-place gain is still there.",
-    "next": "Does he bounce back into the top 10?"
+    "text": "Maanav's run of weekly rises has ended, as he dropped from 9th to 11th this week. He had climbed from 22nd at GW9 before this slip.",
+    "next": "9th is where he has been. Can he get back there?"
    }
   ],
   "chase:3323262": [
@@ -17893,9 +17906,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Iain's Doghouse Habit",
-    "text": "Iain has won The Doghouse 4 times this season, making the spoon a regular fixture in his week. Nobody in the league has yet found a way to stop him.",
-    "next": "Will the spoon find a 5th owner?"
+    "title": "The Doghouse Strikes Again",
+    "text": "Iain has won The Doghouse 4 times this season, and the award keeps finding him. Every week it stays in his hands is another chance to escape it.",
+    "next": "4 wins so far. Can he avoid a 5th?"
    }
   ]
  },
@@ -18057,9 +18070,9 @@
      "label": "Hauled · 10"
     },
     "grade": {
-     "result": "called it",
+     "result": "half right",
      "pts": 10,
-     "what": "Wirtz got 10. Maanav finished ahead of Omar."
+     "what": "Wirtz got 10. Omar still finished ahead of Maanav."
     }
    },
    {
@@ -18221,7 +18234,7 @@
       "Gibbs-White": 8,
       "Silva": 9
      },
-     "rank": 2
+     "rank": 3
     }
    },
    "3323262": {
@@ -18258,7 +18271,7 @@
       "Gibbs-White": 8,
       "Barnes": 15
      },
-     "rank": 3
+     "rank": 2
     }
    },
    "7471754": {
@@ -18325,7 +18338,7 @@
      "pts": {
       "Tzolakis": 3
      },
-     "rank": 11
+     "rank": 10
     }
    },
    "363548": {
@@ -18475,7 +18488,7 @@
       "Szoboszlai": 2,
       "Calvert-Lewin": 2
      },
-     "rank": 18
+     "rank": 16
     }
    },
    "7273369": {
@@ -18551,7 +18564,7 @@
       "Gibbs-White": 8,
       "Delap": 0
      },
-     "rank": 16
+     "rank": 17
     }
    },
    "75187": {
@@ -18588,7 +18601,7 @@
       "Alysson": 1,
       "Trafford": 1
      },
-     "rank": 16
+     "rank": 17
     }
    },
    "6341709": {
@@ -18953,7 +18966,7 @@
      }
     ],
     "grade": {
-     "result": "called it",
+     "result": "half right",
      "pts": {
       "Wirtz": 10
      }
@@ -19286,15 +19299,21 @@
   },
   "midweek": false,
   "ts": "2026-12-01T19:32:01Z",
-  "called": 3,
+  "called": 2,
   "graded": 6
  },
  "checks": {
-  "ts": "2026-12-04T10:22:30Z",
-  "issues": [],
+  "ts": "2026-12-04T10:32:30Z",
+  "issues": [
+   "desk written from older totals (9 managers changed since)"
+  ],
   "page": [
-   "line for Simon: \"Down 2 places to 15th, with Evanilson scoring just 4 points as your captain.\" says Evanilson scored 4; he scored 2",
-   "line for Naishadh: \"Down 2 places to 22nd, with differential captain Palmer scoring 4 points.\" says Palmer scored 4; he scored 0"
+   "verdict: \"Ayodele still leads, 2 clear of Nihal.\" has a gap of 2; the gaps between Ayodele / Nihal are 10",
+   "line for Sid: \"Benching Mendy stung, with Tonna's 70 points now 1 behind you.\" has a gap of 1; the gaps between Sid / Tonna are 7",
+   "line for Edd: \"Bhavik's 72 points put him 1 behind you, after Hishaan's 81 pulled away.\" has a gap of 1; the gaps between Bhavik / Edd / Hishaan are 2, 12, 14",
+   "line for Dominic: \"Your 49 points lifted you level with Lavesh, 12 behind Simon.\" has a gap of 12; the gaps between Dominic / Lavesh / Simon are 0, 15",
+   "line for Lavesh: \"Wirtz's 20 points on your armband kept you 2 ahead of Justin.\" has a gap of 2; the gaps between Justin / Lavesh are 6",
+   "storyline \"Can anyone stop Ayodele?\": \"Ayodele still leads 837 to 828, but his lead has shrunk from 23 to 9 in a week.\" has a total of 828; Ayodele are on 837"
   ]
  },
  "pwatch": {
@@ -20930,8 +20949,8 @@
    },
    "lead": {
     "key": "l13:lead:1092588:829",
-    "sig": "8a09c93801",
-    "file": "share/live/gw13-lead-8a09c93801.png"
+    "sig": "6d1968388c",
+    "file": "share/live/gw13-lead-6d1968388c.png"
    },
    "p627": {
     "key": "d13:sold:627:1:0",
