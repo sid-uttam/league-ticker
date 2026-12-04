@@ -3943,7 +3943,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-04T10:42:31Z",
+ "updated": "2026-12-04T10:52:31Z",
  "hist": {
   "key": "13:live",
   "data": {
@@ -7171,14 +7171,14 @@
     "plots": 8
    },
    "13": {
-    "in": 1389158,
-    "out": 307502,
-    "calls": 109,
+    "in": 1394697,
+    "out": 310416,
+    "calls": 111,
     "refreshes": 14,
     "desks": 34,
     "desk_in": 825226,
     "desk_out": 248601,
-    "plots": 8
+    "plots": 9
    }
   },
   "desks": [
@@ -7917,11 +7917,10 @@
   "plots": [
    {
     "id": "title",
-    "title": "Ayodele's Lead Shrinks",
-    "status": "Building",
-    "text": "Ayodele still leads 837 to 828, but his lead has shrunk from 23 to 9 in a week. Sid is the danger, and Nihal sits 10 points back in third.",
-    "next": "Sid is 9 points back. Does Ayodele hold on?",
-    "kept": true,
+    "title": "Ayodele's Lead Nearly Gone",
+    "status": "Heating up",
+    "text": "Ayodele still leads Sid by 9 after the gap collapsed from 23 to 9 in a single week. Ayodele has been on top for 4 straight weeks, and Nihal sits 10 points behind the leader.",
+    "next": "9 points. That's all that separates the top 2.",
     "who": [
      1092588,
      3323262
@@ -7929,7 +7928,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 13,
-    "ts": "2026-12-04T10:42:31Z",
+    "ts": "2026-12-04T10:52:31Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -7954,10 +7953,10 @@
    },
    {
     "id": "underdog:573491",
-    "title": "Nihal Holds Third",
+    "title": "Nihal's Long Climb Stalls",
     "status": "Building",
-    "text": "Nihal has climbed from 26th to 3rd, a rise of 23 places, and was still third at GW13. He has stayed in that spot across the last 2 checks, so the next step would be second.",
-    "next": "23 places gained so far. Could second be next?",
+    "text": "Nihal has climbed 23 places from 26th in GW1 and has held 3rd for 3 weeks running. He is now the league's most surprising contender, sitting 10 points off the lead.",
+    "next": "Does Nihal's climb stall at third or push higher?",
     "low": [
      26,
      "GW1"
@@ -7968,7 +7967,7 @@
     "kind": "underdog",
     "episode": 4,
     "gw": 13,
-    "ts": "2026-12-04T10:42:31Z",
+    "ts": "2026-12-04T10:52:31Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -8001,10 +8000,10 @@
    },
    {
     "id": "chase:4841175",
-    "title": "Maanav Nearly Level",
+    "title": "Maanav Keeps Closing In",
     "status": "Heating up",
-    "text": "Omar still leads Maanav, but the gap has shrunk from 39 at GW10 to just 4 at GW13. Maanav has cut it every week since then, so one more week could settle it.",
-    "next": "4 points. That's all.",
+    "text": "Omar still leads Maanav, but the gap has fallen from 8 to 4 this week. Maanav was 56 behind at GW9, so the chase has come a long way.",
+    "next": "If Maanav closes the final 4 points, Omar's lead ends.",
     "who": [
      4841175,
      5489583
@@ -8012,7 +8011,7 @@
     "kind": "chaser",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:42:31Z",
+    "ts": "2026-12-04T10:52:31Z",
     "question": "Can Maanav catch Omar?",
     "line": [
      [
@@ -8037,17 +8036,17 @@
    },
    {
     "id": "rise:4841175",
-    "title": "Maanav Slips Back",
+    "title": "Maanav's Climb Hits a Bump",
     "status": "Twist",
-    "text": "Maanav's climb stalled this week, slipping from 9th to 11th after rising from 22nd at GW9. He has still gained 11 places since GW9, but the slide is a new twist in his story.",
-    "next": "Does the slide end here?",
+    "text": "Maanav slipped from 9th to 11th this week, ending a run of rises that had taken him from 22nd at GW9. He is still well up on where he started.",
+    "next": "Will the slide to 11th last?",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:42:31Z",
+    "ts": "2026-12-04T10:52:31Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8080,13 +8079,14 @@
     "status": "Building",
     "text": "Iain has won The Doghouse 4 times this season, making it the spoon he cannot shake. Each win adds to a habit that the rest of the league is now watching closely.",
     "next": "Can Iain shake the habit before the season ends?",
+    "kept": true,
     "who": [
      3591460
     ],
     "kind": "repeat shame",
     "episode": 1,
     "gw": 13,
-    "ts": "2026-12-04T10:42:31Z",
+    "ts": "2026-12-04T10:52:31Z",
     "question": "Can Iain shake off the The Doghouse habit?",
     "line": [],
     "since": 13,
@@ -8094,10 +8094,10 @@
    },
    {
     "id": "gold",
-    "title": "Tonna Takes Gold",
+    "title": "Tonna Snatches Gold",
     "status": "Twist",
-    "text": "Tonna has taken the last Gold spot this week, while Cherag dropped out after spending 4 of the last 5 weeks inside the zone. The gap between them is 6 points, and the spot is now Tonna's to defend.",
-    "next": "Does Cherag find a way back in?",
+    "text": "Tonna has taken the last Gold spot from Cherag this week, moving into the zone for the first time in the last 5 weeks. Cherag had spent 4 of those 5 weeks inside it, and is now 6 points out.",
+    "next": "",
     "who": [
      7471754,
      3219276
@@ -8105,7 +8105,7 @@
     "kind": "zone line",
     "episode": 2,
     "gw": 13,
-    "ts": "2026-12-04T10:42:31Z",
+    "ts": "2026-12-04T10:52:31Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -8129,7 +8129,7 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-04T10:42:31Z",
+  "plots_ts": "2026-12-04T10:52:31Z",
   "plots_key": "13:live",
   "verdict_tries": {
    "10:2": 1,
@@ -10196,10 +10196,10 @@
    "bbea153f3045": 1,
    "ddca594654ec": 1,
    "5d1101777531": 1,
-   "13:n:5d1101777531": 1
+   "13:n:5d1101777531": 2
   },
   "plots_scores": {
-   "ts": "2026-12-04T10:42:31Z",
+   "ts": "2026-12-04T10:52:31Z",
    "gw": 13,
    "top": [
     [
@@ -10297,8 +10297,7 @@
    }
   },
   "desk_recheck": "13:n:5d1101777531",
-  "_replaced_ts": "2026-12-04T10:22:30Z",
-  "plots_recheck": "13:n:5d1101777531"
+  "_replaced_ts": "2026-12-04T10:22:30Z"
  },
  "league": {
   "gw": 13,
@@ -17649,9 +17648,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Ayodele's Lead Shrinks",
-    "text": "Ayodele still leads 837 to 828, but his lead has shrunk from 23 to 9 in a week. Sid is the danger, and Nihal sits 10 points back in third.",
-    "next": "Sid is 9 points back. Does Ayodele hold on?"
+    "title": "Ayodele's Lead Nearly Gone",
+    "text": "Ayodele still leads Sid by 9 after the gap collapsed from 23 to 9 in a single week. Ayodele has been on top for 4 straight weeks, and Nihal sits 10 points behind the leader.",
+    "next": "9 points. That's all that separates the top 2."
    }
   ],
   "gamble:3506595:10": [
@@ -17686,9 +17685,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Tonna Takes Gold",
-    "text": "Tonna has taken the last Gold spot this week, while Cherag dropped out after spending 4 of the last 5 weeks inside the zone. The gap between them is 6 points, and the spot is now Tonna's to defend.",
-    "next": "Does Cherag find a way back in?"
+    "title": "Tonna Snatches Gold",
+    "text": "Tonna has taken the last Gold spot from Cherag this week, moving into the zone for the first time in the last 5 weeks. Cherag had spent 4 of those 5 weeks inside it, and is now 6 points out.",
+    "next": ""
    }
   ],
   "rivalry:3506595-7471754": [
@@ -17724,9 +17723,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Nihal Holds Third",
-    "text": "Nihal has climbed from 26th to 3rd, a rise of 23 places, and was still third at GW13. He has stayed in that spot across the last 2 checks, so the next step would be second.",
-    "next": "23 places gained so far. Could second be next?"
+    "title": "Nihal's Long Climb Stalls",
+    "text": "Nihal has climbed 23 places from 26th in GW1 and has held 3rd for 3 weeks running. He is now the league's most surprising contender, sitting 10 points off the lead.",
+    "next": "Does Nihal's climb stall at third or push higher?"
    }
   ],
   "chase:3506595": [
@@ -17831,9 +17830,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Maanav Nearly Level",
-    "text": "Omar still leads Maanav, but the gap has shrunk from 39 at GW10 to just 4 at GW13. Maanav has cut it every week since then, so one more week could settle it.",
-    "next": "4 points. That's all."
+    "title": "Maanav Keeps Closing In",
+    "text": "Omar still leads Maanav, but the gap has fallen from 8 to 4 this week. Maanav was 56 behind at GW9, so the chase has come a long way.",
+    "next": "If Maanav closes the final 4 points, Omar's lead ends."
    }
   ],
   "rise:3506595": [
@@ -17872,9 +17871,9 @@
    {
     "gw": 13,
     "day": "2026-12-04",
-    "title": "Maanav Slips Back",
-    "text": "Maanav's climb stalled this week, slipping from 9th to 11th after rising from 22nd at GW9. He has still gained 11 places since GW9, but the slide is a new twist in his story.",
-    "next": "Does the slide end here?"
+    "title": "Maanav's Climb Hits a Bump",
+    "text": "Maanav slipped from 9th to 11th this week, ending a run of rises that had taken him from 22nd at GW9. He is still well up on where he started.",
+    "next": "Will the slide to 11th last?"
    }
   ],
   "chase:3323262": [
@@ -19305,11 +19304,9 @@
   "graded": 6
  },
  "checks": {
-  "ts": "2026-12-04T10:42:31Z",
+  "ts": "2026-12-04T10:52:31Z",
   "issues": [],
-  "page": [
-   "storyline \"Can anyone stop Ayodele?\": \"Ayodele still leads 837 to 828, but his lead has shrunk from 23 to 9 in a week.\" has a total of 828; Ayodele are on 837"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
