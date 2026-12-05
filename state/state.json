@@ -1,6 +1,25 @@
 {
  "stories": [
   {
+   "key": "l14:shuffle:2026-12-05T18",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Isaiah climbs 3 places to 19th",
+   "body": "Up: Isaiah 19th, Simon 15th. Down: Edd 11th, Ahmad 16th, Dominic 21st.",
+   "stat": "6 on the move",
+   "score": 30,
+   "who": [
+    75187,
+    363548,
+    962024,
+    1378937,
+    5028423,
+    6341709
+   ],
+   "ts": "2026-12-05T18:49:12Z",
+   "gw": 14
+  },
+  {
    "key": "d14:regret:183:1:0",
    "kind": "live",
    "tag": "Bench",
@@ -2391,20 +2410,6 @@
    ],
    "ts": "2026-11-28T15:47:56Z",
    "gw": 12
-  },
-  {
-   "key": "l12:top3:3323262:720",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Sid moves into 3rd",
-   "body": "Up from 4th.",
-   "stat": "3rd (live)",
-   "score": 63,
-   "who": [
-    3323262
-   ],
-   "ts": "2026-11-28T15:47:56Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2744,7 +2749,8 @@
   "d14:bought:426:1:2",
   "d14:onpitch:124",
   "d14:regret:183:1:0",
-  "l14:top3:7471754:851"
+  "l14:top3:7471754:851",
+  "l14:shuffle:2026-12-05T18"
  ],
  "done": [
   "deadline:10",
@@ -3172,10 +3178,10 @@
    "581": [
     0,
     0,
+    6,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3392,10 +3398,10 @@
    "109": [
     0,
     0,
+    9,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3458,10 +3464,10 @@
    "115": [
     0,
     0,
+    6,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3480,10 +3486,10 @@
    "124": [
     0,
     0,
-    4,
+    3,
+    1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3491,10 +3497,10 @@
    "127": [
     0,
     0,
+    3,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3513,10 +3519,10 @@
    "129": [
     0,
     0,
+    3,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3799,10 +3805,10 @@
    "201": [
     0,
     0,
+    6,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3821,10 +3827,10 @@
    "480": [
     0,
     0,
-    4,
+    3,
+    1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3909,10 +3915,10 @@
    "504": [
     0,
     0,
+    7,
     1,
     0,
-    0,
-    49,
+    60,
     0,
     0,
     0
@@ -3937,31 +3943,31 @@
   },
   "ranks": {
    "3219276": 1,
-   "1092588": 2,
-   "7471754": 2,
+   "1092588": 1,
+   "7471754": 1,
    "1541394": 4,
    "573491": 5,
    "3323262": 6,
    "4125292": 7,
    "3506595": 8,
-   "1378937": 9,
+   "1378937": 11,
    "7273369": 9,
-   "5489583": 11,
-   "4841175": 11,
+   "4841175": 10,
+   "5489583": 12,
    "6619523": 13,
-   "363548": 14,
-   "4922092": 15,
-   "1457736": 16,
-   "5873092": 17,
-   "962024": 17,
-   "75187": 19,
-   "6341709": 20,
-   "3359227": 21,
-   "5028423": 22,
+   "363548": 16,
+   "4922092": 14,
+   "1457736": 17,
+   "5873092": 18,
+   "962024": 15,
+   "75187": 21,
+   "6341709": 22,
+   "3359227": 20,
+   "5028423": 19,
    "1474501": 23,
    "383423": 24,
+   "3375627": 25,
    "3552160": 25,
-   "3375627": 26,
    "3591460": 27,
    "8316989": 28,
    "5706920": 29
@@ -3977,8 +3983,8 @@
    "3506595": "silver",
    "1378937": null,
    "7273369": null,
-   "5489583": null,
    "4841175": null,
+   "5489583": null,
    "6619523": null,
    "363548": null,
    "4922092": null,
@@ -3991,14 +3997,14 @@
    "5028423": null,
    "1474501": null,
    "383423": null,
-   "3552160": "tinpot",
    "3375627": "tinpot",
+   "3552160": "tinpot",
    "3591460": "tinpot",
    "8316989": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T18:39:13Z",
+ "updated": "2026-12-05T18:49:12Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7329,7 +7335,7 @@
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost stuns the chasers. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16-point captain haul. Sid's 67 keeps Choke City within touching distance, though there's no choke yet. Hishaan's 81 Bench Boost was the standout, climbing from 10th to 7th. Tonna's Bench Boost 70 has him up to 4th. Haaland remains the league's favourite armband, backed by 17 managers again, and the chasers have ground to make up before the next deadline.",
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost shakes things up. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16 captain haul. Sid's 67 keeps Choke City within touching distance, though the lead hasn't been blown yet. Tonna's Bench Boost 70 has him up to 4th, and Hishaan's 81 was the standout, climbing from 10th to 7th. Haaland remains the league's favourite armband, backed by 17 managers again. The chasers have ground to make up before the next deadline."
   ],
-  "ts": "2026-12-05T18:19:12Z",
+  "ts": "2026-12-05T18:49:12Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7472,10 +7478,10 @@
     "plots": 11
    },
    "14": {
-    "in": 1258399,
-    "out": 225899,
-    "calls": 80,
-    "refreshes": 16,
+    "in": 1295977,
+    "out": 229077,
+    "calls": 82,
+    "refreshes": 17,
     "desks": 24,
     "desk_in": 648549,
     "desk_out": 179899
@@ -10595,7 +10601,7 @@
     ]
    },
    "14": {
-    "checked": 730,
+    "checked": 731,
     "failed": 24,
     "why": [
      "you:7273369: true: Wildcard named but Ravi didn't play it this week",
@@ -10625,8 +10631,8 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 1,
     "last_rank": 5,
-    "total": 854,
-    "event_total": 43
+    "total": 853,
+    "event_total": 42
    },
    {
     "entry": 1092588,
@@ -10661,8 +10667,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 5,
     "last_rank": 3,
-    "total": 847,
-    "event_total": 20
+    "total": 843,
+    "event_total": 16
    },
    {
     "entry": 3323262,
@@ -10670,8 +10676,8 @@
     "entry_name": "Choke City",
     "rank": 6,
     "last_rank": 2,
-    "total": 841,
-    "event_total": 13
+    "total": 838,
+    "event_total": 10
    },
    {
     "entry": 4125292,
@@ -10688,8 +10694,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 8,
     "last_rank": 7,
-    "total": 816,
-    "event_total": 20
+    "total": 815,
+    "event_total": 19
    },
    {
     "entry": 1378937,
@@ -10706,26 +10712,26 @@
     "entry_name": "eyezil",
     "rank": 10,
     "last_rank": 14,
-    "total": 801,
-    "event_total": 43
-   },
-   {
-    "entry": 5489583,
-    "player_name": "Omar Penagos",
-    "entry_name": "Boooooooca",
-    "rank": 11,
-    "last_rank": 10,
-    "total": 792,
-    "event_total": 12
+    "total": 798,
+    "event_total": 40
    },
    {
     "entry": 4841175,
     "player_name": "Maanav Sagar",
     "entry_name": "Brewmore",
-    "rank": 12,
+    "rank": 11,
     "last_rank": 11,
-    "total": 792,
-    "event_total": 16
+    "total": 794,
+    "event_total": 18
+   },
+   {
+    "entry": 5489583,
+    "player_name": "Omar Penagos",
+    "entry_name": "Boooooooca",
+    "rank": 12,
+    "last_rank": 10,
+    "total": 791,
+    "event_total": 11
    },
    {
     "entry": 6619523,
@@ -10742,17 +10748,17 @@
     "entry_name": "Crème De La Prèm",
     "rank": 14,
     "last_rank": 12,
-    "total": 781,
-    "event_total": 17
+    "total": 780,
+    "event_total": 16
    },
    {
     "entry": 4922092,
     "player_name": "Ravi Mahtani",
     "entry_name": "Ravi's Team",
-    "rank": 15,
+    "rank": 14,
     "last_rank": 13,
-    "total": 778,
-    "event_total": 19
+    "total": 780,
+    "event_total": 21
    },
    {
     "entry": 1457736,
@@ -10760,8 +10766,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 16,
     "last_rank": 22,
-    "total": 776,
-    "event_total": 52
+    "total": 778,
+    "event_total": 54
    },
    {
     "entry": 5873092,
@@ -10769,8 +10775,8 @@
     "entry_name": "The Bench",
     "rank": 17,
     "last_rank": 16,
-    "total": 774,
-    "event_total": 26
+    "total": 776,
+    "event_total": 28
    },
    {
     "entry": 962024,
@@ -10778,8 +10784,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 18,
     "last_rank": 15,
-    "total": 774,
-    "event_total": 17
+    "total": 776,
+    "event_total": 19
    },
    {
     "entry": 75187,
@@ -10796,8 +10802,8 @@
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 20,
     "last_rank": 21,
-    "total": 763,
-    "event_total": 30
+    "total": 762,
+    "event_total": 29
    },
    {
     "entry": 3359227,
@@ -10814,8 +10820,8 @@
     "entry_name": "Kolo's sidepiece",
     "rank": 22,
     "last_rank": 20,
-    "total": 755,
-    "event_total": 19
+    "total": 757,
+    "event_total": 21
    },
    {
     "entry": 1474501,
@@ -10823,8 +10829,8 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 23,
     "last_rank": 23,
-    "total": 734,
-    "event_total": 17
+    "total": 730,
+    "event_total": 13
    },
    {
     "entry": 383423,
@@ -10832,26 +10838,26 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 24,
     "last_rank": 24,
-    "total": 722,
-    "event_total": 11
-   },
-   {
-    "entry": 3552160,
-    "player_name": "Saurabh Tiku",
-    "entry_name": "LET'S RUMBLE!!!",
-    "rank": 25,
-    "last_rank": 25,
-    "total": 720,
-    "event_total": 15
+    "total": 721,
+    "event_total": 10
    },
    {
     "entry": 3375627,
     "player_name": "IB O",
     "entry_name": "Maximus",
-    "rank": 26,
+    "rank": 25,
     "last_rank": 26,
     "total": 719,
     "event_total": 20
+   },
+   {
+    "entry": 3552160,
+    "player_name": "Saurabh Tiku",
+    "entry_name": "LET'S RUMBLE!!!",
+    "rank": 26,
+    "last_rank": 25,
+    "total": 717,
+    "event_total": 12
    },
    {
     "entry": 3591460,
@@ -10859,8 +10865,8 @@
     "entry_name": "GoonerVision",
     "rank": 27,
     "last_rank": 28,
-    "total": 674,
-    "event_total": 37
+    "total": 673,
+    "event_total": 36
    },
    {
     "entry": 8316989,
@@ -10868,8 +10874,8 @@
     "entry_name": "EA FC",
     "rank": 28,
     "last_rank": 27,
-    "total": 660,
-    "event_total": 11
+    "total": 659,
+    "event_total": 10
    },
    {
     "entry": 5706920,
@@ -10877,8 +10883,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 587,
-    "event_total": 10
+    "total": 584,
+    "event_total": 7
    }
   ]
  },
@@ -19814,13 +19820,13 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T18:39:13Z",
-  "issues": [],
+  "ts": "2026-12-05T18:49:12Z",
+  "issues": [
+   "desk written from older totals (26 managers changed since)"
+  ],
   "page": [],
   "wording": [
-   "wording (1 points): ...Neither Maanav nor Lavesh has these ·  1 pts       Gro...",
-   "wording (1 points): ...Neither Lavesh nor Ravi has these ·  1 pts       Gro...",
-   "wording (1 points): ...Neither Dinesh nor Saurabh has these ·  1 pts       Gro..."
+   "wording (1 points): ...Neither Bhavik nor Will has these ·  1 pts       Gro..."
   ]
  },
  "pwatch": {
