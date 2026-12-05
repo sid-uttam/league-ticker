@@ -2704,8 +2704,8 @@
     "entry_name": "Kroos Control",
     "rank": 5,
     "last_rank": 5,
-    "total": 782,
-    "event_total": 1
+    "total": 783,
+    "event_total": 2
    },
    {
     "entry": 1310155,
@@ -2767,8 +2767,8 @@
     "entry_name": "PepePig",
     "rank": 12,
     "last_rank": 12,
-    "total": 736,
-    "event_total": 3
+    "total": 737,
+    "event_total": 4
    },
    {
     "entry": 6519111,
@@ -2812,8 +2812,8 @@
     "entry_name": "Konsatistic",
     "rank": 17,
     "last_rank": 17,
-    "total": 698,
-    "event_total": 3
+    "total": 699,
+    "event_total": 4
    },
    {
     "entry": 4979869,
@@ -2830,8 +2830,8 @@
     "entry_name": "Raimon Eleven",
     "rank": 19,
     "last_rank": 19,
-    "total": 674,
-    "event_total": 4
+    "total": 675,
+    "event_total": 5
    },
    {
     "entry": 8824397,
@@ -2857,8 +2857,8 @@
     "entry_name": "thook",
     "rank": 22,
     "last_rank": 22,
-    "total": 612,
-    "event_total": 3
+    "total": 614,
+    "event_total": 5
    },
    {
     "entry": 10320954,
@@ -11051,6 +11051,21 @@
  ],
  "stories": [
   {
+   "key": "d14:regret:159:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Omkar benched Caicedo. Caicedo scores",
+   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
+   "stat": "Benched by 1 manager",
+   "score": 30,
+   "who": [
+    5733897
+   ],
+   "ts": "2026-12-05T12:56:53Z",
+   "gw": 14,
+   "img": "share/live/gw14-p159-dff44084b1.png"
+  },
+  {
    "key": "d14:onpitch:40",
    "kind": "live",
    "tag": "Bench",
@@ -13459,7 +13474,8 @@
   "d14:rivals:5703947:8893621",
   "d14:bandwagon:453",
   "d14:template",
-  "d14:onpitch:40"
+  "d14:onpitch:40",
+  "d14:regret:159:1:0"
  ],
  "done": [
   "deadline:11",
@@ -13644,7 +13660,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -13721,7 +13737,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -13875,7 +13891,7 @@
     0,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14051,7 +14067,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14062,7 +14078,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14084,7 +14100,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14139,7 +14155,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14150,7 +14166,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14172,7 +14188,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14180,10 +14196,10 @@
    "379": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14271,7 +14287,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14282,7 +14298,7 @@
     1,
     0,
     0,
-    13,
+    25,
     0,
     0,
     0
@@ -14321,12 +14337,12 @@
     0
    ],
    "159": [
-    0,
-    0,
     1,
     0,
+    9,
     0,
-    13,
+    0,
+    25,
     0,
     0,
     0
@@ -14689,7 +14705,7 @@
    "3234443": 9,
    "5703947": 10,
    "8893621": 11,
-   "748886": 12,
+   "748886": 11,
    "6519111": 13,
    "1979363": 13,
    "5772383": 15,
@@ -14730,7 +14746,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-05T12:44:33Z",
+ "updated": "2026-12-05T12:56:53Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -14821,13 +14837,13 @@
     "plots": 11
    },
    "14": {
-    "in": 133242,
-    "out": 19461,
-    "calls": 10,
+    "in": 151453,
+    "out": 23793,
+    "calls": 12,
     "refreshes": 3,
-    "desks": 2,
-    "desk_in": 29075,
-    "desk_out": 11677
+    "desks": 3,
+    "desk_in": 47286,
+    "desk_out": 16009
    }
   },
   "plots_v_tries": {
@@ -16350,6 +16366,97 @@
   },
   "desks": [
    {
+    "headline": "Caicedo scores 9 points, and Omkar had him on the bench",
+    "text": "**Caicedo scored 9 points** after being benched by Omkar, the only manager who had him on the sheet, and nobody in the league started him. That means no live fight shifts on his goal, but it's a painful reminder of what a bench can cost.",
+    "you": {
+     "3991082": "Rogers is on the pitch, and 3 of you benched him. Barnes, your captain, is still to play.",
+     "6543415": "Rogers is on the pitch, and you were one of 3 who benched him. Calvert-Lewin, your captain, is yet to play.",
+     "224457": "Level with Atharva Kshirsagar, you both captain Haaland, and plenty is still to play.",
+     "3234443": "Barnes is still to play as your captain, and only 3 managers have him as their armband.",
+     "1979363": "Level with Parth, and Haaland, your captain, is still to play.",
+     "5772383": "Calvert-Lewin, your captain, is yet to play, and only 3 managers captain him.",
+     "7244060": "Your Triple Captain on Tavernier is still to play, and everything rides on him.",
+     "3188980": "Your Bench Boost is in play, and N.Jackson, your captain, is still to play.",
+     "3504829": "Only you start Muniz, and he is still to play for you.",
+     "2994764": "Aryamann is just ahead of you, and Haaland, your captain, is still to play.",
+     "1310155": "Dasilva and McGinn are yours alone, and both are still to play.",
+     "5703947": "Pruthviraj is neck and neck with you, with Tavernier, your captain, still to play.",
+     "748886": "You dipped down the table earlier today and have climbed back, with Haaland still to play.",
+     "8893621": "Rogers is on the pitch, and you were one of 3 who benched him.",
+     "4979869": "Suzuki is yours alone, and he is still to play for you.",
+     "4875847": "Tzolakis is yours alone, and he is still to play for you.",
+     "9004622": "Isak has already earned 4 points as your captain.",
+     "10320954": "Your Free Hit team is in play, with Calvert-Lewin still to come."
+    },
+    "ts": "2026-12-05T12:56:53Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:1-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "2784861": 7,
+     "224457": 7,
+     "3234443": 9,
+     "5703947": 10,
+     "8893621": 11,
+     "748886": 11,
+     "6519111": 13,
+     "1979363": 13,
+     "5772383": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4979869": 18,
+     "4875847": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "9004622": 22,
+     "10320954": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "3991082": 853,
+     "6543415": 831,
+     "8849458": 813,
+     "3504829": 792,
+     "2994764": 783,
+     "1310155": 753,
+     "2784861": 749,
+     "224457": 749,
+     "3234443": 743,
+     "5703947": 738,
+     "8893621": 737,
+     "748886": 737,
+     "6519111": 726,
+     "1979363": 726,
+     "5772383": 720,
+     "7244060": 706,
+     "5781412": 699,
+     "4979869": 694,
+     "4875847": 675,
+     "8824397": 653,
+     "5733897": 627,
+     "9004622": 614,
+     "10320954": 602,
+     "3188980": 590
+    },
+    "ga": {
+     "159": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T12:36:35Z",
+    "next": {
+     "ko": "2026-12-05T15:00:00Z",
+     "match": "AVL v CRY"
+    }
+   },
+   {
     "headline": "Sukrut holds top spot as Aditya Dalal closes in",
     "text": "Rogers is on the pitch at CHE v LIV, and 3 managers who benched him, including **Sukrut** and Aditya Dalal, will be watching closely. Sukrut leads the top spot with **Barnes** still to play, while Aditya Dalal's **Calvert-Lewin** captaincy is also still to come. Pickford and Kinsky could settle it.",
     "you": {
@@ -16520,7 +16627,7 @@
     "you_full_ts": "2026-12-05T11:38:13Z"
    }
   ],
-  "desk_last_ok": "2026-12-05T12:36:35Z",
+  "desk_last_ok": "2026-12-05T12:56:53Z",
   "desk_day": {
    "date": "2026-12-05",
    "ranks": {
@@ -16647,7 +16754,7 @@
     ]
    },
    "14": {
-    "checked": 51,
+    "checked": 65,
     "failed": 10,
     "why": [
      "you:3504829: true: 4th to 3rd isn't a real move (it was 4th to 4th)",
@@ -16835,7 +16942,13 @@
  },
  "moment_imgs": {
   "gw": 14,
-  "files": {}
+  "files": {
+   "p159": {
+    "key": "d14:regret:159:1:0",
+    "sig": "dff44084b1",
+    "file": "share/live/gw14-p159-dff44084b1.png"
+   }
+  }
  },
  "pwatch": {
   "seen": {
@@ -18571,20 +18684,20 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T12:44:33Z",
+  "ts": "2026-12-05T12:56:53Z",
   "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Sukrut nor Prerana has these ·  1 pts       Jac...",
    "wording (1 points): ...Aditya Dalal nor Aryamann has these ·  1 pts       Rog...",
    "wording (1 points): ...Neither Prerana nor Anuj has these ·  1 pts       Wir...",
-   "wording (1 points): ...Neither Aryamann nor Aryan has these ·  1 pts       Isa...",
    "wording (1 points): ...nuj nor Atharva Kshirsagar has these ·  1 pts       Wir...",
-   "wording (1 points): ...Neither Arya nor Aarin has these ·  1 pts       Szo...",
-   "wording (1 points): ...ither Pruthviraj nor Parth has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Aarin nor Parth has these ·  1 pts       Szo...",
    "wording (1 points): ...er Atharva Singh nor Nihar has these ·  1 pts       Wir...",
    "wording (1 points): ...either Nihar nor Pradnyesh has these ·  1 pts       Bar...",
-   "wording (1 points): ...er Shantanu nor Sahil Gore has these ·  1 pts       Rog..."
+   "wording (1 points): ...er Shantanu nor Sahil Gore has these ·  1 pts       Rog...",
+   "wording (1 points): ...15     Rushikesh doesn't have these ·  1 pts       Wir...",
+   "wording (1 points): ...×2   12 gain on you       Rogers CHE   1 pts so far..."
   ]
  },
  "phase": "live",
@@ -18894,8 +19007,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Isak"
      }
     ]
@@ -19006,8 +19119,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Isak"
      }
     ]
@@ -19221,8 +19334,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Isak"
      }
     ]
