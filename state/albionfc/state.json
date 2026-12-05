@@ -2510,6 +2510,15 @@
   "name": "Albion FC League",
   "managers": [
    {
+    "entry": 1697954,
+    "player_name": "Fraser Le Tissier",
+    "entry_name": "De Zerbi Ball",
+    "rank": 1,
+    "last_rank": 2,
+    "total": 863,
+    "event_total": 21
+   },
+   {
     "entry": 4933906,
     "player_name": "Tom Preston",
     "entry_name": "Preston South End",
@@ -2517,15 +2526,6 @@
     "last_rank": 1,
     "total": 863,
     "event_total": 12
-   },
-   {
-    "entry": 1697954,
-    "player_name": "Fraser Le Tissier",
-    "entry_name": "De Zerbi Ball",
-    "rank": 2,
-    "last_rank": 2,
-    "total": 862,
-    "event_total": 20
    },
    {
     "entry": 1322362,
@@ -2578,8 +2578,8 @@
     "entry_name": "Tinker Winker",
     "rank": 8,
     "last_rank": 11,
-    "total": 760,
-    "event_total": 20
+    "total": 759,
+    "event_total": 19
    },
    {
     "entry": 1218410,
@@ -2596,8 +2596,8 @@
     "entry_name": "Stubbed Tonali",
     "rank": 10,
     "last_rank": 8,
-    "total": 752,
-    "event_total": 4
+    "total": 753,
+    "event_total": 5
    },
    {
     "entry": 4323427,
@@ -2614,8 +2614,8 @@
     "entry_name": "Meadowbank Foshizzle",
     "rank": 12,
     "last_rank": 12,
-    "total": 747,
-    "event_total": 16
+    "total": 746,
+    "event_total": 15
    },
    {
     "entry": 1934269,
@@ -2623,8 +2623,8 @@
     "entry_name": "Sesko Meal Deal",
     "rank": 13,
     "last_rank": 13,
-    "total": 717,
-    "event_total": 2
+    "total": 718,
+    "event_total": 3
    },
    {
     "entry": 2283156,
@@ -2641,8 +2641,8 @@
     "entry_name": "Day Dream Baleba",
     "rank": 15,
     "last_rank": 15,
-    "total": 696,
-    "event_total": 12
+    "total": 698,
+    "event_total": 14
    },
    {
     "entry": 308209,
@@ -2650,8 +2650,8 @@
     "entry_name": "Funny name",
     "rank": 16,
     "last_rank": 16,
-    "total": 689,
-    "event_total": 15
+    "total": 688,
+    "event_total": 14
    },
    {
     "entry": 7066228,
@@ -2677,8 +2677,8 @@
     "entry_name": "On the GreLash",
     "rank": 19,
     "last_rank": 18,
-    "total": 663,
-    "event_total": 5
+    "total": 664,
+    "event_total": 6
    },
    {
     "entry": 4015596,
@@ -2686,8 +2686,8 @@
     "entry_name": "Unique Team Name IV",
     "rank": 20,
     "last_rank": 21,
-    "total": 659,
-    "event_total": 15
+    "total": 661,
+    "event_total": 17
    },
    {
     "entry": 3853476,
@@ -2704,8 +2704,8 @@
     "entry_name": "Red Djed Redemption",
     "rank": 22,
     "last_rank": 22,
-    "total": 655,
-    "event_total": 18
+    "total": 654,
+    "event_total": 17
    }
   ]
  },
@@ -10314,6 +10314,36 @@
  ],
  "stories": [
   {
+   "key": "l14:level-top:1697954:4933906:863",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Fraser and Tom Preston level at the top",
+   "body": "Both on 863. Next goal could settle it.",
+   "stat": "Joint 1st (live)",
+   "score": 88,
+   "who": [
+    1697954,
+    4933906
+   ],
+   "ts": "2026-12-05T16:44:40Z",
+   "gw": 14
+  },
+  {
+   "key": "d14:regret:52:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Cameron benched Alysson. Alysson scores",
+   "body": "Somewhere, a bench is getting very expensive.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    6848931
+   ],
+   "ts": "2026-12-05T16:44:40Z",
+   "gw": 14,
+   "img": "share/live/gw14-p52-4d9aa82950.png"
+  },
+  {
    "key": "l14:lead:4933906:863",
    "kind": "live",
    "tag": "Live",
@@ -11748,7 +11778,9 @@
   "l14:lead:4933906:863",
   "d14:sold:286:1:0",
   "l14:cs-lost:Leeds",
-  "d14:regret:286:1:0"
+  "d14:regret:286:1:0",
+  "l14:level-top:1697954:4933906:863",
+  "d14:regret:52:1:0"
  ],
  "done": [
   "deadline:12",
@@ -11799,7 +11831,7 @@
     2,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -11854,7 +11886,7 @@
     6,
     1,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -11865,7 +11897,7 @@
     8,
     1,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -11887,7 +11919,7 @@
     6,
     1,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -11898,7 +11930,7 @@
     7,
     0,
     0,
-    10,
+    20,
     0,
     0,
     0
@@ -11931,7 +11963,7 @@
     3,
     1,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -11975,7 +12007,7 @@
     2,
     0,
     0,
-    74,
+    77,
     0,
     0,
     0
@@ -11997,7 +12029,7 @@
     2,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -12008,18 +12040,18 @@
     2,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
    ],
    "52": [
-    0,
-    0,
     1,
     0,
+    6,
     0,
-    29,
+    0,
+    39,
     0,
     0,
     0
@@ -12041,7 +12073,7 @@
     1,
     0,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12052,7 +12084,7 @@
     1,
     0,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12074,7 +12106,7 @@
     1,
     0,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12085,7 +12117,7 @@
     11,
     1,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12096,7 +12128,7 @@
     2,
     0,
     0,
-    75,
+    74,
     0,
     0,
     0
@@ -12129,7 +12161,7 @@
     2,
     0,
     0,
-    74,
+    75,
     0,
     0,
     0
@@ -12140,7 +12172,7 @@
     2,
     0,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12151,7 +12183,7 @@
     2,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -12173,7 +12205,7 @@
     4,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -12184,7 +12216,7 @@
     2,
     0,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12228,7 +12260,7 @@
     2,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -12239,7 +12271,7 @@
     1,
     0,
     0,
-    74,
+    84,
     0,
     0,
     0
@@ -12269,10 +12301,10 @@
    "346": [
     1,
     0,
-    8,
+    7,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -12346,10 +12378,10 @@
    "110": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -12459,7 +12491,7 @@
     2,
     0,
     0,
-    75,
+    83,
     0,
     0,
     0
@@ -12588,10 +12620,10 @@
    "426": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -12599,10 +12631,10 @@
    "427": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -12610,10 +12642,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -12621,10 +12653,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -12643,10 +12675,10 @@
    "183": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -12709,10 +12741,10 @@
    "214": [
     0,
     0,
-    3,
-    1,
+    2,
     0,
-    74,
+    0,
+    84,
     0,
     0,
     0
@@ -12866,8 +12898,8 @@
    "_bench": {}
   },
   "ranks": {
+   "1697954": 1,
    "4933906": 1,
-   "1697954": 2,
    "1322362": 3,
    "422906": 4,
    "592236": 5,
@@ -12890,8 +12922,8 @@
    "3904109": 22
   },
   "zones": {
-   "4933906": "gold",
    "1697954": "gold",
+   "4933906": "gold",
    "1322362": "gold",
    "422906": "gold",
    "592236": "silver",
@@ -12914,7 +12946,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-05T16:34:40Z",
+ "updated": "2026-12-05T16:44:40Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -12941,7 +12973,7 @@
    "467107": "You climbed to 6th on 792 with a 66-point week, the best of the week for your rank. Wirtz is the player to watch in your squad."
   },
   "key": "14:live",
-  "ts": "2026-12-05T16:34:40Z",
+  "ts": "2026-12-05T16:44:40Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -12964,13 +12996,13 @@
     "plots": 7
    },
    "14": {
-    "in": 625730,
-    "out": 102390,
-    "calls": 48,
-    "refreshes": 10,
-    "desks": 14,
-    "desk_in": 295321,
-    "desk_out": 84775
+    "in": 682645,
+    "out": 111019,
+    "calls": 52,
+    "refreshes": 11,
+    "desks": 15,
+    "desk_in": 319342,
+    "desk_out": 90415
    }
   },
   "verdict_tries": {
@@ -12983,6 +13015,106 @@
    "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "Fraser and Tom Preston level at the top",
+    "text": "Fraser and Tom Preston are level at the top, and the next goal could settle it. **Haaland's armband** is still to come for Tom Preston when BRE v MCI kicks off, while Fraser's Free Hit rides on **B.Fernandes**, who is playing now at MUN v COV.",
+    "you": {
+     "1697954": "Level at the top with Tom Preston, and the next goal could settle it for you.",
+     "4933906": "**Haaland's armband** is still to come for your top spot at BRE v MCI.",
+     "1322362": "**Tavernier's armband** is worth 4 points for you while he is still playing at BOU v HUL.",
+     "422906": "**Emegha** scored after you benched him, so those points are sitting on your bench.",
+     "592236": "Your day has dipped and recovered, with **Haaland's armband** still to come at BRE v MCI.",
+     "467107": "**Davis** is on the pitch after 3 managers benched him, a call that is now suiting you.",
+     "1920699": "Your day is up, having passed Alex Whichelo, Sam and Joe since the start.",
+     "1218410": "Alex Green has passed you today, leaving **Barnes** to do the work as your armband.",
+     "2283156": "**Davis** is on the pitch during your Free Hit, after 3 managers benched him.",
+     "308209": "Scott is ahead of you, but **Haaland's armband** is still to come for your team.",
+     "8678175": "**Dasilva** is the only player nobody else here starts, and he is yet to score.",
+     "6848931": "**Alysson** scored 6 points after you benched him this week.",
+     "4015596": "**Isak's armband** still gave you 4 points despite the flop.",
+     "3853476": "**Jacquet** is on the pitch after 2 managers benched him, a call to remember.",
+     "3904109": "**Muñoz** and **Havertz** are yours alone to come."
+    },
+    "ts": "2026-12-05T16:44:40Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:i:2-3|132:i:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-1|137:i:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "1697954": 1,
+     "4933906": 1,
+     "1322362": 3,
+     "422906": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 7,
+     "1920699": 8,
+     "1218410": 9,
+     "8560172": 10,
+     "4323427": 11,
+     "3692278": 12,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "308209": 16,
+     "7066228": 17,
+     "8678175": 18,
+     "6848931": 19,
+     "4015596": 20,
+     "3853476": 21,
+     "3904109": 22
+    },
+    "totals": {
+     "1697954": 863,
+     "4933906": 863,
+     "1322362": 852,
+     "422906": 839,
+     "592236": 804,
+     "467107": 802,
+     "3686348": 792,
+     "1920699": 759,
+     "1218410": 755,
+     "8560172": 753,
+     "4323427": 751,
+     "3692278": 746,
+     "1934269": 718,
+     "2283156": 707,
+     "3138956": 698,
+     "308209": 688,
+     "7066228": 673,
+     "8678175": 672,
+     "6848931": 664,
+     "4015596": 661,
+     "3853476": 656,
+     "3904109": 654
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "170": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T16:44:40Z",
+    "next": {
+     "ko": "2026-12-05T17:30:00Z",
+     "match": "NFO v BHA"
+    }
+   },
    {
     "headline": "Cameron's sold Belloumi, and he's scoring 7 points",
     "text": "Cameron sold **Belloumi** this week, and he has now scored **7 points** for someone else. That stings Cameron, who is already in the Tin Pot spots, while **Tom Preston and Fraser** trade the top spot. The top spot could still change hands when BRE v MCI kicks off.",
@@ -13359,99 +13491,6 @@
      "ko": "2026-12-05T17:30:00Z",
      "match": "NFO v BHA"
     }
-   },
-   {
-    "headline": "Calvert-Lewin scores for Leeds and Fraser's new signing pays off",
-    "text": "**Calvert-Lewin** has scored for Leeds, earning **5 points** for the 6 managers who started him, Fraser among them. Tom Preston still leads on **Haaland**, still to play at BRE v MCI, with Fraser right behind on a Free Hit. If Haaland blanks, the top spot could change hands.",
-    "you": {
-     "4933906": "3 managers benched Davis, who is now on the pitch. Haaland's armband is still to come at BRE v MCI, so top spot rests on him.",
-     "1697954": "Calvert-Lewin, your new signing, has just scored for Leeds.",
-     "1322362": "Earlier today you climbed above Fraser, but he is back ahead of you now.",
-     "422906": "Emegha scored after you benched him, so those points are sitting on your bench.",
-     "467107": "You have passed Hector today, with Haaland still to come for you.",
-     "592236": "Barcola's red card hurt your starting line-up, which James has now passed.",
-     "1218410": "Alex Green is closing in behind you, with Suzuki yours alone still to play.",
-     "1920699": "Palmer's assist came while he sat on your bench after you dropped him.",
-     "2283156": "Davis, benched by 3 managers, is now on the pitch during your Free Hit.",
-     "3138956": "Your Mbeumo armband is still scoreless while MUN v COV is in play.",
-     "308209": "Bogle at Leeds is still to come for you, a chance to close on Scott.",
-     "8678175": "You dipped down the table today before climbing back up, though Wirtz's armband is worth 4 points.",
-     "6848931": "You briefly climbed above Ade today, but he is back ahead of you now.",
-     "3853476": "You dipped down the table today before recovering, with Evanilson's armband worth 2 points.",
-     "4015596": "Earlier today you pushed up the table, but you slipped back after Barcola's red card.",
-     "3904109": "Stewart is just above you, with Muñoz and Havertz yours alone still to play."
-    },
-    "ts": "2026-12-05T15:14:54Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:i:0-0|132:i:0-0|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-0|137:i:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "467107": 5,
-     "592236": 6,
-     "3686348": 7,
-     "1218410": 8,
-     "1920699": 9,
-     "8560172": 10,
-     "4323427": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "7066228": 17,
-     "8678175": 18,
-     "6848931": 19,
-     "3853476": 20,
-     "4015596": 21,
-     "3904109": 22
-    },
-    "totals": {
-     "4933906": 858,
-     "1697954": 854,
-     "1322362": 847,
-     "422906": 837,
-     "467107": 802,
-     "592236": 801,
-     "3686348": 789,
-     "1218410": 754,
-     "1920699": 753,
-     "8560172": 751,
-     "4323427": 750,
-     "3692278": 741,
-     "1934269": 717,
-     "2283156": 702,
-     "3138956": 694,
-     "308209": 684,
-     "7066228": 672,
-     "8678175": 670,
-     "6848931": 663,
-     "3853476": 653,
-     "4015596": 649,
-     "3904109": 648
-    },
-    "ga": {
-     "346": [
-      1,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "170": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T15:04:44Z",
-    "next": {
-     "ko": "2026-12-05T17:30:00Z",
-     "match": "NFO v BHA"
-    }
    }
   ],
   "desk_day": {
@@ -13481,7 +13520,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-05T16:34:40Z",
+  "desk_last_ok": "2026-12-05T16:44:40Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -15090,7 +15129,7 @@
     ]
    },
    "14": {
-    "checked": 304,
+    "checked": 328,
     "failed": 12,
     "why": [
      "you:1322362: true: Jack is 3 behind Fraser, not level",
@@ -15287,6 +15326,11 @@
     "key": "d14:regret:286:1:0",
     "sig": "1688aabb31",
     "file": "share/live/gw14-p286-1688aabb31.png"
+   },
+   "p52": {
+    "key": "d14:regret:52:1:0",
+    "sig": "4d9aa82950",
+    "file": "share/live/gw14-p52-4d9aa82950.png"
    }
   }
  },
@@ -16281,12 +16325,14 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T16:34:40Z",
+  "ts": "2026-12-05T16:44:40Z",
   "issues": [],
   "page": [],
   "wording": [
+   "wording (1 points): ...her Tom Preston nor Andrew has these ·  1 pts       Muh...",
    "wording (1 points): ...Neither Tom South nor Ade has these ·  1 pts       McG...",
    "wording (1 points): ...Neither Ade nor Stewart has these ·  1 pts       N.J...",
+   "wording (1 points): ...r Cameron nor Tom Jeffries has these ·  1 pts       Tzo...",
    "wording (1 points): ...12 gain on you       N.Jackson AVL   1 pts so far..."
   ]
  },
@@ -16503,8 +16549,9 @@
     "you_captain": "B.Fernandes",
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      },
      {
@@ -16754,8 +16801,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Rudoni"
      },
      {
@@ -16781,8 +16829,9 @@
     "text": "Fraser's dream week: if B.Fernandes and Hill both haul, Fraser could pass you.",
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      },
      {

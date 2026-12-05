@@ -2704,8 +2704,8 @@
     "entry_name": "Kroos Control",
     "rank": 5,
     "last_rank": 5,
-    "total": 787,
-    "event_total": 6
+    "total": 788,
+    "event_total": 7
    },
    {
     "entry": 1310155,
@@ -2713,22 +2713,22 @@
     "entry_name": "Champion Arteta-tude",
     "rank": 6,
     "last_rank": 6,
-    "total": 763,
-    "event_total": 11
-   },
-   {
-    "entry": 2784861,
-    "player_name": "Atharva Kshirsagar",
-    "entry_name": "MurderOnZidanesFloor",
-    "rank": 7,
-    "last_rank": 7,
-    "total": 758,
-    "event_total": 11
+    "total": 764,
+    "event_total": 12
    },
    {
     "entry": 224457,
     "player_name": "Kalash Kotasthane",
     "entry_name": "kitchingsimms",
+    "rank": 7,
+    "last_rank": 7,
+    "total": 760,
+    "event_total": 13
+   },
+   {
+    "entry": 2784861,
+    "player_name": "Atharva Kshirsagar",
+    "entry_name": "MurderOnZidanesFloor",
     "rank": 8,
     "last_rank": 7,
     "total": 758,
@@ -2749,8 +2749,8 @@
     "entry_name": "Dedsec",
     "rank": 10,
     "last_rank": 10,
-    "total": 748,
-    "event_total": 12
+    "total": 749,
+    "event_total": 13
    },
    {
     "entry": 5703947,
@@ -2767,8 +2767,8 @@
     "entry_name": "Ashvatthama",
     "rank": 12,
     "last_rank": 14,
-    "total": 744,
-    "event_total": 22
+    "total": 746,
+    "event_total": 24
    },
    {
     "entry": 5772383,
@@ -2794,8 +2794,8 @@
     "entry_name": "Shriman Society",
     "rank": 15,
     "last_rank": 13,
-    "total": 729,
-    "event_total": 4
+    "total": 730,
+    "event_total": 5
    },
    {
     "entry": 7244060,
@@ -2812,8 +2812,8 @@
     "entry_name": "Konsatistic",
     "rank": 17,
     "last_rank": 17,
-    "total": 707,
-    "event_total": 12
+    "total": 708,
+    "event_total": 13
    },
    {
     "entry": 4875847,
@@ -2839,8 +2839,8 @@
     "entry_name": "Tacoman United",
     "rank": 20,
     "last_rank": 20,
-    "total": 657,
-    "event_total": 6
+    "total": 658,
+    "event_total": 7
    },
    {
     "entry": 5733897,
@@ -2848,8 +2848,8 @@
     "entry_name": "sydfa",
     "rank": 21,
     "last_rank": 21,
-    "total": 636,
-    "event_total": 10
+    "total": 637,
+    "event_total": 11
    },
    {
     "entry": 10320954,
@@ -2857,8 +2857,8 @@
     "entry_name": "Blackpearl",
     "rank": 22,
     "last_rank": 23,
-    "total": 628,
-    "event_total": 27
+    "total": 629,
+    "event_total": 28
    },
    {
     "entry": 9004622,
@@ -2875,8 +2875,8 @@
     "entry_name": "GP",
     "rank": 24,
     "last_rank": 24,
-    "total": 604,
-    "event_total": 16
+    "total": 605,
+    "event_total": 17
    }
   ]
  },
@@ -11051,6 +11051,23 @@
  ],
  "stories": [
   {
+   "key": "d14:onpitch:175",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "van Ewijk is on the pitch. 4 of you benched him",
+   "body": "4 managers will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    5733897,
+    6519111,
+    6543415,
+    7244060
+   ],
+   "ts": "2026-12-05T16:47:07Z",
+   "gw": 14
+  },
+  {
    "key": "l14:cs-lost:Leeds",
    "kind": "live",
    "tag": "Live",
@@ -13384,25 +13401,6 @@
     "body": "18 of 19 own Haaland and 18 own Rogers. When they score, nobody moves. Only Aary went without Haaland."
    },
    "ai": true
-  },
-  {
-   "key": "w11",
-   "kind": "wrap",
-   "tag": "Wrap",
-   "head": "GW11 wrap: Shantanu wins the week with 65",
-   "body": "Shantanu was the manager of the week with 65 points. Pradnyesh's Tavernier was the best captain call with 16.",
-   "stat": "Top: 1 Sukrut · 2 Aditya Dalal · 3 Prerana",
-   "score": 95,
-   "who": [
-    8824397
-   ],
-   "ts": "2026-11-25T07:35:21Z",
-   "gw": 11,
-   "plain": {
-    "head": "GW11 wrap: Shantanu wins the week with 65",
-    "body": "Manager of the week: Shantanu · 65 pts\nCaptain call: Pradnyesh's Tavernier · 16\nTransfer of the week: Aryamann's Wirtz · 14\nThe one that got away: Aary sold Lewis-Potter · 16\nBench Disaster: Atharva Kshirsagar · 36 pts on the bench\nClimber of the week: Aryamann · up 3 to 4th\nThe Doghouse: Sujal · 22 pts"
-   },
-   "ai": true
   }
  ],
  "seen": [
@@ -13561,7 +13559,8 @@
   "d14:onpitch:60",
   "l14:shuffle:2026-12-05T15",
   "l14:cs-lost:Leeds",
-  "d14:regret:286:1:0"
+  "d14:regret:286:1:0",
+  "d14:onpitch:175"
  ],
  "done": [
   "deadline:11",
@@ -13592,7 +13591,7 @@
     2,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -13713,7 +13712,7 @@
     6,
     1,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13724,7 +13723,7 @@
     8,
     1,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13779,7 +13778,7 @@
     7,
     0,
     0,
-    12,
+    20,
     0,
     0,
     0
@@ -13790,7 +13789,7 @@
     3,
     1,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13834,7 +13833,7 @@
     2,
     0,
     0,
-    76,
+    77,
     0,
     0,
     0
@@ -13856,7 +13855,7 @@
     2,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -13878,7 +13877,7 @@
     2,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -13900,7 +13899,7 @@
     1,
     0,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13922,7 +13921,7 @@
     1,
     0,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13944,7 +13943,7 @@
     11,
     1,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13955,7 +13954,7 @@
     1,
     0,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -13988,7 +13987,7 @@
     2,
     0,
     0,
-    76,
+    75,
     0,
     0,
     0
@@ -13999,7 +13998,7 @@
     6,
     1,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -14010,7 +14009,7 @@
     2,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -14021,7 +14020,7 @@
     1,
     0,
     0,
-    13,
+    21,
     0,
     0,
     0
@@ -14032,7 +14031,7 @@
     2,
     0,
     0,
-    76,
+    84,
     0,
     0,
     0
@@ -14043,7 +14042,7 @@
     4,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -14065,7 +14064,7 @@
     1,
     0,
     0,
-    13,
+    21,
     0,
     0,
     0
@@ -14076,7 +14075,7 @@
     1,
     0,
     0,
-    76,
+    85,
     0,
     0,
     0
@@ -14120,7 +14119,7 @@
     7,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -14205,10 +14204,10 @@
    "110": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14318,7 +14317,7 @@
     2,
     0,
     0,
-    77,
+    85,
     0,
     0,
     0
@@ -14414,10 +14413,10 @@
    "412": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14469,10 +14468,10 @@
    "423": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14491,10 +14490,10 @@
    "426": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14502,10 +14501,10 @@
    "427": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14524,10 +14523,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14535,10 +14534,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14557,10 +14556,10 @@
    "183": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14590,10 +14589,10 @@
    "194": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -14786,14 +14785,14 @@
    "3504829": 4,
    "2994764": 5,
    "1310155": 6,
-   "2784861": 7,
    "224457": 7,
+   "2784861": 8,
    "3234443": 9,
    "8893621": 10,
-   "5703947": 10,
+   "5703947": 11,
    "6519111": 12,
-   "5772383": 12,
-   "748886": 12,
+   "5772383": 13,
+   "748886": 13,
    "1979363": 15,
    "7244060": 16,
    "5781412": 17,
@@ -14812,8 +14811,8 @@
    "3504829": "gold",
    "2994764": "silver",
    "1310155": "silver",
-   "2784861": "silver",
    "224457": "silver",
+   "2784861": "silver",
    "3234443": null,
    "8893621": null,
    "5703947": null,
@@ -14832,7 +14831,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-05T16:36:59Z",
+ "updated": "2026-12-05T16:47:07Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -14923,13 +14922,13 @@
     "plots": 11
    },
    "14": {
-    "in": 632547,
-    "out": 113076,
-    "calls": 48,
+    "in": 656376,
+    "out": 118690,
+    "calls": 50,
     "refreshes": 9,
-    "desks": 15,
-    "desk_in": 316331,
-    "desk_out": 88311
+    "desks": 16,
+    "desk_in": 340160,
+    "desk_out": 93925
    }
   },
   "plots_v_tries": {
@@ -16452,6 +16451,108 @@
   },
   "desks": [
    {
+    "headline": "Calvert-Lewin's goal has top spot wide open, Barnes to come",
+    "text": "**Calvert-Lewin** has scored for LEE v IPS, worth 7 points, and the armband doubles that for Aditya Dalal, Atharva Singh and Rushikesh. That keeps **Aditya Dalal** hunting Sukrut at the top, with Barnes still to come for Sukrut and Pickford for Aditya Dalal.",
+    "you": {
+     "3991082": "**Palmer**, sold by you this week, has 5 points for CHE v LIV, with Barnes, your captain, still to play.",
+     "6543415": "Your captain **Calvert-Lewin** is worth 14 points with the armband, and Pickford is yours alone still to come.",
+     "4875847": "Your captain **Wirtz** finished with 4 points with the armband, a flop that still got you past Sudev.",
+     "3504829": "Only you own **Muniz** still to play, with Barnes, your captain, still to come.",
+     "2994764": "Selling **Palmer** looks costly now, as he has 5 points for CHE v LIV, with Haaland still to play for you.",
+     "1310155": "Anuj is ahead of you, and Haaland, your captain, is still to play.",
+     "3234443": "Pruthviraj is closing right behind you, with Barnes, your differential captain, still to play.",
+     "8893621": "Aditya Dharap is ahead of you, with Ajer and Gomez yours alone still to come.",
+     "5703947": "Your day has swung back up, with Tavernier worth 4 points with the armband so far.",
+     "748886": "Parth passed you today, but Calafiori and Konsa are yours alone still to come.",
+     "5772383": "You have passed Sujal today, with **Calvert-Lewin**, your captain, worth 14 points with the armband.",
+     "1979363": "Parth and Atharva Singh have passed you today, leaving Schade yours alone still to come.",
+     "7244060": "Selling **Palmer** could sting, as he has 5 points so far for CHE v LIV.",
+     "4979869": "Pradnyesh has passed you today, so Suzuki, still to come for you, could help win that back.",
+     "10320954": "You have passed Sahil Gore today, with **Calvert-Lewin**, your captain, worth 14 points with the armband.",
+     "9004622": "Rushikesh has passed you today, but M.Sangaré is yours alone still to come.",
+     "3188980": "Your **Bench Boost** is in play, and N.Jackson, your captain, is already worth 2 points with the armband."
+    },
+    "ts": "2026-12-05T16:47:07Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:i:2-3|132:i:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-1|137:i:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "224457": 7,
+     "2784861": 8,
+     "3234443": 9,
+     "8893621": 10,
+     "5703947": 11,
+     "6519111": 12,
+     "5772383": 13,
+     "748886": 13,
+     "1979363": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4875847": 18,
+     "4979869": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "10320954": 22,
+     "9004622": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "3991082": 862,
+     "6543415": 849,
+     "8849458": 823,
+     "3504829": 797,
+     "2994764": 788,
+     "1310155": 764,
+     "224457": 760,
+     "2784861": 758,
+     "3234443": 752,
+     "8893621": 749,
+     "5703947": 748,
+     "6519111": 746,
+     "5772383": 744,
+     "748886": 744,
+     "1979363": 730,
+     "7244060": 718,
+     "5781412": 708,
+     "4875847": 706,
+     "4979869": 698,
+     "8824397": 658,
+     "5733897": 637,
+     "10320954": 629,
+     "9004622": 623,
+     "3188980": 605
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "346": [
+      1,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "159": [
+      1,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-05T16:36:59Z",
+    "next": {
+     "ko": "2026-12-05T17:30:00Z",
+     "match": "NFO v BHA"
+    }
+   },
+   {
     "headline": "Belloumi scores, benched by Nihar; Calvert-Lewin fuels top-spot hunt",
     "text": "Belloumi scored **7 points**, but only Nihar's bench had him. The top spot is the real story: **Calvert-Lewin** scored in LEE v IPS for Aditya Dalal's armband, and Sukrut still has **Barnes** to come, so the hunt is on.",
     "you": {
@@ -16848,107 +16949,9 @@
      "ko": "2026-12-05T17:30:00Z",
      "match": "NFO v BHA"
     }
-   },
-   {
-    "headline": "Sukrut holds top spot as Barnes still to come",
-    "text": "Calvert-Lewin's **5 points** have banked Aditya Dalal's captain armband, keeping the top spot fight alive. **Sukrut** still has Barnes to come, with 6 players left, and Aditya Dalal also has 6 to play, including Pickford and De Cuyper.",
-    "you": {
-     "3991082": "Palmer, whom you sold this week, has set up a goal at CHE v LIV. Barnes is still to come for you.",
-     "6543415": "**Calvert-Lewin**, bought by 3 of you this week, has scored. He is your captain, worth 10 points with the armband.",
-     "3504829": "Muniz is yours alone among the managers, still to play for you.",
-     "2994764": "Palmer, whom you sold this week, has set up a goal, and Haaland is still to play for you.",
-     "1310155": "You have moved up today, with Haaland still to play for you.",
-     "224457": "You have been knocked back and recovered today, with Haaland still to come.",
-     "3234443": "Barnes is your differential captain, still to play for you.",
-     "8893621": "Aryan's climb today sits above you, with Ajer and Gomez yours alone to come.",
-     "748886": "Your day has dipped and recovered, with Haaland still to come for you.",
-     "5703947": "Enzo and Ødegaard are yours alone to come, with Tavernier, your captain, already playing.",
-     "5772383": "**Calvert-Lewin**, your differential captain, has scored 5 points and will be worth 10 with the armband.",
-     "1979363": "Diop is on the pitch now after 3 managers benched him.",
-     "7244060": "Palmer, whom you sold this week, has set up a goal at CHE v LIV. Your Triple Captain on Tavernier is still to add more.",
-     "4979869": "Nihar is just ahead of you. Suzuki is yours alone to come.",
-     "4875847": "Wirtz, your captain, scored 2 points, becoming 4 with the armband.",
-     "9004622": "Rushikesh is hovering just behind you, with M.Sangaré yours alone to come.",
-     "10320954": "Calvert-Lewin has scored in your Free Hit team, which is in play."
-    },
-    "ts": "2026-12-05T15:17:18Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:i:0-1|132:i:0-0|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-0|137:i:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "2784861": 6,
-     "1310155": 6,
-     "224457": 6,
-     "3234443": 9,
-     "8893621": 10,
-     "5703947": 11,
-     "748886": 11,
-     "6519111": 13,
-     "5772383": 14,
-     "1979363": 15,
-     "7244060": 16,
-     "5781412": 17,
-     "4979869": 18,
-     "4875847": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "9004622": 22,
-     "10320954": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "3991082": 858,
-     "6543415": 844,
-     "8849458": 822,
-     "3504829": 795,
-     "2994764": 785,
-     "2784861": 757,
-     "1310155": 757,
-     "224457": 757,
-     "3234443": 749,
-     "8893621": 745,
-     "5703947": 743,
-     "748886": 743,
-     "6519111": 742,
-     "5772383": 736,
-     "1979363": 729,
-     "7244060": 714,
-     "5781412": 706,
-     "4979869": 697,
-     "4875847": 688,
-     "8824397": 655,
-     "5733897": 634,
-     "9004622": 621,
-     "10320954": 619,
-     "3188980": 601
-    },
-    "ga": {
-     "346": [
-      1,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "159": [
-      1,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-05T15:06:27Z",
-    "next": {
-     "ko": "2026-12-05T17:30:00Z",
-     "match": "NFO v BHA"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-05T16:36:59Z",
+  "desk_last_ok": "2026-12-05T16:47:07Z",
   "desk_day": {
    "date": "2026-12-05",
    "ranks": {
@@ -17075,9 +17078,10 @@
     ]
    },
    "14": {
-    "checked": 302,
-    "failed": 12,
+    "checked": 321,
+    "failed": 13,
     "why": [
+     "you:224457: true: Kalash is 2 ahead of Atharva Kshirsagar, not level",
      "you:10320954: true: Free Hit named but Sahil Gore didn't play it this week",
      "you:1979363: true: Sujal is 2 ahead of Parth, not level",
      "you:3504829: true: 4th to 3rd isn't a real move (it was 4th to 4th)",
@@ -17088,8 +17092,7 @@
      "you:7244060: true: 16th to 13th isn't a real move (it was 16th to 16th)",
      "you:4979869: true: 18th to 16th isn't a real move (it was 18th to 18th)",
      "you:4875847: true: 19th to 18th isn't a real move (it was 19th to 19th)",
-     "you:10320954: true: 23rd to 21st isn't a real move (it was 23rd to 23rd)",
-     "you:3188980: true: 24th to 22nd isn't a real move (it was 24th to 24th)"
+     "you:10320954: true: 23rd to 21st isn't a real move (it was 23rd to 23rd)"
     ]
    }
   }
@@ -19049,10 +19052,11 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T16:36:59Z",
+  "ts": "2026-12-05T16:47:07Z",
   "issues": [],
   "page": [],
   "wording": [
+   "wording (1 points): ...va Singh nor Sahil Phadnis has these ·  1 pts       N.J...",
    "wording (1 points): ...her Pradnyesh nor Shantanu has these ·  -1 pts       Tav...",
    "wording (1 points): ...11 gain on you       N.Jackson AVL   1 pts so far..."
   ]
@@ -19578,8 +19582,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Rudoni"
      }
     ]
