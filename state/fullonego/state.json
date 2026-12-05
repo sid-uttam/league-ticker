@@ -2735,10 +2735,19 @@
     "event_total": 41
    },
    {
+    "entry": 6519111,
+    "player_name": "Parth Gune",
+    "entry_name": "Ashvatthama",
+    "rank": 9,
+    "last_rank": 14,
+    "total": 776,
+    "event_total": 54
+   },
+   {
     "entry": 5703947,
     "player_name": "Arya Kulkarni",
     "entry_name": "Jhallawallah 11",
-    "rank": 9,
+    "rank": 10,
     "last_rank": 11,
     "total": 775,
     "event_total": 39
@@ -2747,7 +2756,7 @@
     "entry": 8893621,
     "player_name": "Pruthviraj Dhankude",
     "entry_name": "Dedsec",
-    "rank": 10,
+    "rank": 11,
     "last_rank": 10,
     "total": 773,
     "event_total": 37
@@ -2756,19 +2765,10 @@
     "entry": 5772383,
     "player_name": "Atharva Singh",
     "entry_name": "Singh is King",
-    "rank": 11,
+    "rank": 12,
     "last_rank": 15,
     "total": 771,
     "event_total": 53
-   },
-   {
-    "entry": 6519111,
-    "player_name": "Parth Gune",
-    "entry_name": "Ashvatthama",
-    "rank": 12,
-    "last_rank": 14,
-    "total": 769,
-    "event_total": 47
    },
    {
     "entry": 748886,
@@ -2839,8 +2839,8 @@
     "entry_name": "Tacoman United",
     "rank": 20,
     "last_rank": 20,
-    "total": 683,
-    "event_total": 32
+    "total": 686,
+    "event_total": 35
    },
    {
     "entry": 5733897,
@@ -2866,8 +2866,8 @@
     "entry_name": "thook",
     "rank": 23,
     "last_rank": 22,
-    "total": 639,
-    "event_total": 30
+    "total": 635,
+    "event_total": 26
    },
    {
     "entry": 3188980,
@@ -11051,6 +11051,36 @@
  ],
  "stories": [
   {
+   "key": "l14:cs-lost:Man City",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Man City concede. 2 of you lose a clean sheet",
+   "body": "Bad luck for Sahil Gore and Shantanu.",
+   "stat": "2 affected",
+   "score": 55,
+   "who": [
+    8824397,
+    9004622
+   ],
+   "ts": "2026-12-05T21:52:02Z",
+   "gw": 14
+  },
+  {
+   "key": "l14:ret:106:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Thiago scores. Only Parth and Shantanu own him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "2 of 24 own him",
+   "score": 30,
+   "who": [
+    6519111,
+    8824397
+   ],
+   "ts": "2026-12-05T21:52:02Z",
+   "gw": 14
+  },
+  {
    "key": "l14:ret:411:1:0",
    "kind": "live",
    "tag": "Live",
@@ -13371,34 +13401,6 @@
    ],
    "ts": "2026-11-28T15:10:40Z",
    "gw": 12
-  },
-  {
-   "key": "d12:capflop:40",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Aary's armband flops: Rogers gets 2",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "1 captained him",
-   "score": 65,
-   "who": [
-    3188980
-   ],
-   "ts": "2026-11-27T22:06:50Z",
-   "gw": 12
-  },
-  {
-   "key": "d12:hit:7244060",
-   "kind": "deadline",
-   "tag": "Transfers",
-   "head": "Sahil Phadnis takes a -8",
-   "body": "In come Konsa, N.Jackson, De Cuyper and Wirtz. Full time will tell if it was worth it.",
-   "stat": "-8 points",
-   "score": 53,
-   "who": [
-    7244060
-   ],
-   "ts": "2026-11-27T19:17:16Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -13574,7 +13576,9 @@
   "d14:bought:183:1:0",
   "l14:ret:411:1:0",
   "z14:2994764:gold",
-  "z14:3504829:gold"
+  "z14:3504829:gold",
+  "l14:cs-lost:Man City",
+  "l14:ret:106:1:0"
  ],
  "done": [
   "deadline:11",
@@ -14100,7 +14104,7 @@
     2,
     0,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -14122,7 +14126,7 @@
     2,
     0,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -14155,7 +14159,7 @@
     1,
     0,
     0,
-    14,
+    23,
     0,
     0,
     0
@@ -14183,12 +14187,12 @@
     0
    ],
    "106": [
+    1,
+    0,
+    9,
     0,
     0,
-    2,
-    0,
-    0,
-    81,
+    90,
     0,
     0,
     0
@@ -14350,10 +14354,10 @@
    "388": [
     0,
     0,
-    6,
-    1,
+    2,
     0,
-    81,
+    0,
+    90,
     0,
     0,
     0
@@ -14364,7 +14368,7 @@
     1,
     0,
     0,
-    15,
+    24,
     0,
     0,
     0
@@ -14375,7 +14379,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14417,9 +14421,9 @@
     1,
     0,
     6,
-    1,
     0,
-    81,
+    0,
+    90,
     0,
     0,
     0
@@ -14801,10 +14805,10 @@
    "1310155": 6,
    "2784861": 7,
    "224457": 8,
-   "5703947": 9,
-   "8893621": 10,
-   "5772383": 11,
-   "6519111": 12,
+   "6519111": 9,
+   "5703947": 10,
+   "8893621": 11,
+   "5772383": 12,
    "748886": 13,
    "3234443": 14,
    "1979363": 15,
@@ -14827,10 +14831,10 @@
    "1310155": "silver",
    "2784861": "silver",
    "224457": "silver",
+   "6519111": null,
    "5703947": null,
    "8893621": null,
    "5772383": null,
-   "6519111": null,
    "748886": null,
    "3234443": null,
    "1979363": null,
@@ -14845,7 +14849,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-05T21:39:59Z",
+ "updated": "2026-12-05T21:52:02Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -14906,7 +14910,7 @@
    "1310155": "You are 6th on 752 after a 38 and an ice-cold week with 13 bench points. Your captain Haaland returned 16 but the bench cost you, so tighten the XI."
   },
   "key": "14:live",
-  "ts": "2026-12-05T20:53:13Z",
+  "ts": "2026-12-05T21:52:02Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -14936,13 +14940,13 @@
     "plots": 11
    },
    "14": {
-    "in": 1132943,
-    "out": 214214,
-    "calls": 84,
-    "refreshes": 13,
-    "desks": 29,
-    "desk_in": 675489,
-    "desk_out": 178785
+    "in": 1191339,
+    "out": 221818,
+    "calls": 88,
+    "refreshes": 14,
+    "desks": 30,
+    "desk_in": 699306,
+    "desk_out": 185180
    }
   },
   "plots_v_tries": {
@@ -16465,6 +16469,124 @@
   },
   "desks": [
    {
+    "headline": "Thiago's goal lifts Parth and Shantanu's gambles at Brentford",
+    "text": "Thiago scored at Brentford, and his **9 points** land for Parth and Shantanu, who both started him. Parth is in a **close battle** with Arya, and Parth's Kinsky, Calafiori and White are still to play.",
+    "you": {
+     "4875847": "Your solo captain Wirtz has scored 2 points, worth 4 with the armband.",
+     "4979869": "Pradnyesh has gone past you today, with Haaland, your captain, already on 6 points.",
+     "3991082": "Aditya Dalal has passed you today, with **Barnes**, your captain, still to play.",
+     "2994764": "You have passed Aryamann today, with Haaland, your captain, already worth 12 points.",
+     "3504829": "Muniz, owned only by you, is still to play in your gameweek.",
+     "1310155": "Haaland, your captain, is on 6 points, worth 12 with the armband, and playing now.",
+     "224457": "Rudoni, owned only by you, has scored 8 points this gameweek.",
+     "5703947": "You have passed Aditya Dharap today, but Parth has gone past you.",
+     "8893621": "You passed Aditya Dharap today, but Parth has gone past you.",
+     "5772383": "Calvert-Lewin, your captain, scored 13 points and is worth 26 with the armband.",
+     "748886": "Haaland is your captain, playing now on 6 points.",
+     "3234443": "Parth, Arya and Pruthviraj have all passed you today, with Barnes still to play.",
+     "1979363": "Diop, benched by you, is on the pitch, though he has only 1 point so far.",
+     "7244060": "Palmer, sold by you this week, has set up a goal.",
+     "10320954": "Your new signing B.Fernandes has scored 16 points.",
+     "9004622": "Man City conceding a goal has cost you a clean sheet.",
+     "3188980": "Thiaw, yours alone, is still to play while your Bench Boost is live."
+    },
+    "ts": "2026-12-05T21:52:02Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:i:1-1|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "6543415": 1,
+     "3991082": 2,
+     "8849458": 3,
+     "2994764": 4,
+     "3504829": 5,
+     "1310155": 6,
+     "2784861": 7,
+     "224457": 8,
+     "6519111": 9,
+     "5703947": 10,
+     "8893621": 11,
+     "5772383": 12,
+     "748886": 13,
+     "3234443": 14,
+     "1979363": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4875847": 18,
+     "4979869": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "10320954": 22,
+     "9004622": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "6543415": 879,
+     "3991082": 877,
+     "8849458": 844,
+     "2994764": 811,
+     "3504829": 806,
+     "1310155": 795,
+     "2784861": 789,
+     "224457": 788,
+     "6519111": 776,
+     "5703947": 775,
+     "8893621": 773,
+     "5772383": 771,
+     "748886": 762,
+     "3234443": 758,
+     "1979363": 749,
+     "7244060": 742,
+     "5781412": 731,
+     "4875847": 723,
+     "4979869": 710,
+     "8824397": 686,
+     "5733897": 671,
+     "10320954": 662,
+     "9004622": 635,
+     "3188980": 622
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "106": [
+      1,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "159": [
+      1,
+      1
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "183": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T21:22:32Z",
+    "next": {
+     "ko": "2026-12-06T14:00:00Z",
+     "match": "EVE v FUL"
+    }
+   },
+   {
     "headline": "Aditya Dalal holds top spot as Barnes is still to play",
     "text": "Aditya Dalal leads the top spot after Calvert-Lewin's **2 goals** paid his armband **26 points**. Sukrut is closing, and **Barnes** is still to play for him and 3 managers when BRE v MCI kicks off. Pickford, owned only by Dalal, could settle it.",
     "you": {
@@ -16908,119 +17030,9 @@
      "ko": "2026-12-06T14:00:00Z",
      "match": "EVE v FUL"
     }
-   },
-   {
-    "headline": "Aditya Dalal leads, Sukrut closing with Barnes still to play",
-    "text": "**Aditya Dalal** leads the top spot after Calvert-Lewin's armband paid **26 points** to him, while **Sukrut** is closing with **Barnes** still to play for 3 managers. **Pickford** is the only player still to come that Dalal alone starts, so the fight could tighten or settle when BRE v MCI kicks off.",
-    "you": {
-     "6543415": "**Your Calvert-Lewin armband** has paid 26 points. Pickford, owned only by you, is still to play.",
-     "3991082": "Aditya Dalal has passed you today. Barry, owned only by you, is still to play.",
-     "3504829": "Anuj is right behind you. Muniz, owned only by you, is still to play.",
-     "2994764": "Aryamann is just ahead of you. Haaland, your captain, still has to play.",
-     "224457": "Rudoni's goal is worth 8 points. Only you own him.",
-     "5772383": "You have passed Arya, Pruthviraj and Aditya Dharap today. Calvert-Lewin's armband has paid 26 points.",
-     "5703947": "You passed Aditya Dharap today. Parth and Atharva Singh have passed you.",
-     "8893621": "Parth and Atharva Singh have passed you today. Ajer, owned only by you, is still to play.",
-     "3234443": "Parth, Atharva Singh and Arya have passed you today. Barnes, your captain, is still to play.",
-     "748886": "Parth and Atharva Singh have passed you today. Haaland, your captain, is still to play.",
-     "7244060": "Your Triple Captain on Tavernier has paid 6 points. You have passed Sujal today.",
-     "1979363": "Parth, Atharva Singh and Sahil Phadnis have passed you today. Schade, owned only by you, is still to play.",
-     "4875847": "You have passed Nihar and Sudev today. Your Wirtz captaincy has already paid 4 points.",
-     "4979869": "Pradnyesh has passed you today. Haaland is still to come.",
-     "10320954": "You have passed Sahil Gore today. Your Free Hit is live this gameweek.",
-     "9004622": "Rushikesh has passed you today. M.Sangaré, owned only by you, is still to play.",
-     "3188980": "Your Bench Boost is live, so every player on your bench now counts."
-    },
-    "ts": "2026-12-05T19:12:15Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:i:0-0|140:n:0-0",
-    "ranks": {
-     "6543415": 1,
-     "3991082": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "1310155": 6,
-     "224457": 7,
-     "2784861": 8,
-     "6519111": 9,
-     "5772383": 10,
-     "5703947": 11,
-     "8893621": 12,
-     "3234443": 13,
-     "748886": 14,
-     "7244060": 15,
-     "1979363": 16,
-     "4875847": 17,
-     "5781412": 18,
-     "4979869": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "10320954": 22,
-     "9004622": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "6543415": 873,
-     "3991082": 868,
-     "8849458": 832,
-     "3504829": 800,
-     "2994764": 798,
-     "1310155": 783,
-     "224457": 776,
-     "2784861": 775,
-     "6519111": 767,
-     "5772383": 765,
-     "5703947": 763,
-     "8893621": 759,
-     "3234443": 752,
-     "748886": 750,
-     "7244060": 735,
-     "1979363": 734,
-     "4875847": 723,
-     "5781412": 717,
-     "4979869": 698,
-     "8824397": 673,
-     "5733897": 658,
-     "10320954": 656,
-     "9004622": 625,
-     "3188980": 620
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "159": [
-      1,
-      1
-     ],
-     "426": [
-      1,
-      2
-     ],
-     "183": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T18:42:32Z",
-    "next": {
-     "ko": "2026-12-05T20:00:00Z",
-     "match": "BRE v MCI"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-05T21:22:32Z",
+  "desk_last_ok": "2026-12-05T21:52:02Z",
   "desk_day": {
    "date": "2026-12-05",
    "ranks": {
@@ -17147,7 +17159,7 @@
     ]
    },
    "14": {
-    "checked": 605,
+    "checked": 625,
     "failed": 15,
     "why": [
      "you:10320954: true: Free Hit named but Sahil Gore didn't play it this week",
@@ -17713,7 +17725,7 @@
    "502": "12:up",
    "412": "12:down",
    "453": "14:up",
-   "480": "13:up",
+   "480": "14:up",
    "445": "13:up",
    "627": "14:down"
   },
@@ -19174,14 +19186,18 @@
     "el": 399,
     "kind": "surge",
     "net": -25523
+   },
+   {
+    "ts": "2026-12-05T21:52:02Z",
+    "el": 480,
+    "kind": "surge",
+    "net": 25025
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-05T21:39:59Z",
-  "issues": [
-   "desk written from older totals (8 managers changed since)"
-  ],
+  "ts": "2026-12-05T21:52:02Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",

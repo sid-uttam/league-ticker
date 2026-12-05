@@ -2596,8 +2596,8 @@
     "entry_name": "Clapx6 Fish",
     "rank": 10,
     "last_rank": 10,
-    "total": 779,
-    "event_total": 35
+    "total": 786,
+    "event_total": 42
    },
    {
     "entry": 3692278,
@@ -2654,22 +2654,22 @@
     "event_total": 25
    },
    {
-    "entry": 3904109,
-    "player_name": "Ben Keogh-Burnett",
-    "entry_name": "Red Djed Redemption",
-    "rank": 17,
-    "last_rank": 22,
-    "total": 701,
-    "event_total": 64
-   },
-   {
     "entry": 7066228,
     "player_name": "Ryan Poon",
     "entry_name": "moyesiah",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 17,
-    "total": 698,
-    "event_total": 31
+    "total": 707,
+    "event_total": 40
+   },
+   {
+    "entry": 3904109,
+    "player_name": "Ben Keogh-Burnett",
+    "entry_name": "Red Djed Redemption",
+    "rank": 18,
+    "last_rank": 22,
+    "total": 701,
+    "event_total": 64
    },
    {
     "entry": 4015596,
@@ -10314,6 +10314,21 @@
  ],
  "stories": [
   {
+   "key": "l14:ret:106:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Thiago scores. Only Joe and Ryan own him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "2 of 22 own him",
+   "score": 30,
+   "who": [
+    4323427,
+    7066228
+   ],
+   "ts": "2026-12-05T21:50:16Z",
+   "gw": 14
+  },
+  {
    "key": "d14:sold:411:1:0",
    "kind": "live",
    "tag": "Transfers",
@@ -12083,7 +12098,8 @@
   "d14:onpitch:88",
   "d14:sold:411:1:0",
   "l14:top3:422906:873",
-  "l14:ret:411:1:0"
+  "l14:ret:411:1:0",
+  "l14:ret:106:1:0"
  ],
  "done": [
   "deadline:12",
@@ -12549,10 +12565,10 @@
    "82": [
     0,
     0,
-    3,
+    5,
     0,
     0,
-    79,
+    90,
     0,
     0,
     0
@@ -12585,7 +12601,7 @@
     2,
     0,
     0,
-    79,
+    90,
     0,
     0,
     0
@@ -12596,7 +12612,7 @@
     2,
     0,
     0,
-    79,
+    90,
     0,
     0,
     0
@@ -12618,7 +12634,7 @@
     1,
     0,
     0,
-    12,
+    23,
     0,
     0,
     0
@@ -12646,12 +12662,12 @@
     0
    ],
    "106": [
+    1,
+    0,
+    9,
     0,
     0,
-    2,
-    0,
-    0,
-    79,
+    90,
     0,
     0,
     0
@@ -12802,7 +12818,7 @@
    "387": [
     0,
     1,
-    10,
+    12,
     1,
     0,
     76,
@@ -12813,10 +12829,10 @@
    "388": [
     0,
     0,
-    6,
-    1,
+    2,
     0,
-    79,
+    0,
+    90,
     0,
     0,
     0
@@ -12827,7 +12843,7 @@
     1,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -12849,7 +12865,7 @@
     1,
     0,
     0,
-    2,
+    13,
     0,
     0,
     0
@@ -12880,9 +12896,9 @@
     1,
     0,
     6,
-    1,
     0,
-    79,
+    0,
+    90,
     0,
     0,
     0
@@ -13217,8 +13233,8 @@
    "1934269": 14,
    "308209": 15,
    "3138956": 16,
-   "3904109": 17,
-   "7066228": 18,
+   "7066228": 17,
+   "3904109": 18,
    "4015596": 19,
    "6848931": 20,
    "8678175": 21,
@@ -13241,15 +13257,15 @@
    "1934269": null,
    "308209": null,
    "3138956": null,
-   "3904109": null,
-   "7066228": "tinpot",
+   "7066228": null,
+   "3904109": "tinpot",
    "4015596": "tinpot",
    "6848931": "tinpot",
    "8678175": "tinpot",
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-05T21:39:34Z",
+ "updated": "2026-12-05T21:50:16Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -13276,7 +13292,7 @@
    "467107": "You climbed to 6th on 792 with a 66-point week, the best of the week for your rank. Wirtz is the player to watch in your squad."
   },
   "key": "14:live",
-  "ts": "2026-12-05T20:50:22Z",
+  "ts": "2026-12-05T21:50:16Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -13299,13 +13315,13 @@
     "plots": 7
    },
    "14": {
-    "in": 1193288,
-    "out": 219884,
-    "calls": 92,
-    "refreshes": 17,
-    "desks": 28,
-    "desk_in": 625581,
-    "desk_out": 179910,
+    "in": 1239873,
+    "out": 225321,
+    "calls": 96,
+    "refreshes": 18,
+    "desks": 29,
+    "desk_in": 639631,
+    "desk_out": 183166,
     "plots": 1
    }
   },
@@ -13319,6 +13335,126 @@
    "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "Thiago's goal lifts Joe and Ryan at Brentford",
+    "text": "**Thiago** scored at BRE v MCI for **9 points**, a goal Joe and Ryan started and will be cheering. Ryan is fighting to escape the Tin Pot spots, with Pickford, Konsa and Gabriel still to come for him. Haaland, playing now, could flip the **top spot** if his armband keeps paying.",
+    "you": {
+     "1697954": "You have passed Tom Preston today. Your B.Fernandes armband is worth 32 points.",
+     "4933906": "Fraser has gone past you today. Your **Haaland** armband is already worth 12 points.",
+     "422906": "You have passed Jack today. Branthwaite is the one pick still to come that nobody else here starts.",
+     "1322362": "Andrew has gone past you today. Raya and Calafiori are still to come for you.",
+     "592236": "Your bench call on Ajer is alive, as he is on the pitch now.",
+     "467107": "Your bench call on Ajer is alive, as he is on the pitch now.",
+     "1920699": "You have passed Joe and Alex Whichelo today. Your bench call on Palmer cost you, as he set up a goal.",
+     "3692278": "You have passed Alex Whichelo today. Your Haaland armband is already worth 12 points.",
+     "1218410": "Sam, Alex Green and Joe have passed you today. Barnes is still to come as your armband.",
+     "2283156": "You have passed Arsh today. Benching Rudoni looks costly, as he has scored 8 points while your Free Hit is live.",
+     "308209": "You have passed Scott today. Your Haaland armband is worth 12 points so far.",
+     "8678175": "Ben, Stewart and Cameron have all passed you today. Your Wirtz armband returned just 4 points.",
+     "3853476": "Ben has passed you today. Your Evanilson armband returned just 4 points.",
+     "3138956": "Tom South has passed you today, but **3 of your players** are still to play.",
+     "3904109": "You have passed Stewart, Cameron and Ade today. Havertz is still to play, a pick nobody else here starts."
+    },
+    "ts": "2026-12-05T21:50:16Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:i:1-1|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "1697954": 1,
+     "4933906": 2,
+     "422906": 3,
+     "1322362": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 7,
+     "8560172": 8,
+     "1920699": 9,
+     "4323427": 10,
+     "3692278": 11,
+     "1218410": 12,
+     "2283156": 13,
+     "1934269": 14,
+     "308209": 15,
+     "3138956": 16,
+     "7066228": 17,
+     "3904109": 18,
+     "4015596": 19,
+     "6848931": 20,
+     "8678175": 21,
+     "3853476": 22
+    },
+    "totals": {
+     "1697954": 899,
+     "4933906": 884,
+     "422906": 869,
+     "1322362": 867,
+     "592236": 831,
+     "467107": 823,
+     "3686348": 808,
+     "8560172": 795,
+     "1920699": 792,
+     "4323427": 786,
+     "3692278": 773,
+     "1218410": 770,
+     "2283156": 758,
+     "1934269": 737,
+     "308209": 724,
+     "3138956": 709,
+     "7066228": 707,
+     "3904109": 701,
+     "4015596": 689,
+     "6848931": 688,
+     "8678175": 682,
+     "3853476": 665
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "106": [
+      1,
+      0
+     ],
+     "387": [
+      0,
+      1
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "170": [
+      1,
+      0
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "183": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T21:20:07Z",
+    "next": {
+     "ko": "2026-12-06T14:00:00Z",
+     "match": "EVE v FUL"
+    }
+   },
    {
     "headline": "Haaland's haul could flip the top spot at Brentford",
     "text": "Haaland has scored 1 goal at BRE v MCI, and Fraser's sale of him this week is now the talking point. Fraser still leads, but **Tom Preston** could take the top spot if **Haaland's armband** keeps paying, with Raya and Konsa still to come for him against Hall for Fraser.",
@@ -13773,117 +13909,6 @@
      "ko": "2026-12-06T14:00:00Z",
      "match": "EVE v FUL"
     }
-   },
-   {
-    "headline": "Tom Preston's Haaland armband could flip the top spot",
-    "text": "Tom Preston is still to come with **Haaland** when BRE v MCI kicks off, and a big haul could flip the **top spot**. Fraser leads thanks to **B.Fernandes**, whose armband is worth 32 points, and Raya, Konsa and Haaland are still to come for Tom Preston alone.",
-    "you": {
-     "1697954": "Overtaking Tom Preston today is the first sign your Free Hit is working, with Hall still to come for you alone.",
-     "4933906": "Fraser has gone past you today, so your **Haaland** armband at BRE v MCI is your route back.",
-     "1322362": "Your rare **Tavernier armband** has returned 4 points so far, a differential that has already paid.",
-     "422906": "Benching Emegha has backfired, as he has scored since you left him out of your side.",
-     "592236": "Barcola's red card is a blow for you, since he started for you and was sent off.",
-     "467107": "3 of you benched Davis, the call that could matter most if he keeps adding points.",
-     "1920699": "Overtaking Sam, Alex Whichelo and Joe today is a strong run, with Barnes the one pick still to come.",
-     "1218410": "Alex Green and Sam have both passed you today, and Barnes is your armband still to come.",
-     "3692278": "Your day has slipped back after rising earlier, with Haaland still to come on your armband.",
-     "2283156": "Passing Arsh today is a good sign for your Free Hit, which still has plenty to show.",
-     "308209": "Passing Scott today is your highlight, with Haaland's armband still to come for you.",
-     "3138956": "Your **Mbeumo armband** flopped, returning just 4 points so far.",
-     "3904109": "Passing Cameron, Ade and Ryan today has lifted your week, with Havertz still to come.",
-     "4015596": "Van Hecke, Ødegaard and Maddison are still to come, players you own that Ben does not.",
-     "6848931": "Stewart and Ben have gone past you today, with Ajer still to come only for you.",
-     "8678175": "Your **Wirtz armband** returned just 4 points, the flop that has made today harder.",
-     "3853476": "Your **Evanilson armband** has returned just 4 points, the flop of your day."
-    },
-    "ts": "2026-12-05T19:39:33Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
-    "ranks": {
-     "1697954": 1,
-     "4933906": 2,
-     "1322362": 3,
-     "422906": 4,
-     "592236": 5,
-     "467107": 6,
-     "3686348": 7,
-     "1920699": 8,
-     "8560172": 9,
-     "1218410": 10,
-     "4323427": 11,
-     "3692278": 12,
-     "2283156": 13,
-     "1934269": 14,
-     "308209": 15,
-     "3138956": 16,
-     "3904109": 17,
-     "4015596": 17,
-     "6848931": 19,
-     "8678175": 20,
-     "7066228": 21,
-     "3853476": 22
-    },
-    "totals": {
-     "1697954": 899,
-     "4933906": 872,
-     "1322362": 861,
-     "422906": 857,
-     "592236": 819,
-     "467107": 811,
-     "3686348": 801,
-     "1920699": 786,
-     "8560172": 783,
-     "1218410": 764,
-     "4323427": 763,
-     "3692278": 761,
-     "2283156": 746,
-     "1934269": 722,
-     "308209": 712,
-     "3138956": 709,
-     "3904109": 689,
-     "4015596": 689,
-     "6848931": 680,
-     "8678175": 676,
-     "7066228": 673,
-     "3853476": 665
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "52": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "170": [
-      1,
-      0
-     ],
-     "426": [
-      1,
-      2
-     ],
-     "183": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T19:39:33Z",
-    "next": {
-     "ko": "2026-12-05T20:00:00Z",
-     "match": "BRE v MCI"
-    },
-    "buildup_for": 133
    }
   ],
   "desk_day": {
@@ -13913,7 +13938,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-05T21:20:07Z",
+  "desk_last_ok": "2026-12-05T21:50:16Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -15561,7 +15586,7 @@
     ]
    },
    "14": {
-    "checked": 599,
+    "checked": 610,
     "failed": 15,
     "why": [
      "you:2283156: true: Free Hit named but Arsh didn't play it this week",
@@ -16856,10 +16881,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T21:39:34Z",
-  "issues": [
-   "desk written from older totals (3 managers changed since)"
-  ],
+  "ts": "2026-12-05T21:50:16Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",
