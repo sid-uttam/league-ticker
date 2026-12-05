@@ -3026,8 +3026,8 @@
     "entry_name": "Lammo's Lads",
     "rank": 1,
     "last_rank": 1,
-    "total": 896,
-    "event_total": 24
+    "total": 898,
+    "event_total": 26
    },
    {
     "entry": 3344797,
@@ -3035,8 +3035,8 @@
     "entry_name": "orangeblaze78",
     "rank": 2,
     "last_rank": 5,
-    "total": 880,
-    "event_total": 55
+    "total": 882,
+    "event_total": 57
    },
    {
     "entry": 2687116,
@@ -3048,22 +3048,22 @@
     "event_total": 56
    },
    {
-    "entry": 735721,
-    "player_name": "Deepak Gidwani",
-    "entry_name": "2-Hype Toffees",
-    "rank": 4,
-    "last_rank": 2,
-    "total": 871,
-    "event_total": 16
-   },
-   {
     "entry": 1036311,
     "player_name": "Amit Mahtani",
     "entry_name": "AMFC 11",
-    "rank": 5,
+    "rank": 4,
     "last_rank": 6,
+    "total": 873,
+    "event_total": 52
+   },
+   {
+    "entry": 735721,
+    "player_name": "Deepak Gidwani",
+    "entry_name": "2-Hype Toffees",
+    "rank": 5,
+    "last_rank": 2,
     "total": 871,
-    "event_total": 50
+    "event_total": 16
    },
    {
     "entry": 1655993,
@@ -3098,8 +3098,8 @@
     "entry_name": "Magic Mikel",
     "rank": 9,
     "last_rank": 12,
-    "total": 844,
-    "event_total": 56
+    "total": 846,
+    "event_total": 58
    },
    {
     "entry": 5682768,
@@ -3107,8 +3107,8 @@
     "entry_name": "super squad",
     "rank": 10,
     "last_rank": 11,
-    "total": 843,
-    "event_total": 54
+    "total": 845,
+    "event_total": 56
    },
    {
     "entry": 1921902,
@@ -3161,8 +3161,8 @@
     "entry_name": "Legends FC",
     "rank": 16,
     "last_rank": 16,
-    "total": 800,
-    "event_total": 24
+    "total": 802,
+    "event_total": 26
    },
    {
     "entry": 2465483,
@@ -3197,8 +3197,8 @@
     "entry_name": "Ravi's Team",
     "rank": 20,
     "last_rank": 18,
-    "total": 788,
-    "event_total": 29
+    "total": 790,
+    "event_total": 31
    },
    {
     "entry": 7043406,
@@ -13439,7 +13439,7 @@
    "109": [
     0,
     0,
-    7,
+    9,
     1,
     0,
     90,
@@ -13984,12 +13984,12 @@
    "3029346": 1,
    "3344797": 2,
    "2687116": 3,
-   "735721": 4,
    "1036311": 4,
+   "735721": 5,
    "1655993": 6,
    "2321301": 7,
    "5474293": 8,
-   "75778": 9,
+   "75778": 8,
    "5682768": 10,
    "1921902": 11,
    "3350483": 12,
@@ -14012,12 +14012,12 @@
    "3029346": "gold",
    "3344797": "gold",
    "2687116": "gold",
-   "735721": "gold",
    "1036311": "gold",
+   "735721": "silver",
    "1655993": "silver",
    "2321301": "silver",
    "5474293": "silver",
-   "75778": null,
+   "75778": "silver",
    "5682768": null,
    "1921902": null,
    "3350483": null,
@@ -14037,7 +14037,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-05T19:21:06Z",
+ "updated": "2026-12-05T19:33:09Z",
  "ai": {
   "briefings": {
    "735721": "You're 2nd, 17 behind Matt, after a 57-point week. Your bench cost nothing and your Haaland captaincy paid off, so keep pushing for the top.",
@@ -14111,16 +14111,144 @@
     "plots": 8
    },
    "14": {
-    "in": 1194137,
-    "out": 208558,
-    "calls": 78,
+    "in": 1226392,
+    "out": 216832,
+    "calls": 80,
     "refreshes": 16,
-    "desks": 23,
-    "desk_in": 611466,
-    "desk_out": 167725
+    "desks": 24,
+    "desk_in": 643721,
+    "desk_out": 175999
    }
   },
   "desks": [
+   {
+    "headline": "Matt holds top spot as Haaland's armband awaits",
+    "text": "Matt still leads, with **Haaland** his captain and yet to play when BRE v MCI kicks off, while Gabriel and Barnes are still to come for him alone. Rohan is closing, with **Calvert-Lewin's 13 points** as captain already banked but just 1 player left to play. A big Haaland haul could settle top spot.",
+    "you": {
+     "3029346": "**Haaland** is yet to play as your captain, with Gabriel and Barnes still to come for you alone.",
+     "3344797": "You have passed Deepak, Sunny and Nikhil today. Calvert-Lewin's 13 points as captain are already banked.",
+     "2687116": "**B.Fernandes's armband is worth 32 points** on your Free Hit. You have passed Amit, Deepak and Sunny today.",
+     "1036311": "Calvert-Lewin's armband has paid you 26 points. Chandru has passed you today, with Dewsbury-Hall yet to play for you alone.",
+     "735721": "Only you still have Mykolenko and Ndiaye to come. Haaland, your captain, is yet to play.",
+     "1655993": "Evanilson blanked as your captain, so his armband gave just 4 points.",
+     "2321301": "Wirtz's armband returned just 4 points as your captain. Rohan, Chandru and Amit have all passed you today.",
+     "75778": "Calvert-Lewin's armband paid 26 points for you. You have passed Ravin and Hishaan today.",
+     "5474293": "**B.Fernandes's armband is worth 32 points** on your Free Hit. Horníček is yet to play for you alone.",
+     "5682768": "You have passed Ravin and Hishaan today. Haaland, your captain, is still to play.",
+     "1921902": "Your Wildcard team got just 4 points from Evanilson's armband. Marcel, Sahil and Vanessa have passed you today.",
+     "3350483": "Your Free Hit team has B.Fernandes's armband worth 32 points. You have passed Hishaan, Sunil and Prem today.",
+     "3506595": "Rudoni scored 8 points for you and Ravi Mahtani alone. Marcel, Sahil and Vanessa have all passed you today.",
+     "3072827": "Evanilson's armband gave just 4 points as your captain. Aashiv has passed you today.",
+     "4487775": "N.Jackson's armband returned just 2 points as your captain. Aashiv and Sunil have both passed you today.",
+     "2934546": "You have dipped low today and climbed back, with Haaland still to play as your captain.",
+     "2465483": "Going rogue with Isak's armband returned just 4 points for you. You have passed Naresh today.",
+     "6892917": "Calvert-Lewin's armband paid 26 points on your Free Hit. You have passed Ravi Mahtani and Rajiv today.",
+     "865376": "Calvert-Lewin's armband has paid you 26 points. Palmer's assist was yours and Marcel's alone.",
+     "4922092": "Barnes is yet to play as your captain. Poonam and Lakshay have passed you today.",
+     "7043406": "Barnes, your captain, is yet to play, with 4 of your players still to come.",
+     "6279027": "N.Jackson's armband returned just 2 points for you. White is yet to play for you alone.",
+     "6159011": "Passing Alia and Ravi Bhojwani today has lifted you. Haaland is yet to play as captain.",
+     "6051923": "Vinesh passed you today after you passed Ravi Bhojwani. Haaland is yet to play as your captain.",
+     "3314780": "Guéhi is yet to play for you alone. Vinesh and Alia have passed you today.",
+     "6476662": "Haaland is yet to play as your captain. 8 managers share him, so the result is shared."
+    },
+    "ts": "2026-12-05T19:33:09Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "3344797": 2,
+     "2687116": 3,
+     "1036311": 4,
+     "735721": 5,
+     "1655993": 6,
+     "2321301": 7,
+     "5474293": 8,
+     "75778": 8,
+     "5682768": 10,
+     "1921902": 11,
+     "3350483": 12,
+     "3506595": 13,
+     "3072827": 14,
+     "4487775": 15,
+     "2934546": 16,
+     "2465483": 17,
+     "6892917": 18,
+     "865376": 19,
+     "4922092": 20,
+     "7043406": 21,
+     "6279027": 22,
+     "6159011": 23,
+     "6051923": 24,
+     "3314780": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 898,
+     "3344797": 882,
+     "2687116": 875,
+     "1036311": 873,
+     "735721": 871,
+     "1655993": 855,
+     "2321301": 849,
+     "5474293": 846,
+     "75778": 846,
+     "5682768": 845,
+     "1921902": 839,
+     "3350483": 835,
+     "3506595": 815,
+     "3072827": 805,
+     "4487775": 804,
+     "2934546": 802,
+     "2465483": 798,
+     "6892917": 795,
+     "865376": 793,
+     "4922092": 790,
+     "7043406": 763,
+     "6279027": 762,
+     "6159011": 755,
+     "6051923": 753,
+     "3314780": 749,
+     "6476662": 746
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      1
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "183": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T19:33:09Z",
+    "next": {
+     "ko": "2026-12-05T20:00:00Z",
+     "match": "BRE v MCI"
+    },
+    "buildup_for": 133
+   },
    {
     "headline": "Amit breaks into the Gold spots as Deepak drops out",
     "text": "**Amit has broken into the Gold spots**, with Deepak dropping out to make room, and that's a swing that matters at the top. Deepak is still in the race, though, with **Haaland** to play as captain and Mykolenko and Ndiaye still to come for him alone.",
@@ -14622,126 +14750,6 @@
      "ko": "2026-12-05T20:00:00Z",
      "match": "BRE v MCI"
     }
-   },
-   {
-    "headline": "Fernandes armband pays 30 as Chandru closes on Matt",
-    "text": "**Bruno Fernandes** has scored 15 points for Manchester United, and the armband is worth **30 points** to Chandru, Sahil and Aashiv. Chandru is closing in on Matt, who still has Haaland to play, while Chandru has just 1 player left to come.",
-    "you": {
-     "3029346": "Chandru is right behind you, and Barnes and Haaland are still to play for you alone.",
-     "735721": "Chandru has passed you today; Mykolenko and Ndiaye are still to come, owned by you alone.",
-     "1036311": "Passing Sunny and Nikhil today is good, but Chandru has got past you.",
-     "1655993": "Chandru, Rohan and Amit have all passed you today, while Sahil is behind you.",
-     "5474293": "Horníček is the one player still to come that nobody else here starts.",
-     "2321301": "Wirtz, your solo captain, has returned just 4 points with the armband so far.",
-     "3350483": "Passing Vanessa, Marcel and Hishaan today is good; Ravin is right ahead of you.",
-     "5682768": "Bogle, whom you benched, has 2 points for Leeds, while Haaland is still to come.",
-     "75778": "Palmer, shared with Lakshay, has 5 points and an assist for Chelsea.",
-     "3506595": "Belloumi's goal on your bench stung, but Haaland, your armband, is still to play.",
-     "4487775": "Van Ewijk, whom you benched, is still on the pitch with no points yet.",
-     "2465483": "Isak, your solo captain, has returned 4 points with the armband.",
-     "3072827": "Inesh is level with you, with Raya and Van Hecke still to play for you alone.",
-     "6892917": "Calvert-Lewin, your armband on your Free Hit, is worth 26 points.",
-     "2934546": "Haaland, your armband, is still to play; Lakshay is close behind you.",
-     "865376": "Calvert-Lewin, your armband, is worth 26 points.",
-     "4922092": "Barnes, your armband, is still to play, and Rajiv is right behind you.",
-     "7043406": "Your -4 transfer hit has already paid for itself, according to the story.",
-     "6279027": "White is still to play, a player nobody else here starts.",
-     "6051923": "Haaland, your armband, is still to play, and Pishu is right ahead of you.",
-     "6159011": "Bella is right behind you, and Alia is right ahead of you.",
-     "6476662": "Vinesh is right above you, with Haaland, your armband, still to play.",
-     "3314780": "Guéhi is still to play, and only you here start him."
-    },
-    "ts": "2026-12-05T17:30:31Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:i:3-0|138:n:0-0|139:i:0-0|140:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "2687116": 2,
-     "735721": 3,
-     "3344797": 4,
-     "1036311": 5,
-     "1655993": 6,
-     "5474293": 7,
-     "2321301": 8,
-     "1921902": 9,
-     "3350483": 10,
-     "5682768": 11,
-     "75778": 12,
-     "3506595": 13,
-     "4487775": 14,
-     "2465483": 15,
-     "3072827": 15,
-     "6892917": 17,
-     "2934546": 18,
-     "865376": 19,
-     "4922092": 20,
-     "7043406": 21,
-     "6279027": 22,
-     "6051923": 23,
-     "6159011": 24,
-     "6476662": 25,
-     "3314780": 26
-    },
-    "totals": {
-     "3029346": 880,
-     "2687116": 873,
-     "735721": 862,
-     "3344797": 861,
-     "1036311": 852,
-     "1655993": 846,
-     "5474293": 844,
-     "2321301": 840,
-     "1921902": 836,
-     "3350483": 833,
-     "5682768": 831,
-     "75778": 828,
-     "3506595": 805,
-     "4487775": 800,
-     "2465483": 795,
-     "3072827": 795,
-     "6892917": 792,
-     "2934546": 787,
-     "865376": 786,
-     "4922092": 765,
-     "7043406": 760,
-     "6279027": 753,
-     "6051923": 752,
-     "6159011": 746,
-     "6476662": 745,
-     "3314780": 743
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "52": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "156": [
-      0,
-      1
-     ],
-     "426": [
-      1,
-      2
-     ]
-    },
-    "you_full_ts": "2026-12-05T17:30:31Z",
-    "next": {
-     "ko": "2026-12-05T20:00:00Z",
-     "match": "BRE v MCI"
-    }
    }
   ],
   "desk_day": {
@@ -14775,7 +14783,7 @@
     "6476662": 26
    }
   },
-  "desk_last_ok": "2026-12-05T19:12:55Z",
+  "desk_last_ok": "2026-12-05T19:33:09Z",
   "plots": [
    {
     "id": "title",
@@ -17046,7 +17054,7 @@
     ]
    },
    "14": {
-    "checked": 639,
+    "checked": 670,
     "failed": 29,
     "why": [
      "you:6892917: true: Free Hit named but Rajiv didn't play it this week",
@@ -17443,9 +17451,9 @@
     "label": "Swing player",
     "branch": "blank",
     "status": {
-     "state": "playing",
-     "label": "Playing · 3",
-     "pts": 3
+     "state": "neither",
+     "pts": 3,
+     "label": "Quiet · 3"
     }
    },
    {
@@ -17573,9 +17581,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Gibbs-White"
      },
      {
@@ -17631,9 +17639,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Gibbs-White"
      },
      {
@@ -17690,9 +17698,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Gibbs-White"
      },
      {
@@ -17951,9 +17959,9 @@
       "player": "Tzolakis"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Gomez"
      }
     ]
@@ -18005,9 +18013,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Gibbs-White"
      },
      {
@@ -18304,9 +18312,9 @@
     "text": "Ravin's dream week: if Gibbs-White and their captain Evanilson both haul, Ravin could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Gibbs-White"
      },
      {
@@ -18581,9 +18589,9 @@
       "player": "Calvert-Lewin"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Groß"
      }
     ]
@@ -18611,13 +18619,12 @@
   "ts": "2026-12-05T11:39:09Z"
  },
  "checks": {
-  "ts": "2026-12-05T19:21:06Z",
-  "issues": [
-   "desk written from older totals (7 managers changed since)"
-  ],
+  "ts": "2026-12-05T19:33:09Z",
+  "issues": [],
   "page": [],
   "wording": [
-   "wording (1 points): ...Neither Sunny nor Sahil has these ·  -1 pts       De..."
+   "wording (1 points): ...Neither Sunny nor Marcel has these ·  -1 pts       De...",
+   "wording (1 points): ...Neither Marcel nor Vanessa has these ·  1 pts       B.F..."
   ]
  },
  "pwatch": {

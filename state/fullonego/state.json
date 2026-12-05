@@ -2717,22 +2717,22 @@
     "event_total": 31
    },
    {
-    "entry": 224457,
-    "player_name": "Kalash Kotasthane",
-    "entry_name": "kitchingsimms",
+    "entry": 2784861,
+    "player_name": "Atharva Kshirsagar",
+    "entry_name": "MurderOnZidanesFloor",
     "rank": 7,
     "last_rank": 7,
     "total": 776,
     "event_total": 29
    },
    {
-    "entry": 2784861,
-    "player_name": "Atharva Kshirsagar",
-    "entry_name": "MurderOnZidanesFloor",
+    "entry": 224457,
+    "player_name": "Kalash Kotasthane",
+    "entry_name": "kitchingsimms",
     "rank": 8,
     "last_rank": 7,
-    "total": 774,
-    "event_total": 27
+    "total": 776,
+    "event_total": 29
    },
    {
     "entry": 6519111,
@@ -2789,22 +2789,22 @@
     "event_total": 17
    },
    {
-    "entry": 1979363,
-    "player_name": "Sujal Borkar",
-    "entry_name": "Shriman Society",
-    "rank": 15,
-    "last_rank": 13,
-    "total": 734,
-    "event_total": 9
-   },
-   {
     "entry": 7244060,
     "player_name": "Sahil Phadnis",
     "entry_name": "Swami",
-    "rank": 16,
+    "rank": 15,
     "last_rank": 16,
+    "total": 736,
+    "event_total": 33
+   },
+   {
+    "entry": 1979363,
+    "player_name": "Sujal Borkar",
+    "entry_name": "Shriman Society",
+    "rank": 16,
+    "last_rank": 13,
     "total": 734,
-    "event_total": 31
+    "event_total": 9
    },
    {
     "entry": 4875847,
@@ -2821,8 +2821,8 @@
     "entry_name": "Konsatistic",
     "rank": 18,
     "last_rank": 17,
-    "total": 716,
-    "event_total": 21
+    "total": 718,
+    "event_total": 23
    },
    {
     "entry": 4979869,
@@ -14177,7 +14177,7 @@
    "109": [
     0,
     0,
-    7,
+    9,
     1,
     0,
     90,
@@ -14769,16 +14769,16 @@
    "3504829": 4,
    "2994764": 5,
    "1310155": 6,
+   "2784861": 7,
    "224457": 7,
-   "2784861": 8,
    "6519111": 9,
    "5703947": 10,
    "5772383": 11,
    "8893621": 12,
    "3234443": 13,
    "748886": 14,
-   "1979363": 15,
    "7244060": 15,
+   "1979363": 16,
    "4875847": 17,
    "5781412": 18,
    "4979869": 19,
@@ -14795,16 +14795,16 @@
    "3504829": "gold",
    "2994764": "silver",
    "1310155": "silver",
-   "224457": "silver",
    "2784861": "silver",
+   "224457": "silver",
    "6519111": null,
    "5703947": null,
    "5772383": null,
    "8893621": null,
    "3234443": null,
    "748886": null,
-   "1979363": null,
    "7244060": null,
+   "1979363": null,
    "4875847": null,
    "5781412": null,
    "4979869": null,
@@ -14815,7 +14815,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-05T19:20:48Z",
+ "updated": "2026-12-05T19:32:25Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -14906,13 +14906,13 @@
     "plots": 11
    },
    "14": {
-    "in": 963776,
-    "out": 176223,
-    "calls": 72,
+    "in": 990996,
+    "out": 182722,
+    "calls": 74,
     "refreshes": 12,
-    "desks": 24,
-    "desk_in": 541100,
-    "desk_out": 143816
+    "desks": 25,
+    "desk_in": 568320,
+    "desk_out": 150315
    }
   },
   "plots_v_tries": {
@@ -16435,6 +16435,118 @@
   },
   "desks": [
    {
+    "headline": "Aditya Dalal leads, with Barnes still to come for Sukrut",
+    "text": "Aditya Dalal leads the top spot, with **Sukrut** closing and **Barnes** still to play for him. Calvert-Lewin's armband has already paid **26 points** to the leader, and Pickford is still to come for him alone. When BRE v MCI kicks off, Sukrut's captain Barnes could tighten it or settle it.",
+    "you": {
+     "6543415": "**You have passed Sukrut today.** Pickford, owned only by you, is still to play.",
+     "3991082": "**Aditya Dalal has passed you today.** Barry, owned only by you, is still to play.",
+     "3504829": "**Anuj is right behind you.** Konsa, Van Hecke and Hall are still to play, owned by you but not Anuj.",
+     "2994764": "**Aryamann is just ahead of you**, with Haaland, your captain, still to play.",
+     "1310155": "Anuj is well ahead of you. Haaland, your captain, still has to play.",
+     "224457": "You dipped down the table earlier today, but **Rudoni's 8 points** have lifted you back up.",
+     "5703947": "**Parth has passed you today**, though you got past Aditya Dharap.",
+     "5772383": "**You have passed Pruthviraj, Aditya Dharap and Aarin today.**",
+     "8893621": "**Parth and Atharva Singh have passed you today**, though you got past Aditya Dharap.",
+     "3234443": "**Parth, Arya and Atharva Singh have passed you today.** Barnes, your captain, is still to play.",
+     "748886": "**Parth and Atharva Singh have passed you today.** Haaland, your captain, is still to play.",
+     "7244060": "**Your Triple Captain on Tavernier has paid 6 points.** You have passed Sujal today.",
+     "1979363": "**Parth, Atharva Singh and Sahil Phadnis have passed you today.** Schade is still to come, owned only by you.",
+     "4875847": "**You have passed Nihar and Sudev today**, with one player still to play.",
+     "4979869": "**Pradnyesh has passed you today.** Haaland is still to come.",
+     "10320954": "**You have passed Sahil Gore today.** Your Free Hit is live this gameweek.",
+     "9004622": "**Rushikesh has passed you today.** M.Sangaré, owned only by you, is still to play.",
+     "3188980": "**Your Bench Boost is live this gameweek**, so every bench player counts."
+    },
+    "ts": "2026-12-05T19:32:25Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "6543415": 1,
+     "3991082": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "2784861": 7,
+     "224457": 7,
+     "6519111": 9,
+     "5703947": 10,
+     "5772383": 11,
+     "8893621": 12,
+     "3234443": 13,
+     "748886": 14,
+     "7244060": 15,
+     "1979363": 16,
+     "4875847": 17,
+     "5781412": 18,
+     "4979869": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "10320954": 22,
+     "9004622": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "6543415": 873,
+     "3991082": 871,
+     "8849458": 832,
+     "3504829": 800,
+     "2994764": 798,
+     "1310155": 783,
+     "2784861": 776,
+     "224457": 776,
+     "6519111": 767,
+     "5703947": 766,
+     "5772383": 765,
+     "8893621": 759,
+     "3234443": 752,
+     "748886": 750,
+     "7244060": 736,
+     "1979363": 734,
+     "4875847": 723,
+     "5781412": 718,
+     "4979869": 698,
+     "8824397": 673,
+     "5733897": 658,
+     "10320954": 656,
+     "9004622": 625,
+     "3188980": 620
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "159": [
+      1,
+      1
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "183": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T19:32:25Z",
+    "next": {
+     "ko": "2026-12-05T20:00:00Z",
+     "match": "BRE v MCI"
+    },
+    "buildup_for": 133
+   },
+   {
     "headline": "Aditya Dalal leads, Sukrut closing with Barnes still to play",
     "text": "**Aditya Dalal** leads the top spot after Calvert-Lewin's armband paid **26 points** to him, while **Sukrut** is closing with **Barnes** still to play for 3 managers. **Pickford** is the only player still to come that Dalal alone starts, so the fight could tighten or settle when BRE v MCI kicks off.",
     "you": {
@@ -16875,116 +16987,9 @@
      "ko": "2026-12-05T20:00:00Z",
      "match": "BRE v MCI"
     }
-   },
-   {
-    "headline": "Aditya Dalal takes top spot as Sukrut closes in",
-    "text": "**Aditya Dalal** has taken top spot, with **Calvert-Lewin's 26-point armband** doing the damage. **Sukrut** is closing, with **Barnes** still to play for him and 3 players Sukrut alone owns to come. Pickford is Aditya Dalal's only private hope, so the top spot is far from settled.",
-    "you": {
-     "6543415": "You have taken top spot, helped by Calvert-Lewin's armband, with Pickford yours alone still to come.",
-     "3991082": "Aditya Dalal has moved in front of you, with Barnes, your captain, still to play.",
-     "3504829": "Your bench call on De Cuyper is shaky now he is on the pitch for NFO v BHA.",
-     "2994764": "Haaland, your captain, is still to play for BRE v MCI.",
-     "1310155": "Your gameweek has been a climb, with Haaland, your captain, yet to play.",
-     "224457": "Raya is still to play for you, with Parth now ahead of you today.",
-     "5772383": "You have passed Pruthviraj, Aditya Dharap and Arya today, helped by Calvert-Lewin's armband.",
-     "8893621": "Rogers finished with 3 points for CHE v LIV, a bench call you made that looks costly.",
-     "3234443": "De Cuyper, benched by you, is on the pitch for NFO v BHA, with Barnes your differential captain still to play.",
-     "5703947": "Enzo and Ødegaard are yours alone still to come, which keeps your gameweek alive.",
-     "748886": "Haaland, your captain, is still to play, with 4 players still to come for you.",
-     "1979363": "Your 6 points this gameweek have come slowly, but Schade is yours alone to come.",
-     "7244060": "Your Triple Captain on Tavernier has been worth 6 points so far.",
-     "4875847": "You have scored 46 points this gameweek, with just 1 player still to play.",
-     "4979869": "Your captain Haaland is still to play, with Pradnyesh passing you today.",
-     "10320954": "Calvert-Lewin's armband has earned you 26 points during your Free Hit gameweek.",
-     "9004622": "Your Isak armband gave you just 4 points so far, with M.Sangaré yours alone to come.",
-     "3188980": "Your Bench Boost is live, with Thiaw yours alone still to play."
-    },
-    "ts": "2026-12-05T17:42:31Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:i:3-0|138:n:0-0|139:i:0-0|140:n:0-0",
-    "ranks": {
-     "6543415": 1,
-     "3991082": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "1310155": 6,
-     "6519111": 7,
-     "2784861": 8,
-     "224457": 8,
-     "5772383": 10,
-     "8893621": 11,
-     "3234443": 12,
-     "5703947": 13,
-     "748886": 14,
-     "1979363": 15,
-     "7244060": 16,
-     "4875847": 17,
-     "5781412": 18,
-     "4979869": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "10320954": 22,
-     "9004622": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "6543415": 864,
-     "3991082": 863,
-     "8849458": 825,
-     "3504829": 798,
-     "2994764": 790,
-     "1310155": 779,
-     "6519111": 765,
-     "2784861": 761,
-     "224457": 761,
-     "5772383": 758,
-     "8893621": 756,
-     "3234443": 752,
-     "5703947": 751,
-     "748886": 745,
-     "1979363": 731,
-     "7244060": 721,
-     "4875847": 716,
-     "5781412": 709,
-     "4979869": 698,
-     "8824397": 672,
-     "5733897": 657,
-     "10320954": 655,
-     "9004622": 623,
-     "3188980": 613
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "159": [
-      1,
-      1
-     ],
-     "426": [
-      1,
-      2
-     ]
-    },
-    "you_full_ts": "2026-12-05T17:42:31Z",
-    "next": {
-     "ko": "2026-12-05T20:00:00Z",
-     "match": "BRE v MCI"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-05T19:12:15Z",
+  "desk_last_ok": "2026-12-05T19:32:25Z",
   "desk_day": {
    "date": "2026-12-05",
    "ranks": {
@@ -17111,7 +17116,7 @@
     ]
    },
    "14": {
-    "checked": 488,
+    "checked": 511,
     "failed": 14,
     "why": [
      "you:10320954: true: Free Hit named but Sahil Gore didn't play it this week",
@@ -19144,10 +19149,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T19:20:48Z",
-  "issues": [
-   "desk written from older totals (5 managers changed since)"
-  ],
+  "ts": "2026-12-05T19:32:25Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",
@@ -19518,9 +19521,9 @@
       "player": "Szoboszlai"
      },
      {
-      "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "state": "neither",
+      "pts": 9,
+      "label": "Returned · 9",
       "player": "Verbruggen"
      }
     ]
