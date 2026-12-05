@@ -3039,22 +3039,22 @@
     "event_total": 7
    },
    {
-    "entry": 3344797,
-    "player_name": "Rohan Belani",
-    "entry_name": "orangeblaze78",
-    "rank": 3,
-    "last_rank": 5,
-    "total": 861,
-    "event_total": 36
-   },
-   {
     "entry": 2687116,
     "player_name": "Chandru Mirchandani",
     "entry_name": "Bruno Dos Tres",
-    "rank": 4,
+    "rank": 3,
     "last_rank": 7,
-    "total": 857,
-    "event_total": 38
+    "total": 861,
+    "event_total": 42
+   },
+   {
+    "entry": 3344797,
+    "player_name": "Rohan Belani",
+    "entry_name": "orangeblaze78",
+    "rank": 4,
+    "last_rank": 5,
+    "total": 861,
+    "event_total": 36
    },
    {
     "entry": 1036311,
@@ -3098,8 +3098,8 @@
     "entry_name": "Flick Ball",
     "rank": 9,
     "last_rank": 10,
-    "total": 828,
-    "event_total": 37
+    "total": 832,
+    "event_total": 41
    },
    {
     "entry": 75778,
@@ -3116,8 +3116,8 @@
     "entry_name": "super squad",
     "rank": 11,
     "last_rank": 11,
-    "total": 822,
-    "event_total": 33
+    "total": 825,
+    "event_total": 36
    },
    {
     "entry": 3350483,
@@ -3125,8 +3125,8 @@
     "entry_name": "Aashiv's 11",
     "rank": 12,
     "last_rank": 15,
-    "total": 817,
-    "event_total": 37
+    "total": 821,
+    "event_total": 41
    },
    {
     "entry": 3506595,
@@ -10236,6 +10236,53 @@
  },
  "stories": [
   {
+   "key": "d14:capflop:166",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Prem and Pishu's armband flops: N.Jackson gets 1",
+   "body": "Not the return the armband was meant for.",
+   "stat": "2 captained him",
+   "score": 74,
+   "who": [
+    4487775,
+    6279027
+   ],
+   "ts": "2026-12-05T17:04:09Z",
+   "gw": 14,
+   "img": "share/live/gw14-p166-9541ae156b.png"
+  },
+  {
+   "key": "d14:capflop:79",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Evanilson blanks. 3 armbands wasted",
+   "body": "That captaincy call will be discussed in the group chat.",
+   "stat": "3 captained him",
+   "score": 67,
+   "who": [
+    1655993,
+    1921902,
+    3072827
+   ],
+   "ts": "2026-12-05T17:04:09Z",
+   "gw": 14,
+   "img": "share/live/gw14-p79-c908fd0243.png"
+  },
+  {
+   "key": "l14:top3:2687116:861",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Chandru moves into 3rd",
+   "body": "Up from 4th.",
+   "stat": "3rd (live)",
+   "score": 63,
+   "who": [
+    2687116
+   ],
+   "ts": "2026-12-05T17:04:09Z",
+   "gw": 14
+  },
+  {
    "key": "l14:cap-haul:346",
    "kind": "live",
    "tag": "Captains",
@@ -12561,45 +12608,6 @@
    ],
    "ts": "2026-11-27T19:08:21Z",
    "gw": 12
-  },
-  {
-   "key": "d12:rivals:1921902:1655993",
-   "kind": "deadline",
-   "tag": "Rivalry",
-   "head": "Ravin vs Sunny: 1 point apart",
-   "body": "3rd and 4th going into the weekend. N.Jackson for Ravin, Groß for Sunny: the armband could settle it.",
-   "stat": "Gap: 1 pt",
-   "score": 58,
-   "who": [
-    1655993,
-    1921902
-   ],
-   "ts": "2026-11-27T19:08:21Z",
-   "gw": 12
-  },
-  {
-   "key": "d12:bandwagon:366",
-   "kind": "deadline",
-   "tag": "Transfers",
-   "head": "Everyone wants Wirtz: 6 of you bring him in",
-   "body": "Alia, Amit, Hishaan, Marcel, Nikhil and Sunny all moved for Wirtz this week.",
-   "stat": "6 buys",
-   "score": 50,
-   "who": [],
-   "ts": "2026-11-27T19:08:21Z",
-   "gw": 12
-  },
-  {
-   "key": "d12:bandwagon:379",
-   "kind": "deadline",
-   "tag": "Transfers",
-   "head": "Everyone wants Isak: 5 of you bring him in",
-   "body": "Alia, Hishaan, Nikhil, Prem and Sunil all moved for Isak this week.",
-   "stat": "5 buys",
-   "score": 50,
-   "who": [],
-   "ts": "2026-11-27T19:08:21Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -12875,7 +12883,10 @@
   "d14:bought:426:0:2",
   "l14:ret:346:2:0",
   "z14:2687116:gold",
-  "z14:1655993:gold"
+  "z14:1655993:gold",
+  "d14:capflop:166",
+  "d14:capflop:79",
+  "l14:top3:2687116:861"
  ],
  "done": [
   "deadline:10",
@@ -12982,7 +12993,7 @@
    "277": [
     0,
     0,
-    6,
+    8,
     1,
     0,
     90,
@@ -12993,7 +13004,7 @@
    "279": [
     0,
     0,
-    8,
+    9,
     1,
     0,
     90,
@@ -13103,7 +13114,7 @@
    "304": [
     0,
     0,
-    1,
+    3,
     0,
     0,
     90,
@@ -13667,7 +13678,7 @@
     1,
     0,
     0,
-    15,
+    25,
     0,
     0,
     0
@@ -13697,10 +13708,10 @@
    "426": [
     0,
     2,
-    7,
+    9,
     0,
     0,
-    15,
+    25,
     0,
     0,
     0
@@ -13711,7 +13722,7 @@
     1,
     0,
     0,
-    15,
+    25,
     0,
     0,
     0
@@ -13722,7 +13733,7 @@
     0,
     0,
     0,
-    15,
+    25,
     0,
     0,
     0
@@ -13733,7 +13744,7 @@
     0,
     0,
     0,
-    15,
+    25,
     0,
     0,
     0
@@ -13755,7 +13766,7 @@
     1,
     0,
     0,
-    15,
+    25,
     0,
     0,
     0
@@ -13966,14 +13977,14 @@
   "ranks": {
    "3029346": 1,
    "735721": 2,
+   "2687116": 3,
    "3344797": 3,
-   "2687116": 4,
    "1036311": 5,
    "1655993": 6,
    "2321301": 7,
    "1921902": 8,
    "5474293": 9,
-   "75778": 9,
+   "75778": 10,
    "5682768": 11,
    "3350483": 12,
    "3506595": 13,
@@ -13994,8 +14005,8 @@
   "zones": {
    "3029346": "gold",
    "735721": "gold",
-   "3344797": "gold",
    "2687116": "gold",
+   "3344797": "gold",
    "1036311": "silver",
    "1655993": "silver",
    "2321301": "silver",
@@ -14020,7 +14031,7 @@
    "3314780": "tinpot"
   }
  },
- "updated": "2026-12-05T16:53:41Z",
+ "updated": "2026-12-05T17:04:09Z",
  "ai": {
   "briefings": {
    "735721": "You're 2nd, 17 behind Matt, after a 57-point week. Your bench cost nothing and your Haaland captaincy paid off, so keep pushing for the top.",
@@ -14051,7 +14062,7 @@
    "3029346": "You sit top on 872 with a 17-point cushion over Deepak. Your only chip left is the Free Hit, so keep an eye on Deepak and Sunny chasing you down."
   },
   "key": "14:live",
-  "ts": "2026-12-05T16:53:41Z",
+  "ts": "2026-12-05T17:04:09Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -14094,16 +14105,139 @@
     "plots": 8
    },
    "14": {
-    "in": 834438,
-    "out": 142598,
-    "calls": 56,
-    "refreshes": 12,
-    "desks": 16,
-    "desk_in": 396730,
-    "desk_out": 113688
+    "in": 902973,
+    "out": 154219,
+    "calls": 60,
+    "refreshes": 13,
+    "desks": 17,
+    "desk_in": 428915,
+    "desk_out": 121651
    }
   },
   "desks": [
+   {
+    "headline": "Prem and Pishu's armband flops as N.Jackson managed just 1 point",
+    "text": "**Prem and Pishu's armband flops**: N.Jackson, captained by both, returns just 1 point in Villa's 3-3 draw with Crystal Palace. Up top, **Matt leads**, with Haaland still to play for him, while Deepak is closing with 7 players to come.",
+    "you": {
+     "3029346": "Deepak is right behind you. Haaland, your armband, is still to play.",
+     "735721": "Chandru is right behind you. Haaland, your armband, is still to play.",
+     "2687116": "B.Fernandes, your Free Hit captain, is already worth 18 points with the armband.",
+     "3344797": "You have moved into the Gold spots as Calvert-Lewin, your armband, banks 26 points.",
+     "1036311": "Dewsbury-Hall is still to play, owned by you alone in the Gold fight.",
+     "1655993": "Evanilson, your armband, managed just 4 points with the armband.",
+     "2321301": "Chandru, Rohan and Amit have all passed you today.",
+     "1921902": "Your Wildcard has already banked 26 points this gameweek.",
+     "5474293": "B.Fernandes, your armband, is worth 18 points on your Free Hit.",
+     "75778": "Calvert-Lewin, your armband, is already worth 26 points.",
+     "5682768": "Haaland, your armband, is still to play, which keeps your gameweek alive.",
+     "3350483": "B.Fernandes, your armband, is worth 18 points on your Free Hit.",
+     "3506595": "Sahil, Marcel and Vanessa have all passed you today.",
+     "4487775": "N.Jackson, your armband, managed just 1 point, a flop shared with Pishu.",
+     "2465483": "You have passed Naresh today, with Gomez still to play for you alone.",
+     "3072827": "Evanilson has blanked, so your armband brings just 4 points.",
+     "6892917": "Alysson, owned only by you, has scored for Villa.",
+     "2934546": "Inesh and Poonam have passed you today.",
+     "865376": "You have passed Ravi Mahtani and Rajiv today.",
+     "4922092": "Poonam and Lakshay have passed you today.",
+     "7043406": "Poonam and Lakshay have passed you today.",
+     "6279027": "N.Jackson, your armband, managed just 1 point, a flop shared with Prem.",
+     "6051923": "You have passed Ravi Bhojwani today.",
+     "6159011": "Haaland, your armband, is still to play.",
+     "6476662": "You have passed Ravi Bhojwani today.",
+     "3314780": "Alia, Vinesh and Bella have all passed you today."
+    },
+    "ts": "2026-12-05T17:04:09Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:i:2-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "2687116": 3,
+     "3344797": 3,
+     "1036311": 5,
+     "1655993": 6,
+     "2321301": 7,
+     "1921902": 8,
+     "5474293": 9,
+     "75778": 10,
+     "5682768": 11,
+     "3350483": 12,
+     "3506595": 13,
+     "4487775": 14,
+     "2465483": 15,
+     "3072827": 15,
+     "6892917": 17,
+     "2934546": 18,
+     "865376": 19,
+     "4922092": 20,
+     "7043406": 21,
+     "6279027": 22,
+     "6051923": 23,
+     "6159011": 24,
+     "6476662": 25,
+     "3314780": 26
+    },
+    "totals": {
+     "3029346": 880,
+     "735721": 862,
+     "2687116": 861,
+     "3344797": 861,
+     "1036311": 852,
+     "1655993": 846,
+     "2321301": 840,
+     "1921902": 836,
+     "5474293": 832,
+     "75778": 828,
+     "5682768": 825,
+     "3350483": 821,
+     "3506595": 805,
+     "4487775": 800,
+     "2465483": 795,
+     "3072827": 795,
+     "6892917": 792,
+     "2934546": 787,
+     "865376": 786,
+     "4922092": 765,
+     "7043406": 760,
+     "6279027": 753,
+     "6051923": 752,
+     "6159011": 746,
+     "6476662": 745,
+     "3314780": 743
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      1
+     ],
+     "426": [
+      0,
+      2
+     ]
+    },
+    "you_full_ts": "2026-12-05T17:04:09Z",
+    "next": {
+     "ko": "2026-12-05T17:30:00Z",
+     "match": "NFO v BHA"
+    }
+   },
    {
     "headline": "Calvert-Lewin scores, Fernandes assists, and Chandru climbs into Gold",
     "text": "**Calvert-Lewin** has scored 2 goals for Leeds, banking 13 points for the 5 managers who captained him, while **B.Fernandes** set one up for Chandru, Sahil and Aashiv. **Chandru** has broken into the Gold spots as Sunny drops out, and Amit is still chasing him with Calvert-Lewin still playing.",
@@ -14572,115 +14706,6 @@
      "ko": "2026-12-05T16:35:00Z",
      "match": "MUN v COV"
     }
-   },
-   {
-    "headline": "Calvert-Lewin's armband lifts Rohan into the Gold spots",
-    "text": "**Calvert-Lewin** has scored for Leeds, and his armband is paying 5 captains **16 points**, lifting Rohan into the Gold spots. Nikhil's Wirtz armband has managed 4 points, leaving him exposed as Sunny and Amit fight for the last Gold spot. Haaland, still to play, is the armband Matt and Deepak both need.",
-    "you": {
-     "3029346": "Deepak is still chasing you for the top spot, with **Haaland**, your armband, still to play.",
-     "735721": "Mykolenko and Ndiaye are yet to play, and nobody else here owns them, so they are your private hope.",
-     "3344797": "**Calvert-Lewin**, your armband, has already banked 16 points, lifting you into the Gold spots.",
-     "1036311": "Passing Nikhil today has you chasing the last Gold spot.",
-     "2321301": "Your **Wirtz armband** has managed only 4 points so far.",
-     "2687116": "Your B.Fernandes armband is scoreless so far, in a Free Hit.",
-     "1921902": "Your Wildcard is paying off, with Scott, yours alone, still to come.",
-     "75778": "**Palmer's assist** has earned you 5 points, with Lakshay the only other owner.",
-     "5474293": "Your Free Hit is in play, with Horníček yours alone still to come.",
-     "3506595": "Marcel and Sahil have both passed you today, with Haaland, your armband, still to play.",
-     "5682768": "**Bogle** is on the pitch after you benched him, which could cost you.",
-     "4487775": "You briefly climbed above Vanessa today, before slipping back.",
-     "3350483": "Passing Sunil today is your moment, with your Free Hit still in play.",
-     "2934546": "Aashiv has climbed past you today, your Haaland armband still to play.",
-     "2465483": "**Gomez** is still to come, and he is yours alone in the league.",
-     "865376": "You have passed Poonam, Ravi Mahtani and Rajiv today.",
-     "6892917": "Lakshay passed you today, but Alysson is still yours alone to come.",
-     "4922092": "Lakshay and Poonam have both passed you today.",
-     "7043406": "Your -4 hit has paid for itself already.",
-     "6279027": "**Neto**, who you sold this week, has set one up for others.",
-     "3314780": "Level with Vinesh in the Tin Pot scrap, a tight one.",
-     "6159011": "You have passed Alia today.",
-     "6051923": "Vinesh has passed you today.",
-     "6476662": "Alia is right above you in the Tin Pot scrap."
-    },
-    "ts": "2026-12-05T15:47:40Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:i:0-3|132:i:0-1|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-0|137:i:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "3344797": 3,
-     "1655993": 4,
-     "1036311": 5,
-     "2321301": 6,
-     "2687116": 7,
-     "1921902": 8,
-     "75778": 9,
-     "5474293": 10,
-     "3506595": 11,
-     "5682768": 11,
-     "4487775": 13,
-     "3350483": 14,
-     "3072827": 15,
-     "2934546": 16,
-     "2465483": 17,
-     "865376": 18,
-     "6892917": 19,
-     "4922092": 20,
-     "7043406": 21,
-     "6279027": 22,
-     "6159011": 23,
-     "3314780": 23,
-     "6051923": 25,
-     "6476662": 25
-    },
-    "totals": {
-     "3029346": 879,
-     "735721": 861,
-     "3344797": 847,
-     "1655993": 843,
-     "1036311": 842,
-     "2321301": 839,
-     "2687116": 834,
-     "1921902": 827,
-     "75778": 815,
-     "5474293": 805,
-     "3506595": 803,
-     "5682768": 803,
-     "4487775": 795,
-     "3350483": 793,
-     "3072827": 788,
-     "2934546": 786,
-     "2465483": 781,
-     "865376": 773,
-     "6892917": 771,
-     "4922092": 764,
-     "7043406": 758,
-     "6279027": 751,
-     "6159011": 740,
-     "3314780": 740,
-     "6051923": 739,
-     "6476662": 739
-    },
-    "ga": {
-     "346": [
-      1,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "156": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-05T15:07:36Z",
-    "next": {
-     "ko": "2026-12-05T17:30:00Z",
-     "match": "NFO v BHA"
-    }
    }
   ],
   "desk_day": {
@@ -14714,7 +14739,7 @@
     "6476662": 26
    }
   },
-  "desk_last_ok": "2026-12-05T16:53:41Z",
+  "desk_last_ok": "2026-12-05T17:04:09Z",
   "plots": [
    {
     "id": "title",
@@ -16985,7 +17010,7 @@
     ]
    },
    "14": {
-    "checked": 431,
+    "checked": 464,
     "failed": 24,
     "why": [
      "you:1921902: true: Ravin has 10 players still to play, not one",
@@ -17316,9 +17341,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "happening",
-     "label": "Hauling · 13",
-     "pts": 13
+     "state": "haul",
+     "pts": 13,
+     "label": "Hauled · 13"
     }
    },
    {
@@ -17351,9 +17376,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    },
    {
@@ -17460,9 +17485,9 @@
     "label": "Tin Pot line",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 1",
-     "pts": 1
+     "state": "blank",
+     "pts": 1,
+     "label": "Blanked · 1"
     }
    }
   ],
@@ -17483,9 +17508,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Justin"
      },
      {
@@ -17598,14 +17623,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Okafor"
      }
     ]
@@ -17631,9 +17656,9 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Justin"
      }
     ]
@@ -17685,8 +17710,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      },
      {
@@ -17714,15 +17739,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "state": "neither",
+      "pts": 9,
+      "label": "Returned · 9",
       "player": "Ajayi"
      },
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      }
     ]
@@ -17771,9 +17796,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Trafford"
      },
      {
@@ -17829,14 +17854,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Trafford"
      }
     ]
@@ -17880,9 +17905,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "happening",
-      "label": "Hauling · 11",
+      "state": "haul",
       "pts": 11,
+      "label": "Hauled · 11",
       "player": "Tzolakis"
      },
      {
@@ -17944,9 +17969,9 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Justin"
      }
     ]
@@ -17969,9 +17994,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Rayan"
      },
      {
@@ -18003,9 +18028,9 @@
       "player": "Van Hecke"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Manzambi"
      }
     ]
@@ -18053,15 +18078,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "happening",
-      "label": "Hauling · 11",
+      "state": "haul",
       "pts": 11,
+      "label": "Hauled · 11",
       "player": "Tzolakis"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Justin"
      }
     ]
@@ -18082,9 +18107,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Manzambi"
      },
      {
@@ -18112,15 +18137,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Petrović"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Manzambi"
      }
     ]
@@ -18138,9 +18163,9 @@
     "text": "Sunny's dream week: if Evanilson hauls, Sunny could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      }
     ]
@@ -18181,9 +18206,9 @@
     "text": "Rohan's dream week: if Calvert-Lewin hauls, Rohan could pass you.",
     "status": [
      {
-      "state": "happening",
-      "label": "Hauling · 13",
+      "state": "haul",
       "pts": 13,
+      "label": "Hauled · 13",
       "player": "Calvert-Lewin"
      }
     ]
@@ -18199,9 +18224,9 @@
     "text": "Amit's dream week: if Silva hauls, Amit could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Silva"
      }
     ]
@@ -18218,8 +18243,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      }
     ]
@@ -18242,9 +18267,9 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      }
     ]
@@ -18261,8 +18286,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      }
     ]
@@ -18280,9 +18305,9 @@
     "text": "Vanessa's dream week: if Evanilson and their captain Haaland both haul, Vanessa could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      },
      {
@@ -18321,9 +18346,9 @@
     "text": "Prem's dream week: if N.Jackson hauls, Prem could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "N.Jackson"
      }
     ]
@@ -18339,9 +18364,9 @@
     "text": "Sunil's dream week: if Evanilson hauls, Sunil could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      }
     ]
@@ -18358,8 +18383,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "B.Fernandes"
      }
     ]
@@ -18377,15 +18402,15 @@
     "text": "Inesh's dream week: if Muharemović and Tzolakis both haul, Inesh could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Muharemović"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 11",
+      "state": "haul",
       "pts": 11,
+      "label": "Hauled · 11",
       "player": "Tzolakis"
      }
     ]
@@ -18426,9 +18451,9 @@
     "text": "Poonam's dream week: if Calvert-Lewin hauls, Poonam could pass you.",
     "status": [
      {
-      "state": "happening",
-      "label": "Hauling · 13",
+      "state": "haul",
       "pts": 13,
+      "label": "Hauled · 13",
       "player": "Calvert-Lewin"
      }
     ]
@@ -18470,9 +18495,9 @@
       "player": "Wirtz"
      },
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "N.Jackson"
      }
     ]
@@ -18507,9 +18532,9 @@
     "text": "Vinesh's dream week: if Calvert-Lewin and Groß both haul, Vinesh could pass you.",
     "status": [
      {
-      "state": "happening",
-      "label": "Hauling · 13",
+      "state": "haul",
       "pts": 13,
+      "label": "Hauled · 13",
       "player": "Calvert-Lewin"
      },
      {
@@ -18530,9 +18555,9 @@
     "text": "Bella's dream week: if Hill hauls, Bella could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Hill"
      }
     ]
@@ -18542,15 +18567,14 @@
   "ts": "2026-12-05T11:39:09Z"
  },
  "checks": {
-  "ts": "2026-12-05T16:53:41Z",
+  "ts": "2026-12-05T17:04:09Z",
   "issues": [],
   "page": [],
   "wording": [
-   "wording (1 points): ...our 15     Deepak doesn't have these ·  1 pts       Tav...",
-   "wording (1 points): ...Neither Chandru nor Sunny has these ·  1 pts       Cal...",
-   "wording (1 points): ...Neither Marcel nor Vanessa has these ·  1 pts       B.F...",
-   "wording (1 points): ...Neither Inesh nor Poonam has these ·  1 pts       Muh...",
-   "wording (1 points): ...Neither Rajiv nor Alia has these ·  1 pts       Tav..."
+   "wording (1 points): ...our 15     Deepak doesn't have these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Rohan nor Sunny has these ·  1 pts       Cal...",
+   "wording (1 points): ...Neither Inesh nor Poonam has these ·  1 pts       Mbe...",
+   "wording (1 points): ...Neither Rajiv nor Alia has these ·  1 pts       Wir..."
   ]
  },
  "pwatch": {
@@ -20212,6 +20236,16 @@
     "key": "l14:cap-haul:346",
     "sig": "3bab69ffe4",
     "file": "share/live/gw14-p346-3bab69ffe4.png"
+   },
+   "p166": {
+    "key": "d14:capflop:166",
+    "sig": "9541ae156b",
+    "file": "share/live/gw14-p166-9541ae156b.png"
+   },
+   "p79": {
+    "key": "d14:capflop:79",
+    "sig": "c908fd0243",
+    "file": "share/live/gw14-p79-c908fd0243.png"
    }
   }
  },
