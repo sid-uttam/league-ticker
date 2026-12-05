@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "d14:onpitch:399",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Cherki is on the pitch. 2 of you benched him",
+   "body": "Isaiah and Dominic will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 48,
+   "who": [
+    75187,
+    5028423
+   ],
+   "ts": "2026-12-05T21:39:12Z",
+   "gw": 14
+  },
+  {
    "key": "d14:onpitch:94",
    "kind": "live",
    "tag": "Bench",
@@ -2418,20 +2433,6 @@
    ],
    "ts": "2026-11-28T16:17:57Z",
    "gw": 12
-  },
-  {
-   "key": "d12:hitpaid:3359227",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Raushan's -4 has paid for itself",
-   "body": "Rogers, Isak, Trafford and Pau have already outscored the players sold.",
-   "stat": "-4 hit",
-   "score": 55,
-   "who": [
-    3359227
-   ],
-   "ts": "2026-11-28T16:17:57Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2776,7 +2777,8 @@
   "d14:onpitch:87",
   "l14:ret:411:1:0",
   "l14:ret:387:0:1",
-  "d14:onpitch:94"
+  "d14:onpitch:94",
+  "d14:onpitch:399"
  ],
  "done": [
   "deadline:10",
@@ -3317,7 +3319,7 @@
     2,
     0,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3328,7 +3330,7 @@
     2,
     0,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3361,7 +3363,7 @@
     1,
     0,
     0,
-    2,
+    12,
     0,
     0,
     0
@@ -3372,7 +3374,7 @@
     2,
     0,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3405,7 +3407,7 @@
     2,
     0,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3537,7 +3539,7 @@
     10,
     1,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3570,7 +3572,7 @@
     10,
     1,
     0,
-    69,
+    76,
     0,
     0,
     0
@@ -3581,7 +3583,7 @@
     6,
     1,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3592,7 +3594,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -3644,10 +3646,10 @@
    "399": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    2,
     0,
     0,
     0
@@ -3658,7 +3660,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -3691,7 +3693,7 @@
     6,
     1,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -3864,10 +3866,10 @@
    "481": [
     0,
     0,
-    3,
+    2,
     1,
     0,
-    69,
+    79,
     0,
     0,
     0
@@ -4030,7 +4032,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T21:29:12Z",
+ "updated": "2026-12-05T21:39:12Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -10974,8 +10976,8 @@
     "entry_name": "EA FC",
     "rank": 28,
     "last_rank": 27,
-    "total": 669,
-    "event_total": 20
+    "total": 671,
+    "event_total": 22
    },
    {
     "entry": 5706920,
@@ -19968,9 +19970,9 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T21:29:12Z",
+  "ts": "2026-12-05T21:39:12Z",
   "issues": [
-   "desk written from older totals (26 managers changed since)"
+   "desk written from older totals (27 managers changed since)"
   ],
   "page": []
  },
@@ -20285,7 +20287,7 @@
    "566": "13:up",
    "385": "13:up",
    "412": "12:down",
-   "399": "13:down",
+   "399": "14:down",
    "305": "11:down",
    "316": "10:down",
    "384": "11:down",
@@ -21790,6 +21792,12 @@
     "status": "d",
     "chance": 75,
     "news": "Knock - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-05T21:39:12Z",
+    "el": 399,
+    "kind": "surge",
+    "net": -25523
    }
   ]
  },
