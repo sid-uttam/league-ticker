@@ -2946,7 +2946,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3122,7 +3122,7 @@
     0,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3309,7 +3309,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3342,7 +3342,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3364,7 +3364,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3397,7 +3397,7 @@
     1,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3430,7 +3430,7 @@
     2,
     0,
     0,
-    32,
+    42,
     0,
     0,
     0
@@ -3603,10 +3603,10 @@
    "154": [
     0,
     0,
-    1,
     0,
     0,
-    32,
+    0,
+    42,
     0,
     0,
     0
@@ -3887,7 +3887,7 @@
     0
    ],
    "_hits": {
-    "3219276": -1
+    "3219276": 0
    },
    "_bench": {
     "6341709": 0
@@ -3956,7 +3956,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T13:03:45Z",
+ "updated": "2026-12-05T13:13:46Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -10305,8 +10305,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 8,
     "last_rank": 8,
-    "total": 787,
-    "event_total": 3
+    "total": 786,
+    "event_total": 2
    },
    {
     "entry": 4125292,
@@ -10404,8 +10404,8 @@
     "entry_name": "Raus' XV",
     "rank": 19,
     "last_rank": 19,
-    "total": 741,
-    "event_total": 3
+    "total": 740,
+    "event_total": 2
    },
    {
     "entry": 5028423,
@@ -19403,15 +19403,15 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T13:03:45Z",
-  "issues": [],
+  "ts": "2026-12-05T13:13:46Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Tonna nor Nanik has these ·  1 pts       Szo...",
-   "wording (1 points): ...Neither Hishaan nor Bhavik has these ·  1 pts       Jac...",
    "wording (1 points): ...Neither Maanav nor Ravi has these ·  1 pts       Wir...",
    "wording (1 points): ...Neither Ravi nor Simon has these ·  1 pts       Isa...",
-   "wording (1 points): ...Neither Lavesh nor Isaiah has these ·  1 pts       Isa...",
    "wording (1 points): ...either Raushan nor Tomisin has these ·  1 pts       Wir...",
    "wording (1 points): ...ither Naishadh nor Saurabh has these ·  1 pts       Isa...",
    "wording (1 points): ...Neither Tobi nor Elvin has these ·  1 pts       Rog...",
@@ -19766,12 +19766,6 @@
    "336": "13:up"
   },
   "log": [
-   {
-    "ts": "2026-11-25T13:06:56Z",
-    "el": 579,
-    "kind": "surge",
-    "net": 25026
-   },
    {
     "ts": "2026-11-25T20:09:50Z",
     "el": 423,
