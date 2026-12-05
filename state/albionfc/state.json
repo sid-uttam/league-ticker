@@ -13169,7 +13169,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-05T19:49:34Z",
+ "updated": "2026-12-05T19:59:53Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -13219,13 +13219,14 @@
     "plots": 7
    },
    "14": {
-    "in": 1034782,
-    "out": 186230,
-    "calls": 78,
+    "in": 1040575,
+    "out": 189227,
+    "calls": 80,
     "refreshes": 15,
     "desks": 24,
     "desk_in": 538919,
-    "desk_out": 155072
+    "desk_out": 155072,
+    "plots": 1
    }
   },
   "verdict_tries": {
@@ -13822,47 +13823,11 @@
   },
   "plots": [
    {
-    "id": "title",
-    "title": "Preston Seizes the Crown",
-    "status": "Twist",
-    "text": "Tom Preston moved to the top in GW13, 9 ahead of Fraser on 851 to 842. The lead has now changed hands 8 times this season, and Jack sits third, 14 behind the leader.",
-    "next": "Can Tom Preston hold the top spot for a second week?",
-    "who": [
-     4933906,
-     1697954
-    ],
-    "kind": "title race",
-    "episode": 2,
-    "gw": 13,
-    "ts": "2026-12-04T12:37:16Z",
-    "question": "Who can hold the crown?",
-    "line": [
-     [
-      "GW10",
-      "Fraser"
-     ],
-     [
-      "GW11",
-      "Fraser"
-     ],
-     [
-      "GW12",
-      "Jack"
-     ],
-     [
-      "GW13",
-      "Tom"
-     ]
-    ],
-    "since": 12,
-    "streak": null
-   },
-   {
     "id": "underdog:1697954",
-    "title": "Fraser's Long Climb",
-    "status": "Building",
-    "text": "Fraser has climbed 18 places from 20th in GW1 and now sits second of 22. He led for 3 weeks from GW9 to GW11, and he is still within touching distance of the top.",
-    "next": "18 places climbed so far. How high can he go?",
+    "title": "Fraser Hits the Summit",
+    "status": "Twist",
+    "text": "Fraser has climbed 18 places from 20th in GW1 and is up to 1st live in GW14, after finishing GW13 second. He has led for 3 weeks before, from GW9 to GW11, so a return to the top would not be a first.",
+    "next": "2 players still to play. That's all.",
     "low": [
      20,
      "GW1"
@@ -13871,9 +13836,9 @@
      1697954
     ],
     "kind": "underdog",
-    "episode": 2,
-    "gw": 13,
-    "ts": "2026-12-04T12:37:16Z",
+    "episode": 3,
+    "gw": 14,
+    "ts": "2026-12-05T19:59:53Z",
     "question": "How high can Fraser go?",
     "line": [
      [
@@ -13906,99 +13871,174 @@
    },
    {
     "id": "chase:1920699",
-    "title": "Green Closes the Gap",
+    "title": "Green Keeps Closing",
     "status": "Heating up",
-    "text": "Alex Green has cut Joe's lead from 54 at GW10 to just 4 at GW13. The chase has tightened every week since it began.",
-    "next": "4 points. That's all.",
+    "text": "Alex Green has cut Barnaby's lead from 61 at GW11 to 51, then 43, and to 15 live in GW14. The gap has shrunk every week since GW11.",
+    "next": "Can Green close the last 15 points this week?",
     "who": [
      1920699,
-     4323427
+     3686348
     ],
     "kind": "chaser",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-04T12:37:16Z",
-    "question": "Can Alex Green catch Joe?",
+    "episode": 2,
+    "gw": 14,
+    "ts": "2026-12-05T19:59:53Z",
+    "question": "Can Alex Green catch Barnaby?",
     "line": [
      [
-      "GW10",
-      "Joe +54"
-     ],
-     [
       "GW11",
-      "Joe +41"
+      "Barnaby +61"
      ],
      [
       "GW12",
-      "Joe +24"
+      "Barnaby +51"
      ],
      [
       "GW13",
-      "Joe +4"
+      "Barnaby +43"
+     ],
+     [
+      "GW14",
+      "Barnaby +15"
      ]
     ],
     "since": 13,
     "streak": null
    },
    {
-    "id": "rivalry:1322362-1697954",
-    "title": "Fraser and Jack Swap Again",
+    "id": "title",
+    "title": "Fraser Reclaims the Crown",
     "status": "Twist",
-    "text": "Fraser now leads Jack by 5 after Jack was 1 ahead in GW12. The pair have swapped places 5 times this season.",
-    "next": "Will Jack get ahead of Fraser once more?",
+    "text": "Fraser has moved back to the top live in GW14, 27 ahead of Tom Preston on 899 to 872, after Preston led in GW13. The lead has changed hands 9 times this season, and Jack sits third, 38 behind.",
+    "next": "Jack is 38 back in third. Will he get back in it?",
     "who": [
      1697954,
-     1322362
+     4933906
     ],
-    "kind": "rivalry",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-04T12:37:16Z",
-    "question": "Fraser v Jack: who blinks first?",
+    "kind": "title race",
+    "episode": 3,
+    "gw": 14,
+    "ts": "2026-12-05T19:59:53Z",
+    "question": "Who can hold the crown?",
     "line": [
      [
-      "GW10",
-      "Fraser +8"
-     ],
-     [
       "GW11",
-      "Fraser +11"
+      "Fraser"
      ],
      [
       "GW12",
-      "Jack +1"
+      "Jack"
      ],
      [
       "GW13",
-      "Fraser +5"
+      "Tom"
+     ],
+     [
+      "GW14",
+      "Fraser"
      ]
     ],
-    "since": 13,
+    "since": 12,
+    "streak": null
+   },
+   {
+    "id": "slump:6848931",
+    "title": "Cameron's Long Slump",
+    "status": "Building",
+    "text": "Cameron has finished below the league average for 6 weeks in a row, with a low of 23 points in GW11. Live in GW14 he has 22 against an average of 31 so far.",
+    "next": "3 players still to play. Can he rescue the week?",
+    "who": [
+     6848931
+    ],
+    "kind": "slump",
+    "episode": 1,
+    "gw": 14,
+    "ts": "2026-12-05T19:59:53Z",
+    "question": "Can Cameron snap out of it?",
+    "line": [
+     [
+      "GW9",
+      "52 pts"
+     ],
+     [
+      "GW10",
+      "58 pts"
+     ],
+     [
+      "GW11",
+      "23 pts"
+     ],
+     [
+      "GW12",
+      "45 pts"
+     ],
+     [
+      "GW13",
+      "50 pts"
+     ]
+    ],
+    "since": 14,
+    "streak": 6
+   },
+   {
+    "id": "rivalry:1218410-3692278",
+    "title": "Dan Cuts the Gap",
+    "status": "Heating up",
+    "text": "Alex Whichelo led Dan by 17 at GW13, but Dan has cut that to 3 live in GW14. The pair have swapped places 6 times this season.",
+    "next": "6 swaps so far. Will there be a 7th?",
+    "who": [
+     1218410,
+     3692278
+    ],
+    "kind": "rivalry",
+    "episode": 3,
+    "gw": 14,
+    "ts": "2026-12-05T19:59:53Z",
+    "question": "Alex Whichelo v Dan: who blinks first?",
+    "line": [
+     [
+      "GW11",
+      "Alex +1"
+     ],
+     [
+      "GW12",
+      "level"
+     ],
+     [
+      "GW13",
+      "Alex +17"
+     ],
+     [
+      "GW14",
+      "Alex +3"
+     ]
+    ],
+    "since": 12,
     "streak": null
    },
    {
     "id": "award:motw:4933906",
-    "title": "Preston's Week Streak",
+    "title": "Preston's 4th Crown",
     "status": "Building",
-    "text": "Tom Preston has won Manager of the Week 4 times this season. He has also taken the top spot on the table in GW13.",
-    "next": "Could anyone else join him on 4 wins?",
+    "text": "Tom Preston has won Manager of the Week 4 times this season. He also took top spot on the table in GW13, but is now 27 behind Fraser live.",
+    "next": "",
     "who": [
      4933906
     ],
     "kind": "repeat glory",
-    "episode": 1,
-    "gw": 13,
-    "ts": "2026-12-04T12:37:16Z",
+    "episode": 2,
+    "gw": 14,
+    "ts": "2026-12-05T19:59:53Z",
     "question": "Can anyone match Tom Preston?",
     "line": [],
     "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-04T12:37:16Z",
-  "plots_key": "13:between",
+  "plots_ts": "2026-12-05T19:59:53Z",
+  "plots_key": "14:live",
   "plots_v": 10,
-  "plots_sig": "776e16103fc2",
+  "plots_sig": "481a02f14020",
   "column": {
    "headline": "Tom Preston Holds Firm as Haaland Keeps Paying",
    "text": "Tom Preston took top spot with 60 points, lifting him from 3rd to 1st and 9 clear of Fraser. His captain Haaland returned 16 for him, the same haul that helped Hector and James. Alex Whichelo was the week's standout with 70 on a Wildcard, climbing from 11th to 8th. Jack slipped from top to 3rd with 40 and sits 14 behind the summit. Isak blanked again as captain for Fraser and Jack, a reminder that armbands can backfire.",
@@ -15327,15 +15367,9 @@
    "gw": 13
   },
   "plots_scores": {
-   "ts": "2026-12-04T12:37:16Z",
-   "gw": 13,
+   "ts": "2026-12-05T19:59:53Z",
+   "gw": 14,
    "top": [
-    [
-     "title",
-     "title race",
-     108,
-     true
-    ],
     [
      "underdog:1697954",
      "underdog",
@@ -15345,13 +15379,25 @@
     [
      "chase:1920699",
      "chaser",
-     100,
+     96,
      true
     ],
     [
-     "rivalry:1322362-1697954",
+     "title",
+     "title race",
+     88,
+     true
+    ],
+    [
+     "slump:6848931",
+     "slump",
+     74,
+     true
+    ],
+    [
+     "rivalry:1218410-3692278",
      "rivalry",
-     73,
+     70,
      true
     ],
     [
@@ -15361,10 +15407,16 @@
      true
     ],
     [
+     "tinpot",
+     "zone line",
+     65,
+     false
+    ],
+    [
      "bench:592236",
      "bench curse",
-     62.4,
-     true
+     64.7,
+     false
     ],
     [
      "award:spoon:4015596",
@@ -15385,21 +15437,9 @@
      false
     ],
     [
-     "tinpot",
-     "zone line",
-     53,
-     false
-    ],
-    [
      "rise:1218410",
      "rise",
      53.0,
-     false
-    ],
-    [
-     "slump:2283156",
-     "slump",
-     53,
      false
     ]
    ]
@@ -15457,6 +15497,13 @@
     "title": "Preston Seizes the Crown",
     "text": "Tom Preston moved to the top in GW13, 9 ahead of Fraser on 851 to 842. The lead has now changed hands 8 times this season, and Jack sits third, 14 behind the leader.",
     "next": "Can Tom Preston hold the top spot for a second week?"
+   },
+   {
+    "gw": 14,
+    "day": "2026-12-05",
+    "title": "Fraser Reclaims the Crown",
+    "text": "Fraser has moved back to the top live in GW14, 27 ahead of Tom Preston on 899 to 872, after Preston led in GW13. The lead has changed hands 9 times this season, and Jack sits third, 38 behind.",
+    "next": "Jack is 38 back in third. Will he get back in it?"
    }
   ],
   "underdog:1697954": [
@@ -15473,6 +15520,13 @@
     "title": "Fraser's Long Climb",
     "text": "Fraser has climbed 18 places from 20th in GW1 and now sits second of 22. He led for 3 weeks from GW9 to GW11, and he is still within touching distance of the top.",
     "next": "18 places climbed so far. How high can he go?"
+   },
+   {
+    "gw": 14,
+    "day": "2026-12-05",
+    "title": "Fraser Hits the Summit",
+    "text": "Fraser has climbed 18 places from 20th in GW1 and is up to 1st live in GW14, after finishing GW13 second. He has led for 3 weeks before, from GW9 to GW11, so a return to the top would not be a first.",
+    "next": "2 players still to play. That's all."
    }
   ],
   "chase:4933906": [
@@ -15530,6 +15584,13 @@
     "title": "Alex Pulls Clear",
     "text": "Alex Whichelo has moved 8 ahead of Dan after the pair were level in GW12. They have swapped places 6 times this season, so the lead has never stayed put for long.",
     "next": "Can Dan answer before the gap grows?"
+   },
+   {
+    "gw": 14,
+    "day": "2026-12-05",
+    "title": "Dan Cuts the Gap",
+    "text": "Alex Whichelo led Dan by 17 at GW13, but Dan has cut that to 3 live in GW14. The pair have swapped places 6 times this season.",
+    "next": "6 swaps so far. Will there be a 7th?"
    }
   ],
   "tinpot": [
@@ -15548,6 +15609,13 @@
     "title": "Green Closes the Gap",
     "text": "Alex Green has cut Joe's lead from 54 at GW10 to just 4 at GW13. The chase has tightened every week since it began.",
     "next": "4 points. That's all."
+   },
+   {
+    "gw": 14,
+    "day": "2026-12-05",
+    "title": "Green Keeps Closing",
+    "text": "Alex Green has cut Barnaby's lead from 61 at GW11 to 51, then 43, and to 15 live in GW14. The gap has shrunk every week since GW11.",
+    "next": "Can Green close the last 15 points this week?"
    }
   ],
   "rivalry:1322362-1697954": [
@@ -15566,6 +15634,22 @@
     "title": "Preston's Week Streak",
     "text": "Tom Preston has won Manager of the Week 4 times this season. He has also taken the top spot on the table in GW13.",
     "next": "Could anyone else join him on 4 wins?"
+   },
+   {
+    "gw": 14,
+    "day": "2026-12-05",
+    "title": "Preston's 4th Crown",
+    "text": "Tom Preston has won Manager of the Week 4 times this season. He also took top spot on the table in GW13, but is now 27 behind Fraser live.",
+    "next": ""
+   }
+  ],
+  "slump:6848931": [
+   {
+    "gw": 14,
+    "day": "2026-12-05",
+    "title": "Cameron's Long Slump",
+    "text": "Cameron has finished below the league average for 6 weeks in a row, with a low of 23 points in GW11. Live in GW14 he has 22 against an average of 31 so far.",
+    "next": "3 players still to play. Can he rescue the week?"
    }
   ]
  },
@@ -16668,7 +16752,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T19:49:34Z",
+  "ts": "2026-12-05T19:59:53Z",
   "issues": [],
   "page": [],
   "wording": [
