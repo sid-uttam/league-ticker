@@ -2515,14 +2515,14 @@
     "entry_name": "De Zerbi Ball",
     "rank": 1,
     "last_rank": 2,
-    "total": 863,
-    "event_total": 21
+    "total": 875,
+    "event_total": 33
    },
    {
     "entry": 4933906,
     "player_name": "Tom Preston",
     "entry_name": "Preston South End",
-    "rank": 1,
+    "rank": 2,
     "last_rank": 1,
     "total": 863,
     "event_total": 12
@@ -2573,10 +2573,19 @@
     "event_total": 9
    },
    {
+    "entry": 8560172,
+    "player_name": "Sam Thrower",
+    "entry_name": "Stubbed Tonali",
+    "rank": 8,
+    "last_rank": 8,
+    "total": 759,
+    "event_total": 11
+   },
+   {
     "entry": 1920699,
     "player_name": "Alex Green",
     "entry_name": "Tinker Winker",
-    "rank": 8,
+    "rank": 9,
     "last_rank": 11,
     "total": 759,
     "event_total": 19
@@ -2585,19 +2594,10 @@
     "entry": 1218410,
     "player_name": "Alex Whichelo",
     "entry_name": "Hotel? Thiago",
-    "rank": 9,
+    "rank": 10,
     "last_rank": 9,
     "total": 755,
     "event_total": 7
-   },
-   {
-    "entry": 8560172,
-    "player_name": "Sam Thrower",
-    "entry_name": "Stubbed Tonali",
-    "rank": 10,
-    "last_rank": 8,
-    "total": 753,
-    "event_total": 5
    },
    {
     "entry": 4323427,
@@ -2632,8 +2632,8 @@
     "entry_name": "Hato Trick",
     "rank": 14,
     "last_rank": 14,
-    "total": 707,
-    "event_total": 14
+    "total": 713,
+    "event_total": 20
    },
    {
     "entry": 3138956,
@@ -2672,40 +2672,40 @@
     "event_total": 14
    },
    {
+    "entry": 4015596,
+    "player_name": "Stewart Lauder",
+    "entry_name": "Unique Team Name IV",
+    "rank": 19,
+    "last_rank": 21,
+    "total": 667,
+    "event_total": 23
+   },
+   {
     "entry": 6848931,
     "player_name": "Cameron Pallister",
     "entry_name": "On the GreLash",
-    "rank": 19,
+    "rank": 20,
     "last_rank": 18,
     "total": 664,
     "event_total": 6
    },
    {
-    "entry": 4015596,
-    "player_name": "Stewart Lauder",
-    "entry_name": "Unique Team Name IV",
-    "rank": 20,
-    "last_rank": 21,
-    "total": 661,
-    "event_total": 17
+    "entry": 3904109,
+    "player_name": "Ben Keogh-Burnett",
+    "entry_name": "Red Djed Redemption",
+    "rank": 21,
+    "last_rank": 22,
+    "total": 660,
+    "event_total": 23
    },
    {
     "entry": 3853476,
     "player_name": "Tom Jeffries",
     "entry_name": "Can't get any Wirtz",
-    "rank": 21,
+    "rank": 22,
     "last_rank": 20,
     "total": 656,
     "event_total": 9
-   },
-   {
-    "entry": 3904109,
-    "player_name": "Ben Keogh-Burnett",
-    "entry_name": "Red Djed Redemption",
-    "rank": 22,
-    "last_rank": 22,
-    "total": 654,
-    "event_total": 17
    }
   ]
  },
@@ -10314,6 +10314,35 @@
  ],
  "stories": [
   {
+   "key": "d14:bought:426:0:2",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Fraser and Henry's new signing B.Fernandes sets one up",
+   "body": "Money well spent, so far.",
+   "stat": "Bought by 2 managers",
+   "score": 66,
+   "who": [
+    1697954,
+    2283156
+   ],
+   "ts": "2026-12-05T16:50:07Z",
+   "gw": 14
+  },
+  {
+   "key": "l14:ret:426:0:2",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "B.Fernandes sets up 2 for Fraser, his only captain",
+   "body": "Good news for Fraser.",
+   "stat": "5 of 22 own him",
+   "score": 58,
+   "who": [
+    1697954
+   ],
+   "ts": "2026-12-05T16:50:07Z",
+   "gw": 14
+  },
+  {
    "key": "l14:level-top:1697954:4933906:863",
    "kind": "live",
    "tag": "Live",
@@ -11780,7 +11809,9 @@
   "l14:cs-lost:Leeds",
   "d14:regret:286:1:0",
   "l14:level-top:1697954:4933906:863",
-  "d14:regret:52:1:0"
+  "d14:regret:52:1:0",
+  "d14:bought:426:0:2",
+  "l14:ret:426:0:2"
  ],
  "done": [
   "deadline:12",
@@ -11831,7 +11862,7 @@
     2,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -11886,7 +11917,7 @@
     6,
     1,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -11897,7 +11928,7 @@
     8,
     1,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -11919,7 +11950,7 @@
     6,
     1,
     0,
-    84,
+    88,
     0,
     0,
     0
@@ -11930,7 +11961,7 @@
     7,
     0,
     0,
-    20,
+    26,
     0,
     0,
     0
@@ -11963,7 +11994,7 @@
     3,
     1,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12029,7 +12060,7 @@
     2,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12040,7 +12071,7 @@
     2,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12051,7 +12082,7 @@
     6,
     0,
     0,
-    39,
+    44,
     0,
     0,
     0
@@ -12073,7 +12104,7 @@
     1,
     0,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12084,7 +12115,7 @@
     1,
     0,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12106,7 +12137,7 @@
     1,
     0,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12117,7 +12148,7 @@
     11,
     1,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12172,7 +12203,7 @@
     2,
     0,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12183,7 +12214,7 @@
     2,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12205,7 +12236,7 @@
     4,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12216,7 +12247,7 @@
     2,
     0,
     0,
-    84,
+    90,
     0,
     0,
     0
@@ -12260,7 +12291,7 @@
     2,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12271,7 +12302,7 @@
     1,
     0,
     0,
-    84,
+    89,
     0,
     0,
     0
@@ -12304,7 +12335,7 @@
     7,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12378,10 +12409,10 @@
    "110": [
     0,
     0,
-    1,
     0,
     0,
-    5,
+    0,
+    11,
     0,
     0,
     0
@@ -12491,7 +12522,7 @@
     2,
     0,
     0,
-    83,
+    89,
     0,
     0,
     0
@@ -12619,11 +12650,11 @@
    ],
    "426": [
     0,
+    2,
+    7,
     0,
-    1,
     0,
-    0,
-    5,
+    11,
     0,
     0,
     0
@@ -12634,7 +12665,7 @@
     1,
     0,
     0,
-    5,
+    11,
     0,
     0,
     0
@@ -12642,10 +12673,10 @@
    "173": [
     0,
     0,
-    1,
     0,
     0,
-    5,
+    0,
+    11,
     0,
     0,
     0
@@ -12653,10 +12684,10 @@
    "175": [
     0,
     0,
-    1,
     0,
     0,
-    5,
+    0,
+    11,
     0,
     0,
     0
@@ -12678,7 +12709,7 @@
     1,
     0,
     0,
-    5,
+    11,
     0,
     0,
     0
@@ -12744,7 +12775,7 @@
     2,
     0,
     0,
-    84,
+    89,
     0,
     0,
     0
@@ -12899,15 +12930,15 @@
   },
   "ranks": {
    "1697954": 1,
-   "4933906": 1,
+   "4933906": 2,
    "1322362": 3,
    "422906": 4,
    "592236": 5,
    "467107": 6,
    "3686348": 7,
+   "8560172": 8,
    "1920699": 8,
-   "1218410": 9,
-   "8560172": 10,
+   "1218410": 10,
    "4323427": 11,
    "3692278": 12,
    "1934269": 13,
@@ -12916,10 +12947,10 @@
    "308209": 16,
    "7066228": 17,
    "8678175": 18,
-   "6848931": 19,
-   "4015596": 20,
-   "3853476": 21,
-   "3904109": 22
+   "4015596": 19,
+   "6848931": 20,
+   "3904109": 21,
+   "3853476": 22
   },
   "zones": {
    "1697954": "gold",
@@ -12929,9 +12960,9 @@
    "592236": "silver",
    "467107": "silver",
    "3686348": "silver",
+   "8560172": "silver",
    "1920699": "silver",
    "1218410": null,
-   "8560172": null,
    "4323427": null,
    "3692278": null,
    "1934269": null,
@@ -12940,13 +12971,13 @@
    "308209": null,
    "7066228": null,
    "8678175": "tinpot",
-   "6848931": "tinpot",
    "4015596": "tinpot",
-   "3853476": "tinpot",
-   "3904109": "tinpot"
+   "6848931": "tinpot",
+   "3904109": "tinpot",
+   "3853476": "tinpot"
   }
  },
- "updated": "2026-12-05T16:44:40Z",
+ "updated": "2026-12-05T16:50:07Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -15146,6 +15177,11 @@
      "you:4015596: true: 21st to 20th isn't a real move (it was 21st to 21st)"
     ]
    }
+  },
+  "desk_try": {
+   "sig": "131:i:2-3|132:i:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-1|137:i:2-0|138:n:0-0|139:n:0-0|140:n:0-0",
+   "ts": "2026-12-05T16:50:07Z",
+   "why": "Claude API 529: {\"type\":\"error\",\"error\":{\"type\":\"overloaded_error\",\"message\":\"Overloaded\"},\"request_id\":\"req_011ChivWae1k3tQV7rmLQVsc\"}"
   }
  },
  "plot_log": {
@@ -16325,14 +16361,14 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T16:44:40Z",
-  "issues": [],
+  "ts": "2026-12-05T16:50:07Z",
+  "issues": [
+   "desk written from older totals (5 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...her Tom Preston nor Andrew has these ·  1 pts       Muh...",
    "wording (1 points): ...Neither Tom South nor Ade has these ·  1 pts       McG...",
-   "wording (1 points): ...Neither Ade nor Stewart has these ·  1 pts       N.J...",
-   "wording (1 points): ...r Cameron nor Tom Jeffries has these ·  1 pts       Tzo...",
    "wording (1 points): ...12 gain on you       N.Jackson AVL   1 pts so far..."
   ]
  },
@@ -16550,8 +16586,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "B.Fernandes"
      },
      {
@@ -16830,8 +16866,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 7",
+      "pts": 7,
       "player": "B.Fernandes"
      },
      {
