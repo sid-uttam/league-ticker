@@ -75642,7 +75642,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-05T22:21:34Z",
+ "updated": "2026-12-05T22:31:35Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind. Your Free Hit is still in the tank for a late push.",
@@ -85370,7 +85370,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-05T22:21:34Z",
+  "ts": "2026-12-05T22:31:35Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -85812,7 +85812,7 @@
    "58": "a|None|",
    "45": "a|None|",
    "627": "s|0|Suspended until 19 Dec",
-   "423": "a|100|",
+   "423": "d|50|Unspecified injury - 50% chance of playing",
    "51": "a|100|",
    "127": "a|None|",
    "237": "a|None|",
@@ -85850,7 +85850,7 @@
    "464": "a|None|",
    "591": "a|100|",
    "388": "a|100|",
-   "418": "d|75|Unspecified injury - 75% chance of playing",
+   "418": "d|50|Unspecified injury - 50% chance of playing",
    "254": "a|100|",
    "412": "a|None|",
    "101": "a|100|",
@@ -85902,7 +85902,7 @@
   },
   "changed": {
    "552": "2026-12-03T13:36:00Z",
-   "418": "2026-12-05T19:10:52Z",
+   "418": "2026-12-05T22:31:35Z",
    "403": "2026-11-27T18:35:36Z",
    "305": "2026-11-27T18:35:36Z",
    "501": "2026-11-29T16:30:53Z",
@@ -85910,7 +85910,7 @@
    "449": "2026-11-29T13:36:23Z",
    "367": "2026-12-01T14:36:55Z",
    "229": "2026-11-23T21:09:15Z",
-   "423": "2026-11-25T20:10:13Z",
+   "423": "2026-12-05T22:31:35Z",
    "114": "2026-12-02T22:32:11Z",
    "426": "2026-11-28T14:08:14Z",
    "330": "2026-12-02T22:02:11Z",
@@ -87971,6 +87971,22 @@
     "el": 480,
     "kind": "surge",
     "net": 25025
+   },
+   {
+    "ts": "2026-12-05T22:31:35Z",
+    "el": 423,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Unspecified injury - 50% chance of playing"
+   },
+   {
+    "ts": "2026-12-05T22:31:35Z",
+    "el": 418,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Unspecified injury - 50% chance of playing"
    }
   ]
  },
