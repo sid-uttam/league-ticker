@@ -70278,6 +70278,35 @@
  },
  "stories": [
   {
+   "key": "d14:capflop:566",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Nihal's armband flops: Silva gets 1",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    573491
+   ],
+   "ts": "2026-12-05T17:20:02Z",
+   "gw": 14,
+   "img": "share/live/gw14-p566-a7bfc4b55b.png"
+  },
+  {
+   "key": "d14:capflop:330",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Adit's armband flops: Bogle gets 2",
+   "body": "Not the return the armband was meant for.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    2569620
+   ],
+   "ts": "2026-12-05T17:20:02Z",
+   "gw": 14
+  },
+  {
    "key": "l14:level-top:2671682:5949580:895",
    "kind": "live",
    "tag": "Live",
@@ -71199,8 +71228,7 @@
     358907
    ],
    "ts": "2026-12-05T14:35:25Z",
-   "gw": 14,
-   "img": "share/live/gw14-p40-26591e1b48.png"
+   "gw": 14
   },
   {
    "key": "d14:dnp:165",
@@ -73023,59 +73051,6 @@
    ],
    "ts": "2026-12-02T19:52:32Z",
    "gw": 13
-  },
-  {
-   "key": "d13:bought:366:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Wirtz, bought by 26 of you this week, scores",
-   "body": "A debut worth the transfer.",
-   "stat": "Bought by 26 managers",
-   "score": 66,
-   "who": [
-    13951,
-    57776,
-    136653,
-    249619,
-    263779,
-    393940,
-    675013,
-    710718,
-    780469,
-    1312692,
-    1541394,
-    1737924,
-    1854010,
-    2037953,
-    2671682,
-    2723973,
-    3086063,
-    3239284,
-    3323262,
-    3560542,
-    3654448,
-    3949616,
-    4527650,
-    4811914,
-    5685525,
-    6034028
-   ],
-   "ts": "2026-12-02T19:41:34Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:top3:3991082:807",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Sukrut moves into 3rd",
-   "body": "Up from 4th.",
-   "stat": "3rd (live)",
-   "score": 63,
-   "who": [
-    3991082
-   ],
-   "ts": "2026-12-02T19:41:34Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -73557,7 +73532,9 @@
   "l14:cap-haul:426",
   "d14:bought:426:1:2",
   "d14:hitpaid:11673",
-  "l14:climb:1902223:855"
+  "l14:climb:1902223:855",
+  "d14:capflop:566",
+  "d14:capflop:330"
  ],
  "done": [
   "deadline:10",
@@ -74151,7 +74128,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -74382,7 +74359,7 @@
     0,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -74393,7 +74370,7 @@
     0,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -74404,7 +74381,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -74415,7 +74392,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -75020,7 +74997,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -75031,7 +75008,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -75053,7 +75030,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -75064,7 +75041,7 @@
     15,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -75075,7 +75052,7 @@
     1,
     0,
     0,
-    33,
+    40,
     0,
     0,
     0
@@ -75525,7 +75502,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-05T17:11:09Z",
+ "updated": "2026-12-05T17:20:02Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind. Your Free Hit is still in the tank for a late push.",
@@ -85192,7 +85169,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-05T17:11:09Z",
+  "ts": "2026-12-05T17:20:02Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -87748,11 +87725,6 @@
     "sig": "559cd255fe",
     "file": "share/live/gw14-p366-559cd255fe.png"
    },
-   "p40": {
-    "key": "d14:capflop:40",
-    "sig": "26591e1b48",
-    "file": "share/live/gw14-p40-26591e1b48.png"
-   },
    "p286": {
     "key": "d14:sold:286:1:0",
     "sig": "2ce6b79933",
@@ -87777,6 +87749,11 @@
     "key": "l14:cap-haul:426",
     "sig": "61c177e150",
     "file": "share/live/gw14-p426-61c177e150.png"
+   },
+   "p566": {
+    "key": "d14:capflop:566",
+    "sig": "a7bfc4b55b",
+    "file": "share/live/gw14-p566-a7bfc4b55b.png"
    }
   }
  },
