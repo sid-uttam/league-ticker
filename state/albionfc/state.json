@@ -2533,8 +2533,8 @@
     "entry_name": "Valley of the Eagle",
     "rank": 3,
     "last_rank": 3,
-    "total": 858,
-    "event_total": 21
+    "total": 861,
+    "event_total": 24
    },
    {
     "entry": 422906,
@@ -2542,8 +2542,8 @@
     "entry_name": "Bobby Thomas Head",
     "rank": 4,
     "last_rank": 4,
-    "total": 856,
-    "event_total": 26
+    "total": 855,
+    "event_total": 25
    },
    {
     "entry": 592236,
@@ -2551,8 +2551,8 @@
     "entry_name": "Rak-Sakyiwillbegood",
     "rank": 5,
     "last_rank": 5,
-    "total": 818,
-    "event_total": 21
+    "total": 817,
+    "event_total": 20
    },
    {
     "entry": 467107,
@@ -2569,26 +2569,26 @@
     "entry_name": "Sean is rubbish",
     "rank": 7,
     "last_rank": 7,
-    "total": 800,
-    "event_total": 17
-   },
-   {
-    "entry": 8560172,
-    "player_name": "Sam Thrower",
-    "entry_name": "Stubbed Tonali",
-    "rank": 8,
-    "last_rank": 8,
-    "total": 782,
-    "event_total": 34
+    "total": 799,
+    "event_total": 16
    },
    {
     "entry": 1920699,
     "player_name": "Alex Green",
     "entry_name": "Tinker Winker",
-    "rank": 9,
+    "rank": 8,
     "last_rank": 11,
-    "total": 782,
-    "event_total": 42
+    "total": 784,
+    "event_total": 44
+   },
+   {
+    "entry": 8560172,
+    "player_name": "Sam Thrower",
+    "entry_name": "Stubbed Tonali",
+    "rank": 9,
+    "last_rank": 8,
+    "total": 781,
+    "event_total": 33
    },
    {
     "entry": 1218410,
@@ -2605,8 +2605,8 @@
     "entry_name": "Clapx6 Fish",
     "rank": 11,
     "last_rank": 10,
-    "total": 762,
-    "event_total": 18
+    "total": 761,
+    "event_total": 17
    },
    {
     "entry": 3692278,
@@ -2623,8 +2623,8 @@
     "entry_name": "Hato Trick",
     "rank": 13,
     "last_rank": 14,
-    "total": 742,
-    "event_total": 49
+    "total": 744,
+    "event_total": 51
    },
    {
     "entry": 1934269,
@@ -2641,8 +2641,8 @@
     "entry_name": "Funny name",
     "rank": 15,
     "last_rank": 16,
-    "total": 711,
-    "event_total": 37
+    "total": 710,
+    "event_total": 36
    },
    {
     "entry": 3138956,
@@ -2668,8 +2668,8 @@
     "entry_name": "Red Djed Redemption",
     "rank": 18,
     "last_rank": 22,
-    "total": 688,
-    "event_total": 51
+    "total": 687,
+    "event_total": 50
    },
    {
     "entry": 6848931,
@@ -12590,10 +12590,10 @@
    "109": [
     0,
     0,
-    8,
+    7,
     1,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -12692,7 +12692,7 @@
     3,
     1,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -12945,7 +12945,7 @@
     6,
     1,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -12978,7 +12978,7 @@
     3,
     1,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -13085,10 +13085,10 @@
    "504": [
     0,
     0,
-    6,
+    9,
     1,
     0,
-    81,
+    90,
     0,
     0,
     0
@@ -13128,11 +13128,11 @@
    "592236": 5,
    "467107": 6,
    "3686348": 7,
-   "8560172": 8,
    "1920699": 8,
+   "8560172": 9,
    "1218410": 10,
    "4323427": 11,
-   "3692278": 12,
+   "3692278": 11,
    "2283156": 13,
    "1934269": 14,
    "308209": 15,
@@ -13152,8 +13152,8 @@
    "592236": "silver",
    "467107": "silver",
    "3686348": "silver",
-   "8560172": "silver",
    "1920699": "silver",
+   "8560172": null,
    "1218410": null,
    "4323427": null,
    "3692278": null,
@@ -13169,7 +13169,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-05T19:10:02Z",
+ "updated": "2026-12-05T19:20:12Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -16662,8 +16662,10 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T19:10:02Z",
-  "issues": [],
+  "ts": "2026-12-05T19:20:12Z",
+  "issues": [
+   "desk written from older totals (10 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...ither Ade nor Tom Jeffries has these ·  1 pts       Rog..."
