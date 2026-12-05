@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "key": "d14:sold:154:0:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Nihal, Cherag, Ahmad and Naishadh sold Palmer this week. Palmer sets one up",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 4 managers",
+   "score": 80,
+   "who": [
+    363548,
+    573491,
+    1457736,
+    3219276
+   ],
+   "ts": "2026-12-05T14:23:46Z",
+   "gw": 14,
+   "img": "share/live/gw14-p154-c95b0eabd0.png"
+  },
+  {
+   "key": "l14:ret:154:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Palmer sets one up. Only Edd and Raushan own him",
+   "body": "That's the beauty of a differential.",
+   "stat": "2 of 29 own him",
+   "score": 75,
+   "who": [
+    1378937,
+    3359227
+   ],
+   "ts": "2026-12-05T14:23:46Z",
+   "gw": 14
+  },
+  {
    "key": "z14:383423:tin",
    "kind": "live",
    "tag": "Table",
@@ -2372,36 +2405,6 @@
    ],
    "ts": "2026-11-22T18:03:54Z",
    "gw": 11
-  },
-  {
-   "key": "l11:shuffle:2026-11-22T17",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Table shuffle",
-   "body": "Up: Hishaan 10th. Down: Bhavik 11th, Ahmad 12th.",
-   "stat": "3 on the move",
-   "score": 30,
-   "who": [
-    363548,
-    3506595,
-    4125292
-   ],
-   "ts": "2026-11-22T17:52:42Z",
-   "gw": 11
-  },
-  {
-   "key": "l11:ret:366:1:0",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Wirtz scores. Only Sasha owns him",
-   "body": "A differential return: nobody else gets these points.",
-   "stat": "1 of 29 own him",
-   "score": 30,
-   "who": [
-    5706920
-   ],
-   "ts": "2026-11-22T16:55:39Z",
-   "gw": 11
   }
  ],
  "seen": [
@@ -2704,7 +2707,9 @@
   "d14:onpitch:362",
   "z14:3552160:tin",
   "z14:383423:tin",
-  "l14:shuffle:2026-12-05T13"
+  "l14:shuffle:2026-12-05T13",
+  "d14:sold:154:0:1",
+  "l14:ret:154:0:1"
  ],
  "done": [
   "deadline:10",
@@ -2948,7 +2953,7 @@
     3,
     1,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -3121,7 +3126,7 @@
    "579": [
     0,
     0,
-    3,
+    2,
     0,
     0,
     82,
@@ -3308,10 +3313,10 @@
    "356": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -3341,10 +3346,10 @@
    "362": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -3399,7 +3404,7 @@
     2,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -3407,10 +3412,10 @@
    "369": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    7,
     0,
     0,
     0
@@ -3604,8 +3609,8 @@
    ],
    "154": [
     0,
-    0,
-    2,
+    1,
+    5,
     1,
     0,
     82,
@@ -3889,7 +3894,7 @@
     0
    ],
    "_hits": {
-    "3219276": -2
+    "3219276": -5
    },
    "_bench": {
     "6341709": 0
@@ -3909,8 +3914,8 @@
    "4841175": 11,
    "363548": 12,
    "962024": 13,
+   "4922092": 13,
    "7273369": 13,
-   "4922092": 15,
    "5873092": 16,
    "75187": 17,
    "6619523": 18,
@@ -3940,8 +3945,8 @@
    "4841175": null,
    "363548": null,
    "962024": null,
-   "7273369": null,
    "4922092": null,
+   "7273369": null,
    "5873092": null,
    "75187": null,
    "6619523": null,
@@ -3958,7 +3963,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T14:13:45Z",
+ "updated": "2026-12-05T14:23:46Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7289,7 +7294,7 @@
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost stuns the chasers. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16-point captain haul. Sid's 67 keeps Choke City within touching distance, though there's no choke yet. Hishaan's 81 Bench Boost was the standout, climbing from 10th to 7th. Tonna's Bench Boost 70 has him up to 4th. Haaland remains the league's favourite armband, backed by 17 managers again, and the chasers have ground to make up before the next deadline.",
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost shakes things up. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16 captain haul. Sid's 67 keeps Choke City within touching distance, though the lead hasn't been blown yet. Tonna's Bench Boost 70 has him up to 4th, and Hishaan's 81 was the standout, climbing from 10th to 7th. Haaland remains the league's favourite armband, backed by 17 managers again. The chasers have ground to make up before the next deadline."
   ],
-  "ts": "2026-12-05T13:53:45Z",
+  "ts": "2026-12-05T14:23:46Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7432,16 +7437,124 @@
     "plots": 11
    },
    "14": {
-    "in": 321930,
-    "out": 60674,
-    "calls": 22,
-    "refreshes": 5,
-    "desks": 6,
-    "desk_in": 130861,
-    "desk_out": 44104
+    "in": 382261,
+    "out": 69036,
+    "calls": 26,
+    "refreshes": 6,
+    "desks": 7,
+    "desk_in": 153043,
+    "desk_out": 48978
    }
   },
   "desks": [
+   {
+    "headline": "Palmer's assist strikes as 4 sellers watch",
+    "text": "**Palmer** has assisted in CHE v LIV and is on **5 points**, but only Edd and Raushan own him. Nihal, Cherag, Ahmad and Naishadh sold him this week, and that could sting if CHE keep scoring. **Haaland** is still to play, so the top spot is still open.",
+    "you": {
+     "1092588": "Gomez is yours alone still to come, the one player nobody else here starts, which could settle top spot.",
+     "3323262": "Hill, Hall and Gibbs-White are yours alone to come, and one of them could help you close on Ayodele.",
+     "5489583": "Bhavik sits just above you, with 10 players still to come giving you time to chase.",
+     "4841175": "Barnes, your armband, is still to play, a chance to climb on Omar.",
+     "6341709": "Your Bench Boost is live, so bench players still to come could help you catch Isaiah.",
+     "1457736": "Calvert-Lewin, your armband, is still to play, so he could be the one to narrow things.",
+     "1474501": "Donnarumma, yours alone among those still to come, is the player to watch.",
+     "383423": "You dropped into the Tin Pot spots, but Madueke, yours alone, could lift you clear.",
+     "3375627": "Schade, yours alone to come, could be the one to drag you out of the Tin Pot spots.",
+     "3591460": "Ajer and Ayari are yours alone to come, a chance to climb out of the Tin Pot spots.",
+     "573491": "Sid is just above you, with your Silva armband still to play.",
+     "7471754": "Thomas is yours alone to come, and he could help you hold off Cherag below.",
+     "3219276": "Jacquet is on the pitch after you benched him, a costly call with Nanik level beside you.",
+     "1541394": "Level with Cherag, one goal could split you, with Calvert-Lewin still to play for you both.",
+     "3506595": "Suzuki is yours alone to come, and he could lift you up the table.",
+     "1378937": "Palmer has just assisted, and only you and Raushan own him.",
+     "4125292": "Benching Jacquet was a costly call, since he is now on the pitch.",
+     "363548": "N.Jackson, your armband, is still to play, a shot at closing on Maanav above you.",
+     "4922092": "You slipped down the table earlier today, and Simon is level beside you.",
+     "7273369": "Your Wildcard has been a force so far, and Calvert-Lewin is still to come.",
+     "5873092": "Pedro Porro is yours alone to come, a player nobody else here starts.",
+     "75187": "N.Jackson's return could settle your fight with Lavesh, who sits just below you.",
+     "6619523": "You dipped earlier today, but Calvert-Lewin, your armband, could help you climb back.",
+     "3359227": "Palmer's assist is yours to celebrate, with Pau still to come alone for you.",
+     "5028423": "Alysson's match, AVL v CRY, is still to kick off and could tip the fight with Tomisin."
+    },
+    "ts": "2026-12-05T14:23:46Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:3-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "1092588": 1,
+     "3323262": 2,
+     "573491": 3,
+     "7471754": 4,
+     "1541394": 5,
+     "3219276": 5,
+     "3506595": 7,
+     "1378937": 8,
+     "4125292": 9,
+     "5489583": 10,
+     "4841175": 11,
+     "363548": 12,
+     "962024": 13,
+     "4922092": 13,
+     "7273369": 13,
+     "5873092": 16,
+     "75187": 17,
+     "6619523": 18,
+     "3359227": 19,
+     "6341709": 20,
+     "5028423": 20,
+     "1457736": 22,
+     "1474501": 23,
+     "3552160": 24,
+     "383423": 25,
+     "3375627": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 839,
+     "3323262": 832,
+     "573491": 829,
+     "7471754": 824,
+     "1541394": 813,
+     "3219276": 813,
+     "3506595": 801,
+     "1378937": 792,
+     "4125292": 787,
+     "5489583": 782,
+     "4841175": 780,
+     "363548": 769,
+     "962024": 762,
+     "4922092": 762,
+     "7273369": 762,
+     "5873092": 754,
+     "75187": 749,
+     "6619523": 746,
+     "3359227": 745,
+     "6341709": 738,
+     "5028423": 738,
+     "1457736": 727,
+     "1474501": 721,
+     "3552160": 714,
+     "383423": 711,
+     "3375627": 704,
+     "8316989": 654,
+     "3591460": 644,
+     "5706920": 583
+    },
+    "ga": {
+     "154": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-05T13:33:46Z",
+    "next": {
+     "ko": "2026-12-05T15:00:00Z",
+     "match": "AVL v CRY"
+    }
+   },
    {
     "headline": "Haaland's armband still to come, top spot wide open",
     "text": "**Haaland, captained by 10 managers, is still to play for both Ayodele and Sid**, so the top spot is wide open. Ayodele leads, but Sid has Hill, Hall and Gibbs-White to come alone, while Ayodele has **Gomez alone** to come, and one goal could settle it.",
@@ -7780,7 +7893,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-05T14:03:46Z",
+  "desk_last_ok": "2026-12-05T14:23:46Z",
   "plots": [
    {
     "id": "underdog:573491",
@@ -10214,7 +10327,7 @@
     ]
    },
    "14": {
-    "checked": 202,
+    "checked": 226,
     "failed": 21,
     "why": [
      "you:1092588: true: Ayodele has 10 players still to play, not one",
@@ -10231,8 +10344,7 @@
      "you:75187: true: 17th to 15th isn't a real move (it was 17th to 17th)"
     ]
    }
-  },
-  "_replaced_ts": "2026-12-05T13:33:46Z"
+  }
  },
  "league": {
   "gw": 14,
@@ -10271,8 +10383,8 @@
     "entry_name": "Tonnatus",
     "rank": 4,
     "last_rank": 4,
-    "total": 825,
-    "event_total": 4
+    "total": 824,
+    "event_total": 3
    },
    {
     "entry": 1541394,
@@ -10298,8 +10410,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 7,
     "last_rank": 7,
-    "total": 802,
-    "event_total": 6
+    "total": 801,
+    "event_total": 5
    },
    {
     "entry": 1378937,
@@ -10307,8 +10419,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 8,
     "last_rank": 8,
-    "total": 790,
-    "event_total": 6
+    "total": 792,
+    "event_total": 8
    },
    {
     "entry": 4125292,
@@ -10356,22 +10468,22 @@
     "event_total": 5
    },
    {
-    "entry": 7273369,
-    "player_name": "Will Zahn",
-    "entry_name": "eyezil",
-    "rank": 14,
-    "last_rank": 14,
-    "total": 762,
-    "event_total": 4
-   },
-   {
     "entry": 4922092,
     "player_name": "Ravi Mahtani",
     "entry_name": "Ravi's Team",
-    "rank": 15,
+    "rank": 13,
     "last_rank": 13,
-    "total": 761,
-    "event_total": 2
+    "total": 762,
+    "event_total": 3
+   },
+   {
+    "entry": 7273369,
+    "player_name": "Will Zahn",
+    "entry_name": "eyezil",
+    "rank": 15,
+    "last_rank": 14,
+    "total": 762,
+    "event_total": 4
    },
    {
     "entry": 5873092,
@@ -10379,8 +10491,8 @@
     "entry_name": "The Bench",
     "rank": 16,
     "last_rank": 16,
-    "total": 755,
-    "event_total": 7
+    "total": 754,
+    "event_total": 6
    },
    {
     "entry": 75187,
@@ -10406,8 +10518,8 @@
     "entry_name": "Raus' XV",
     "rank": 19,
     "last_rank": 19,
-    "total": 742,
-    "event_total": 4
+    "total": 745,
+    "event_total": 7
    },
    {
     "entry": 6341709,
@@ -10496,8 +10608,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 584,
-    "event_total": 7
+    "total": 583,
+    "event_total": 6
    }
   ]
  },
@@ -18737,8 +18849,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Jacquet"
      },
      {
@@ -19405,9 +19517,12 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T14:13:45Z",
+  "ts": "2026-12-05T14:23:46Z",
   "issues": [],
-  "page": []
+  "page": [],
+  "wording": [
+   "wording (1 points): ...Neither Ahmad nor Simon has these ·  1 pts       Isa..."
+  ]
  },
  "pwatch": {
   "seen": {
@@ -21197,7 +21312,13 @@
  ],
  "moment_imgs": {
   "gw": 14,
-  "files": {}
+  "files": {
+   "p154": {
+    "key": "d14:sold:154:0:1",
+    "sig": "c95b0eabd0",
+    "file": "share/live/gw14-p154-c95b0eabd0.png"
+   }
+  }
  },
  "next_deadline": "2026-12-12T13:30:00Z",
  "league_card": {

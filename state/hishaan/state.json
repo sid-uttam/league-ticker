@@ -3107,8 +3107,8 @@
     "entry_name": "Magic Mikel",
     "rank": 10,
     "last_rank": 12,
-    "total": 794,
-    "event_total": 6
+    "total": 797,
+    "event_total": 9
    },
    {
     "entry": 5474293,
@@ -3179,14 +3179,23 @@
     "entry_name": "Ravi's Team",
     "rank": 18,
     "last_rank": 18,
-    "total": 761,
-    "event_total": 2
+    "total": 762,
+    "event_total": 3
+   },
+   {
+    "entry": 865376,
+    "player_name": "Lakshay Vachani",
+    "entry_name": "Net Six and Chill",
+    "rank": 19,
+    "last_rank": 21,
+    "total": 754,
+    "event_total": 5
    },
    {
     "entry": 7043406,
     "player_name": "Rajiv Chainani",
     "entry_name": "Rajiv's Team",
-    "rank": 19,
+    "rank": 20,
     "last_rank": 19,
     "total": 753,
     "event_total": 2
@@ -3195,19 +3204,10 @@
     "entry": 6892917,
     "player_name": "Poonam Mahtani",
     "entry_name": "Fifteen Fighters",
-    "rank": 20,
+    "rank": 21,
     "last_rank": 20,
     "total": 751,
     "event_total": 0
-   },
-   {
-    "entry": 865376,
-    "player_name": "Lakshay Vachani",
-    "entry_name": "Net Six and Chill",
-    "rank": 21,
-    "last_rank": 21,
-    "total": 751,
-    "event_total": 2
    },
    {
     "entry": 6279027,
@@ -13051,7 +13051,7 @@
     3,
     1,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -13381,7 +13381,7 @@
     3,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -13392,7 +13392,7 @@
     1,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -13414,7 +13414,7 @@
     1,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -13466,10 +13466,10 @@
    "369": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    7,
     0,
     0,
     0
@@ -13480,7 +13480,7 @@
     2,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -13982,9 +13982,9 @@
    "3350483": 16,
    "2465483": 17,
    "4922092": 18,
+   "865376": 19,
    "7043406": 20,
    "6892917": 21,
-   "865376": 19,
    "6279027": 22,
    "3314780": 23,
    "6051923": 24,
@@ -14010,9 +14010,9 @@
    "3350483": null,
    "2465483": null,
    "4922092": null,
+   "865376": null,
    "7043406": null,
    "6892917": null,
-   "865376": null,
    "6279027": "tinpot",
    "3314780": "tinpot",
    "6051923": "tinpot",
@@ -14020,7 +14020,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-05T14:15:09Z",
+ "updated": "2026-12-05T14:27:36Z",
  "ai": {
   "briefings": {
    "735721": "You're 2nd, 17 behind Matt, after a 57-point week. Your bench cost nothing and your Haaland captaincy paid off, so keep pushing for the top.",
@@ -14094,16 +14094,123 @@
     "plots": 8
    },
    "14": {
-    "in": 311656,
-    "out": 53735,
-    "calls": 22,
+    "in": 325191,
+    "out": 56795,
+    "calls": 24,
     "refreshes": 5,
-    "desks": 6,
-    "desk_in": 130231,
-    "desk_out": 43780
+    "desks": 7,
+    "desk_in": 143766,
+    "desk_out": 46840
    }
   },
   "desks": [
+   {
+    "headline": "Palmer's assist stings sellers as Chelsea lead Liverpool 3-0",
+    "text": "Palmer's assist is stinging at CHE v LIV, where Chelsea are 3-0 up and Barcola has been sent off. Marcel and Lakshay own him and bank **5 points**, while 8 managers who sold him are left stewing. Wirtz, Nikhil's captain, has **2 points** so far.",
+    "you": {
+     "3029346": "**Haaland** is your armband and still to play, while Deepak is right behind you with 9 players to come.",
+     "3314780": "Lammens and Guéhi are yours alone among players still to come.",
+     "6051923": "Ravi Bhojwani is just ahead of you in the Tin Pot scrap.",
+     "6159011": "Your armband Haaland is still to play, and Bella is right behind you in the Tin Pot scrap.",
+     "6476662": "Petrović is yours alone among players still to come.",
+     "735721": "Only you own Mykolenko and Ndiaye among the players still to come, and they could settle your top spot.",
+     "1655993": "Evanilson, your differential captain, is still to play when BOU v HUL kicks off.",
+     "2321301": "Your solo **Wirtz armband** is already on 4 points.",
+     "3344797": "Calvert-Lewin, your armband, is still to play, and he could lift you past Nikhil.",
+     "1036311": "Rohan is just ahead, and Calvert-Lewin, your armband, is still to play.",
+     "2687116": "Bogle and Okafor are yours alone among the players still to come, on your Free Hit.",
+     "1921902": "Your Wildcard is live, and Scott is yours alone among the players still to come.",
+     "3506595": "Rudoni and Gvardiol are still to come for you, with Ravin the rival you chase.",
+     "75778": "Palmer's assist is worth 5 points, and only you and Lakshay own him.",
+     "5474293": "Marcel passed you today, and Horníček is still to come on your Free Hit.",
+     "4487775": "Trafford is still to come for you, and you have passed Vanessa today.",
+     "5682768": "Prem has gone past you today, and your Haaland armband is still to play.",
+     "2934546": "You dropped down today before climbing back, and your Haaland armband is still to play.",
+     "3072827": "You slipped down today before climbing back, and Evanilson is still to play for you.",
+     "3350483": "You climbed higher today before slipping back, and your Free Hit has 11 players still to play.",
+     "7043406": "Lakshay has passed you today, and Barnes, your armband, is still to play.",
+     "6892917": "Alysson is yours alone among the players still to come, on your Free Hit.",
+     "6279027": "Neto, the player you sold, has set one up for 6 points.",
+     "2465483": "Aashiv is still just ahead of you, and your solo **Isak armband** is already banking 4 points.",
+     "4922092": "Barnes, your differential captain, is still to play, with only 3 managers sharing him.",
+     "865376": "You have already passed Rajiv and Poonam today, with Palmer's assist worth **5 points** for you."
+    },
+    "ts": "2026-12-05T14:27:36Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:3-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "1655993": 3,
+     "2321301": 4,
+     "3344797": 5,
+     "1036311": 6,
+     "2687116": 7,
+     "1921902": 8,
+     "3506595": 9,
+     "75778": 10,
+     "5474293": 11,
+     "4487775": 12,
+     "5682768": 13,
+     "2934546": 14,
+     "3072827": 14,
+     "3350483": 16,
+     "2465483": 17,
+     "4922092": 18,
+     "865376": 19,
+     "7043406": 20,
+     "6892917": 21,
+     "6279027": 22,
+     "3314780": 23,
+     "6051923": 24,
+     "6159011": 25,
+     "6476662": 26
+    },
+    "totals": {
+     "3029346": 876,
+     "735721": 859,
+     "1655993": 840,
+     "2321301": 836,
+     "3344797": 828,
+     "1036311": 824,
+     "2687116": 819,
+     "1921902": 811,
+     "3506595": 801,
+     "75778": 797,
+     "5474293": 793,
+     "4487775": 791,
+     "5682768": 790,
+     "2934546": 784,
+     "3072827": 784,
+     "3350483": 780,
+     "2465483": 777,
+     "4922092": 762,
+     "865376": 754,
+     "7043406": 753,
+     "6892917": 751,
+     "6279027": 746,
+     "3314780": 737,
+     "6051923": 735,
+     "6159011": 729,
+     "6476662": 727
+    },
+    "ga": {
+     "154": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      1
+     ]
+    },
+    "you_full_ts": "2026-12-05T13:57:33Z",
+    "next": {
+     "ko": "2026-12-05T15:00:00Z",
+     "match": "AVL v CRY"
+    }
+   },
    {
     "headline": "Palmer assist stings 8 sellers as Marcel and Lakshay smile",
     "text": "Palmer has assisted, stinging the **8 managers who sold him this week**, while Marcel and Lakshay own him and bank 5 points. Nikhil's solo **Wirtz armband** is already on 4 points at CHE v LIV, which is 2-0, so the last Gold spot is still open.",
@@ -14517,101 +14624,6 @@
      "ko": "2026-12-05T15:00:00Z",
      "match": "AVL v CRY"
     }
-   },
-   {
-    "headline": "Matt leads, with Deepak closing and Haaland still to play",
-    "text": "**Matt leads** the table, with Deepak closing and Haaland still to play for both of them, captained by 8 managers. Matt's Justin and Gabriel are still to come, while Deepak's **Mykolenko and Ndiaye** could swing it if they haul.",
-    "you": {
-     "3029346": "Your armband Haaland is still to play, so the top spot is still live.",
-     "735721": "Mykolenko and Ndiaye are yours alone among the players still to come.",
-     "1655993": "Nikhil is right behind you, with your Evanilson armband still to play.",
-     "2321301": "Your rogue Wirtz armband is already on 2 points, with Sunny just ahead.",
-     "3344797": "Nikhil is ahead of you, with your Calvert-Lewin armband still to play.",
-     "1036311": "Calvert-Lewin, your armband, is still to play, with Rohan ahead of you.",
-     "2687116": "Your Free Hit has Bogle and Okafor, both still to play, with no one on the pitch yet.",
-     "3506595": "Ravin sits just ahead of you, with Rudoni and Gvardiol still to come.",
-     "5474293": "Marcel is right behind you, with Horníček still to come in your Free Hit.",
-     "75778": "You dropped down the table today before climbing back, with Calvert-Lewin still to play.",
-     "5682768": "You had risen higher earlier today, with Haaland, your captain, still to play.",
-     "4487775": "Vanessa sits just ahead, with Trafford still to come for you.",
-     "3072827": "Aashiv is right behind you, with Van Hecke still to come.",
-     "2934546": "You dipped down the table today before climbing back, with Haaland still to play.",
-     "2465483": "Your rogue Isak armband is already on the pitch, with Gomez yours alone to come.",
-     "4922092": "Barnes is your armband, a pick only 3 managers share, still to play.",
-     "7043406": "Poonam is right behind you, with Barnes, your armband, still to play.",
-     "865376": "Rayan is yours alone among the players still to come, with Poonam just ahead.",
-     "6279027": "White is yours alone among the players still to come, keeping you in the fight.",
-     "3314780": "Lammens and Guéhi are yours alone among the players still to come.",
-     "6051923": "Ravi Bhojwani is just ahead of you, with Haaland, your armband, still to play.",
-     "6159011": "Haaland, your armband, is still to play while Bella chases.",
-     "6476662": "Petrović is yours alone among the players still to come, with Vinesh just ahead."
-    },
-    "ts": "2026-12-05T12:37:23Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:0-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "ranks": {
-     "3029346": 1,
-     "735721": 2,
-     "1655993": 3,
-     "2321301": 4,
-     "3344797": 5,
-     "1036311": 6,
-     "2687116": 7,
-     "1921902": 8,
-     "3506595": 9,
-     "5474293": 10,
-     "75778": 11,
-     "5682768": 12,
-     "4487775": 13,
-     "3072827": 14,
-     "2934546": 15,
-     "3350483": 15,
-     "2465483": 17,
-     "4922092": 18,
-     "7043406": 19,
-     "6892917": 20,
-     "865376": 21,
-     "6279027": 22,
-     "3314780": 23,
-     "6051923": 24,
-     "6159011": 25,
-     "6476662": 26
-    },
-    "totals": {
-     "3029346": 874,
-     "735721": 857,
-     "1655993": 838,
-     "2321301": 836,
-     "3344797": 827,
-     "1036311": 823,
-     "2687116": 819,
-     "1921902": 811,
-     "3506595": 799,
-     "5474293": 792,
-     "75778": 791,
-     "5682768": 790,
-     "4487775": 787,
-     "3072827": 783,
-     "2934546": 780,
-     "3350483": 780,
-     "2465483": 773,
-     "4922092": 760,
-     "7043406": 752,
-     "6892917": 751,
-     "865376": 750,
-     "6279027": 744,
-     "3314780": 737,
-     "6051923": 733,
-     "6159011": 728,
-     "6476662": 726
-    },
-    "ga": {},
-    "you_full_ts": "2026-12-05T12:37:23Z",
-    "next": {
-     "ko": "2026-12-05T15:00:00Z",
-     "match": "AVL v CRY"
-    }
    }
   ],
   "desk_day": {
@@ -14645,7 +14657,7 @@
     "6476662": 26
    }
   },
-  "desk_last_ok": "2026-12-05T14:15:09Z",
+  "desk_last_ok": "2026-12-05T14:27:36Z",
   "plots": [
    {
     "id": "title",
@@ -16916,7 +16928,7 @@
     ]
    },
    "14": {
-    "checked": 164,
+    "checked": 172,
     "failed": 24,
     "why": [
      "you:1921902: true: Ravin has 10 players still to play, not one",
@@ -17831,8 +17843,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Ngumoha"
      }
     ]
@@ -18430,11 +18442,12 @@
   "ts": "2026-12-05T11:39:09Z"
  },
  "checks": {
-  "ts": "2026-12-05T14:15:09Z",
+  "ts": "2026-12-05T14:27:36Z",
   "issues": [],
   "page": [],
   "wording": [
-   "wording (1 points): ...Neither Deepak nor Nikhil has these ·  1 pts       Wir..."
+   "wording (1 points): ...Neither Deepak nor Nikhil has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Inesh nor Lakshay has these ·  1 pts       Isa..."
   ]
  },
  "pwatch": {

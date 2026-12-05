@@ -2551,8 +2551,8 @@
     "entry_name": "Charli xGx",
     "rank": 5,
     "last_rank": 6,
-    "total": 803,
-    "event_total": 11
+    "total": 800,
+    "event_total": 8
    },
    {
     "entry": 592236,
@@ -2596,8 +2596,8 @@
     "entry_name": "Clapx6 Fish",
     "rank": 10,
     "last_rank": 10,
-    "total": 746,
-    "event_total": 2
+    "total": 749,
+    "event_total": 5
    },
    {
     "entry": 1920699,
@@ -2641,8 +2641,8 @@
     "entry_name": "Day Dream Baleba",
     "rank": 15,
     "last_rank": 15,
-    "total": 688,
-    "event_total": 4
+    "total": 691,
+    "event_total": 7
    },
    {
     "entry": 308209,
@@ -2668,8 +2668,8 @@
     "entry_name": "21incoming XI",
     "rank": 18,
     "last_rank": 19,
-    "total": 668,
-    "event_total": 10
+    "total": 667,
+    "event_total": 9
    },
    {
     "entry": 6848931,
@@ -2695,8 +2695,8 @@
     "entry_name": "Unique Team Name IV",
     "rank": 21,
     "last_rank": 21,
-    "total": 648,
-    "event_total": 4
+    "total": 647,
+    "event_total": 3
    },
    {
     "entry": 3904109,
@@ -10314,6 +10314,53 @@
  ],
  "stories": [
   {
+   "key": "d14:sold:154:0:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Fraser, Andrew, Hector and Henry sold Palmer this week. Palmer sets one up",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 4 managers",
+   "score": 80,
+   "who": [
+    422906,
+    592236,
+    1697954,
+    2283156
+   ],
+   "ts": "2026-12-05T14:24:43Z",
+   "gw": 14
+  },
+  {
+   "key": "d14:regret:170:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Andrew benched Emegha. Emegha scores",
+   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
+   "stat": "Benched by 1 manager",
+   "score": 76,
+   "who": [
+    422906
+   ],
+   "ts": "2026-12-05T14:24:43Z",
+   "gw": 14,
+   "img": "share/live/gw14-p170-5e18793884.png"
+  },
+  {
+   "key": "d14:regret:154:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Alex Green benched Palmer. Palmer sets one up",
+   "body": "Right player, wrong side of the line.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    1920699
+   ],
+   "ts": "2026-12-05T14:24:43Z",
+   "gw": 14,
+   "img": "share/live/gw14-p154-c6c4232854.png"
+  },
+  {
    "key": "l14:red:627",
    "kind": "live",
    "tag": "Live",
@@ -11547,7 +11594,10 @@
   "d14:hit:422906",
   "d14:bandwagon:453",
   "d14:onpitch:362",
-  "l14:red:627"
+  "l14:red:627",
+  "d14:sold:154:0:1",
+  "d14:regret:170:1:0",
+  "d14:regret:154:0:1"
  ],
  "done": [
   "deadline:12",
@@ -11741,7 +11791,7 @@
     3,
     1,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -11914,7 +11964,7 @@
    "579": [
     0,
     0,
-    3,
+    2,
     0,
     0,
     82,
@@ -12090,10 +12140,10 @@
    "350": [
     0,
     0,
-    6,
+    3,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -12101,10 +12151,10 @@
    "356": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -12123,10 +12173,10 @@
    "362": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -12181,7 +12231,7 @@
     2,
     0,
     0,
-    82,
+    90,
     0,
     0,
     0
@@ -12324,15 +12374,15 @@
     1,
     0,
     0,
-    9,
+    17,
     0,
     0,
     0
    ],
    "154": [
     0,
-    0,
-    2,
+    1,
+    5,
     1,
     0,
     82,
@@ -12374,12 +12424,12 @@
     0
    ],
    "170": [
-    0,
-    0,
     1,
     0,
+    4,
     0,
-    21,
+    0,
+    29,
     0,
     0,
     0
@@ -12660,7 +12710,7 @@
     0
    ],
    "_hits": {
-    "422906": -2
+    "422906": -5
    },
    "_bench": {}
   },
@@ -12713,7 +12763,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-05T14:14:08Z",
+ "updated": "2026-12-05T14:24:43Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -12740,7 +12790,7 @@
    "467107": "You climbed to 6th on 792 with a 66-point week, the best of the week for your rank. Wirtz is the player to watch in your squad."
   },
   "key": "14:live",
-  "ts": "2026-12-05T13:54:21Z",
+  "ts": "2026-12-05T14:24:43Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -12763,13 +12813,13 @@
     "plots": 7
    },
    "14": {
-    "in": 214507,
-    "out": 35058,
-    "calls": 18,
-    "refreshes": 4,
-    "desks": 5,
-    "desk_in": 84337,
-    "desk_out": 27801
+    "in": 267796,
+    "out": 41065,
+    "calls": 22,
+    "refreshes": 5,
+    "desks": 6,
+    "desk_in": 103781,
+    "desk_out": 32545
    }
   },
   "verdict_tries": {
@@ -12782,6 +12832,95 @@
    "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "Palmer's assist stings the 4 managers who sold him",
+    "text": "**Palmer** has just set up a goal for Chelsea against Liverpool, and Joe and Scott, who started him, are cheering. Fraser, Andrew, Hector and Henry all **sold him this week**, and that sting will hurt, while Alex Green's bench decision looks worse. Chelsea are cruising, so **Palmer's haul** could still grow.",
+    "you": {
+     "4933906": "Jacquet is on the pitch, and 2 managers benched him for it. Your Haaland armband is still to play.",
+     "1697954": "Level with Jack, your Free Hit and B.Fernandes armband are both still to come.",
+     "1322362": "Back level with Fraser after a wobble earlier today, and your Tavernier armband is still to play.",
+     "1920699": "Wirtz, your armband, is already worth 4 points as Chelsea lead Liverpool.",
+     "3692278": "Alex Green is just above you, with one of your players already in play.",
+     "422906": "Benching Emegha stings, as he has scored and sits on your bench unless an autosub rescues those points.",
+     "467107": "Passing Hector today is your headline, with 3 of your players already in action.",
+     "592236": "James has passed you today, and Barcola's red card dented your starting line-up.",
+     "2283156": "Scott is right behind you, and Okafor, yours alone, is still to come.",
+     "3138956": "Henry is just ahead of you, and Mbeumo is your armband, so Manchester United v Coventry decides it.",
+     "308209": "Scott is ahead of you, and Bogle at Leeds is still to come for your side.",
+     "8678175": "You've climbed back after a dip earlier today, and your **Wirtz armband** is already worth 4 points.",
+     "6848931": "You slipped back after being higher earlier today, with Ajer yours alone still to come.",
+     "3853476": "You have dipped and climbed back today, so **Evanilson's armband** at BOU v HUL still matters.",
+     "4015596": "You have slipped back today, but your **Isak armband** is already worth 4 points.",
+     "3904109": "**Davis and Muñoz** are yours alone still to play, so your week waits on them."
+    },
+    "ts": "2026-12-05T14:24:43Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:3-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "4933906": 1,
+     "1697954": 2,
+     "1322362": 2,
+     "422906": 4,
+     "467107": 5,
+     "592236": 6,
+     "3686348": 7,
+     "1218410": 8,
+     "8560172": 9,
+     "4323427": 10,
+     "1920699": 11,
+     "3692278": 12,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "308209": 16,
+     "7066228": 17,
+     "8678175": 18,
+     "6848931": 19,
+     "3853476": 20,
+     "4015596": 21,
+     "3904109": 22
+    },
+    "totals": {
+     "4933906": 855,
+     "1697954": 842,
+     "1322362": 842,
+     "422906": 833,
+     "467107": 800,
+     "592236": 797,
+     "3686348": 786,
+     "1218410": 752,
+     "8560172": 750,
+     "4323427": 749,
+     "1920699": 744,
+     "3692278": 733,
+     "1934269": 717,
+     "2283156": 693,
+     "3138956": 691,
+     "308209": 676,
+     "7066228": 670,
+     "8678175": 667,
+     "6848931": 660,
+     "3853476": 649,
+     "4015596": 647,
+     "3904109": 640
+    },
+    "ga": {
+     "154": [
+      0,
+      1
+     ],
+     "170": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T13:54:21Z",
+    "next": {
+     "ko": "2026-12-05T15:00:00Z",
+     "match": "AVL v CRY"
+    }
+   },
    {
     "headline": "Tom Preston leads, with Haaland still to play for him",
     "text": "**Tom Preston** leads, with Haaland still to play for him at Brentford against Manchester City. Fraser is level with Jack behind him, and **B.Fernandes** plus a Free Hit are Fraser's gamble still to come. Preston's lead could still change hands when BRE v MCI kicks off.",
@@ -13103,86 +13242,6 @@
      "ko": "2026-12-05T15:00:00Z",
      "match": "AVL v CRY"
     }
-   },
-   {
-    "headline": "If Evanilson blanks, James could pass Hector",
-    "text": "**If Evanilson blanks**, James could pass Hector, with Evanilson started by 9 managers and captained by Tom Jeffries. **Hector starts 5 ahead of James**, so one blank from Evanilson could be all it takes to shake things up.",
-    "you": {
-     "4933906": "If Gibbs-White and Muharemović both haul, you could stay top.",
-     "1697954": "If B.Fernandes and Hill both haul, you could climb from 2nd to 1st.",
-     "467107": "If Gibbs-White and Barry both haul, you could climb from 6th to 5th.",
-     "1920699": "If Gibbs-White and Silva both haul, you could climb from 11th to 8th.",
-     "3692278": "If Gibbs-White and Raya both haul, you could climb from 12th to 10th.",
-     "2283156": "If Okafor and Silva both haul, you could climb from 14th to 13th.",
-     "308209": "If Bogle hauls, you could climb from 16th to 15th.",
-     "6848931": "If Hill and Ajer both haul, you could climb from 18th to 17th.",
-     "8678175": "If Kinsky and Araujo both haul, you could climb from 18th to 17th.",
-     "3853476": "If Barry and Hall both haul, you could climb from 20th to 18th.",
-     "4015596": "If Rudoni and Tzolakis both haul, you could climb from 21st to 20th."
-    },
-    "lines": {
-     "l1": "Tom Preston starts 9 clear of Fraser. No single haul or blank changes who could finish top.",
-     "l2": "If Evanilson blanks, James could pass Hector. Tom Jeffries captains him.",
-     "l3": "If Gabriel hauls, Dan could pass Sam. Gabriel is started by 7 managers.",
-     "l4": "If Tavernier hauls, Tom South could pass Scott. Jack and Barnaby captain him.",
-     "l5": "Andrew starts 33 clear of Hector on the Gold line. No single haul or blank moves it.",
-     "l6": "If Araujo hauls, Ade could finish clear of Tin Pot spots and Cameron could drop in. A blank flips it."
-    },
-    "ts": "2026-12-05T11:35:09Z",
-    "gw": 14,
-    "moment": "preview",
-    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:n:0-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "plain": false,
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "592236": 5,
-     "467107": 6,
-     "3686348": 7,
-     "8560172": 8,
-     "1218410": 8,
-     "4323427": 10,
-     "1920699": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "7066228": 17,
-     "6848931": 18,
-     "8678175": 18,
-     "3853476": 20,
-     "4015596": 21,
-     "3904109": 22
-    },
-    "totals": {
-     "4933906": 851,
-     "1697954": 842,
-     "1322362": 837,
-     "422906": 830,
-     "592236": 797,
-     "467107": 792,
-     "3686348": 783,
-     "8560172": 748,
-     "1218410": 748,
-     "4323427": 744,
-     "1920699": 740,
-     "3692278": 731,
-     "1934269": 715,
-     "2283156": 693,
-     "3138956": 684,
-     "308209": 674,
-     "7066228": 667,
-     "6848931": 658,
-     "8678175": 658,
-     "3853476": 647,
-     "4015596": 644,
-     "3904109": 637
-    },
-    "ga": {},
-    "you_full_ts": "2026-12-05T11:35:09Z"
    }
   ],
   "desk_day": {
@@ -13212,7 +13271,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-05T13:54:21Z",
+  "desk_last_ok": "2026-12-05T14:24:43Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -14821,7 +14880,7 @@
     ]
    },
    "14": {
-    "checked": 100,
+    "checked": 118,
     "failed": 11,
     "why": [
      "you:1218410: true: Alex Whichelo is 2 ahead of Sam, not level",
@@ -14987,6 +15046,16 @@
     "key": "l14:red:627",
     "sig": "fb502a86ed",
     "file": "share/live/gw14-p627-fb502a86ed.png"
+   },
+   "p170": {
+    "key": "d14:regret:170:1:0",
+    "sig": "5e18793884",
+    "file": "share/live/gw14-p170-5e18793884.png"
+   },
+   "p154": {
+    "key": "d14:regret:154:0:1",
+    "sig": "c6c4232854",
+    "file": "share/live/gw14-p154-c6c4232854.png"
    }
   }
  },
@@ -15967,10 +16036,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T14:14:08Z",
-  "issues": [
-   "desk written from older totals (1 managers changed since)"
-  ],
+  "ts": "2026-12-05T14:24:43Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",
@@ -16134,8 +16201,8 @@
     "branch": "both",
     "status": {
      "state": "playing",
-     "label": "Playing · 3",
-     "pts": 3
+     "label": "Playing · 2",
+     "pts": 2
     }
    }
   ],
@@ -16377,8 +16444,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 3",
-      "pts": 3,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Araujo"
      }
     ]
