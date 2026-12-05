@@ -2946,7 +2946,7 @@
     1,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3122,7 +3122,7 @@
     0,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3309,7 +3309,7 @@
     1,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3342,7 +3342,7 @@
     1,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3364,7 +3364,7 @@
     1,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3397,7 +3397,7 @@
     1,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3430,7 +3430,7 @@
     2,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3606,7 +3606,7 @@
     0,
     0,
     0,
-    42,
+    45,
     0,
     0,
     0
@@ -3956,7 +3956,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T13:13:46Z",
+ "updated": "2026-12-05T13:23:46Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7430,13 +7430,13 @@
     "plots": 11
    },
    "14": {
-    "in": 211817,
-    "out": 37195,
-    "calls": 14,
+    "in": 226597,
+    "out": 41584,
+    "calls": 16,
     "refreshes": 4,
-    "desks": 3,
-    "desk_in": 58948,
-    "desk_out": 23797
+    "desks": 4,
+    "desk_in": 73728,
+    "desk_out": 28186
    }
   },
   "desks": [
@@ -10213,7 +10213,7 @@
     ]
    },
    "14": {
-    "checked": 128,
+    "checked": 139,
     "failed": 19,
     "why": [
      "you:5873092: true: Justin has 8 players still to play, not one",
@@ -10230,6 +10230,12 @@
      "you:5028423: true: 20th to 16th isn't a real move (it was 20th to 20th)"
     ]
    }
+  },
+  "desk_try": {
+   "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:1-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+   "ts": "2026-12-05T13:23:46Z",
+   "draft": "Haaland's armband decides top spot as Ayodele leads Sid | Haaland could settle the top spot, still to play for both Ayodele and Sid. **Ayodele leads with Gomez alone to come**, while Sid has Hill and Hall to come that Ayodele doesn't own. Rogers is on the pitch for CHE v LIV, a bench call **7 managers** may regret.",
+   "why": "fact-check: ['headline']"
   }
  },
  "league": {
@@ -19403,7 +19409,7 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T13:13:46Z",
+  "ts": "2026-12-05T13:23:46Z",
   "issues": [
    "desk written from older totals (2 managers changed since)"
   ],
