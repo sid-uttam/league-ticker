@@ -1,6 +1,57 @@
 {
  "stories": [
   {
+   "key": "l14:ret:411:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Haaland scores and most of the league cheers",
+   "body": "24 of 29 own him. 10 have him as captain.",
+   "stat": "24 of 29 own him",
+   "score": 53,
+   "who": [
+    75187,
+    363548,
+    383423,
+    573491,
+    962024,
+    1092588,
+    1378937,
+    1457736,
+    1474501,
+    1541394,
+    3219276,
+    3323262,
+    3375627,
+    3506595,
+    4125292,
+    4841175,
+    4922092,
+    5028423,
+    5489583,
+    5873092,
+    6341709,
+    7273369,
+    7471754,
+    8316989
+   ],
+   "ts": "2026-12-05T20:49:12Z",
+   "gw": 14
+  },
+  {
+   "key": "l14:ret:387:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "O'Reilly sets one up. Only Saurabh owns him",
+   "body": "No one else in the league is cashing in on this.",
+   "stat": "1 of 29 own him",
+   "score": 30,
+   "who": [
+    3552160
+   ],
+   "ts": "2026-12-05T20:49:12Z",
+   "gw": 14
+  },
+  {
    "key": "d14:onpitch:87",
    "kind": "live",
    "tag": "Bench",
@@ -2380,35 +2431,6 @@
    ],
    "ts": "2026-11-28T16:17:57Z",
    "gw": 12
-  },
-  {
-   "key": "d12:onpitch:427",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Mbeumo is on the pitch. 2 of you benched him",
-   "body": "Cherag and Omar will be watching through their fingers.",
-   "stat": "8 started him",
-   "score": 56,
-   "who": [
-    3219276,
-    5489583
-   ],
-   "ts": "2026-11-28T16:07:56Z",
-   "gw": 12
-  },
-  {
-   "key": "l12:lead:3219276:741",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Cherag takes top spot",
-   "body": "5 points clear of Ayodele.",
-   "stat": "1st (live)",
-   "score": 93,
-   "who": [
-    3219276
-   ],
-   "ts": "2026-11-28T15:47:56Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2750,7 +2772,9 @@
   "d14:regret:183:1:0",
   "l14:top3:7471754:851",
   "l14:shuffle:2026-12-05T18",
-  "d14:onpitch:87"
+  "d14:onpitch:87",
+  "l14:ret:411:1:0",
+  "l14:ret:387:0:1"
  ],
  "done": [
   "deadline:10",
@@ -3280,7 +3304,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3291,7 +3315,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3302,7 +3326,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3346,7 +3370,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3379,7 +3403,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3508,10 +3532,10 @@
    "384": [
     0,
     0,
-    3,
+    1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3540,11 +3564,11 @@
    ],
    "387": [
     0,
-    0,
     1,
+    6,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3555,7 +3579,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3610,7 +3634,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3660,12 +3684,12 @@
     0
    ],
    "411": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    38,
+    0,
+    45,
     0,
     0,
     0
@@ -3841,7 +3865,7 @@
     1,
     0,
     0,
-    38,
+    45,
     0,
     0,
     0
@@ -3945,25 +3969,25 @@
    "1092588": 1,
    "7471754": 1,
    "3219276": 3,
+   "3323262": 4,
    "1541394": 4,
-   "573491": 5,
-   "3323262": 6,
+   "573491": 6,
    "4125292": 7,
    "3506595": 8,
-   "7273369": 9,
-   "4841175": 10,
-   "1378937": 11,
-   "5489583": 12,
-   "6619523": 13,
-   "4922092": 14,
-   "962024": 15,
+   "1378937": 9,
+   "7273369": 10,
+   "5489583": 11,
+   "4841175": 11,
+   "4922092": 13,
+   "962024": 14,
+   "6619523": 14,
    "363548": 16,
    "1457736": 17,
    "5873092": 18,
    "5028423": 19,
-   "75187": 20,
-   "3359227": 20,
-   "6341709": 22,
+   "6341709": 20,
+   "75187": 21,
+   "3359227": 22,
    "1474501": 23,
    "383423": 24,
    "3375627": 25,
@@ -3976,25 +4000,25 @@
    "1092588": "gold",
    "7471754": "gold",
    "3219276": "gold",
+   "3323262": "gold",
    "1541394": "gold",
    "573491": "silver",
-   "3323262": "silver",
    "4125292": "silver",
    "3506595": "silver",
-   "7273369": null,
-   "4841175": null,
    "1378937": null,
+   "7273369": null,
    "5489583": null,
-   "6619523": null,
+   "4841175": null,
    "4922092": null,
    "962024": null,
+   "6619523": null,
    "363548": null,
    "1457736": null,
    "5873092": null,
    "5028423": null,
+   "6341709": null,
    "75187": null,
    "3359227": null,
-   "6341709": null,
    "1474501": null,
    "383423": null,
    "3375627": "tinpot",
@@ -4004,7 +4028,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T20:39:12Z",
+ "updated": "2026-12-05T20:49:12Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7335,7 +7359,7 @@
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost stuns the chasers. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16-point captain haul. Sid's 67 keeps Choke City within touching distance, though there's no choke yet. Hishaan's 81 Bench Boost was the standout, climbing from 10th to 7th. Tonna's Bench Boost 70 has him up to 4th. Haaland remains the league's favourite armband, backed by 17 managers again, and the chasers have ground to make up before the next deadline.",
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost shakes things up. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16 captain haul. Sid's 67 keeps Choke City within touching distance, though the lead hasn't been blown yet. Tonna's Bench Boost 70 has him up to 4th, and Hishaan's 81 was the standout, climbing from 10th to 7th. Haaland remains the league's favourite armband, backed by 17 managers again. The chasers have ground to make up before the next deadline."
   ],
-  "ts": "2026-12-05T20:09:12Z",
+  "ts": "2026-12-05T20:49:12Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7478,17 +7502,157 @@
     "plots": 11
    },
    "14": {
-    "in": 1479274,
-    "out": 275623,
-    "calls": 96,
-    "refreshes": 18,
-    "desks": 29,
-    "desk_in": 787918,
-    "desk_out": 219261,
+    "in": 1548059,
+    "out": 287797,
+    "calls": 100,
+    "refreshes": 19,
+    "desks": 30,
+    "desk_in": 819106,
+    "desk_out": 227639,
     "plots": 1
    }
   },
   "desks": [
+   {
+    "headline": "Haaland scores, top spot still level between Ayodele and Tonna",
+    "text": "**Haaland** scored in BRE v MCI, a goal that 24 managers started and 10 armbands rode on. Ayodele and Tonna are level at the top, with Raya and Van Hecke still to come for each of them. Cherag's Calvert-Lewin armband has already put **26 points** on his side.",
+    "you": {
+     "7471754": "Passing Sid and Nihal has you level at the top, with Van Hecke still yours alone to come.",
+     "3219276": "You have passed Sid and Nihal today, and your Calvert-Lewin armband has 26 points.",
+     "1541394": "You have passed Nihal today, and Calafiori is still to come for you.",
+     "3323262": "Tonna and Cherag have passed you today, but 3 of your players are still to come.",
+     "573491": "Your Silva armband has returned just 2 points, a blow after 3 managers passed you today.",
+     "4125292": "You have passed Hishaan and Edd today, with Kinsky still to come for you alone.",
+     "3506595": "Haaland's goal has put 16 points on your armband, though Bhavik has passed you today.",
+     "1378937": "Palmer's assist, owned only by you and Raushan, has lifted you despite Bhavik passing you.",
+     "7273369": "You have passed Maanav, Omar and Ravi today, while Rudoni's 8 points came after you benched him.",
+     "4841175": "Your Barnes armband is still to come, the last big question in your gameweek.",
+     "5489583": "4 of your players are still to come, so your gameweek is not finished.",
+     "4922092": "Barnes is still to play for your armband, and Rudoni's 8 points are already in.",
+     "6619523": "You have passed Ahmad and Justin today, with 3 of your players still to come.",
+     "962024": "You have passed Ahmad today, and Diop came on after 3 managers benched him.",
+     "363548": "Your N.Jackson armband has returned just 2 points, with 2 of your players still to come.",
+     "1457736": "You have passed Justin, Isaiah and Tomisin today, with 3 of your players still to come.",
+     "5873092": "Lavesh and Naishadh have passed you, but Pedro Porro is still yours alone to come.",
+     "5028423": "Your Haaland armband is worth 16 points, with 1 player still to come for you.",
+     "6341709": "Your Bench Boost is in play, and Rice is still yours alone to come.",
+     "75187": "Your N.Jackson armband has returned just 2 points, a flop with 1 player still to come.",
+     "3359227": "Your N.Jackson armband has returned 2 points, with 2 of your players still to come.",
+     "1474501": "Ajer is on the pitch after 3 managers benched him, and 2 of your players are still to come.",
+     "383423": "Haaland's goal is on your armband, with Madueke still yours alone to come.",
+     "3375627": "You have passed Saurabh today, and Haaland's armband is in play for you.",
+     "3591460": "You have passed Elvin today, with 1 of your players still to come for the armband fight."
+    },
+    "ts": "2026-12-05T20:49:12Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:i:0-1|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "1092588": 1,
+     "7471754": 1,
+     "3219276": 3,
+     "3323262": 4,
+     "1541394": 4,
+     "573491": 6,
+     "4125292": 7,
+     "3506595": 8,
+     "1378937": 9,
+     "7273369": 10,
+     "5489583": 11,
+     "4841175": 11,
+     "4922092": 13,
+     "962024": 14,
+     "6619523": 14,
+     "363548": 16,
+     "1457736": 17,
+     "5873092": 18,
+     "5028423": 19,
+     "6341709": 20,
+     "75187": 21,
+     "3359227": 22,
+     "1474501": 23,
+     "383423": 24,
+     "3375627": 25,
+     "3552160": 26,
+     "3591460": 27,
+     "8316989": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 874,
+     "7471754": 874,
+     "3219276": 866,
+     "3323262": 861,
+     "1541394": 861,
+     "573491": 858,
+     "4125292": 843,
+     "3506595": 831,
+     "1378937": 817,
+     "7273369": 813,
+     "5489583": 812,
+     "4841175": 812,
+     "4922092": 798,
+     "962024": 794,
+     "6619523": 794,
+     "363548": 793,
+     "1457736": 791,
+     "5873092": 789,
+     "5028423": 783,
+     "6341709": 779,
+     "75187": 773,
+     "3359227": 766,
+     "1474501": 746,
+     "383423": 742,
+     "3375627": 735,
+     "3552160": 725,
+     "3591460": 681,
+     "8316989": 669,
+     "5706920": 589
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "387": [
+      0,
+      1
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "428": [
+      2,
+      0
+     ],
+     "183": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T20:09:12Z",
+    "next": {
+     "ko": "2026-12-06T14:00:00Z",
+     "match": "EVE v FUL"
+    }
+   },
    {
     "headline": "Fernandes's 16 points keep Tonna's top-spot hopes alive",
     "text": "**Bruno Fernandes** scored 16 points in MUN v COV, with a goal and 2 assists, and only Tonna and Naishadh own him. Tonna is level at the top with Ayodele, so that haul matters. **Haaland** is still to come at BRE v MCI, and if he scores he could settle the top spot.",
@@ -8018,138 +8182,6 @@
      "ko": "2026-12-05T20:00:00Z",
      "match": "BRE v MCI"
     }
-   },
-   {
-    "headline": "Cherag holds top spot as Haaland's armband waits",
-    "text": "Cherag sits top after **Calvert-Lewin's 2 goals** turned his armband into 26 points. Ayodele and Tonna are right behind, both still waiting on **Haaland**, captained by 10 managers, when BRE v MCI kicks off. If Haaland scores, he could reshuffle the top spot quickly.",
-    "you": {
-     "3219276": "Calvert-Lewin's armband has delivered **26 points**, putting you on top for now.",
-     "7471754": "Cherag went past you today, but Van Hecke is still to play and only you own him in your duel with Ayodele.",
-     "1541394": "You have passed Nihal and Sid today, with Calvert-Lewin's armband delivering **26 points** for you.",
-     "573491": "You passed Sid today, but Silva's armband has returned just 2 points.",
-     "3323262": "Cherag, Tonna and Nanik have passed you today, though 4 of your players are still to come.",
-     "4125292": "You have passed Hishaan and Edd today, and Cunha's 14 points belong only to you.",
-     "3506595": "Bhavik has passed you today, but Rudoni's 8 points came your way.",
-     "1378937": "Bhavik has passed you today, but Palmer's assist has landed for you, shared with Raushan.",
-     "7273369": "You have passed Maanav, Omar and Ahmad today, though benching Rudoni has cost you 8 points.",
-     "4841175": "Will has passed you today, and Barnes is still to play for your armband.",
-     "5489583": "Will has passed you today, and 5 of your players are still to come.",
-     "6619523": "You have passed Ahmad, Ravi and Justin today, and Diop, whom you benched, is on the pitch.",
-     "363548": "N.Jackson's armband has returned just 2 points, and Will and Lavesh have passed you today.",
-     "4922092": "Rudoni's 8 points came your way, with Barnes still to play for your armband.",
-     "1457736": "You have passed Justin, Simon and Dominic today, and B.Fernandes has delivered 16 points for you.",
-     "5873092": "Lavesh and Naishadh have passed you today, but Pedro Porro is still to play, yours alone.",
-     "962024": "Lavesh and Naishadh have passed you today, and Evanilson's armband returned just 4 points.",
-     "75187": "N.Jackson's armband has returned 2 points, and Naishadh has passed you today.",
-     "6341709": "Naishadh passed you today, but your Bench Boost is live with Rice still to play, yours alone.",
-     "3359227": "Naishadh and Tomisin passed you today, but Palmer's assist has landed for you with Edd.",
-     "5028423": "Naishadh and Tomisin passed you today, and van Ewijk, whom you benched, is on the pitch.",
-     "1474501": "Donnarumma is yours alone and still to come when BRE v MCI kicks off.",
-     "383423": "Madueke is still yours alone to come, and you have climbed back up today.",
-     "3375627": "Schade is still to come, and he is yours alone in this league as the Tin Pot race tightens.",
-     "3591460": "You have passed Elvin today, and Ajer is still to come, yours alone."
-    },
-    "ts": "2026-12-05T18:39:13Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:i:0-0|140:n:0-0",
-    "ranks": {
-     "3219276": 1,
-     "1092588": 2,
-     "7471754": 2,
-     "1541394": 4,
-     "573491": 5,
-     "3323262": 6,
-     "4125292": 7,
-     "3506595": 8,
-     "1378937": 9,
-     "7273369": 9,
-     "5489583": 11,
-     "4841175": 11,
-     "6619523": 13,
-     "363548": 14,
-     "4922092": 15,
-     "1457736": 16,
-     "5873092": 17,
-     "962024": 17,
-     "75187": 19,
-     "6341709": 20,
-     "3359227": 21,
-     "5028423": 22,
-     "1474501": 23,
-     "383423": 24,
-     "3552160": 25,
-     "3375627": 26,
-     "3591460": 27,
-     "8316989": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "3219276": 854,
-     "1092588": 851,
-     "7471754": 851,
-     "1541394": 848,
-     "573491": 847,
-     "3323262": 841,
-     "4125292": 830,
-     "3506595": 816,
-     "1378937": 801,
-     "7273369": 801,
-     "5489583": 792,
-     "4841175": 792,
-     "6619523": 782,
-     "363548": 781,
-     "4922092": 778,
-     "1457736": 776,
-     "5873092": 774,
-     "962024": 774,
-     "75187": 765,
-     "6341709": 763,
-     "3359227": 761,
-     "5028423": 755,
-     "1474501": 734,
-     "383423": 722,
-     "3552160": 720,
-     "3375627": 719,
-     "3591460": 674,
-     "8316989": 660,
-     "5706920": 587
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "52": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "426": [
-      1,
-      2
-     ],
-     "428": [
-      2,
-      0
-     ],
-     "183": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T18:39:13Z",
-    "next": {
-     "ko": "2026-12-05T20:00:00Z",
-     "match": "BRE v MCI"
-    }
    }
   ],
   "desk_day": {
@@ -8186,7 +8218,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-05T20:39:12Z",
+  "desk_last_ok": "2026-12-05T20:49:12Z",
   "plots": [
    {
     "id": "underdog:573491",
@@ -10661,7 +10693,7 @@
     ]
    },
    "14": {
-    "checked": 864,
+    "checked": 898,
     "failed": 25,
     "why": [
      "you:7273369: true: Wildcard named but Omar didn't play it this week",
@@ -10690,8 +10722,8 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 860,
-    "event_total": 23
+    "total": 874,
+    "event_total": 37
    },
    {
     "entry": 7471754,
@@ -10699,8 +10731,8 @@
     "entry_name": "Tonnatus",
     "rank": 2,
     "last_rank": 4,
-    "total": 860,
-    "event_total": 39
+    "total": 874,
+    "event_total": 53
    },
    {
     "entry": 3219276,
@@ -10708,35 +10740,35 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 3,
     "last_rank": 5,
-    "total": 859,
-    "event_total": 48
-   },
-   {
-    "entry": 1541394,
-    "player_name": "Nanik Samtani",
-    "entry_name": "Red Devils",
-    "rank": 4,
-    "last_rank": 6,
-    "total": 854,
-    "event_total": 43
-   },
-   {
-    "entry": 573491,
-    "player_name": "nihal shetty",
-    "entry_name": "Saka Senapati XI",
-    "rank": 5,
-    "last_rank": 3,
-    "total": 851,
-    "event_total": 24
+    "total": 866,
+    "event_total": 55
    },
    {
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
-    "rank": 6,
+    "rank": 4,
     "last_rank": 2,
-    "total": 847,
-    "event_total": 19
+    "total": 861,
+    "event_total": 33
+   },
+   {
+    "entry": 1541394,
+    "player_name": "Nanik Samtani",
+    "entry_name": "Red Devils",
+    "rank": 5,
+    "last_rank": 6,
+    "total": 861,
+    "event_total": 50
+   },
+   {
+    "entry": 573491,
+    "player_name": "nihal shetty",
+    "entry_name": "Saka Senapati XI",
+    "rank": 6,
+    "last_rank": 3,
+    "total": 858,
+    "event_total": 31
    },
    {
     "entry": 4125292,
@@ -10744,8 +10776,8 @@
     "entry_name": "Shawshank Relegation",
     "rank": 7,
     "last_rank": 9,
-    "total": 836,
-    "event_total": 54
+    "total": 843,
+    "event_total": 61
    },
    {
     "entry": 3506595,
@@ -10753,71 +10785,71 @@
     "entry_name": "Jacquet Potato",
     "rank": 8,
     "last_rank": 7,
-    "total": 817,
-    "event_total": 21
-   },
-   {
-    "entry": 7273369,
-    "player_name": "Will Zahn",
-    "entry_name": "eyezil",
-    "rank": 9,
-    "last_rank": 14,
-    "total": 806,
-    "event_total": 48
-   },
-   {
-    "entry": 4841175,
-    "player_name": "Maanav Sagar",
-    "entry_name": "Brewmore",
-    "rank": 10,
-    "last_rank": 11,
-    "total": 805,
-    "event_total": 29
+    "total": 831,
+    "event_total": 35
    },
    {
     "entry": 1378937,
     "player_name": "Edd Moore",
     "entry_name": "Wirtz My Jacquet",
-    "rank": 11,
+    "rank": 9,
     "last_rank": 8,
-    "total": 803,
-    "event_total": 19
+    "total": 817,
+    "event_total": 33
+   },
+   {
+    "entry": 7273369,
+    "player_name": "Will Zahn",
+    "entry_name": "eyezil",
+    "rank": 10,
+    "last_rank": 14,
+    "total": 813,
+    "event_total": 55
    },
    {
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
-    "rank": 12,
+    "rank": 11,
     "last_rank": 10,
-    "total": 798,
-    "event_total": 18
+    "total": 812,
+    "event_total": 32
    },
    {
-    "entry": 6619523,
-    "player_name": "Lavesh Sakhrani",
-    "entry_name": "Lav's Elite",
-    "rank": 13,
-    "last_rank": 18,
-    "total": 794,
-    "event_total": 52
+    "entry": 4841175,
+    "player_name": "Maanav Sagar",
+    "entry_name": "Brewmore",
+    "rank": 12,
+    "last_rank": 11,
+    "total": 812,
+    "event_total": 36
    },
    {
     "entry": 4922092,
     "player_name": "Ravi Mahtani",
     "entry_name": "Ravi's Team",
-    "rank": 14,
+    "rank": 13,
     "last_rank": 13,
-    "total": 791,
-    "event_total": 32
+    "total": 798,
+    "event_total": 39
    },
    {
     "entry": 962024,
     "player_name": "Simon Morrison",
     "entry_name": "Kobbie Wan Kenobi",
-    "rank": 15,
+    "rank": 14,
     "last_rank": 15,
-    "total": 787,
-    "event_total": 30
+    "total": 794,
+    "event_total": 37
+   },
+   {
+    "entry": 6619523,
+    "player_name": "Lavesh Sakhrani",
+    "entry_name": "Lav's Elite",
+    "rank": 15,
+    "last_rank": 18,
+    "total": 794,
+    "event_total": 52
    },
    {
     "entry": 363548,
@@ -10825,8 +10857,8 @@
     "entry_name": "Crème De La Prèm",
     "rank": 16,
     "last_rank": 12,
-    "total": 786,
-    "event_total": 22
+    "total": 793,
+    "event_total": 29
    },
    {
     "entry": 1457736,
@@ -10834,8 +10866,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 17,
     "last_rank": 22,
-    "total": 784,
-    "event_total": 60
+    "total": 791,
+    "event_total": 67
    },
    {
     "entry": 5873092,
@@ -10843,8 +10875,8 @@
     "entry_name": "The Bench",
     "rank": 18,
     "last_rank": 16,
-    "total": 782,
-    "event_total": 34
+    "total": 789,
+    "event_total": 41
    },
    {
     "entry": 5028423,
@@ -10852,35 +10884,35 @@
     "entry_name": "Kolo's sidepiece",
     "rank": 19,
     "last_rank": 20,
-    "total": 769,
-    "event_total": 33
-   },
-   {
-    "entry": 75187,
-    "player_name": "Dominic Hagerty",
-    "entry_name": "Enzo in the City",
-    "rank": 20,
-    "last_rank": 17,
-    "total": 766,
-    "event_total": 24
-   },
-   {
-    "entry": 3359227,
-    "player_name": "Raushan Uttamchandani",
-    "entry_name": "Raus' XV",
-    "rank": 21,
-    "last_rank": 19,
-    "total": 766,
-    "event_total": 28
+    "total": 783,
+    "event_total": 47
    },
    {
     "entry": 6341709,
     "player_name": "Tomisin Adeshiyan",
     "entry_name": "Chalupa Batmen 3.0�",
-    "rank": 22,
+    "rank": 20,
     "last_rank": 21,
-    "total": 765,
-    "event_total": 32
+    "total": 779,
+    "event_total": 46
+   },
+   {
+    "entry": 75187,
+    "player_name": "Dominic Hagerty",
+    "entry_name": "Enzo in the City",
+    "rank": 21,
+    "last_rank": 17,
+    "total": 773,
+    "event_total": 31
+   },
+   {
+    "entry": 3359227,
+    "player_name": "Raushan Uttamchandani",
+    "entry_name": "Raus' XV",
+    "rank": 22,
+    "last_rank": 19,
+    "total": 766,
+    "event_total": 28
    },
    {
     "entry": 1474501,
@@ -10888,8 +10920,8 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 23,
     "last_rank": 23,
-    "total": 741,
-    "event_total": 24
+    "total": 746,
+    "event_total": 29
    },
    {
     "entry": 383423,
@@ -10897,8 +10929,8 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 24,
     "last_rank": 24,
-    "total": 728,
-    "event_total": 17
+    "total": 742,
+    "event_total": 31
    },
    {
     "entry": 3375627,
@@ -10906,8 +10938,8 @@
     "entry_name": "Maximus",
     "rank": 25,
     "last_rank": 26,
-    "total": 721,
-    "event_total": 22
+    "total": 735,
+    "event_total": 36
    },
    {
     "entry": 3552160,
@@ -10915,8 +10947,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 26,
     "last_rank": 25,
-    "total": 720,
-    "event_total": 15
+    "total": 725,
+    "event_total": 20
    },
    {
     "entry": 3591460,
@@ -10933,8 +10965,8 @@
     "entry_name": "EA FC",
     "rank": 28,
     "last_rank": 27,
-    "total": 662,
-    "event_total": 13
+    "total": 669,
+    "event_total": 20
    },
    {
     "entry": 5706920,
@@ -19529,8 +19561,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 3",
-      "pts": 3,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Donnarumma"
      }
     ]
@@ -19927,12 +19959,9 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T20:39:12Z",
+  "ts": "2026-12-05T20:49:12Z",
   "issues": [],
-  "page": [],
-  "wording": [
-   "wording (1 points): ...Neither Bhavik nor Will has these ·  1 pts       Haa..."
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
