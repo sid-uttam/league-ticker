@@ -10314,6 +10314,37 @@
  ],
  "stories": [
   {
+   "key": "d14:capflop:366",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Alex Green and Ade's armband flops: Wirtz gets 2",
+   "body": "Double points, it turns out, can be very small.",
+   "stat": "2 captained him",
+   "score": 74,
+   "who": [
+    1920699,
+    8678175
+   ],
+   "ts": "2026-12-05T14:34:34Z",
+   "gw": 14,
+   "img": "share/live/gw14-p366-cef8f83dd0.png"
+  },
+  {
+   "key": "d14:capflop:379",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Stewart's armband flops: Isak gets 2",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    4015596
+   ],
+   "ts": "2026-12-05T14:34:34Z",
+   "gw": 14,
+   "img": "share/live/gw14-p379-bf27826eb1.png"
+  },
+  {
    "key": "d14:sold:154:0:1",
    "kind": "live",
    "tag": "Transfers",
@@ -11597,7 +11628,9 @@
   "l14:red:627",
   "d14:sold:154:0:1",
   "d14:regret:170:1:0",
-  "d14:regret:154:0:1"
+  "d14:regret:154:0:1",
+  "d14:capflop:366",
+  "d14:capflop:379"
  ],
  "done": [
   "deadline:12",
@@ -12763,7 +12796,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-05T14:24:43Z",
+ "updated": "2026-12-05T14:34:34Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -12790,7 +12823,7 @@
    "467107": "You climbed to 6th on 792 with a 66-point week, the best of the week for your rank. Wirtz is the player to watch in your squad."
   },
   "key": "14:live",
-  "ts": "2026-12-05T14:24:43Z",
+  "ts": "2026-12-05T14:34:34Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -12813,13 +12846,13 @@
     "plots": 7
    },
    "14": {
-    "in": 267796,
-    "out": 41065,
-    "calls": 22,
-    "refreshes": 5,
-    "desks": 6,
-    "desk_in": 103781,
-    "desk_out": 32545
+    "in": 325019,
+    "out": 48544,
+    "calls": 26,
+    "refreshes": 6,
+    "desks": 7,
+    "desk_in": 127533,
+    "desk_out": 38218
    }
   },
   "verdict_tries": {
@@ -12832,6 +12865,97 @@
    "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "Wirtz armband flops for Alex Green and Ade",
+    "text": "Double points turned into just **2 points** for Wirtz, the armband for Alex Green and Ade, as Chelsea beat Liverpool 3-0. That hurts Ade most in the Tin Pot fight, since Wirtz is worth just 4 points with the armband.",
+    "you": {
+     "4933906": "2 managers benched Jacquet, and he is on the pitch now, so that call could come back to bite them.",
+     "1697954": "Jack is level with you on points, with your Free Hit and B.Fernandes armband still to come.",
+     "1322362": "You dipped during the day before climbing back level with Fraser, and your Tavernier armband is still to play.",
+     "422906": "Emegha has scored after you benched him, so those points sit on your bench.",
+     "467107": "Passing Hector today is your headline so far, with Haaland still to come for you.",
+     "592236": "Barcola's red card dented your starting line-up, so Hector's week has taken a hit.",
+     "1218410": "Sam is closing in behind you, with Suzuki yours alone still to play.",
+     "1920699": "Your Wirtz armband is already worth 4 points, a long way from the double you wanted.",
+     "3692278": "Alex Green is just above you, and the race for that spot is worth watching when AVL v CRY kicks off.",
+     "2283156": "Scott is closing right behind you as your Free Hit plays out, with Okafor still to come.",
+     "3138956": "Mbeumo is your armband, so Manchester United v Coventry decides whether you catch Henry.",
+     "308209": "Bogle at Leeds is still to come, your chance to close on Scott.",
+     "8678175": "Your Wirtz armband is already worth 4 points, but Dasilva is yours alone still to come.",
+     "6848931": "You slipped back after being higher earlier today, with Ajer yours alone still to come.",
+     "3853476": "You dipped and climbed back today, so Evanilson's armband at BOU v HUL still matters.",
+     "4015596": "Your Isak armband is already worth 4 points after he scored 2, though you have slipped today.",
+     "3904109": "Davis is yours alone and still to play, so your week waits on him."
+    },
+    "ts": "2026-12-05T14:34:34Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:f:3-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "4933906": 1,
+     "1697954": 2,
+     "1322362": 2,
+     "422906": 4,
+     "467107": 5,
+     "592236": 6,
+     "3686348": 7,
+     "1218410": 8,
+     "8560172": 9,
+     "4323427": 10,
+     "1920699": 11,
+     "3692278": 12,
+     "1934269": 13,
+     "2283156": 14,
+     "3138956": 15,
+     "308209": 16,
+     "7066228": 17,
+     "8678175": 18,
+     "6848931": 19,
+     "3853476": 20,
+     "4015596": 21,
+     "3904109": 22
+    },
+    "totals": {
+     "4933906": 855,
+     "1697954": 842,
+     "1322362": 842,
+     "422906": 833,
+     "467107": 800,
+     "592236": 797,
+     "3686348": 786,
+     "1218410": 752,
+     "8560172": 750,
+     "4323427": 749,
+     "1920699": 744,
+     "3692278": 733,
+     "1934269": 717,
+     "2283156": 693,
+     "3138956": 691,
+     "308209": 676,
+     "7066228": 670,
+     "8678175": 667,
+     "6848931": 660,
+     "3853476": 649,
+     "4015596": 647,
+     "3904109": 640
+    },
+    "ga": {
+     "154": [
+      0,
+      1
+     ],
+     "170": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-05T14:34:34Z",
+    "next": {
+     "ko": "2026-12-05T15:00:00Z",
+     "match": "AVL v CRY"
+    },
+    "buildup_for": 131
+   },
    {
     "headline": "Palmer's assist stings the 4 managers who sold him",
     "text": "**Palmer** has just set up a goal for Chelsea against Liverpool, and Joe and Scott, who started him, are cheering. Fraser, Andrew, Hector and Henry all **sold him this week**, and that sting will hurt, while Alex Green's bench decision looks worse. Chelsea are cruising, so **Palmer's haul** could still grow.",
@@ -13162,86 +13286,6 @@
      "ko": "2026-12-05T15:00:00Z",
      "match": "AVL v CRY"
     }
-   },
-   {
-    "headline": "Tom Preston leads as Haaland's armband carries his top spot",
-    "text": "Tom Preston leads on **Haaland**, the armband 8 managers share, with the striker still to play. Fraser is closing, with **B.Fernandes** as captain and a Free Hit on board, and Trafford, Hill and Hall are still to come for him. Everything hangs on whether those matches deliver.",
-    "you": {
-     "4933906": "Jacquet is on the pitch, and 2 managers benched him, while your **Haaland** armband is still to play.",
-     "1697954": "Your **B.Fernandes** armband and Free Hit are both still to play, with Jack close behind you.",
-     "1322362": "Fraser is just ahead of you, and your Tavernier armband is still to play for a chance to close in.",
-     "422906": "Your -4 hit stings, but Branthwaite and Kluivert are players only you still have to play.",
-     "592236": "Andrew is well ahead of you, and your **Haaland** armband is still to play for your chase.",
-     "467107": "Hector is right above you, and your Haaland armband is still to play.",
-     "1218410": "Sam is right behind you, and your Barnes armband is still to play.",
-     "3692278": "Alex Green is just above you, and your Haaland armband is still to play.",
-     "2283156": "Your Free Hit is in play, and Okafor is yours alone still to play.",
-     "3138956": "Your solo captain Mbeumo is still to play when MUN v COV kicks off.",
-     "308209": "Scott is just above you, and Bogle is still to play for you.",
-     "8678175": "Your **Wirtz** armband is already in play, and Dasilva is yours alone still to come.",
-     "6848931": "You were higher earlier today, and Ajer is yours alone still to play.",
-     "4015596": "You dropped low earlier today but are climbing back, with Tzolakis yours alone still to play.",
-     "3853476": "2 of you benched Jacquet, who is on the pitch now, and your Evanilson armband is still to play.",
-     "3904109": "Davis, Muñoz and Kamada are players only you have still to play."
-    },
-    "ts": "2026-12-05T12:34:50Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:n:0-0|132:n:0-0|133:n:0-0|134:i:0-0|135:n:0-0|136:n:0-0|137:n:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "592236": 5,
-     "467107": 6,
-     "3686348": 7,
-     "1218410": 8,
-     "8560172": 9,
-     "4323427": 10,
-     "1920699": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "7066228": 17,
-     "8678175": 18,
-     "6848931": 19,
-     "3853476": 20,
-     "4015596": 20,
-     "3904109": 22
-    },
-    "totals": {
-     "4933906": 853,
-     "1697954": 842,
-     "1322362": 839,
-     "422906": 831,
-     "592236": 799,
-     "467107": 795,
-     "3686348": 784,
-     "1218410": 750,
-     "8560172": 749,
-     "4323427": 745,
-     "1920699": 742,
-     "3692278": 732,
-     "1934269": 716,
-     "2283156": 693,
-     "3138956": 686,
-     "308209": 675,
-     "7066228": 668,
-     "8678175": 662,
-     "6848931": 661,
-     "3853476": 648,
-     "4015596": 648,
-     "3904109": 638
-    },
-    "ga": {},
-    "you_full_ts": "2026-12-05T12:34:50Z",
-    "next": {
-     "ko": "2026-12-05T15:00:00Z",
-     "match": "AVL v CRY"
-    }
    }
   ],
   "desk_day": {
@@ -13271,7 +13315,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-05T14:24:43Z",
+  "desk_last_ok": "2026-12-05T14:34:34Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -14880,7 +14924,7 @@
     ]
    },
    "14": {
-    "checked": 118,
+    "checked": 142,
     "failed": 11,
     "why": [
      "you:1218410: true: Alex Whichelo is 2 ahead of Sam, not level",
@@ -15056,6 +15100,16 @@
     "key": "d14:regret:154:0:1",
     "sig": "c6c4232854",
     "file": "share/live/gw14-p154-c6c4232854.png"
+   },
+   "p366": {
+    "key": "d14:capflop:366",
+    "sig": "cef8f83dd0",
+    "file": "share/live/gw14-p366-cef8f83dd0.png"
+   },
+   "p379": {
+    "key": "d14:capflop:379",
+    "sig": "bf27826eb1",
+    "file": "share/live/gw14-p379-bf27826eb1.png"
    }
   }
  },
@@ -15150,7 +15204,7 @@
    "572": "a|None|",
    "127": "a|None|",
    "110": "a|None|",
-   "282": "d|75|Thigh injury - 75% chance of playing",
+   "282": "a|100|",
    "214": "a|None|",
    "138": "a|None|",
    "201": "a|None|",
@@ -15173,7 +15227,7 @@
    "330": "2026-12-02T22:01:21Z",
    "106": "2026-12-02T22:31:26Z",
    "552": "2026-12-03T13:35:46Z",
-   "282": "2026-12-03T20:07:53Z",
+   "282": "2026-12-05T14:34:34Z",
    "627": "2026-12-05T14:04:39Z"
   },
   "price": {
@@ -16032,11 +16086,19 @@
     "status": "s",
     "chance": 0,
     "news": "Suspended until 19 Dec"
+   },
+   {
+    "ts": "2026-12-05T14:34:34Z",
+    "el": 282,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-05T14:24:43Z",
+  "ts": "2026-12-05T14:34:34Z",
   "issues": [],
   "page": []
  },
@@ -16200,9 +16262,9 @@
     "label": "Tin Pot line",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    }
   ],
@@ -16443,9 +16505,9 @@
       "player": "Kinsky"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Araujo"
      }
     ]
@@ -16560,9 +16622,9 @@
     "text": "Alex Green's dream week: if Wirtz hauls, Alex Green could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Wirtz"
      }
     ]
@@ -16619,9 +16681,9 @@
     "text": "Ade's dream week: if Wirtz hauls, Ade could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Wirtz"
      }
     ]
@@ -16654,9 +16716,9 @@
     "text": "Stewart's dream week: if Isak hauls, Stewart could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Isak"
      }
     ]
