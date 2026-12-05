@@ -13075,8 +13075,8 @@
     "entry_name": "FPL 7",
     "rank": 1,
     "last_rank": 1,
-    "total": 920,
-    "event_total": 43
+    "total": 921,
+    "event_total": 44
    },
    {
     "entry": 3949616,
@@ -13403,22 +13403,22 @@
     "event_total": 60
    },
    {
-    "entry": 107315,
-    "player_name": "Sahej Jhamvar",
-    "entry_name": "sage",
-    "rank": 38,
-    "last_rank": 28,
-    "total": 843,
-    "event_total": 36
-   },
-   {
     "entry": 1662734,
     "player_name": "Sikander Kamaal",
     "entry_name": "CruelMeerkatXI",
     "rank": 38,
     "last_rank": 38,
+    "total": 844,
+    "event_total": 54
+   },
+   {
+    "entry": 107315,
+    "player_name": "Sahej Jhamvar",
+    "entry_name": "sage",
+    "rank": 39,
+    "last_rank": 28,
     "total": 843,
-    "event_total": 53
+    "event_total": 36
    },
    {
     "entry": 6034028,
@@ -13741,8 +13741,8 @@
     "entry_name": "me myself ndiaye",
     "rank": 75,
     "last_rank": 67,
-    "total": 805,
-    "event_total": 33
+    "total": 806,
+    "event_total": 34
    },
    {
     "entry": 1854010,
@@ -13768,8 +13768,8 @@
     "entry_name": "Looney Tunes",
     "rank": 78,
     "last_rank": 67,
-    "total": 801,
-    "event_total": 29
+    "total": 802,
+    "event_total": 30
    },
    {
     "entry": 2932096,
@@ -13831,8 +13831,8 @@
     "entry_name": "XI Marauders",
     "rank": 85,
     "last_rank": 72,
-    "total": 790,
-    "event_total": 29
+    "total": 791,
+    "event_total": 30
    },
    {
     "entry": 2424472,
@@ -13885,8 +13885,8 @@
     "entry_name": "KFA Xtreme",
     "rank": 91,
     "last_rank": 86,
-    "total": 780,
-    "event_total": 32
+    "total": 781,
+    "event_total": 33
    },
    {
     "entry": 2922453,
@@ -13916,10 +13916,19 @@
     "event_total": 24
    },
    {
+    "entry": 8779992,
+    "player_name": "Kartik Kak",
+    "entry_name": "Top FC",
+    "rank": 95,
+    "last_rank": 97,
+    "total": 759,
+    "event_total": 42
+   },
+   {
     "entry": 1497357,
     "player_name": "monty khushalani",
     "entry_name": "monty25",
-    "rank": 95,
+    "rank": 96,
     "last_rank": 105,
     "total": 759,
     "event_total": 68
@@ -13928,19 +13937,10 @@
     "entry": 3942185,
     "player_name": "Sanket Nahata",
     "entry_name": "madness in blue",
-    "rank": 96,
+    "rank": 97,
     "last_rank": 101,
     "total": 758,
     "event_total": 51
-   },
-   {
-    "entry": 8779992,
-    "player_name": "Kartik Kak",
-    "entry_name": "Top FC",
-    "rank": 97,
-    "last_rank": 97,
-    "total": 758,
-    "event_total": 41
    },
    {
     "entry": 1474501,
@@ -14083,8 +14083,8 @@
     "entry_name": "Comfortably Dumb",
     "rank": 113,
     "last_rank": 113,
-    "total": 645,
-    "event_total": 24
+    "total": 646,
+    "event_total": 25
    }
   ]
  },
@@ -70278,6 +70278,39 @@
  },
  "stories": [
   {
+   "key": "d14:onpitch:94",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Schade is on the pitch. 5 of you benched him",
+   "body": "5 managers will be watching through their fingers.",
+   "stat": "2 started him",
+   "score": 48,
+   "who": [
+    358907,
+    1305406,
+    1854010,
+    5734029,
+    6543092
+   ],
+   "ts": "2026-12-05T21:30:04Z",
+   "gw": 14
+  },
+  {
+   "key": "d14:onpitch:391",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Gvardiol is on the pitch. 2 of you benched him",
+   "body": "Sahej and Abhishek Thard will be watching through their fingers.",
+   "stat": "4 started him",
+   "score": 48,
+   "who": [
+    107315,
+    174952
+   ],
+   "ts": "2026-12-05T21:30:04Z",
+   "gw": 14
+  },
+  {
    "key": "l14:climb:3086063:824",
    "kind": "live",
    "tag": "Live",
@@ -73137,45 +73170,6 @@
    ],
    "ts": "2026-12-02T20:52:26Z",
    "gw": 13
-  },
-  {
-   "key": "d13:regret:445:0:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Sahil benched Thiaw. Thiaw sets one up",
-   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
-   "stat": "Benched by 1 manager",
-   "score": 76,
-   "who": [
-    780469
-   ],
-   "ts": "2026-12-02T20:52:26Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:bought:453:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Barnes, bought by 12 of you this week, scores",
-   "body": "Money well spent, so far.",
-   "stat": "Bought by 12 managers",
-   "score": 66,
-   "who": [
-    18991,
-    32831,
-    257074,
-    263779,
-    780469,
-    2424472,
-    2569620,
-    3350036,
-    3404613,
-    3949616,
-    6034028,
-    6571548
-   ],
-   "ts": "2026-12-02T20:52:26Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -73680,7 +73674,9 @@
   "l14:climb:393940:868",
   "l14:climb:3086063:824",
   "l14:climb:1474501:753",
-  "l14:shuffle:2026-12-05T21"
+  "l14:shuffle:2026-12-05T21",
+  "d14:onpitch:94",
+  "d14:onpitch:391"
  ],
  "done": [
   "deadline:10",
@@ -74153,7 +74149,7 @@
     3,
     0,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -74175,7 +74171,7 @@
     2,
     0,
     0,
-    62,
+    66,
     0,
     0,
     0
@@ -74186,7 +74182,7 @@
     2,
     0,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -74219,7 +74215,7 @@
     2,
     0,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -74227,10 +74223,10 @@
    "94": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -74252,7 +74248,7 @@
     2,
     0,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -75044,7 +75040,7 @@
     10,
     1,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -75063,10 +75059,10 @@
    "388": [
     0,
     0,
-    7,
+    6,
     1,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -75074,10 +75070,10 @@
    "391": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -75096,10 +75092,10 @@
    "400": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -75132,7 +75128,7 @@
     6,
     1,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -75308,7 +75304,7 @@
     3,
     1,
     0,
-    62,
+    70,
     0,
     0,
     0
@@ -75408,8 +75404,8 @@
     "1425044": 15,
     "11673": 8,
     "3298199": 2,
-    "1497357": 0,
-    "8779992": 1
+    "8779992": 1,
+    "1497357": 0
    },
    "_bench": {
     "3086063": 0,
@@ -75455,8 +75451,8 @@
    "6543092": 35,
    "2985014": 35,
    "480904": 37,
-   "107315": 38,
-   "1662734": 38,
+   "1662734": 37,
+   "107315": 39,
    "6034028": 40,
    "1305406": 41,
    "57776": 42,
@@ -75474,8 +75470,8 @@
    "698784": 54,
    "249619": 55,
    "10615": 56,
-   "10821": 58,
-   "3086063": 56,
+   "10821": 57,
+   "3086063": 57,
    "4683090": 59,
    "2119331": 60,
    "4314690": 61,
@@ -75512,9 +75508,9 @@
    "2922453": 92,
    "4372346": 93,
    "174952": 94,
+   "8779992": 95,
    "1497357": 95,
-   "3942185": 96,
-   "8779992": 96,
+   "3942185": 97,
    "1474501": 98,
    "5734029": 99,
    "4905114": 100,
@@ -75570,8 +75566,8 @@
    "6543092": null,
    "2985014": null,
    "480904": null,
-   "107315": null,
    "1662734": null,
+   "107315": null,
    "6034028": null,
    "1305406": null,
    "57776": null,
@@ -75627,9 +75623,9 @@
    "2922453": null,
    "4372346": null,
    "174952": null,
+   "8779992": null,
    "1497357": null,
    "3942185": null,
-   "8779992": null,
    "1474501": null,
    "5734029": null,
    "4905114": null,
@@ -75648,7 +75644,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-05T21:20:54Z",
+ "updated": "2026-12-05T21:30:04Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind. Your Free Hit is still in the tank for a late push.",
@@ -85375,8 +85371,10 @@
   }
  },
  "checks": {
-  "ts": "2026-12-05T21:20:54Z",
-  "issues": [],
+  "ts": "2026-12-05T21:30:04Z",
+  "issues": [
+   "desk written from older totals (9 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Quseem nor Rahul has these ·  1 pts       Haa...",
@@ -88166,8 +88164,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gvardiol"
      }
     ]
@@ -90095,8 +90093,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Gvardiol"
      }
     ]
