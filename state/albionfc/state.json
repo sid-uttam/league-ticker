@@ -2515,8 +2515,8 @@
     "entry_name": "De Zerbi Ball",
     "rank": 1,
     "last_rank": 2,
-    "total": 885,
-    "event_total": 43
+    "total": 897,
+    "event_total": 55
    },
    {
     "entry": 4933906,
@@ -2573,22 +2573,22 @@
     "event_total": 9
    },
    {
-    "entry": 1920699,
-    "player_name": "Alex Green",
-    "entry_name": "Tinker Winker",
-    "rank": 8,
-    "last_rank": 11,
-    "total": 765,
-    "event_total": 25
-   },
-   {
     "entry": 8560172,
     "player_name": "Sam Thrower",
     "entry_name": "Stubbed Tonali",
-    "rank": 9,
+    "rank": 8,
     "last_rank": 8,
-    "total": 761,
-    "event_total": 13
+    "total": 767,
+    "event_total": 19
+   },
+   {
+    "entry": 1920699,
+    "player_name": "Alex Green",
+    "entry_name": "Tinker Winker",
+    "rank": 9,
+    "last_rank": 11,
+    "total": 765,
+    "event_total": 25
    },
    {
     "entry": 1218410,
@@ -2623,8 +2623,8 @@
     "entry_name": "Hato Trick",
     "rank": 13,
     "last_rank": 14,
-    "total": 721,
-    "event_total": 28
+    "total": 727,
+    "event_total": 34
    },
    {
     "entry": 1934269,
@@ -2654,40 +2654,40 @@
     "event_total": 20
    },
    {
+    "entry": 4015596,
+    "player_name": "Stewart Lauder",
+    "entry_name": "Unique Team Name IV",
+    "rank": 17,
+    "last_rank": 21,
+    "total": 675,
+    "event_total": 31
+   },
+   {
     "entry": 7066228,
     "player_name": "Ryan Poon",
     "entry_name": "moyesiah",
-    "rank": 17,
+    "rank": 18,
     "last_rank": 17,
     "total": 673,
     "event_total": 6
    },
    {
-    "entry": 8678175,
-    "player_name": "Ade Olusanya",
-    "entry_name": "21incoming XI",
-    "rank": 18,
-    "last_rank": 19,
-    "total": 672,
-    "event_total": 14
-   },
-   {
-    "entry": 4015596,
-    "player_name": "Stewart Lauder",
-    "entry_name": "Unique Team Name IV",
-    "rank": 19,
-    "last_rank": 21,
-    "total": 669,
-    "event_total": 25
-   },
-   {
     "entry": 3904109,
     "player_name": "Ben Keogh-Burnett",
     "entry_name": "Red Djed Redemption",
-    "rank": 20,
+    "rank": 19,
     "last_rank": 22,
-    "total": 667,
-    "event_total": 30
+    "total": 673,
+    "event_total": 36
+   },
+   {
+    "entry": 8678175,
+    "player_name": "Ade Olusanya",
+    "entry_name": "21incoming XI",
+    "rank": 20,
+    "last_rank": 19,
+    "total": 672,
+    "event_total": 14
    },
    {
     "entry": 6848931,
@@ -10314,6 +10314,81 @@
  ],
  "stories": [
   {
+   "key": "l14:cap-haul:426",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "The armband pays: B.Fernandes is worth 30 to Fraser",
+   "body": "B.Fernandes is on 15 points before the captain bonus.",
+   "stat": "30 pts from the armband",
+   "score": 68,
+   "who": [
+    1697954
+   ],
+   "ts": "2026-12-05T17:10:27Z",
+   "gw": 14,
+   "img": "share/live/gw14-p426-be60f2bb39.png"
+  },
+  {
+   "key": "d14:bought:426:1:2",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Fraser and Henry's new signing B.Fernandes scores",
+   "body": "A debut worth the transfer.",
+   "stat": "Bought by 2 managers",
+   "score": 66,
+   "who": [
+    1697954,
+    2283156
+   ],
+   "ts": "2026-12-05T17:10:27Z",
+   "gw": 14
+  },
+  {
+   "key": "d14:capflop:166",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Cameron's armband flops: N.Jackson gets 1",
+   "body": "Not the return the armband was meant for.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    6848931
+   ],
+   "ts": "2026-12-05T17:10:27Z",
+   "gw": 14,
+   "img": "share/live/gw14-p166-4fdba7adb5.png"
+  },
+  {
+   "key": "z14:4015596:tin",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Stewart climbs out of the Tin Pot",
+   "body": "Up to 17th. Ryan goes down instead.",
+   "stat": "17th (live)",
+   "score": 62,
+   "who": [
+    4015596,
+    7066228
+   ],
+   "ts": "2026-12-05T17:10:27Z",
+   "gw": 14
+  },
+  {
+   "key": "l14:shuffle:2026-12-05T17",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Ben climbs 2 places to 18th",
+   "body": "Up: Ben 18th. Down: Ade 20th.",
+   "stat": "2 on the move",
+   "score": 30,
+   "who": [
+    3904109,
+    8678175
+   ],
+   "ts": "2026-12-05T17:10:27Z",
+   "gw": 14
+  },
+  {
    "key": "d14:capflop:68",
    "kind": "live",
    "tag": "Captains",
@@ -10478,8 +10553,7 @@
     1934269
    ],
    "ts": "2026-12-05T16:34:40Z",
-   "gw": 14,
-   "img": "share/live/gw14-p286-1688aabb31.png"
+   "gw": 14
   },
   {
    "key": "l14:lead:1697954:869",
@@ -10617,8 +10691,7 @@
     6848931
    ],
    "ts": "2026-12-05T13:54:21Z",
-   "gw": 14,
-   "img": "share/live/gw14-p627-fb502a86ed.png"
+   "gw": 14
   },
   {
    "key": "d14:onpitch:362",
@@ -11858,7 +11931,12 @@
   "l14:ret:426:0:2",
   "d14:capflop:68",
   "d14:bought:346:2:0",
-  "d14:capflop:79"
+  "d14:capflop:79",
+  "l14:cap-haul:426",
+  "d14:bought:426:1:2",
+  "d14:capflop:166",
+  "z14:4015596:tin",
+  "l14:shuffle:2026-12-05T17"
  ],
  "done": [
   "deadline:12",
@@ -12459,7 +12537,7 @@
     1,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -12696,12 +12774,12 @@
     0
    ],
    "426": [
-    0,
+    1,
     2,
-    9,
+    15,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -12712,7 +12790,7 @@
     1,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -12723,7 +12801,7 @@
     0,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -12734,7 +12812,7 @@
     0,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -12756,7 +12834,7 @@
     1,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -12983,8 +13061,8 @@
    "592236": 5,
    "467107": 6,
    "3686348": 7,
-   "1920699": 8,
-   "8560172": 9,
+   "8560172": 8,
+   "1920699": 9,
    "1218410": 10,
    "3692278": 11,
    "4323427": 12,
@@ -12992,10 +13070,10 @@
    "1934269": 14,
    "3138956": 15,
    "308209": 16,
-   "7066228": 17,
-   "8678175": 18,
-   "4015596": 19,
-   "3904109": 20,
+   "4015596": 17,
+   "7066228": 18,
+   "3904109": 18,
+   "8678175": 20,
    "6848931": 21,
    "3853476": 22
   },
@@ -13007,8 +13085,8 @@
    "592236": "silver",
    "467107": "silver",
    "3686348": "silver",
-   "1920699": "silver",
-   "8560172": null,
+   "8560172": "silver",
+   "1920699": null,
    "1218410": null,
    "3692278": null,
    "4323427": null,
@@ -13016,15 +13094,15 @@
    "1934269": null,
    "3138956": null,
    "308209": null,
-   "7066228": null,
-   "8678175": "tinpot",
-   "4015596": "tinpot",
+   "4015596": null,
+   "7066228": "tinpot",
    "3904109": "tinpot",
+   "8678175": "tinpot",
    "6848931": "tinpot",
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-05T17:00:24Z",
+ "updated": "2026-12-05T17:10:27Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -13074,13 +13152,13 @@
     "plots": 7
    },
    "14": {
-    "in": 740647,
-    "out": 120769,
-    "calls": 56,
+    "in": 762441,
+    "out": 126128,
+    "calls": 58,
     "refreshes": 12,
-    "desks": 16,
-    "desk_in": 343901,
-    "desk_out": 96744
+    "desks": 17,
+    "desk_in": 365695,
+    "desk_out": 102103
    }
   },
   "verdict_tries": {
@@ -13093,6 +13171,111 @@
    "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "B.Fernandes's goal and assist put Fraser's Free Hit in lights",
+    "text": "B.Fernandes has scored a goal and set up another for Fraser's Free Hit, and his armband is worth **30 points** at MUN v COV. Fraser leads, but Tom Preston is still to come with **Haaland's armband** at BRE v MCI, which could settle the top spot.",
+    "you": {
+     "1322362": "Your **Tavernier** armband has only returned 4 points, a flop for a captain pick.",
+     "422906": "**Emegha** scored after you benched him, so those points are sitting on your bench.",
+     "592236": "Your day has dipped and recovered, with **Haaland's armband** still to come at BRE v MCI.",
+     "3853476": "Your **Evanilson** armband has only returned 4 points, a flop for your captain pick.",
+     "1697954": "The armband pays: **B.Fernandes** is worth 30 points to you, and his goal and assist are driving your Free Hit.",
+     "4933906": "Fraser has moved ahead of you today, so **Haaland's armband** at BRE v MCI is your chance to strike back.",
+     "467107": "Your day has eased since an early high, though benching Davis is paying off now he is on the pitch.",
+     "1920699": "Benching **Palmer** has backfired, as he has set up a goal while sitting on your bench.",
+     "3692278": "Joe is behind you today, and **Haaland's armband** at BRE v MCI is still to come for your team.",
+     "2283156": "**B.Fernandes**, your new signing, set up a goal during your Free Hit week.",
+     "3138956": "Your differential captain **Mbeumo** is playing now, with 1 point so far.",
+     "308209": "Your nearest rival Scott is ahead of you, and **Haaland's armband** still has to play at BRE v MCI.",
+     "4015596": "You have climbed out of the **Tin Pot spots**, a big lift for your team this week.",
+     "3904109": "You have climbed into the **Tin Pot spots**, with Muñoz and Havertz yours alone to come.",
+     "8678175": "Ben has moved past you today, though your **Wirtz armband** has returned 4 points so far.",
+     "6848931": "Your Free Hit's **N.Jackson armband** has returned just 2 points so far."
+    },
+    "ts": "2026-12-05T17:10:27Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:i:3-0|138:n:0-0|139:n:0-0|140:n:0-0",
+    "ranks": {
+     "1697954": 1,
+     "4933906": 2,
+     "1322362": 3,
+     "422906": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 7,
+     "8560172": 8,
+     "1920699": 9,
+     "1218410": 10,
+     "3692278": 11,
+     "4323427": 12,
+     "2283156": 13,
+     "1934269": 14,
+     "3138956": 15,
+     "308209": 16,
+     "4015596": 17,
+     "7066228": 18,
+     "3904109": 18,
+     "8678175": 20,
+     "6848931": 21,
+     "3853476": 22
+    },
+    "totals": {
+     "1697954": 897,
+     "4933906": 863,
+     "1322362": 852,
+     "422906": 839,
+     "592236": 804,
+     "467107": 802,
+     "3686348": 792,
+     "8560172": 767,
+     "1920699": 765,
+     "1218410": 755,
+     "3692278": 752,
+     "4323427": 751,
+     "2283156": 727,
+     "1934269": 718,
+     "3138956": 698,
+     "308209": 694,
+     "4015596": 675,
+     "7066228": 673,
+     "3904109": 673,
+     "8678175": 672,
+     "6848931": 664,
+     "3853476": 656
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "170": [
+      1,
+      0
+     ],
+     "426": [
+      1,
+      2
+     ]
+    },
+    "you_full_ts": "2026-12-05T17:00:24Z",
+    "next": {
+     "ko": "2026-12-05T17:30:00Z",
+     "match": "NFO v BHA"
+    }
+   },
    {
     "headline": "Calvert-Lewin's 13 points light up Fraser's Free Hit",
     "text": "**Calvert-Lewin** scored 13 points, and Fraser's new signing has Fraser leading with **B.Fernandes** setting one up on his captain armband. Tom Preston is still to come with **Haaland's armband** at BRE v MCI, so the top spot could change hands.",
@@ -13485,100 +13668,6 @@
      "ko": "2026-12-05T16:35:00Z",
      "match": "MUN v COV"
     }
-   },
-   {
-    "headline": "Haaland's armband decides top spot as Fraser closes in",
-    "text": "Tom Preston still leads, with **Haaland's armband** to come for him when BRE v MCI kicks off, and 12 managers are backing the Norwegian. Fraser is right behind on a Free Hit, but his **B.Fernandes** armband is scoreless so far. If Haaland blanks, the top spot could change hands.",
-    "you": {
-     "4933906": "**Haaland's armband** is still to come for you when BRE v MCI kicks off.",
-     "1697954": "Tom Preston is right above you, with **B.Fernandes** still scoreless as your armband.",
-     "1322362": "Earlier today you were up among the leaders, with **Tavernier's armband** already worth 4 points.",
-     "422906": "**Emegha** scored after you benched him, so those points are sitting on your bench.",
-     "592236": "You dipped down the table earlier today, but **Haaland's armband** is still to come for you.",
-     "467107": "**Davis** is on the pitch after 3 managers benched him, a moment that suits your side.",
-     "1920699": "You have already passed Alex Whichelo, Sam and Joe today.",
-     "1218410": "Alex Green has passed you today, leaving **Barnes** to do the work as your armband.",
-     "3692278": "Joe sits above you but has gone quiet, so **Haaland's armband** is your main hope.",
-     "2283156": "**Davis** is on the pitch during your Free Hit after 3 managers benched him.",
-     "3138956": "Your solo captain **Mbeumo** is still scoreless while MUN v COV is in play.",
-     "308209": "Scott is just above you, so **Bogle** at Leeds is your main chance to climb.",
-     "8678175": "**Wirtz's armband** is already worth 4 points for you, a small lift after a flop.",
-     "6848931": "Your Free Hit is live, with **N.Jackson's armband** on 2 points so far.",
-     "3853476": "You dipped down the table earlier today before recovering, with **Evanilson** as your armband.",
-     "3904109": "Passing Stewart earlier today keeps you ahead, with **Muñoz** still to come as yours alone.",
-     "4015596": "Ben has passed you today, though **Isak's armband** still gave you 4 points."
-    },
-    "ts": "2026-12-05T15:44:41Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:i:0-3|132:i:0-1|133:n:0-0|134:f:3-0|135:n:0-0|136:i:1-0|137:i:0-0|138:n:0-0|139:n:0-0|140:n:0-0",
-    "ranks": {
-     "4933906": 1,
-     "1697954": 2,
-     "1322362": 3,
-     "422906": 4,
-     "592236": 5,
-     "467107": 5,
-     "3686348": 7,
-     "1920699": 8,
-     "1218410": 9,
-     "8560172": 10,
-     "4323427": 11,
-     "3692278": 12,
-     "1934269": 13,
-     "2283156": 14,
-     "3138956": 15,
-     "308209": 16,
-     "7066228": 17,
-     "8678175": 18,
-     "6848931": 19,
-     "3853476": 20,
-     "3904109": 21,
-     "4015596": 22
-    },
-    "totals": {
-     "4933906": 859,
-     "1697954": 857,
-     "1322362": 849,
-     "422906": 837,
-     "592236": 802,
-     "467107": 802,
-     "3686348": 791,
-     "1920699": 757,
-     "1218410": 753,
-     "8560172": 751,
-     "4323427": 750,
-     "3692278": 745,
-     "1934269": 717,
-     "2283156": 706,
-     "3138956": 694,
-     "308209": 688,
-     "7066228": 672,
-     "8678175": 671,
-     "6848931": 663,
-     "3853476": 653,
-     "3904109": 652,
-     "4015596": 649
-    },
-    "ga": {
-     "346": [
-      1,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "170": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T15:04:44Z",
-    "next": {
-     "ko": "2026-12-05T17:30:00Z",
-     "match": "NFO v BHA"
-    }
    }
   ],
   "desk_day": {
@@ -13608,7 +13697,7 @@
     "3904109": 22
    }
   },
-  "desk_last_ok": "2026-12-05T17:00:24Z",
+  "desk_last_ok": "2026-12-05T17:10:27Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -15217,7 +15306,7 @@
     ]
    },
    "14": {
-    "checked": 352,
+    "checked": 369,
     "failed": 13,
     "why": [
      "you:6848931: true: Free Hit named but Ben didn't play it this week",
@@ -15380,11 +15469,6 @@
  "moment_imgs": {
   "gw": 14,
   "files": {
-   "p627": {
-    "key": "l14:red:627",
-    "sig": "fb502a86ed",
-    "file": "share/live/gw14-p627-fb502a86ed.png"
-   },
    "p170": {
     "key": "d14:regret:170:1:0",
     "sig": "5e18793884",
@@ -15410,11 +15494,6 @@
     "sig": "c4b070edef",
     "file": "share/live/gw14-lead-c4b070edef.png"
    },
-   "p286": {
-    "key": "d14:regret:286:1:0",
-    "sig": "1688aabb31",
-    "file": "share/live/gw14-p286-1688aabb31.png"
-   },
    "p52": {
     "key": "d14:regret:52:1:0",
     "sig": "4d9aa82950",
@@ -15429,6 +15508,16 @@
     "key": "d14:capflop:79",
     "sig": "aac1fe31f9",
     "file": "share/live/gw14-p79-aac1fe31f9.png"
+   },
+   "p426": {
+    "key": "l14:cap-haul:426",
+    "sig": "be60f2bb39",
+    "file": "share/live/gw14-p426-be60f2bb39.png"
+   },
+   "p166": {
+    "key": "d14:capflop:166",
+    "sig": "4fdba7adb5",
+    "file": "share/live/gw14-p166-4fdba7adb5.png"
    }
   }
  },
@@ -16429,12 +16518,12 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-05T17:00:24Z",
+  "ts": "2026-12-05T17:10:27Z",
   "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...her Tom Preston nor Andrew has these ·  1 pts       Muh...",
-   "wording (1 points): ...Neither Tom South nor Ade has these ·  1 pts       Rog..."
+   "wording (1 points): ...15     Neither Ben nor Ade has these ·  1 pts       Rog..."
   ]
  },
  "phase": "live",
@@ -16650,9 +16739,9 @@
     "you_captain": "B.Fernandes",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
-      "pts": 9,
+      "state": "happening",
+      "label": "Hauling · 15",
+      "pts": 15,
       "player": "B.Fernandes"
      },
      {
@@ -16930,9 +17019,9 @@
     "text": "Fraser's dream week: if B.Fernandes and Hill both haul, Fraser could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
-      "pts": 9,
+      "state": "happening",
+      "label": "Hauling · 15",
+      "pts": 15,
       "player": "B.Fernandes"
      },
      {
