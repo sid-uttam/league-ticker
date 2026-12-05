@@ -3181,7 +3181,7 @@
     8,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3398,10 +3398,10 @@
    "109": [
     0,
     0,
-    9,
+    8,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3489,7 +3489,7 @@
     3,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3500,7 +3500,7 @@
     3,
     1,
     0,
-    70,
+    78,
     0,
     0,
     0
@@ -3522,7 +3522,7 @@
     3,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3808,7 +3808,7 @@
     6,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3830,7 +3830,7 @@
     3,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3915,10 +3915,10 @@
    "504": [
     0,
     0,
-    7,
+    6,
     1,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3943,8 +3943,8 @@
   },
   "ranks": {
    "1092588": 1,
-   "7471754": 1,
    "3219276": 1,
+   "7471754": 3,
    "1541394": 4,
    "573491": 5,
    "3323262": 6,
@@ -3956,12 +3956,12 @@
    "5489583": 12,
    "6619523": 13,
    "4922092": 14,
+   "363548": 15,
    "962024": 15,
-   "363548": 16,
    "1457736": 17,
    "5873092": 18,
+   "3359227": 19,
    "5028423": 19,
-   "3359227": 20,
    "75187": 21,
    "6341709": 22,
    "1474501": 23,
@@ -3974,8 +3974,8 @@
   },
   "zones": {
    "1092588": "gold",
-   "7471754": "gold",
    "3219276": "gold",
+   "7471754": "gold",
    "1541394": "gold",
    "573491": "silver",
    "3323262": "silver",
@@ -3987,12 +3987,12 @@
    "5489583": null,
    "6619523": null,
    "4922092": null,
-   "962024": null,
    "363548": null,
+   "962024": null,
    "1457736": null,
    "5873092": null,
-   "5028423": null,
    "3359227": null,
+   "5028423": null,
    "75187": null,
    "6341709": null,
    "1474501": null,
@@ -4004,7 +4004,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-05T18:59:13Z",
+ "updated": "2026-12-05T19:09:12Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7478,13 +7478,13 @@
     "plots": 11
    },
    "14": {
-    "in": 1295977,
-    "out": 229077,
-    "calls": 82,
+    "in": 1327544,
+    "out": 236692,
+    "calls": 84,
     "refreshes": 17,
-    "desks": 24,
-    "desk_in": 648549,
-    "desk_out": 179899
+    "desks": 25,
+    "desk_in": 680116,
+    "desk_out": 187514
    }
   },
   "desks": [
@@ -10601,7 +10601,7 @@
     ]
    },
    "14": {
-    "checked": 731,
+    "checked": 762,
     "failed": 24,
     "why": [
      "you:7273369: true: Wildcard named but Ravi didn't play it this week",
@@ -10619,7 +10619,13 @@
     ]
    }
   },
-  "_replaced_ts": "2026-12-05T18:29:12Z"
+  "_replaced_ts": "2026-12-05T18:29:12Z",
+  "desk_try": {
+   "sig": "131:f:3-3|132:f:0-2|133:n:0-0|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:i:0-0|140:n:0-0",
+   "ts": "2026-12-05T19:09:12Z",
+   "draft": "Haaland's armband decides who leads, with Ayodele and Cherag level | Cherag took top spot on **Calvert-Lewin's 2 goals**, which turned the armband of 6 managers into **26 points**, with Ayodele level beside him. Both still wait on **Haaland**, captained by 10 managers, when BRE v MCI kicks off. If Haaland scores, he could reshuffle the top spot quickly.",
+   "why": "fact-check: ['headline']"
+  }
  },
  "league": {
   "gw": 14,
@@ -10635,22 +10641,22 @@
     "event_total": 21
    },
    {
-    "entry": 7471754,
-    "player_name": "Tonna Egbuchunam",
-    "entry_name": "Tonnatus",
-    "rank": 2,
-    "last_rank": 4,
-    "total": 858,
-    "event_total": 37
-   },
-   {
     "entry": 3219276,
     "player_name": "Cherag Ramnathan",
     "entry_name": "Pav Bhaji+Jodi Extra",
-    "rank": 3,
+    "rank": 2,
     "last_rank": 5,
     "total": 858,
     "event_total": 47
+   },
+   {
+    "entry": 7471754,
+    "player_name": "Tonna Egbuchunam",
+    "entry_name": "Tonnatus",
+    "rank": 3,
+    "last_rank": 4,
+    "total": 857,
+    "event_total": 36
    },
    {
     "entry": 1541394,
@@ -10712,8 +10718,8 @@
     "entry_name": "Brewmore",
     "rank": 10,
     "last_rank": 11,
-    "total": 804,
-    "event_total": 28
+    "total": 803,
+    "event_total": 27
    },
    {
     "entry": 1378937,
@@ -10739,8 +10745,8 @@
     "entry_name": "Lav's Elite",
     "rank": 13,
     "last_rank": 18,
-    "total": 794,
-    "event_total": 52
+    "total": 793,
+    "event_total": 51
    },
    {
     "entry": 4922092,
@@ -10748,8 +10754,17 @@
     "entry_name": "Ravi's Team",
     "rank": 14,
     "last_rank": 13,
-    "total": 790,
-    "event_total": 31
+    "total": 789,
+    "event_total": 30
+   },
+   {
+    "entry": 363548,
+    "player_name": "Ahmad Ali",
+    "entry_name": "Crème De La Prèm",
+    "rank": 15,
+    "last_rank": 12,
+    "total": 785,
+    "event_total": 21
    },
    {
     "entry": 962024,
@@ -10757,17 +10772,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 15,
     "last_rank": 15,
-    "total": 786,
-    "event_total": 29
-   },
-   {
-    "entry": 363548,
-    "player_name": "Ahmad Ali",
-    "entry_name": "Crème De La Prèm",
-    "rank": 16,
-    "last_rank": 12,
     "total": 785,
-    "event_total": 21
+    "event_total": 28
    },
    {
     "entry": 1457736,
@@ -10775,8 +10781,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 17,
     "last_rank": 22,
-    "total": 783,
-    "event_total": 59
+    "total": 782,
+    "event_total": 58
    },
    {
     "entry": 5873092,
@@ -10784,26 +10790,26 @@
     "entry_name": "The Bench",
     "rank": 18,
     "last_rank": 16,
-    "total": 781,
-    "event_total": 33
-   },
-   {
-    "entry": 5028423,
-    "player_name": "Isaiah page",
-    "entry_name": "Kolo's sidepiece",
-    "rank": 19,
-    "last_rank": 20,
-    "total": 767,
-    "event_total": 31
+    "total": 780,
+    "event_total": 32
    },
    {
     "entry": 3359227,
     "player_name": "Raushan Uttamchandani",
     "entry_name": "Raus' XV",
-    "rank": 20,
+    "rank": 19,
     "last_rank": 19,
     "total": 766,
     "event_total": 28
+   },
+   {
+    "entry": 5028423,
+    "player_name": "Isaiah page",
+    "entry_name": "Kolo's sidepiece",
+    "rank": 20,
+    "last_rank": 20,
+    "total": 766,
+    "event_total": 30
    },
    {
     "entry": 75187,
@@ -19820,7 +19826,7 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-05T18:59:13Z",
+  "ts": "2026-12-05T19:09:12Z",
   "issues": [
    "desk written from older totals (26 managers changed since)"
   ],
@@ -19945,7 +19951,7 @@
    "597": "a|None|",
    "60": "a|None|",
    "34": "a|100|",
-   "336": "a|100|",
+   "336": "d|75|Knock - 75% chance of playing",
    "52": "a|100|",
    "539": "a|None|",
    "623": "a|None|",
@@ -19968,7 +19974,8 @@
    "481": "2026-12-04T11:32:30Z",
    "106": "2026-12-02T22:30:39Z",
    "282": "2026-12-05T14:33:45Z",
-   "586": "2026-12-05T14:33:45Z"
+   "586": "2026-12-05T14:33:45Z",
+   "336": "2026-12-05T19:09:12Z"
   },
   "price": {
    "1": 6.2,
@@ -21644,6 +21651,14 @@
     "el": 40,
     "kind": "surge",
     "net": -26318
+   },
+   {
+    "ts": "2026-12-05T19:09:12Z",
+    "el": 336,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Knock - 75% chance of playing"
    }
   ]
  },
