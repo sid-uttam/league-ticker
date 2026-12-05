@@ -70278,6 +70278,21 @@
  },
  "stories": [
   {
+   "key": "d14:capflop:385",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Neil's armband flops: Trafford gets 2",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    4439544
+   ],
+   "ts": "2026-12-05T17:30:05Z",
+   "gw": 14,
+   "img": "share/live/gw14-p385-fa6f1a1c41.png"
+  },
+  {
    "key": "d14:capflop:566",
    "kind": "live",
    "tag": "Captains",
@@ -70289,8 +70304,7 @@
     573491
    ],
    "ts": "2026-12-05T17:20:02Z",
-   "gw": 14,
-   "img": "share/live/gw14-p566-a7bfc4b55b.png"
+   "gw": 14
   },
   {
    "key": "d14:capflop:330",
@@ -73037,20 +73051,6 @@
    ],
    "ts": "2026-12-02T19:52:32Z",
    "gw": 13
-  },
-  {
-   "key": "l13:climb:3239284:757",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Kabeerr climbs 7 places to 38th",
-   "body": "Up from 45th.",
-   "stat": "38th (live)",
-   "score": 40,
-   "who": [
-    3239284
-   ],
-   "ts": "2026-12-02T19:52:32Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -73534,7 +73534,8 @@
   "d14:hitpaid:11673",
   "l14:climb:1902223:855",
   "d14:capflop:566",
-  "d14:capflop:330"
+  "d14:capflop:330",
+  "d14:capflop:385"
  ],
  "done": [
   "deadline:10",
@@ -74128,7 +74129,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -74359,7 +74360,7 @@
     0,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -74370,7 +74371,7 @@
     0,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -74381,7 +74382,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -74392,7 +74393,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -74997,7 +74998,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -75008,7 +75009,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -75030,7 +75031,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -75041,7 +75042,7 @@
     15,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -75052,7 +75053,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -75502,7 +75503,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-05T17:20:02Z",
+ "updated": "2026-12-05T17:30:05Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind. Your Free Hit is still in the tank for a late push.",
@@ -85169,7 +85170,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-05T17:20:02Z",
+  "ts": "2026-12-05T17:30:05Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -85873,10 +85874,10 @@
    "109": "13:up",
    "391": "11:down",
    "8": "13:down",
-   "40": "13:down",
-   "166": "13:down",
+   "40": "14:down",
+   "166": "14:down",
    "53": "13:up",
-   "346": "13:up",
+   "346": "14:up",
    "449": "13:up",
    "379": "13:down",
    "165": "13:down",
@@ -87685,6 +87686,24 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-05T17:30:05Z",
+    "el": 166,
+    "kind": "surge",
+    "net": -26340
+   },
+   {
+    "ts": "2026-12-05T17:30:05Z",
+    "el": 346,
+    "kind": "surge",
+    "net": 26909
+   },
+   {
+    "ts": "2026-12-05T17:30:05Z",
+    "el": 40,
+    "kind": "surge",
+    "net": -26318
    }
   ]
  },
@@ -87750,10 +87769,10 @@
     "sig": "61c177e150",
     "file": "share/live/gw14-p426-61c177e150.png"
    },
-   "p566": {
-    "key": "d14:capflop:566",
-    "sig": "a7bfc4b55b",
-    "file": "share/live/gw14-p566-a7bfc4b55b.png"
+   "p385": {
+    "key": "d14:capflop:385",
+    "sig": "fa6f1a1c41",
+    "file": "share/live/gw14-p385-fa6f1a1c41.png"
    }
   }
  },

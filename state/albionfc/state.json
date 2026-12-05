@@ -12537,7 +12537,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12779,7 +12779,7 @@
     15,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12790,7 +12790,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12801,7 +12801,7 @@
     0,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12812,7 +12812,7 @@
     0,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12834,7 +12834,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -13102,7 +13102,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-05T17:19:45Z",
+ "updated": "2026-12-05T17:29:34Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -13129,7 +13129,7 @@
    "467107": "You climbed to 6th on 792 with a 66-point week, the best of the week for your rank. Wirtz is the player to watch in your squad."
   },
   "key": "14:live",
-  "ts": "2026-12-05T17:00:24Z",
+  "ts": "2026-12-05T17:29:34Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -13152,10 +13152,10 @@
     "plots": 7
    },
    "14": {
-    "in": 762441,
-    "out": 126128,
-    "calls": 58,
-    "refreshes": 12,
+    "in": 795829,
+    "out": 129016,
+    "calls": 60,
+    "refreshes": 13,
     "desks": 17,
     "desk_in": 365695,
     "desk_out": 102103
@@ -15306,7 +15306,7 @@
     ]
    },
    "14": {
-    "checked": 369,
+    "checked": 371,
     "failed": 13,
     "why": [
      "you:6848931: true: Free Hit named but Ben didn't play it this week",
@@ -15748,8 +15748,8 @@
    "504": "13:up",
    "334": "13:up",
    "68": "13:up",
-   "40": "13:down",
-   "166": "13:down",
+   "40": "14:down",
+   "166": "14:down",
    "379": "13:down",
    "94": "13:down",
    "8": "13:down",
@@ -15791,7 +15791,7 @@
    "627": "12:down",
    "400": "12:down",
    "31": "13:down",
-   "346": "13:up",
+   "346": "14:up",
    "566": "13:up",
    "385": "13:up",
    "109": "13:up",
@@ -16514,11 +16514,29 @@
     "el": 366,
     "kind": "surge",
     "net": 25409
+   },
+   {
+    "ts": "2026-12-05T17:29:34Z",
+    "el": 346,
+    "kind": "surge",
+    "net": 26909
+   },
+   {
+    "ts": "2026-12-05T17:29:34Z",
+    "el": 166,
+    "kind": "surge",
+    "net": -26340
+   },
+   {
+    "ts": "2026-12-05T17:29:34Z",
+    "el": 40,
+    "kind": "surge",
+    "net": -26318
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-05T17:19:45Z",
+  "ts": "2026-12-05T17:29:34Z",
   "issues": [],
   "page": [],
   "wording": [
