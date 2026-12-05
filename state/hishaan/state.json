@@ -13744,7 +13744,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-05T00:11:52Z",
+ "updated": "2026-12-05T00:41:52Z",
  "ai": {
   "briefings": {
    "735721": "You sit 2nd on 855 after a 57-point week, 17 behind Matt. Deepak has no chips left to play, so you will need to win the gameweek ahead rather than rely on luck.",
@@ -18372,7 +18372,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-05T00:11:52Z",
+  "ts": "2026-12-05T00:41:52Z",
   "issues": [],
   "page": []
  },
@@ -18637,7 +18637,7 @@
    "229": "13:down",
    "60": "13:up",
    "268": "12:down",
-   "330": "12:down",
+   "330": "13:up",
    "566": "13:up",
    "412": "12:down",
    "399": "13:down",
@@ -19935,6 +19935,12 @@
     "kind": "price",
     "change": -0.1,
     "price": 7.0
+   },
+   {
+    "ts": "2026-12-05T00:41:52Z",
+    "el": 330,
+    "kind": "surge",
+    "net": 25031
    }
   ]
  },

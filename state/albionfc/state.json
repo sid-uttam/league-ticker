@@ -12397,7 +12397,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-05T00:10:57Z",
+ "updated": "2026-12-05T00:40:56Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, 9 clear of Fraser. Watch Fraser and Jack, who are closing in, and Haaland's armband, which is working well for you.",
@@ -15127,7 +15127,7 @@
    "368": "13:up",
    "60": "12:up",
    "87": "13:up",
-   "330": "12:down",
+   "330": "13:up",
    "427": "13:down",
    "229": "13:down",
    "399": "13:down",
@@ -15818,11 +15818,17 @@
     "kind": "price",
     "change": -0.1,
     "price": 4.2
+   },
+   {
+    "ts": "2026-12-05T00:40:56Z",
+    "el": 330,
+    "kind": "surge",
+    "net": 25031
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-05T00:10:57Z",
+  "ts": "2026-12-05T00:40:56Z",
   "issues": [],
   "page": []
  },
