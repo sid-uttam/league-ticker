@@ -2668,8 +2668,8 @@
     "entry_name": "Brahmachari Sena",
     "rank": 1,
     "last_rank": 1,
-    "total": 880,
-    "event_total": 28
+    "total": 889,
+    "event_total": 37
    },
    {
     "entry": 6543415,
@@ -2690,22 +2690,22 @@
     "event_total": 33
    },
    {
-    "entry": 2994764,
-    "player_name": "Anuj Bhave",
-    "entry_name": "Kroos Control",
-    "rank": 4,
-    "last_rank": 5,
-    "total": 812,
-    "event_total": 31
-   },
-   {
     "entry": 3504829,
     "player_name": "Aryamann Pimpley",
     "entry_name": "Recky RaGers",
-    "rank": 5,
+    "rank": 4,
     "last_rank": 4,
-    "total": 810,
-    "event_total": 19
+    "total": 817,
+    "event_total": 26
+   },
+   {
+    "entry": 2994764,
+    "player_name": "Anuj Bhave",
+    "entry_name": "Kroos Control",
+    "rank": 5,
+    "last_rank": 5,
+    "total": 813,
+    "event_total": 32
    },
    {
     "entry": 1310155,
@@ -2785,8 +2785,8 @@
     "entry_name": "darp.",
     "rank": 14,
     "last_rank": 9,
-    "total": 760,
-    "event_total": 19
+    "total": 762,
+    "event_total": 21
    },
    {
     "entry": 1979363,
@@ -2794,8 +2794,8 @@
     "entry_name": "Shriman Society",
     "rank": 15,
     "last_rank": 13,
-    "total": 750,
-    "event_total": 25
+    "total": 751,
+    "event_total": 26
    },
    {
     "entry": 7244060,
@@ -2830,8 +2830,8 @@
     "entry_name": "MeMyselfNdiaye",
     "rank": 19,
     "last_rank": 18,
-    "total": 712,
-    "event_total": 20
+    "total": 714,
+    "event_total": 22
    },
    {
     "entry": 8824397,
@@ -2839,8 +2839,8 @@
     "entry_name": "Tacoman United",
     "rank": 20,
     "last_rank": 20,
-    "total": 687,
-    "event_total": 36
+    "total": 690,
+    "event_total": 39
    },
    {
     "entry": 5733897,
@@ -2857,8 +2857,8 @@
     "entry_name": "Blackpearl",
     "rank": 22,
     "last_rank": 23,
-    "total": 663,
-    "event_total": 62
+    "total": 664,
+    "event_total": 63
    },
    {
     "entry": 9004622,
@@ -2875,8 +2875,8 @@
     "entry_name": "GP",
     "rank": 24,
     "last_rank": 24,
-    "total": 624,
-    "event_total": 36
+    "total": 627,
+    "event_total": 39
    }
   ]
  },
@@ -11051,6 +11051,64 @@
  ],
  "stories": [
   {
+   "key": "l14:ret:249:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Barry scores. Only Sukrut and Kalash own him",
+   "body": "No one else in the league is cashing in on this.",
+   "stat": "2 of 24 own him",
+   "score": 83,
+   "who": [
+    224457,
+    3991082
+   ],
+   "ts": "2026-12-06T14:27:27Z",
+   "gw": 14
+  },
+  {
+   "key": "l14:ret:271:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Muniz sets one up. Only Aryamann owns him",
+   "body": "No one else in the league is cashing in on this.",
+   "stat": "1 of 24 own him",
+   "score": 83,
+   "who": [
+    3504829
+   ],
+   "ts": "2026-12-06T14:27:27Z",
+   "gw": 14
+  },
+  {
+   "key": "d14:regret:249:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Kalash benched Barry. Barry scores",
+   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    224457
+   ],
+   "ts": "2026-12-06T14:27:27Z",
+   "gw": 14,
+   "img": "share/live/gw14-p249-36595677ba.png"
+  },
+  {
+   "key": "d14:bought:271:0:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Aryamann's new signing Muniz sets one up",
+   "body": "Straight into the team, straight into the points.",
+   "stat": "Bought by 1 manager",
+   "score": 66,
+   "who": [
+    3504829
+   ],
+   "ts": "2026-12-06T14:27:27Z",
+   "gw": 14
+  },
+  {
    "key": "l14:level-top:6543415:3991082:880",
    "kind": "live",
    "tag": "Live",
@@ -11124,36 +11182,6 @@
     8893621,
     9004622,
     10320954
-   ],
-   "ts": "2026-12-05T20:53:13Z",
-   "gw": 14
-  },
-  {
-   "key": "z14:2994764:gold",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Anuj breaks into the Gold spots",
-   "body": "Up to 4th. Aryamann drops out to make room.",
-   "stat": "4th (live)",
-   "score": 70,
-   "who": [
-    2994764,
-    3504829
-   ],
-   "ts": "2026-12-05T20:53:13Z",
-   "gw": 14
-  },
-  {
-   "key": "z14:3504829:gold",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Aryamann drops out of the Gold spots",
-   "body": "Down to 5th. Anuj takes the place.",
-   "stat": "5th (live)",
-   "score": 66,
-   "who": [
-    2994764,
-    3504829
    ],
    "ts": "2026-12-05T20:53:13Z",
    "gw": 14
@@ -11544,8 +11572,7 @@
     5733897
    ],
    "ts": "2026-12-05T14:26:47Z",
-   "gw": 14,
-   "img": "share/live/gw14-p159-d6c32c497f.png"
+   "gw": 14
   },
   {
    "key": "l14:red:627",
@@ -13371,35 +13398,6 @@
    ],
    "ts": "2026-11-28T16:08:22Z",
    "gw": 12
-  },
-  {
-   "key": "d12:bought:346:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Aditya Dalal and Pruthviraj's new signing Calvert-Lewin scores",
-   "body": "Straight into the team, straight into the points.",
-   "stat": "Bought by 2 managers",
-   "score": 66,
-   "who": [
-    6543415,
-    8893621
-   ],
-   "ts": "2026-11-28T15:50:30Z",
-   "gw": 12
-  },
-  {
-   "key": "l12:ret:346:1:0",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Calvert-Lewin scores for Aditya Dalal, his only captain",
-   "body": "Good news for Aditya Dalal.",
-   "stat": "6 of 24 own him",
-   "score": 58,
-   "who": [
-    6543415
-   ],
-   "ts": "2026-11-28T15:50:30Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -13578,7 +13576,11 @@
   "z14:3504829:gold",
   "l14:cs-lost:Man City",
   "l14:ret:106:1:0",
-  "l14:level-top:6543415:3991082:880"
+  "l14:level-top:6543415:3991082:880",
+  "l14:ret:249:1:0",
+  "l14:ret:271:0:1",
+  "d14:regret:249:1:0",
+  "d14:bought:271:0:1"
  ],
  "done": [
   "deadline:11",
@@ -13693,11 +13695,11 @@
    ],
    "271": [
     0,
-    0,
     1,
+    5,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -13705,10 +13707,10 @@
    "529": [
     0,
     0,
-    1,
+    4,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -13749,10 +13751,10 @@
    "539": [
     0,
     0,
-    1,
+    3,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -14068,10 +14070,10 @@
    "593": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    2,
     0,
     0,
     0
@@ -14588,7 +14590,7 @@
     1,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -14596,10 +14598,10 @@
    "449": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -14618,10 +14620,10 @@
    "453": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -14687,7 +14689,7 @@
     1,
     0,
     0,
-    13,
+    24,
     0,
     0,
     0
@@ -14781,12 +14783,12 @@
     0
    ],
    "249": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    13,
+    0,
+    24,
     0,
     0,
     0
@@ -14798,10 +14800,10 @@
   },
   "ranks": {
    "3991082": 1,
-   "6543415": 1,
+   "6543415": 2,
    "8849458": 3,
-   "2994764": 4,
-   "3504829": 5,
+   "3504829": 4,
+   "2994764": 5,
    "1310155": 6,
    "2784861": 7,
    "224457": 8,
@@ -14810,7 +14812,7 @@
    "8893621": 11,
    "5772383": 12,
    "748886": 13,
-   "3234443": 14,
+   "3234443": 13,
    "1979363": 15,
    "7244060": 16,
    "5781412": 17,
@@ -14826,8 +14828,8 @@
    "3991082": "gold",
    "6543415": "gold",
    "8849458": "gold",
-   "2994764": "gold",
-   "3504829": "silver",
+   "3504829": "gold",
+   "2994764": "silver",
    "1310155": "silver",
    "2784861": "silver",
    "224457": "silver",
@@ -14849,7 +14851,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-06T14:15:02Z",
+ "updated": "2026-12-06T14:27:27Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -14910,7 +14912,7 @@
    "1310155": "You are 6th on 752 after a 38 and an ice-cold week with 13 bench points. Your captain Haaland returned 16 but the bench cost you, so tighten the XI."
   },
   "key": "14:live",
-  "ts": "2026-12-06T14:07:53Z",
+  "ts": "2026-12-06T14:27:27Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -14940,13 +14942,13 @@
     "plots": 11
    },
    "14": {
-    "in": 1301740,
-    "out": 246501,
-    "calls": 98,
-    "refreshes": 15,
-    "desks": 33,
-    "desk_in": 768893,
-    "desk_out": 204274,
+    "in": 1356258,
+    "out": 256501,
+    "calls": 102,
+    "refreshes": 16,
+    "desks": 34,
+    "desk_in": 788249,
+    "desk_out": 211140,
     "plots": 1
    }
   },
@@ -16505,6 +16507,132 @@
   },
   "desks": [
    {
+    "headline": "Barry's goal lifts Sukrut as Kalash watches from the bench",
+    "text": "**Barry scored 8 points** at EVE v FUL, a bonus for Sukrut, while **Kalash benched him** and is left watching. Sukrut and Aditya Dalal are now level at the top, and **Barnes** is playing for Sukrut at NEWC v SUN while Dalal's Pickford still has EVE v FUL to come.",
+    "you": {
+     "224457": "Rudoni's goal was yours alone, a new signing paying off for your team.",
+     "5703947": "Ødegaard, owned only by you, is still to play, with Pruthviraj close behind.",
+     "8893621": "Haaland's armband is already worth 12 points to you, with Arya close above.",
+     "5772383": "Calvert-Lewin's armband is worth 26 points to you, a big reason for your climb.",
+     "3991082": "Barry has scored, and only you and Kalash own him, with Kalash having benched him.",
+     "6543415": "Sukrut has drawn level with you at the top of the table.",
+     "3504829": "Muniz set up a goal, and only you own him, so every point he adds is yours alone.",
+     "2994764": "Aryamann has passed you today, and the chase for the Gold spots is on.",
+     "1310155": "Your climb this week has you in the Silver spots, with Anuj still ahead of you.",
+     "748886": "Level with Aditya Dharap, with Raya, owned only by you, still to come at TOT v ARS.",
+     "3234443": "Your day has swung, slipping back then climbing again, with Barnes playing now at NEWC v SUN.",
+     "1979363": "Diop is on the pitch after 3 managers benched him this gameweek.",
+     "7244060": "Tavernier has played, and your Triple Captain on him is worth just 6 points.",
+     "4875847": "Your solo captain Wirtz has managed just 2 points, a rare call that did not pay.",
+     "4979869": "De Cuyper is on the pitch after 3 managers benched him this gameweek.",
+     "9004622": "Isak's armband is worth just 4 points for you, a costly captaincy call.",
+     "3188980": "Your N.Jackson armband is worth just 2 points, a costly call with your Bench Boost live."
+    },
+    "ts": "2026-12-06T14:27:27Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:i:1-1|136:f:2-1|137:f:3-1|138:i:0-0|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "1310155": 6,
+     "2784861": 7,
+     "224457": 8,
+     "6519111": 9,
+     "5703947": 10,
+     "8893621": 11,
+     "5772383": 12,
+     "748886": 13,
+     "3234443": 13,
+     "1979363": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4875847": 18,
+     "4979869": 19,
+     "8824397": 20,
+     "5733897": 21,
+     "10320954": 22,
+     "9004622": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "3991082": 889,
+     "6543415": 880,
+     "8849458": 844,
+     "3504829": 817,
+     "2994764": 813,
+     "1310155": 795,
+     "2784861": 789,
+     "224457": 788,
+     "6519111": 776,
+     "5703947": 775,
+     "8893621": 773,
+     "5772383": 771,
+     "748886": 762,
+     "3234443": 762,
+     "1979363": 751,
+     "7244060": 742,
+     "5781412": 731,
+     "4875847": 723,
+     "4979869": 714,
+     "8824397": 690,
+     "5733897": 671,
+     "10320954": 664,
+     "9004622": 635,
+     "3188980": 627
+    },
+    "ga": {
+     "271": [
+      0,
+      1
+     ],
+     "286": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "106": [
+      1,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "159": [
+      1,
+      1
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "183": [
+      1,
+      0
+     ],
+     "249": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-06T14:07:53Z",
+    "next": {
+     "ko": "2026-12-06T16:30:00Z",
+     "match": "TOT v ARS"
+    }
+   },
+   {
     "headline": "Dalal and Sukrut level at the top as NEWC v SUN unfolds",
     "text": "**Aditya Dalal** and **Sukrut** are level at the top, and the next goal could settle it. Sukrut's captain **Barnes** is playing at NEWC v SUN, while Dalal's Pickford, owned by him alone, still has EVE v FUL to come.",
     "you": {
@@ -16976,122 +17104,9 @@
      "ko": "2026-12-06T14:00:00Z",
      "match": "EVE v FUL"
     }
-   },
-   {
-    "headline": "Aditya Dalal holds top spot as Barnes is still to play",
-    "text": "Aditya Dalal leads the top spot after Calvert-Lewin's **2 goals** paid his armband **26 points**. Sukrut is closing, and **Barnes** is still to play for him and 3 managers when BRE v MCI kicks off. Pickford, owned only by Dalal, could settle it.",
-    "you": {
-     "3991082": "Aditya Dalal has gone past you today, with Barnes, your captain, still to play.",
-     "2994764": "Passing Aryamann today has put you in the Gold spots.",
-     "3504829": "Anuj has gone past you today, with Barnes, your captain, still to play.",
-     "1310155": "You climbed into the Silver spots, with Haaland, your captain, already on 6 points.",
-     "224457": "Your Rudoni, owned only by you, has scored 8 points this gameweek.",
-     "5703947": "Your Tavernier armband only paid 2 points, with Ødegaard, yours alone, still to come.",
-     "8893621": "Aditya Dharap has dropped behind you today, with Calafiori, Konsa and Rice still to come.",
-     "748886": "Atharva Singh and Parth have both gone past you today.",
-     "3234443": "Arya, Pruthviraj and Atharva Singh have all gone past you today.",
-     "1979363": "Atharva Singh and Parth have gone past you today, with Haaland, your captain, playing now.",
-     "7244060": "Your Triple Captain on Tavernier is worth 6 points so far.",
-     "4875847": "Your solo captain Wirtz has scored 2 points, worth 4 with the armband.",
-     "4979869": "Pradnyesh has gone past you today, with Haaland, your captain, already on 6 points.",
-     "10320954": "Your Free Hit has delivered 61 points this gameweek so far.",
-     "9004622": "Isak, your solo captain, has scored only 2 points, worth 4 with the armband.",
-     "3188980": "Your Bench Boost is live this gameweek, letting your bench points count."
-    },
-    "ts": "2026-12-05T21:22:32Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:i:0-1|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
-    "ranks": {
-     "6543415": 1,
-     "3991082": 2,
-     "8849458": 3,
-     "2994764": 4,
-     "3504829": 5,
-     "1310155": 6,
-     "2784861": 7,
-     "224457": 7,
-     "5703947": 9,
-     "8893621": 10,
-     "5772383": 11,
-     "6519111": 12,
-     "748886": 13,
-     "3234443": 14,
-     "1979363": 15,
-     "7244060": 16,
-     "5781412": 17,
-     "4875847": 18,
-     "4979869": 19,
-     "8824397": 20,
-     "5733897": 21,
-     "10320954": 22,
-     "9004622": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "6543415": 879,
-     "3991082": 877,
-     "8849458": 844,
-     "2994764": 810,
-     "3504829": 806,
-     "1310155": 795,
-     "2784861": 788,
-     "224457": 788,
-     "5703947": 775,
-     "8893621": 773,
-     "5772383": 771,
-     "6519111": 769,
-     "748886": 762,
-     "3234443": 758,
-     "1979363": 746,
-     "7244060": 742,
-     "5781412": 730,
-     "4875847": 723,
-     "4979869": 710,
-     "8824397": 682,
-     "5733897": 670,
-     "10320954": 662,
-     "9004622": 640,
-     "3188980": 620
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "159": [
-      1,
-      1
-     ],
-     "426": [
-      1,
-      2
-     ],
-     "183": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T21:22:32Z",
-    "next": {
-     "ko": "2026-12-06T14:00:00Z",
-     "match": "EVE v FUL"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-06T14:07:53Z",
+  "desk_last_ok": "2026-12-06T14:27:27Z",
   "desk_day": {
    "date": "2026-12-06",
    "ranks": {
@@ -17218,7 +17233,7 @@
     ]
    },
    "14": {
-    "checked": 693,
+    "checked": 713,
     "failed": 15,
     "why": [
      "you:10320954: true: Free Hit named but Sahil Gore didn't play it this week",
@@ -17452,11 +17467,6 @@
  "moment_imgs": {
   "gw": 14,
   "files": {
-   "p159": {
-    "key": "d14:regret:159:1:1",
-    "sig": "d6c32c497f",
-    "file": "share/live/gw14-p159-d6c32c497f.png"
-   },
    "p627": {
     "key": "l14:red:627",
     "sig": "85d579ac40",
@@ -17501,6 +17511,11 @@
     "key": "l14:lead:6543415:864",
     "sig": "7b30c5ce9d",
     "file": "share/live/gw14-lead-7b30c5ce9d.png"
+   },
+   "p249": {
+    "key": "d14:regret:249:1:0",
+    "sig": "36595677ba",
+    "file": "share/live/gw14-p249-36595677ba.png"
    }
   }
  },
@@ -17761,7 +17776,7 @@
   },
   "surge": {
    "496": "13:down",
-   "504": "13:up",
+   "504": "14:up",
    "68": "13:up",
    "154": "14:down",
    "124": "13:down",
@@ -19359,11 +19374,17 @@
     "el": 379,
     "kind": "surge",
     "net": -25106
+   },
+   {
+    "ts": "2026-12-06T14:27:27Z",
+    "el": 504,
+    "kind": "surge",
+    "net": 25098
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-06T14:15:02Z",
+  "ts": "2026-12-06T14:27:27Z",
   "issues": [],
   "page": []
  },
@@ -19559,14 +19580,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Barry"
      }
     ]
@@ -19590,14 +19611,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 5",
+      "pts": 5,
       "player": "Muniz"
      }
     ]
@@ -19619,8 +19640,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      },
      {
@@ -19766,8 +19787,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      },
      {
@@ -19826,8 +19847,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      },
      {
@@ -19857,8 +19878,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 4",
+      "pts": 4,
       "player": "Roefs"
      },
      {
@@ -19883,8 +19904,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
@@ -19919,8 +19940,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
