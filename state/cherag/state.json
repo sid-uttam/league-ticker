@@ -14011,8 +14011,8 @@
     "entry_name": "Janak's Trass",
     "rank": 105,
     "last_rank": 104,
-    "total": 733,
-    "event_total": 37
+    "total": 734,
+    "event_total": 38
    },
    {
     "entry": 358907,
@@ -73668,7 +73668,7 @@
     10,
     0,
     0,
-    83,
+    88,
     0,
     0,
     0
@@ -73679,7 +73679,7 @@
     3,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -73690,7 +73690,7 @@
     8,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -73701,7 +73701,7 @@
     2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -73723,7 +73723,7 @@
     2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -73789,7 +73789,7 @@
     3,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -74174,7 +74174,7 @@
     2,
     0,
     0,
-    83,
+    88,
     0,
     0,
     0
@@ -74262,7 +74262,7 @@
     2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -75073,10 +75073,10 @@
    "401": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0
@@ -75208,7 +75208,7 @@
     1,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -75296,7 +75296,7 @@
     3,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -75329,7 +75329,7 @@
     2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -75351,7 +75351,7 @@
     7,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -75614,7 +75614,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-06T18:12:07Z",
+ "updated": "2026-12-06T18:20:31Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind. Your Free Hit is still in the tank for a late push.",
@@ -75643,7 +75643,7 @@
    "42960": "You are 29th on 806 after 47 points. Your 3xc and Free Hit are both unused, so watch the next gameweek closely."
   },
   "key": "14:live",
-  "ts": "2026-12-06T17:51:23Z",
+  "ts": "2026-12-06T18:20:31Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -75686,10 +75686,10 @@
     "plots": 9
    },
    "14": {
-    "in": 5939522,
-    "out": 872783,
-    "calls": 358,
-    "refreshes": 28,
+    "in": 5974543,
+    "out": 874113,
+    "calls": 360,
+    "refreshes": 29,
     "desks": 43,
     "desk_in": 4957869,
     "desk_out": 807504,
@@ -85359,7 +85359,7 @@
     ]
    },
    "14": {
-    "checked": 1620,
+    "checked": 1622,
     "failed": 128,
     "why": [
      "you:305234: true: Prathap took no hits this week (one swap that didn't pay is not a hit)",
@@ -85393,8 +85393,10 @@
   }
  },
  "checks": {
-  "ts": "2026-12-06T18:12:07Z",
-  "issues": [],
+  "ts": "2026-12-06T18:20:31Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Bhavin nor Eli has these ·  1 pts       Ray...",
@@ -86126,12 +86128,12 @@
    "115": "13:up",
    "427": "13:down",
    "124": "13:down",
-   "68": "13:up",
+   "68": "14:down",
    "249": "13:up",
    "79": "13:up",
    "109": "13:up",
    "391": "11:down",
-   "8": "13:down",
+   "8": "14:down",
    "40": "14:down",
    "166": "14:down",
    "53": "13:up",
@@ -88092,6 +88094,18 @@
     "status": "d",
     "chance": 75,
     "news": "Ankle injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-06T18:20:31Z",
+    "el": 68,
+    "kind": "surge",
+    "net": -25602
+   },
+   {
+    "ts": "2026-12-06T18:20:31Z",
+    "el": 8,
+    "kind": "surge",
+    "net": -26528
    }
   ]
  },

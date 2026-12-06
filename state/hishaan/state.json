@@ -3026,8 +3026,8 @@
     "entry_name": "Lammo's Lads",
     "rank": 1,
     "last_rank": 1,
-    "total": 920,
-    "event_total": 48
+    "total": 921,
+    "event_total": 49
    },
    {
     "entry": 735721,
@@ -3062,8 +3062,8 @@
     "entry_name": "Bruno Dos Tres",
     "rank": 5,
     "last_rank": 7,
-    "total": 883,
-    "event_total": 64
+    "total": 884,
+    "event_total": 65
    },
    {
     "entry": 1655993,
@@ -3107,8 +3107,8 @@
     "entry_name": "Robby's Rebels",
     "rank": 10,
     "last_rank": 8,
-    "total": 856,
-    "event_total": 46
+    "total": 857,
+    "event_total": 47
    },
    {
     "entry": 3350483,
@@ -3161,8 +3161,8 @@
     "entry_name": "Inu10",
     "rank": 16,
     "last_rank": 17,
-    "total": 816,
-    "event_total": 46
+    "total": 817,
+    "event_total": 47
    },
    {
     "entry": 6892917,
@@ -3170,8 +3170,8 @@
     "entry_name": "Fifteen Fighters",
     "rank": 17,
     "last_rank": 20,
-    "total": 813,
-    "event_total": 62
+    "total": 814,
+    "event_total": 63
    },
    {
     "entry": 4487775,
@@ -3228,22 +3228,22 @@
     "event_total": 36
    },
    {
-    "entry": 6051923,
-    "player_name": "Alia Vachani",
-    "entry_name": "Your Wirtz Nightmare",
-    "rank": 24,
-    "last_rank": 24,
-    "total": 770,
-    "event_total": 39
-   },
-   {
     "entry": 6476662,
     "player_name": "Bella Castaneda",
     "entry_name": "Haalahfame",
     "rank": 24,
     "last_rank": 26,
+    "total": 771,
+    "event_total": 46
+   },
+   {
+    "entry": 6051923,
+    "player_name": "Alia Vachani",
+    "entry_name": "Your Wirtz Nightmare",
+    "rank": 25,
+    "last_rank": 24,
     "total": 770,
-    "event_total": 45
+    "event_total": 39
    },
    {
     "entry": 6279027,
@@ -12958,7 +12958,7 @@
     10,
     0,
     0,
-    85,
+    88,
     0,
     0,
     0
@@ -12969,7 +12969,7 @@
     3,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -12991,7 +12991,7 @@
     8,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -13079,7 +13079,7 @@
     3,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -13519,7 +13519,7 @@
     2,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -13970,7 +13970,7 @@
     3,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -14048,8 +14048,8 @@
    "7043406": 21,
    "6159011": 22,
    "3314780": 23,
-   "6051923": 24,
    "6476662": 24,
+   "6051923": 24,
    "6279027": 26
   },
   "zones": {
@@ -14076,12 +14076,12 @@
    "7043406": null,
    "6159011": "tinpot",
    "3314780": "tinpot",
-   "6051923": "tinpot",
    "6476662": "tinpot",
+   "6051923": "tinpot",
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-06T18:14:31Z",
+ "updated": "2026-12-06T18:21:05Z",
  "ai": {
   "briefings": {
    "735721": "You're 2nd, 17 behind Matt, after a 57-point week. Your bench cost nothing and your Haaland captaincy paid off, so keep pushing for the top.",
@@ -18805,7 +18805,7 @@
   "ts": "2026-12-05T11:39:09Z"
  },
  "checks": {
-  "ts": "2026-12-06T18:14:31Z",
+  "ts": "2026-12-06T18:21:05Z",
   "issues": [],
   "page": []
  },
@@ -19052,7 +19052,7 @@
   },
   "surge": {
    "1": "11:down",
-   "8": "13:down",
+   "8": "14:down",
    "31": "13:down",
    "115": "13:up",
    "40": "14:down",
@@ -19061,7 +19061,7 @@
    "124": "13:down",
    "112": "13:down",
    "4": "13:up",
-   "68": "13:up",
+   "68": "14:down",
    "366": "14:up",
    "379": "14:down",
    "109": "13:up",
@@ -20517,6 +20517,18 @@
     "status": "d",
     "chance": 75,
     "news": "Ankle injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-06T18:21:05Z",
+    "el": 68,
+    "kind": "surge",
+    "net": -25602
+   },
+   {
+    "ts": "2026-12-06T18:21:05Z",
+    "el": 8,
+    "kind": "surge",
+    "net": -26528
    }
   ]
  },
