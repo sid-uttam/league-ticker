@@ -1,6 +1,49 @@
 {
  "stories": [
   {
+   "key": "d14:onpitch:31",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Konsa is on the pitch. 7 of you benched him",
+   "body": "7 managers will be watching through their fingers.",
+   "stat": "7 started him",
+   "score": 56,
+   "who": [
+    573491,
+    962024,
+    1092588,
+    1378937,
+    4841175,
+    7471754,
+    8316989
+   ],
+   "ts": "2026-12-06T16:39:51Z",
+   "gw": 14
+  },
+  {
+   "key": "d14:onpitch:112",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Van Hecke is on the pitch. 10 of you benched him",
+   "body": "10 managers will be watching through their fingers.",
+   "stat": "3 started him",
+   "score": 56,
+   "who": [
+    363548,
+    573491,
+    1092588,
+    1474501,
+    1541394,
+    3219276,
+    3323262,
+    3506595,
+    4841175,
+    4922092
+   ],
+   "ts": "2026-12-06T16:39:51Z",
+   "gw": 14
+  },
+  {
    "key": "d14:capflop:453",
    "kind": "live",
    "tag": "Captains",
@@ -2403,35 +2446,6 @@
    ],
    "ts": "2026-11-28T17:01:26Z",
    "gw": 12
-  },
-  {
-   "key": "d12:regret:87:1:0",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Dinesh benched Ajer. Ajer scores",
-   "body": "The team sheet will be studied very carefully tonight.",
-   "stat": "Benched by 1 manager",
-   "score": 76,
-   "who": [
-    1474501
-   ],
-   "ts": "2026-11-28T16:51:26Z",
-   "gw": 12
-  },
-  {
-   "key": "d12:sold:94:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Tonna and Dominic sold Schade this week. Schade scores",
-   "body": "That one is going to sting.",
-   "stat": "Sold by 2 managers",
-   "score": 72,
-   "who": [
-    75187,
-    7471754
-   ],
-   "ts": "2026-11-28T16:51:26Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2781,7 +2795,9 @@
   "l14:cs-lost:Man City",
   "l14:ret:106:1:0",
   "d14:dnp:229",
-  "d14:capflop:453"
+  "d14:capflop:453",
+  "d14:onpitch:31",
+  "d14:onpitch:112"
  ],
  "done": [
   "deadline:10",
@@ -2802,10 +2818,10 @@
    "512": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2813,10 +2829,10 @@
    "1": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2835,10 +2851,10 @@
    "4": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2846,10 +2862,10 @@
    "8": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2879,10 +2895,10 @@
    "13": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2890,10 +2906,10 @@
    "15": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2901,10 +2917,10 @@
    "16": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -2989,10 +3005,10 @@
    "31": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3462,10 +3478,10 @@
    "112": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3902,10 +3918,10 @@
    "496": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3935,10 +3951,10 @@
    "499": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    6,
     0,
     0,
     0
@@ -3966,7 +3982,7 @@
     0
    ],
    "_hits": {
-    "3219276": -2
+    "3219276": -3
    },
    "_bench": {
     "6341709": 0
@@ -3976,18 +3992,18 @@
    "1092588": 1,
    "7471754": 1,
    "3219276": 3,
-   "3323262": 4,
    "1541394": 4,
+   "3323262": 5,
    "573491": 6,
    "4125292": 7,
    "3506595": 8,
    "1378937": 9,
    "4841175": 10,
+   "5489583": 11,
    "7273369": 11,
-   "5489583": 12,
    "4922092": 13,
-   "962024": 14,
    "6619523": 14,
+   "962024": 15,
    "363548": 16,
    "1457736": 17,
    "5873092": 18,
@@ -4007,18 +4023,18 @@
    "1092588": "gold",
    "7471754": "gold",
    "3219276": "gold",
-   "3323262": "gold",
    "1541394": "gold",
+   "3323262": "silver",
    "573491": "silver",
    "4125292": "silver",
    "3506595": "silver",
    "1378937": null,
    "4841175": null,
-   "7273369": null,
    "5489583": null,
+   "7273369": null,
    "4922092": null,
-   "962024": null,
    "6619523": null,
+   "962024": null,
    "363548": null,
    "1457736": null,
    "5873092": null,
@@ -4035,7 +4051,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-06T16:29:51Z",
+ "updated": "2026-12-06T16:39:51Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7509,67 +7525,63 @@
     "plots": 11
    },
    "14": {
-    "in": 2049157,
-    "out": 416341,
-    "calls": 140,
+    "in": 2074623,
+    "out": 426104,
+    "calls": 142,
     "refreshes": 23,
-    "desks": 44,
-    "desk_in": 1158023,
-    "desk_out": 340095,
+    "desks": 45,
+    "desk_in": 1183489,
+    "desk_out": 349858,
     "plots": 3
    }
   },
   "desks": [
    {
     "headline": "Raya and Van Hecke could decide who sits top",
-    "text": "Ayodele and Tonna are level at the summit, with **Haaland's armband** already banked for both managers. When TOT v ARS kicks off, **Raya** is Ayodele's last player to come while **Van Hecke** is the one Tonna is relying on, so the top spot could tilt.",
+    "text": "Ayodele and Tonna are level at the summit, with **Haaland's armband** already banked 12 points for both after 10 managers backed him. **Raya** is the only player Ayodele still has on the pitch, while **Van Hecke** is the one Tonna is relying on, so the top spot could tilt while TOT v ARS is under way.",
     "you": {
-     "1092588": "Level with Tonna at the top, and Raya is your only player still to come when TOT v ARS kicks off.",
-     "7471754": "Level with Ayodele at the top, with Van Hecke your only player still to come at TOT v ARS.",
-     "3219276": "Nanik is closing in behind you, with one of your players still to play.",
-     "1541394": "Konsa is yours alone still to come when TOT v ARS kicks off, so the Gold fight is live.",
-     "3323262": "You dipped down earlier today before recovering, with Hall still to come for you.",
-     "573491": "Sid sits just ahead of you, but your Silva armband is worth only 2 points so far.",
-     "4125292": "Kinsky is yours alone still to come when TOT v ARS kicks off.",
-     "3506595": "Your Haaland armband has banked 12 points, but Bhavik is the manager just ahead.",
-     "1378937": "Maanav is right behind you, with one player still to come for you.",
-     "4841175": "Your Barnes armband has flopped for 2 points, so you need a lift from elsewhere.",
-     "5489583": "Will sits just ahead of you, with 3 of your players still to come.",
-     "4922092": "Barnes has flopped for 4 points as your differential captain.",
-     "6619523": "Level with Simon, with Konsa yours alone still to come.",
-     "962024": "You dipped earlier today before recovering, and 2 of your players remain to come.",
-     "363548": "Simon is the manager just ahead of you, and N.Jackson's armband brought just 2 points.",
-     "1457736": "Ahmad sits just above you, with your new signing B.Fernandes scoring 16 points.",
-     "5873092": "Naishadh is just above you, with Pedro Porro still to come only for you.",
-     "6341709": "Passing Isaiah today came with your Bench Boost live, and Rice still to come.",
-     "5028423": "Tomisin has passed you today, with one of your players still to come.",
-     "75187": "You've slipped this gameweek, and Raushan is closing in behind you.",
-     "3359227": "Your gameweek has slipped, but Palmer's assist is on your books too.",
-     "1474501": "Ajer is on the pitch, with 3 managers who benched him watching closely.",
-     "383423": "Madueke is yours alone still to come when TOT v ARS kicks off.",
-     "3375627": "Tin Pot spots are yours for now, with Gabriel still to come and Tomisin sharing him.",
-     "3591460": "Your Isak armband has banked just 4 points, a differential that hasn't paid off."
+     "1092588": "Level with Tonna at the top, with Raya your last player on the pitch.",
+     "7471754": "Level with Ayodele at the top, with Van Hecke your last player on the pitch.",
+     "3219276": "Calvert-Lewin's armband has banked 26 points, with Nanik closing in behind you.",
+     "3323262": "Haaland's armband has banked 12 points, but Nihal is closing in behind you.",
+     "573491": "Your Silva armband has brought only 2 points, with Sid the manager just ahead.",
+     "4125292": "Calvert-Lewin, bought by 3 of you this week, has banked 26 points as your armband.",
+     "3506595": "Your Haaland armband has banked 12 points, with Edd the manager just behind you.",
+     "1378937": "Palmer set up a goal that only you and Raushan own.",
+     "4841175": "Passing Will today is progress, but your Barnes armband has brought only 2 points.",
+     "7273369": "Maanav has got past you today, though Rudoni scored after you benched him.",
+     "4922092": "Barnes has flopped for 4 points as your differential captain, a gamble not paying yet.",
+     "6619523": "3 of you benched Diop, who is on the pitch right now.",
+     "962024": "Your Evanilson armband has banked 4 points, with Lavesh the manager just ahead.",
+     "363548": "Your N.Jackson armband has banked only 2 points, with Simon just ahead.",
+     "1457736": "Your new signing B.Fernandes has scored 16 points, with Ahmad sitting just above you.",
+     "5028423": "2 managers have benched Cherki, who is on the pitch now.",
+     "75187": "Your gameweek has slipped, with Raushan closing in behind you.",
+     "3359227": "Palmer set up a goal that only you and Edd own.",
+     "1474501": "3 of you benched Ajer, who is on the pitch now.",
+     "3375627": "Your Haaland armband has banked 12 points, with Tobi just ahead.",
+     "3591460": "Schade is on the pitch, with 2 managers having benched him."
     },
-    "ts": "2026-12-06T16:09:50Z",
+    "ts": "2026-12-06T16:39:51Z",
     "gw": 14,
     "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:f:0-1|139:f:0-0|140:n:0-0",
+    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:f:0-1|139:f:0-0|140:i:0-0",
     "ranks": {
      "1092588": 1,
      "7471754": 1,
      "3219276": 3,
-     "3323262": 4,
      "1541394": 4,
+     "3323262": 5,
      "573491": 6,
      "4125292": 7,
      "3506595": 8,
      "1378937": 9,
      "4841175": 10,
+     "5489583": 11,
      "7273369": 11,
-     "5489583": 12,
      "4922092": 13,
-     "962024": 14,
      "6619523": 14,
+     "962024": 15,
      "363548": 16,
      "1457736": 17,
      "5873092": 18,
@@ -7586,34 +7598,34 @@
      "5706920": 29
     },
     "totals": {
-     "1092588": 870,
-     "7471754": 870,
-     "3219276": 864,
-     "3323262": 861,
-     "1541394": 861,
-     "573491": 858,
-     "4125292": 843,
+     "1092588": 871,
+     "7471754": 871,
+     "3219276": 865,
+     "1541394": 864,
+     "3323262": 862,
+     "573491": 859,
+     "4125292": 845,
      "3506595": 830,
-     "1378937": 815,
+     "1378937": 816,
      "4841175": 814,
+     "5489583": 813,
      "7273369": 813,
-     "5489583": 810,
      "4922092": 801,
-     "962024": 794,
-     "6619523": 794,
-     "363548": 791,
-     "1457736": 789,
-     "5873092": 787,
-     "6341709": 782,
-     "5028423": 780,
-     "75187": 772,
-     "3359227": 768,
-     "1474501": 754,
-     "383423": 739,
-     "3375627": 735,
-     "3552160": 730,
-     "3591460": 682,
-     "8316989": 671,
+     "6619523": 797,
+     "962024": 796,
+     "363548": 793,
+     "1457736": 792,
+     "5873092": 790,
+     "6341709": 785,
+     "5028423": 781,
+     "75187": 773,
+     "3359227": 769,
+     "1474501": 755,
+     "383423": 742,
+     "3375627": 738,
+     "3552160": 731,
+     "3591460": 683,
+     "8316989": 673,
      "5706920": 609
     },
     "ga": {
@@ -7658,12 +7670,7 @@
       0
      ]
     },
-    "you_full_ts": "2026-12-06T16:09:50Z",
-    "next": {
-     "ko": "2026-12-06T16:30:00Z",
-     "match": "TOT v ARS"
-    },
-    "buildup_for": 140
+    "you_full_ts": "2026-12-06T16:39:51Z"
    },
    {
     "headline": "Top spot hangs on Raya and Van Hecke",
@@ -8275,7 +8282,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-06T16:09:50Z",
+  "desk_last_ok": "2026-12-06T16:39:51Z",
   "plots": [
    {
     "id": "title",
@@ -10751,9 +10758,12 @@
     ]
    },
    "14": {
-    "checked": 1271,
-    "failed": 31,
+    "checked": 1301,
+    "failed": 34,
     "why": [
+     "you:1541394: true: Cherag has 0 players still to play, not one",
+     "you:6341709: true: Bench Boost named but Isaiah didn't play it this week",
+     "you:383423: true: Tobi has 0 players still to play, not one",
      "you:7273369: true: Wildcard named but Maanav didn't play it this week",
      "you:3506595: true: Hishaan has 0 players still to play, not one",
      "you:6341709: true: Bench Boost named but Isaiah didn't play it this week",
@@ -10762,14 +10772,11 @@
      "you:75187: true: Bench Boost named but Dominic didn't play it this week",
      "you:7273369: true: Wildcard named but Omar didn't play it this week",
      "you:7273369: true: Wildcard named but Ravi didn't play it this week",
-     "story:l14:top3:3219276:838: true: 4th to 3rd isn't a real move",
-     "you:1541394: true: Nanik is 1 behind Cherag, not level",
-     "you:1092588: true: Ayodele has 10 players still to play, not one",
-     "you:7471754: true: Tonna has 9 players still to play, not one"
+     "story:l14:top3:3219276:838: true: 4th to 3rd isn't a real move"
     ]
    }
   },
-  "_replaced_ts": "2026-12-06T15:59:50Z"
+  "_replaced_ts": "2026-12-06T16:09:50Z"
  },
  "league": {
   "gw": 14,
@@ -10781,8 +10788,8 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 870,
-    "event_total": 33
+    "total": 871,
+    "event_total": 34
    },
    {
     "entry": 7471754,
@@ -10790,8 +10797,8 @@
     "entry_name": "Tonnatus",
     "rank": 2,
     "last_rank": 4,
-    "total": 870,
-    "event_total": 49
+    "total": 871,
+    "event_total": 50
    },
    {
     "entry": 3219276,
@@ -10799,6 +10806,15 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 3,
     "last_rank": 5,
+    "total": 865,
+    "event_total": 54
+   },
+   {
+    "entry": 1541394,
+    "player_name": "Nanik Samtani",
+    "entry_name": "Red Devils",
+    "rank": 4,
+    "last_rank": 6,
     "total": 864,
     "event_total": 53
    },
@@ -10806,19 +10822,10 @@
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
-    "rank": 4,
-    "last_rank": 2,
-    "total": 861,
-    "event_total": 33
-   },
-   {
-    "entry": 1541394,
-    "player_name": "Nanik Samtani",
-    "entry_name": "Red Devils",
     "rank": 5,
-    "last_rank": 6,
-    "total": 861,
-    "event_total": 50
+    "last_rank": 2,
+    "total": 862,
+    "event_total": 34
    },
    {
     "entry": 573491,
@@ -10826,8 +10833,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 6,
     "last_rank": 3,
-    "total": 858,
-    "event_total": 31
+    "total": 859,
+    "event_total": 32
    },
    {
     "entry": 4125292,
@@ -10835,8 +10842,8 @@
     "entry_name": "Shawshank Relegation",
     "rank": 7,
     "last_rank": 9,
-    "total": 843,
-    "event_total": 61
+    "total": 845,
+    "event_total": 63
    },
    {
     "entry": 3506595,
@@ -10853,8 +10860,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 9,
     "last_rank": 8,
-    "total": 815,
-    "event_total": 31
+    "total": 816,
+    "event_total": 32
    },
    {
     "entry": 4841175,
@@ -10866,22 +10873,22 @@
     "event_total": 38
    },
    {
-    "entry": 7273369,
-    "player_name": "Will Zahn",
-    "entry_name": "eyezil",
-    "rank": 11,
-    "last_rank": 14,
-    "total": 813,
-    "event_total": 55
-   },
-   {
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
-    "rank": 12,
+    "rank": 11,
     "last_rank": 10,
-    "total": 810,
-    "event_total": 30
+    "total": 813,
+    "event_total": 33
+   },
+   {
+    "entry": 7273369,
+    "player_name": "Will Zahn",
+    "entry_name": "eyezil",
+    "rank": 12,
+    "last_rank": 14,
+    "total": 813,
+    "event_total": 55
    },
    {
     "entry": 4922092,
@@ -10893,22 +10900,22 @@
     "event_total": 42
    },
    {
-    "entry": 962024,
-    "player_name": "Simon Morrison",
-    "entry_name": "Kobbie Wan Kenobi",
-    "rank": 14,
-    "last_rank": 15,
-    "total": 794,
-    "event_total": 37
-   },
-   {
     "entry": 6619523,
     "player_name": "Lavesh Sakhrani",
     "entry_name": "Lav's Elite",
-    "rank": 15,
+    "rank": 14,
     "last_rank": 18,
-    "total": 794,
-    "event_total": 52
+    "total": 797,
+    "event_total": 55
+   },
+   {
+    "entry": 962024,
+    "player_name": "Simon Morrison",
+    "entry_name": "Kobbie Wan Kenobi",
+    "rank": 15,
+    "last_rank": 15,
+    "total": 796,
+    "event_total": 39
    },
    {
     "entry": 363548,
@@ -10916,8 +10923,8 @@
     "entry_name": "Crème De La Prèm",
     "rank": 16,
     "last_rank": 12,
-    "total": 791,
-    "event_total": 27
+    "total": 793,
+    "event_total": 29
    },
    {
     "entry": 1457736,
@@ -10925,8 +10932,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 17,
     "last_rank": 22,
-    "total": 789,
-    "event_total": 65
+    "total": 792,
+    "event_total": 68
    },
    {
     "entry": 5873092,
@@ -10934,8 +10941,8 @@
     "entry_name": "The Bench",
     "rank": 18,
     "last_rank": 16,
-    "total": 787,
-    "event_total": 39
+    "total": 790,
+    "event_total": 42
    },
    {
     "entry": 6341709,
@@ -10943,8 +10950,8 @@
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 19,
     "last_rank": 21,
-    "total": 782,
-    "event_total": 49
+    "total": 785,
+    "event_total": 52
    },
    {
     "entry": 5028423,
@@ -10952,8 +10959,8 @@
     "entry_name": "Kolo's sidepiece",
     "rank": 20,
     "last_rank": 20,
-    "total": 780,
-    "event_total": 44
+    "total": 781,
+    "event_total": 45
    },
    {
     "entry": 75187,
@@ -10961,8 +10968,8 @@
     "entry_name": "Enzo in the City",
     "rank": 21,
     "last_rank": 17,
-    "total": 772,
-    "event_total": 30
+    "total": 773,
+    "event_total": 31
    },
    {
     "entry": 3359227,
@@ -10970,8 +10977,8 @@
     "entry_name": "Raus' XV",
     "rank": 22,
     "last_rank": 19,
-    "total": 768,
-    "event_total": 30
+    "total": 769,
+    "event_total": 31
    },
    {
     "entry": 1474501,
@@ -10979,8 +10986,8 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 23,
     "last_rank": 23,
-    "total": 754,
-    "event_total": 37
+    "total": 755,
+    "event_total": 38
    },
    {
     "entry": 383423,
@@ -10988,8 +10995,8 @@
     "entry_name": "Quantum of Tzolis",
     "rank": 24,
     "last_rank": 24,
-    "total": 739,
-    "event_total": 28
+    "total": 742,
+    "event_total": 31
    },
    {
     "entry": 3375627,
@@ -10997,8 +11004,8 @@
     "entry_name": "Maximus",
     "rank": 25,
     "last_rank": 26,
-    "total": 735,
-    "event_total": 36
+    "total": 738,
+    "event_total": 39
    },
    {
     "entry": 3552160,
@@ -11006,8 +11013,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 26,
     "last_rank": 25,
-    "total": 730,
-    "event_total": 25
+    "total": 731,
+    "event_total": 26
    },
    {
     "entry": 3591460,
@@ -11015,8 +11022,8 @@
     "entry_name": "GoonerVision",
     "rank": 27,
     "last_rank": 28,
-    "total": 682,
-    "event_total": 45
+    "total": 683,
+    "event_total": 46
    },
    {
     "entry": 8316989,
@@ -11024,8 +11031,8 @@
     "entry_name": "EA FC",
     "rank": 28,
     "last_rank": 27,
-    "total": 671,
-    "event_total": 22
+    "total": 673,
+    "event_total": 24
    },
    {
     "entry": 5706920,
@@ -19362,8 +19369,9 @@
       "player": "Silva"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Kinsky"
      }
     ]
@@ -19384,13 +19392,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Van Hecke"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Konsa"
      }
     ]
@@ -19527,13 +19537,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Ødegaard"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Konsa"
      }
     ]
@@ -19645,8 +19657,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Ødegaard"
      },
      {
@@ -20025,9 +20038,12 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-06T16:29:51Z",
+  "ts": "2026-12-06T16:39:51Z",
   "issues": [],
-  "page": []
+  "page": [],
+  "wording": [
+   "wording (1 points): ...· C ×2   No swing       Calafiori ARS   1 pts so far..."
+  ]
  },
  "pwatch": {
   "seen": {
@@ -20069,7 +20085,7 @@
    "304": "a|None|",
    "286": "a|100|",
    "173": "a|100|",
-   "229": "s|0|Suspended until 13 Dec",
+   "229": "a|100|",
    "53": "a|100|",
    "251": "i|0|Achilles injury - Unknown return date",
    "268": "a|100|",
@@ -20156,7 +20172,7 @@
    "1": "2026-11-29T16:00:17Z",
    "449": "2026-11-29T13:35:38Z",
    "367": "2026-11-25T12:36:55Z",
-   "229": "2026-11-23T21:08:27Z",
+   "229": "2026-12-06T16:39:51Z",
    "423": "2026-11-25T20:09:50Z",
    "426": "2026-11-28T14:07:56Z",
    "397": "2026-12-02T18:30:39Z",
@@ -21940,6 +21956,14 @@
     "el": 411,
     "kind": "surge",
     "net": 25048
+   },
+   {
+    "ts": "2026-12-06T16:39:51Z",
+    "el": 229,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
