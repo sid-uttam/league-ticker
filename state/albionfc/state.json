@@ -2578,8 +2578,8 @@
     "entry_name": "Stubbed Tonali",
     "rank": 8,
     "last_rank": 8,
-    "total": 797,
-    "event_total": 49
+    "total": 802,
+    "event_total": 54
    },
    {
     "entry": 1920699,
@@ -10314,6 +10314,20 @@
  ],
  "stories": [
   {
+   "key": "l14:ret:553:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Isidor sets one up. Only Sam owns him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "1 of 22 own him",
+   "score": 30,
+   "who": [
+    8560172
+   ],
+   "ts": "2026-12-06T15:00:30Z",
+   "gw": 14
+  },
+  {
    "key": "l14:ret:230:0:1",
    "kind": "live",
    "tag": "Live",
@@ -12145,7 +12159,8 @@
   "l14:ret:106:1:0",
   "d14:onpitch:449",
   "l14:ret:230:0:1",
-  "d14:bought:230:0:1"
+  "d14:bought:230:0:1",
+  "l14:ret:553:0:1"
  ],
  "done": [
   "deadline:12",
@@ -12346,8 +12361,8 @@
    ],
    "553": [
     0,
-    0,
     1,
+    6,
     0,
     0,
     45,
@@ -13311,7 +13326,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-06T14:50:13Z",
+ "updated": "2026-12-06T15:00:30Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -13361,13 +13376,13 @@
     "plots": 7
    },
    "14": {
-    "in": 1396004,
-    "out": 259466,
-    "calls": 110,
+    "in": 1414820,
+    "out": 265326,
+    "calls": 112,
     "refreshes": 20,
-    "desks": 33,
-    "desk_in": 724107,
-    "desk_out": 210375,
+    "desks": 34,
+    "desk_in": 742923,
+    "desk_out": 216235,
     "plots": 2
    }
   },
@@ -13381,6 +13396,140 @@
    "13:t:776e16103fc2": 1
   },
   "desks": [
+   {
+    "headline": "Branthwaite's assist for Everton is Andrew's alone",
+    "text": "**Branthwaite** set up a goal for Everton, and Andrew is the only manager who owns him, so the **4 points** come entirely his way. Fraser still leads, but Tom Preston's chase hangs on Raya and Konsa when TOT v ARS kicks off, so the **top spot** could still swing.",
+    "you": {
+     "3904109": "Havertz, still to play, is a pick only you here start, so any goal is all yours.",
+     "4015596": "Cameron is closing just behind you, with one player still to come for him.",
+     "6848931": "Your Free Hit is in play, with Stewart just ahead of you to chase.",
+     "1697954": "Your lone **B.Fernandes** armband has returned 32 points, a captain nobody else picked.",
+     "4933906": "3 managers benched Davis, who is on the pitch now, so his goals could sting them.",
+     "422906": "Branthwaite has just set up a goal, and no one else in the league owns him.",
+     "1322362": "Your lone Tavernier armband has returned 4 points, a captain nobody else picked.",
+     "592236": "Still level with James, with Gabriel to come for you before TOT v ARS.",
+     "467107": "Barry's 8 points lifted you after you started him, and you are still in the thick of it.",
+     "1920699": "Your **Wirtz** armband has returned 4 points, a captain only 2 of you chose.",
+     "3692278": "Alex Whichelo is right behind you, with Raya and Gabriel still to come.",
+     "1218410": "You climbed higher earlier today before slipping back, and Barnes is playing now for you.",
+     "2283156": "Benching Rudoni is stinging, as he has scored while your Free Hit team kept him out.",
+     "308209": "Your **Haaland** armband has returned 12 points, a captain 8 of you chose.",
+     "3138956": "Ryan is closing right behind you, with Van Hecke and Ødegaard still to come for you.",
+     "8678175": "Your **Wirtz** armband has returned 4 points, the captain only 2 of you picked.",
+     "3853476": "Your Evanilson armband has returned 4 points, a pick only you chose."
+    },
+    "ts": "2026-12-06T15:00:30Z",
+    "gw": 14,
+    "moment": "matches_on",
+    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:i:1-1|136:f:2-1|137:f:3-1|138:i:0-1|139:f:0-0|140:n:0-0",
+    "ranks": {
+     "1697954": 1,
+     "4933906": 2,
+     "422906": 3,
+     "1322362": 4,
+     "592236": 5,
+     "467107": 5,
+     "3686348": 7,
+     "8560172": 8,
+     "1920699": 9,
+     "4323427": 10,
+     "3692278": 11,
+     "1218410": 12,
+     "2283156": 13,
+     "1934269": 14,
+     "308209": 15,
+     "3138956": 16,
+     "7066228": 17,
+     "3904109": 18,
+     "4015596": 19,
+     "6848931": 20,
+     "8678175": 21,
+     "3853476": 22
+    },
+    "totals": {
+     "1697954": 901,
+     "4933906": 885,
+     "422906": 873,
+     "1322362": 868,
+     "592236": 832,
+     "467107": 832,
+     "3686348": 817,
+     "8560172": 802,
+     "1920699": 793,
+     "4323427": 786,
+     "3692278": 774,
+     "1218410": 773,
+     "2283156": 759,
+     "1934269": 738,
+     "308209": 725,
+     "3138956": 709,
+     "7066228": 708,
+     "3904109": 701,
+     "4015596": 689,
+     "6848931": 688,
+     "8678175": 682,
+     "3853476": 675
+    },
+    "ga": {
+     "286": [
+      1,
+      0
+     ],
+     "553": [
+      0,
+      1
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "106": [
+      1,
+      0
+     ],
+     "387": [
+      0,
+      1
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "170": [
+      1,
+      0
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "183": [
+      1,
+      0
+     ],
+     "230": [
+      0,
+      1
+     ],
+     "249": [
+      1,
+      0
+     ]
+    },
+    "you_full_ts": "2026-12-06T14:05:11Z",
+    "next": {
+     "ko": "2026-12-06T16:30:00Z",
+     "match": "TOT v ARS"
+    }
+   },
    {
     "headline": "Barry scores for Everton, lifting James and Tom Jeffries",
     "text": "**Barry** scored for EVE v FUL, a goal worth **8 points** that lifts James and Tom Jeffries, who both started him. Fraser still leads, but Tom Preston's chase hangs on Raya and Konsa when TOT v ARS kicks off, so the **top spot** could still swing.",
@@ -13871,126 +14020,6 @@
      "ko": "2026-12-06T14:00:00Z",
      "match": "EVE v FUL"
     }
-   },
-   {
-    "headline": "Thiago's goal lifts Joe and Ryan at Brentford",
-    "text": "**Thiago** scored at BRE v MCI for **9 points**, a goal Joe and Ryan started and will be cheering. Ryan is fighting to escape the Tin Pot spots, with Pickford, Konsa and Gabriel still to come for him. Haaland, playing now, could flip the **top spot** if his armband keeps paying.",
-    "you": {
-     "1697954": "You have passed Tom Preston today. Your B.Fernandes armband is worth 32 points.",
-     "4933906": "Fraser has gone past you today. Your **Haaland** armband is already worth 12 points.",
-     "422906": "You have passed Jack today. Branthwaite is the one pick still to come that nobody else here starts.",
-     "1322362": "Andrew has gone past you today. Raya and Calafiori are still to come for you.",
-     "592236": "Your bench call on Ajer is alive, as he is on the pitch now.",
-     "467107": "Your bench call on Ajer is alive, as he is on the pitch now.",
-     "1920699": "You have passed Joe and Alex Whichelo today. Your bench call on Palmer cost you, as he set up a goal.",
-     "3692278": "You have passed Alex Whichelo today. Your Haaland armband is already worth 12 points.",
-     "1218410": "Sam, Alex Green and Joe have passed you today. Barnes is still to come as your armband.",
-     "2283156": "You have passed Arsh today. Benching Rudoni looks costly, as he has scored 8 points while your Free Hit is live.",
-     "308209": "You have passed Scott today. Your Haaland armband is worth 12 points so far.",
-     "8678175": "Ben, Stewart and Cameron have all passed you today. Your Wirtz armband returned just 4 points.",
-     "3853476": "Ben has passed you today. Your Evanilson armband returned just 4 points.",
-     "3138956": "Tom South has passed you today, but **3 of your players** are still to play.",
-     "3904109": "You have passed Stewart, Cameron and Ade today. Havertz is still to play, a pick nobody else here starts."
-    },
-    "ts": "2026-12-05T21:50:16Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:i:1-1|134:f:3-0|135:n:0-0|136:f:2-1|137:f:3-1|138:n:0-0|139:f:0-0|140:n:0-0",
-    "ranks": {
-     "1697954": 1,
-     "4933906": 2,
-     "422906": 3,
-     "1322362": 4,
-     "592236": 5,
-     "467107": 6,
-     "3686348": 7,
-     "8560172": 8,
-     "1920699": 9,
-     "4323427": 10,
-     "3692278": 11,
-     "1218410": 12,
-     "2283156": 13,
-     "1934269": 14,
-     "308209": 15,
-     "3138956": 16,
-     "7066228": 17,
-     "3904109": 18,
-     "4015596": 19,
-     "6848931": 20,
-     "8678175": 21,
-     "3853476": 22
-    },
-    "totals": {
-     "1697954": 899,
-     "4933906": 884,
-     "422906": 869,
-     "1322362": 867,
-     "592236": 831,
-     "467107": 823,
-     "3686348": 808,
-     "8560172": 795,
-     "1920699": 792,
-     "4323427": 786,
-     "3692278": 773,
-     "1218410": 770,
-     "2283156": 758,
-     "1934269": 737,
-     "308209": 724,
-     "3138956": 709,
-     "7066228": 707,
-     "3904109": 701,
-     "4015596": 689,
-     "6848931": 688,
-     "8678175": 682,
-     "3853476": 665
-    },
-    "ga": {
-     "286": [
-      1,
-      0
-     ],
-     "52": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "106": [
-      1,
-      0
-     ],
-     "387": [
-      0,
-      1
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "170": [
-      1,
-      0
-     ],
-     "426": [
-      1,
-      2
-     ],
-     "183": [
-      1,
-      0
-     ]
-    },
-    "you_full_ts": "2026-12-05T21:20:07Z",
-    "next": {
-     "ko": "2026-12-06T14:00:00Z",
-     "match": "EVE v FUL"
-    }
    }
   ],
   "desk_day": {
@@ -14020,7 +14049,7 @@
     "3853476": 22
    }
   },
-  "desk_last_ok": "2026-12-06T14:25:06Z",
+  "desk_last_ok": "2026-12-06T15:00:30Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -15668,7 +15697,7 @@
     ]
    },
    "14": {
-    "checked": 698,
+    "checked": 716,
     "failed": 15,
     "why": [
      "you:2283156: true: Free Hit named but Arsh didn't play it this week",
@@ -17056,10 +17085,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-06T14:50:13Z",
-  "issues": [
-   "desk written from older totals (13 managers changed since)"
-  ],
+  "ts": "2026-12-06T15:00:30Z",
+  "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...· C ×2   No swing       Barnes NEWC   1 pts so far..."
