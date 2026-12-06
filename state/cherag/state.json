@@ -73763,7 +73763,7 @@
     9,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73774,7 +73774,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73785,7 +73785,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73796,7 +73796,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73807,7 +73807,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73818,7 +73818,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73829,7 +73829,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73851,7 +73851,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -73884,7 +73884,7 @@
     0,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -74269,7 +74269,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -74357,7 +74357,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -75303,7 +75303,7 @@
     0,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -75391,7 +75391,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -75424,7 +75424,7 @@
     1,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -75446,7 +75446,7 @@
     6,
     0,
     0,
-    45,
+    52,
     0,
     0,
     0
@@ -75709,7 +75709,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-06T17:30:31Z",
+ "updated": "2026-12-06T17:41:07Z",
  "ai": {
   "briefings": {
    "573491": "You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind. Your Free Hit is still in the tank for a late push.",
@@ -75781,13 +75781,13 @@
     "plots": 9
    },
    "14": {
-    "in": 5617599,
-    "out": 817412,
-    "calls": 338,
+    "in": 5650013,
+    "out": 826660,
+    "calls": 340,
     "refreshes": 27,
-    "desks": 40,
-    "desk_in": 4670743,
-    "desk_out": 754193,
+    "desks": 41,
+    "desk_in": 4703157,
+    "desk_out": 763441,
     "plots": 1
    }
   },
@@ -85463,9 +85463,10 @@
     ]
    },
    "14": {
-    "checked": 1516,
-    "failed": 121,
+    "checked": 1550,
+    "failed": 122,
     "why": [
+     "you:3219276: true: Saeel took no hits this week (one swap that didn't pay is not a hit)",
      "you:305234: true: Biswadeep took no hits this week (one swap that didn't pay is not a hit)",
      "you:3479732: true: Free Hit named but Saeel didn't play it this week",
      "you:248721: true: Free Hit named but Anurag didn't play it this week",
@@ -85476,10 +85477,15 @@
      "you:3949616: true: Rajat Arora has 2 players still to play, not one",
      "s:1: true: Utkarsh has 2 players still to play, not one",
      "you:4722308: true: Free Hit named but Akshat didn't play it this week",
-     "you:1325491: true: Akshat has 3 players still to play, not one",
-     "you:3479732: true: Free Hit named but Shahaan didn't play it this week"
+     "you:1325491: true: Akshat has 3 players still to play, not one"
     ]
    }
+  },
+  "desk_try": {
+   "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:f:0-1|139:f:0-0|140:i:1-0",
+   "ts": "2026-12-06T17:41:07Z",
+   "draft": "Barnes blanks and 11 armbands are wasted | **Barnes** blanked with 2 points, so the 11 managers who captained him banked just 4 points each on the armband. Rajat Arora still leads, but **Arshad** is closing after **B.Fernandes** banked 32 points on his armband, and TOT v ARS is still to come.",
+   "why": "fact-check: ['headline']"
   }
  },
  "share": {
@@ -85497,7 +85503,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-06T17:30:31Z",
+  "ts": "2026-12-06T17:41:07Z",
   "issues": [
    "desk written from older totals (24 managers changed since)"
   ],
