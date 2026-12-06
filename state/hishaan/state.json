@@ -3071,8 +3071,8 @@
     "entry_name": "RedArmy",
     "rank": 6,
     "last_rank": 3,
-    "total": 865,
-    "event_total": 30
+    "total": 864,
+    "event_total": 29
    },
    {
     "entry": 2321301,
@@ -3219,22 +3219,22 @@
     "event_total": 35
    },
    {
+    "entry": 6051923,
+    "player_name": "Alia Vachani",
+    "entry_name": "Your Wirtz Nightmare",
+    "rank": 23,
+    "last_rank": 24,
+    "total": 769,
+    "event_total": 38
+   },
+   {
     "entry": 6159011,
     "player_name": "Vinesh Mirpuri",
     "entry_name": "Egg Fried Guimarães",
     "rank": 23,
     "last_rank": 25,
-    "total": 770,
-    "event_total": 43
-   },
-   {
-    "entry": 6051923,
-    "player_name": "Alia Vachani",
-    "entry_name": "Your Wirtz Nightmare",
-    "rank": 24,
-    "last_rank": 24,
     "total": 769,
-    "event_total": 38
+    "event_total": 42
    },
    {
     "entry": 6279027,
@@ -12953,7 +12953,7 @@
     9,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12964,7 +12964,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12986,7 +12986,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -12997,7 +12997,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -13030,7 +13030,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -13071,10 +13071,10 @@
    "31": [
     0,
     0,
-    2,
     0,
     0,
-    40,
+    0,
+    45,
     0,
     0,
     0
@@ -13514,7 +13514,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -13965,7 +13965,7 @@
     1,
     0,
     0,
-    40,
+    45,
     0,
     0,
     0
@@ -14015,7 +14015,7 @@
     0
    ],
    "_hits": {
-    "7043406": -2
+    "7043406": 0
    },
    "_bench": {}
   },
@@ -14042,8 +14042,8 @@
    "4922092": 20,
    "7043406": 21,
    "3314780": 22,
+   "6051923": 23,
    "6159011": 23,
-   "6051923": 24,
    "6279027": 25,
    "6476662": 26
   },
@@ -14070,13 +14070,13 @@
    "4922092": null,
    "7043406": null,
    "3314780": "tinpot",
-   "6159011": "tinpot",
    "6051923": "tinpot",
+   "6159011": "tinpot",
    "6279027": "tinpot",
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-06T17:14:16Z",
+ "updated": "2026-12-06T17:21:40Z",
  "ai": {
   "briefings": {
    "735721": "You're 2nd, 17 behind Matt, after a 57-point week. Your bench cost nothing and your Haaland captaincy paid off, so keep pushing for the top.",
@@ -17749,8 +17749,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Konsa"
      }
     ]
@@ -18335,8 +18335,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Konsa"
      }
     ]
@@ -18795,8 +18795,10 @@
   "ts": "2026-12-05T11:39:09Z"
  },
  "checks": {
-  "ts": "2026-12-06T17:14:16Z",
-  "issues": [],
+  "ts": "2026-12-06T17:21:40Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
@@ -19118,12 +19120,6 @@
    "295": "13:down"
   },
   "log": [
-   {
-    "ts": "2026-11-26T17:18:20Z",
-    "el": 8,
-    "kind": "surge",
-    "net": -25016
-   },
    {
     "ts": "2026-11-26T22:49:53Z",
     "el": 566,
