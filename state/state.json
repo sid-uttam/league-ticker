@@ -4035,7 +4035,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-06T16:19:51Z",
+ "updated": "2026-12-06T16:29:51Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7366,7 +7366,7 @@
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost stuns the chasers. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16-point captain haul. Sid's 67 keeps Choke City within touching distance, though there's no choke yet. Hishaan's 81 Bench Boost was the standout, climbing from 10th to 7th. Tonna's Bench Boost 70 has him up to 4th. Haaland remains the league's favourite armband, backed by 17 managers again, and the chasers have ground to make up before the next deadline.",
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost shakes things up. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16 captain haul. Sid's 67 keeps Choke City within touching distance, though the lead hasn't been blown yet. Tonna's Bench Boost 70 has him up to 4th, and Hishaan's 81 was the standout, climbing from 10th to 7th. Haaland remains the league's favourite armband, backed by 17 managers again. The chasers have ground to make up before the next deadline."
   ],
-  "ts": "2026-12-06T15:59:50Z",
+  "ts": "2026-12-06T16:29:51Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7509,14 +7509,14 @@
     "plots": 11
    },
    "14": {
-    "in": 2005572,
-    "out": 411583,
-    "calls": 136,
-    "refreshes": 22,
+    "in": 2049157,
+    "out": 416341,
+    "calls": 140,
+    "refreshes": 23,
     "desks": 44,
     "desk_in": 1158023,
     "desk_out": 340095,
-    "plots": 2
+    "plots": 3
    }
   },
   "desks": [
@@ -8279,10 +8279,10 @@
   "plots": [
    {
     "id": "title",
-    "title": "Level at the summit",
+    "title": "Level at the Summit",
     "status": "Heating up",
-    "text": "Ayodele and Tonna are level on 870 live in GW14, with the gap down from 16 after GW13. Cherag sits third, 6 points off the lead, and the crown has changed hands 4 times this season.",
-    "next": "Who blinks first at the top?",
+    "text": "Ayodele's lead has shrunk from 51 at GW9 to nothing, with he and Tonna level on 870 each. Cherag is third, 6 points off the pace, and the crown has changed hands 4 times this season.",
+    "next": "Can Ayodele hold the crown past GW14?",
     "who": [
      1092588,
      7471754
@@ -8290,7 +8290,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 14,
-    "ts": "2026-12-05T21:59:12Z",
+    "ts": "2026-12-06T16:29:51Z",
     "question": "Can anyone stop Ayodele?",
     "line": [
      [
@@ -8316,10 +8316,9 @@
    {
     "id": "underdog:573491",
     "title": "Nihal Slips Live",
-    "status": "Building",
-    "text": "Nihal climbed 23 places from 26th in GW1 and finished GW13 third. Live, he has dropped 2 places to 5th, with 3 players still to play.",
-    "next": "3 players still to play this week.",
-    "kept": true,
+    "status": "Twist",
+    "text": "Nihal has climbed 23 places from 26th in GW1 and sat 3rd after GW13. Live, he is 6th, down 3 places so far this week, with 1 player still to play.",
+    "next": "1 player still to play. Watch that final result.",
     "low": [
      26,
      "GW1"
@@ -8330,7 +8329,7 @@
     "kind": "underdog",
     "episode": 5,
     "gw": 14,
-    "ts": "2026-12-05T21:59:12Z",
+    "ts": "2026-12-06T16:29:51Z",
     "question": "How high can Nihal go?",
     "line": [
      [
@@ -8363,17 +8362,17 @@
    },
    {
     "id": "hot:7471754",
-    "title": "Tonna's streak roars on",
+    "title": "Tonna's 8th Straight Week",
     "status": "Heating up",
-    "text": "Tonna has been above the league average for 8 weeks in a row. Live in GW14 on 49 against an average of 39, with one player still to play.",
-    "next": "Will the streak survive the final player?",
+    "text": "Tonna has beaten the league average for 8 weeks in a row. Live, Tonna is on 49 points against an average of 41, with 1 player still to play.",
+    "next": "",
     "who": [
      7471754
     ],
     "kind": "hot streak",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-05T21:59:12Z",
+    "ts": "2026-12-06T16:29:51Z",
     "question": "How long can Tonna stay hot?",
     "line": [
      [
@@ -8401,56 +8400,18 @@
     "streak": 8
    },
    {
-    "id": "gold",
-    "title": "Sid's Gold spot slips",
-    "status": "Twist",
-    "text": "Nanik holds the last Gold spot, with Sid first out 2 points behind. Cherag and Nanik came in this week, while Sid and Nihal dropped out, and Sid has spent 4 of the last 5 weeks in the zone.",
-    "next": "Does Sid bounce straight back in?",
-    "who": [
-     1541394,
-     3323262,
-     573491,
-     3219276
-    ],
-    "kind": "zone line",
-    "episode": 3,
-    "gw": 14,
-    "ts": "2026-12-05T21:59:12Z",
-    "question": "Who holds the last Gold spot?",
-    "line": [
-     [
-      "GW11",
-      "Sid +11"
-     ],
-     [
-      "GW12",
-      "Sid +7"
-     ],
-     [
-      "GW13",
-      "Sid +17"
-     ],
-     [
-      "GW14",
-      "Nanik +2"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "rise:4841175",
-    "title": "Maanav's climb stalls",
+    "title": "Maanav Back in the Top 10",
     "status": "Building",
-    "text": "Maanav is 11th live in GW14 with one player to play, unchanged from GW13. He still sits 11 places above his GW9 start of 22nd, but the climb has stopped since he was 9th.",
-    "next": "Can the stall end before the season does?",
+    "text": "Maanav has climbed from 22nd at GW9 to 11th after GW13, and is now 10th with his week complete. He was 9th at GW12, so the top 10 is within reach again.",
+    "next": "Can Maanav push on into the top 9?",
     "who": [
      4841175
     ],
     "kind": "rise",
     "episode": 3,
     "gw": 14,
-    "ts": "2026-12-05T21:59:12Z",
+    "ts": "2026-12-06T16:29:51Z",
     "question": "How far can Maanav's climb go?",
     "line": [
      [
@@ -8479,9 +8440,9 @@
    },
    {
     "id": "award:spoon:3591460",
-    "title": "Iain's Doghouse habit",
+    "title": "Doghouse Habit Continues",
     "status": "Building",
-    "text": "Iain has won The Doghouse 4 times this season, and it is becoming his trademark. The award keeps finding him, and there is no sign yet of it easing.",
+    "text": "Iain still has 4 wins of The Doghouse this season, the same count as last week. The unwanted trademark has not been shaken off yet.",
     "next": "",
     "who": [
      3591460
@@ -8489,14 +8450,52 @@
     "kind": "repeat shame",
     "episode": 2,
     "gw": 14,
-    "ts": "2026-12-05T21:59:12Z",
+    "ts": "2026-12-06T16:29:51Z",
     "question": "Can Iain shake off the The Doghouse habit?",
     "line": [],
     "since": 13,
     "streak": null
+   },
+   {
+    "id": "gold",
+    "title": "Sid Clings to Gold",
+    "status": "Twist",
+    "text": "Sid holds the last Gold spot, level on points with Nanik just behind. Nanik and Cherag moved into the zone this week, while Nihal dropped out.",
+    "next": "Sid has spent 5 of the last 5 weeks in the zone.",
+    "who": [
+     3323262,
+     1541394,
+     573491,
+     3219276
+    ],
+    "kind": "zone line",
+    "episode": 3,
+    "gw": 14,
+    "ts": "2026-12-06T16:29:51Z",
+    "question": "Who holds the last Gold spot?",
+    "line": [
+     [
+      "GW11",
+      "Sid +11"
+     ],
+     [
+      "GW12",
+      "Sid +7"
+     ],
+     [
+      "GW13",
+      "Sid +17"
+     ],
+     [
+      "GW14",
+      "level"
+     ]
+    ],
+    "since": 10,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-05T21:59:12Z",
+  "plots_ts": "2026-12-06T16:29:51Z",
   "plots_key": "14:live",
   "verdict_tries": {
    "10:2": 1,
@@ -8531,7 +8530,7 @@
    "10": 1
   },
   "plots_v": 10,
-  "plots_sig": "db9b585fa2c0",
+  "plots_sig": "e1669f16b6f5",
   "preview": {
    "headline": "Ayodele's lead under threat before gameweek 14",
    "points": [
@@ -10655,7 +10654,7 @@
    "b4d171dad174": 1
   },
   "plots_scores": {
-   "ts": "2026-12-05T21:59:12Z",
+   "ts": "2026-12-06T16:29:51Z",
    "gw": 14,
    "top": [
     [
@@ -10677,12 +10676,6 @@
      true
     ],
     [
-     "gold",
-     "zone line",
-     89,
-     true
-    ],
-    [
      "rise:4841175",
      "rise",
      79.0,
@@ -10695,15 +10688,27 @@
      true
     ],
     [
+     "gold",
+     "zone line",
+     77,
+     true
+    ],
+    [
      "chase:6619523",
      "chaser",
-     72,
+     67,
      false
     ],
     [
-     "rivalry:3359227-6341709",
+     "tinpot",
+     "zone line",
+     65,
+     false
+    ],
+    [
+     "rivalry:4922092-7273369",
      "rivalry",
-     70,
+     65,
      false
     ],
     [
@@ -10722,12 +10727,6 @@
      "fall:3359227",
      "fall",
      59.0,
-     false
-    ],
-    [
-     "award:genius:7471754",
-     "repeat glory",
-     54,
      false
     ]
    ]
@@ -10752,7 +10751,7 @@
     ]
    },
    "14": {
-    "checked": 1268,
+    "checked": 1271,
     "failed": 31,
     "why": [
      "you:7273369: true: Wildcard named but Maanav didn't play it this week",
@@ -18789,10 +18788,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-05",
-    "title": "Level at the summit",
-    "text": "Ayodele and Tonna are level on 870 live in GW14, with the gap down from 16 after GW13. Cherag sits third, 6 points off the lead, and the crown has changed hands 4 times this season.",
-    "next": "Who blinks first at the top?"
+    "day": "2026-12-06",
+    "title": "Level at the Summit",
+    "text": "Ayodele's lead has shrunk from 51 at GW9 to nothing, with he and Tonna level on 870 each. Cherag is third, 6 points off the pace, and the crown has changed hands 4 times this season.",
+    "next": "Can Ayodele hold the crown past GW14?"
    }
   ],
   "gamble:3506595:10": [
@@ -18833,10 +18832,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-05",
-    "title": "Sid's Gold spot slips",
-    "text": "Nanik holds the last Gold spot, with Sid first out 2 points behind. Cherag and Nanik came in this week, while Sid and Nihal dropped out, and Sid has spent 4 of the last 5 weeks in the zone.",
-    "next": "Does Sid bounce straight back in?"
+    "day": "2026-12-06",
+    "title": "Sid Clings to Gold",
+    "text": "Sid holds the last Gold spot, level on points with Nanik just behind. Nanik and Cherag moved into the zone this week, while Nihal dropped out.",
+    "next": "Sid has spent 5 of the last 5 weeks in the zone."
    }
   ],
   "rivalry:3506595-7471754": [
@@ -18878,10 +18877,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "title": "Nihal Slips Live",
-    "text": "Nihal climbed 23 places from 26th in GW1 and finished GW13 third. Live, he has dropped 2 places to 5th, with 3 players still to play.",
-    "next": "3 players still to play this week."
+    "text": "Nihal has climbed 23 places from 26th in GW1 and sat 3rd after GW13. Live, he is 6th, down 3 places so far this week, with 1 player still to play.",
+    "next": "1 player still to play. Watch that final result."
    }
   ],
   "chase:3506595": [
@@ -19033,10 +19032,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-05",
-    "title": "Maanav's climb stalls",
-    "text": "Maanav is 11th live in GW14 with one player to play, unchanged from GW13. He still sits 11 places above his GW9 start of 22nd, but the climb has stopped since he was 9th.",
-    "next": "Can the stall end before the season does?"
+    "day": "2026-12-06",
+    "title": "Maanav Back in the Top 10",
+    "text": "Maanav has climbed from 22nd at GW9 to 11th after GW13, and is now 10th with his week complete. He was 9th at GW12, so the top 10 is within reach again.",
+    "next": "Can Maanav push on into the top 9?"
    }
   ],
   "chase:3323262": [
@@ -19076,19 +19075,19 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-05",
-    "title": "Iain's Doghouse habit",
-    "text": "Iain has won The Doghouse 4 times this season, and it is becoming his trademark. The award keeps finding him, and there is no sign yet of it easing.",
+    "day": "2026-12-06",
+    "title": "Doghouse Habit Continues",
+    "text": "Iain still has 4 wins of The Doghouse this season, the same count as last week. The unwanted trademark has not been shaken off yet.",
     "next": ""
    }
   ],
   "hot:7471754": [
    {
     "gw": 14,
-    "day": "2026-12-05",
-    "title": "Tonna's streak roars on",
-    "text": "Tonna has been above the league average for 8 weeks in a row. Live in GW14 on 49 against an average of 39, with one player still to play.",
-    "next": "Will the streak survive the final player?"
+    "day": "2026-12-06",
+    "title": "Tonna's 8th Straight Week",
+    "text": "Tonna has beaten the league average for 8 weeks in a row. Live, Tonna is on 49 points against an average of 41, with 1 player still to play.",
+    "next": ""
    }
   ]
  },
@@ -20026,7 +20025,7 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-06T16:19:51Z",
+  "ts": "2026-12-06T16:29:51Z",
   "issues": [],
   "page": []
  },
@@ -20328,7 +20327,7 @@
    "334": "13:up",
    "127": "10:up",
    "286": "13:down",
-   "411": "13:up",
+   "411": "14:up",
    "397": "10:down",
    "579": "11:up",
    "229": "14:down",
@@ -21935,6 +21934,12 @@
     "el": 165,
     "kind": "surge",
     "net": -25171
+   },
+   {
+    "ts": "2026-12-06T16:29:51Z",
+    "el": 411,
+    "kind": "surge",
+    "net": 25048
    }
   ]
  },

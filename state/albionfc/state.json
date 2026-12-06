@@ -13341,7 +13341,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-06T16:20:13Z",
+ "updated": "2026-12-06T16:30:37Z",
  "ai": {
   "briefings": {
    "4933906": "You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting. Fraser sits 9 behind, so keep an eye on his reply in gameweek 14.",
@@ -13391,13 +13391,13 @@
     "plots": 7
    },
    "14": {
-    "in": 1541535,
-    "out": 289172,
-    "calls": 122,
+    "in": 1562235,
+    "out": 297669,
+    "calls": 124,
     "refreshes": 22,
-    "desks": 37,
-    "desk_in": 803844,
-    "desk_out": 233628,
+    "desks": 38,
+    "desk_in": 824544,
+    "desk_out": 242125,
     "plots": 2
    }
   },
@@ -15759,7 +15759,7 @@
     ]
    },
    "14": {
-    "checked": 781,
+    "checked": 802,
     "failed": 16,
     "why": [
      "you:422906: true: Jack has 2 players still to play, not one",
@@ -15776,6 +15776,12 @@
      "you:308209: true: 16th to 15th isn't a real move (it was 16th to 16th)"
     ]
    }
+  },
+  "desk_try": {
+   "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:f:0-1|139:f:0-0|140:i:0-0",
+   "ts": "2026-12-06T16:30:37Z",
+   "draft": "Fraser leads, Tom Preston's Raya and Konsa still to come | Fraser still leads on his Free Hit, with **B.Fernandes's armband** already worth **32 points** and nothing left for him to play. Tom Preston is chasing with **Raya and Konsa** still to come while TOT v ARS is goalless, so the top spot could still swing.",
+   "why": "fact-check: ['headline', 'you:1218410', 'you:3138956', 'you:3692278', 'you:3904109', 'you:4015596']"
   }
  },
  "plot_log": {
@@ -16068,7 +16074,7 @@
    "301": "a|None|",
    "304": "a|None|",
    "570": "a|None|",
-   "229": "s|0|Suspended until 13 Dec",
+   "229": "a|100|",
    "399": "a|None|",
    "106": "a|100|",
    "469": "a|100|",
@@ -16134,7 +16140,8 @@
    "552": "2026-12-03T13:35:46Z",
    "282": "2026-12-05T14:34:34Z",
    "627": "2026-12-05T14:04:39Z",
-   "336": "2026-12-05T19:10:02Z"
+   "336": "2026-12-05T19:10:02Z",
+   "229": "2026-12-06T16:30:37Z"
   },
   "price": {
    "496": 4.5,
@@ -16277,7 +16284,7 @@
    "53": "13:up",
    "542": "12:down",
    "15": "13:down",
-   "411": "13:up",
+   "411": "14:up",
    "4": "13:up",
    "45": "12:down",
    "249": "13:up",
@@ -17155,11 +17162,25 @@
     "el": 165,
     "kind": "surge",
     "net": -25171
+   },
+   {
+    "ts": "2026-12-06T16:30:37Z",
+    "el": 411,
+    "kind": "surge",
+    "net": 25048
+   },
+   {
+    "ts": "2026-12-06T16:30:37Z",
+    "el": 229,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-06T16:20:13Z",
+  "ts": "2026-12-06T16:30:37Z",
   "issues": [],
   "page": []
  },
@@ -17241,8 +17262,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "to_play",
-     "label": "Still to play"
+     "state": "playing",
+     "label": "Playing · 0",
+     "pts": 0
     }
    },
    {
@@ -17470,8 +17492,9 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Raya"
      }
     ]
@@ -17577,8 +17600,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Kinsky"
      },
      {
