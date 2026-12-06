@@ -3084,22 +3084,22 @@
     "event_total": 69
    },
    {
-    "entry": 5474293,
-    "player_name": "Sahil Mirchandani",
-    "entry_name": "Flick Ball",
-    "rank": 8,
-    "last_rank": 10,
-    "total": 857,
-    "event_total": 66
-   },
-   {
     "entry": 2321301,
     "player_name": "Nikhil Chainani",
     "entry_name": "Umm Suqeim FC",
-    "rank": 9,
+    "rank": 8,
     "last_rank": 4,
     "total": 857,
     "event_total": 25
+   },
+   {
+    "entry": 5474293,
+    "player_name": "Sahil Mirchandani",
+    "entry_name": "Flick Ball",
+    "rank": 9,
+    "last_rank": 10,
+    "total": 856,
+    "event_total": 65
    },
    {
     "entry": 75778,
@@ -3111,22 +3111,22 @@
     "event_total": 64
    },
    {
+    "entry": 1921902,
+    "player_name": "Ravin Melwani",
+    "entry_name": "Robby's Rebels",
+    "rank": 11,
+    "last_rank": 8,
+    "total": 845,
+    "event_total": 35
+   },
+   {
     "entry": 3350483,
     "player_name": "Aashiv Adnani",
     "entry_name": "Aashiv's 11",
     "rank": 11,
     "last_rank": 15,
-    "total": 846,
-    "event_total": 66
-   },
-   {
-    "entry": 1921902,
-    "player_name": "Ravin Melwani",
-    "entry_name": "Robby's Rebels",
-    "rank": 12,
-    "last_rank": 8,
     "total": 845,
-    "event_total": 35
+    "event_total": 65
    },
    {
     "entry": 3506595,
@@ -3170,8 +3170,8 @@
     "entry_name": "Inu10",
     "rank": 17,
     "last_rank": 17,
-    "total": 808,
-    "event_total": 38
+    "total": 807,
+    "event_total": 37
    },
    {
     "entry": 6892917,
@@ -3179,8 +3179,8 @@
     "entry_name": "Fifteen Fighters",
     "rank": 18,
     "last_rank": 20,
-    "total": 805,
-    "event_total": 54
+    "total": 804,
+    "event_total": 53
    },
    {
     "entry": 865376,
@@ -3188,8 +3188,8 @@
     "entry_name": "Net Six and Chill",
     "rank": 19,
     "last_rank": 21,
-    "total": 803,
-    "event_total": 54
+    "total": 802,
+    "event_total": 53
    },
    {
     "entry": 4922092,
@@ -3215,8 +3215,8 @@
     "entry_name": "Five Star XI",
     "rank": 22,
     "last_rank": 23,
-    "total": 771,
-    "event_total": 34
+    "total": 770,
+    "event_total": 33
    },
    {
     "entry": 6051923,
@@ -3251,8 +3251,8 @@
     "entry_name": "Haalahfame",
     "rank": 26,
     "last_rank": 26,
-    "total": 760,
-    "event_total": 35
+    "total": 759,
+    "event_total": 34
    }
   ]
  },
@@ -10236,6 +10236,21 @@
  },
  "stories": [
   {
+   "key": "d14:regret:230:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Inesh benched Branthwaite. Branthwaite sets one up",
+   "body": "Somewhere, a bench is getting very expensive.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    2465483
+   ],
+   "ts": "2026-12-06T14:41:13Z",
+   "gw": 14,
+   "img": "share/live/gw14-p230-a5123f468b.png"
+  },
+  {
    "key": "l14:ret:249:1:0",
    "kind": "live",
    "tag": "Live",
@@ -10543,8 +10558,7 @@
     3072827
    ],
    "ts": "2026-12-05T17:04:09Z",
-   "gw": 14,
-   "img": "share/live/gw14-p79-c908fd0243.png"
+   "gw": 14
   },
   {
    "key": "l14:top3:2687116:861",
@@ -12616,20 +12630,6 @@
    ],
    "ts": "2026-11-28T17:54:50Z",
    "gw": 12
-  },
-  {
-   "key": "d12:bought:53:0:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Chandru's new signing Manzambi sets one up",
-   "body": "Money well spent, so far.",
-   "stat": "Bought by 1 manager",
-   "score": 66,
-   "who": [
-    2687116
-   ],
-   "ts": "2026-11-28T17:54:50Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -12927,7 +12927,8 @@
   "l14:ret:249:1:0",
   "d14:sold:249:1:0",
   "d14:bought:249:1:0",
-  "l14:climb:2321301:857"
+  "l14:climb:2321301:857",
+  "d14:regret:230:0:1"
  ],
  "done": [
   "deadline:10",
@@ -13012,10 +13013,10 @@
    "268": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    8,
     0,
     0,
     0
@@ -13213,7 +13214,7 @@
     1,
     0,
     0,
-    28,
+    39,
     0,
     0,
     0
@@ -13455,7 +13456,7 @@
     1,
     0,
     0,
-    28,
+    39,
     0,
     0,
     0
@@ -13653,7 +13654,7 @@
     1,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -13818,7 +13819,7 @@
     1,
     0,
     0,
-    28,
+    39,
     0,
     0,
     0
@@ -13829,7 +13830,7 @@
     1,
     0,
     0,
-    28,
+    39,
     0,
     0,
     0
@@ -13837,10 +13838,10 @@
    "453": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    28,
+    39,
     0,
     0,
     0
@@ -13895,7 +13896,7 @@
     1,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -13913,11 +13914,11 @@
    ],
    "230": [
     0,
-    0,
     1,
+    4,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -13928,7 +13929,7 @@
     1,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -13939,7 +13940,7 @@
     1,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -13994,7 +13995,7 @@
     8,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -14005,7 +14006,7 @@
     1,
     0,
     0,
-    28,
+    38,
     0,
     0,
     0
@@ -14023,11 +14024,11 @@
    "2687116": 5,
    "1655993": 6,
    "5682768": 7,
+   "2321301": 8,
    "5474293": 9,
-   "2321301": 7,
    "75778": 10,
-   "3350483": 12,
    "1921902": 11,
+   "3350483": 11,
    "3506595": 13,
    "2934546": 14,
    "3072827": 15,
@@ -14039,7 +14040,7 @@
    "7043406": 21,
    "3314780": 22,
    "6051923": 23,
-   "6159011": 23,
+   "6159011": 24,
    "6279027": 25,
    "6476662": 26
   },
@@ -14051,11 +14052,11 @@
    "2687116": "silver",
    "1655993": "silver",
    "5682768": "silver",
-   "5474293": null,
    "2321301": "silver",
+   "5474293": null,
    "75778": null,
-   "3350483": null,
    "1921902": null,
+   "3350483": null,
    "3506595": null,
    "2934546": null,
    "3072827": null,
@@ -14072,7 +14073,7 @@
    "6476662": "tinpot"
   }
  },
- "updated": "2026-12-06T14:31:23Z",
+ "updated": "2026-12-06T14:41:13Z",
  "ai": {
   "briefings": {
    "735721": "You're 2nd, 17 behind Matt, after a 57-point week. Your bench cost nothing and your Haaland captaincy paid off, so keep pushing for the top.",
@@ -18595,8 +18596,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      },
      {
@@ -18681,8 +18682,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
@@ -18736,8 +18737,10 @@
   "ts": "2026-12-05T11:39:09Z"
  },
  "checks": {
-  "ts": "2026-12-06T14:31:23Z",
-  "issues": [],
+  "ts": "2026-12-06T14:41:13Z",
+  "issues": [
+   "desk written from older totals (15 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
@@ -20475,11 +20478,6 @@
     "sig": "9541ae156b",
     "file": "share/live/gw14-p166-9541ae156b.png"
    },
-   "p79": {
-    "key": "d14:capflop:79",
-    "sig": "c908fd0243",
-    "file": "share/live/gw14-p79-c908fd0243.png"
-   },
    "p426": {
     "key": "l14:cap-haul:426",
     "sig": "1bcd42d47d",
@@ -20494,6 +20492,11 @@
     "key": "d14:sold:249:1:0",
     "sig": "e4a8a2bf20",
     "file": "share/live/gw14-p249-e4a8a2bf20.png"
+   },
+   "p230": {
+    "key": "d14:regret:230:0:1",
+    "sig": "a5123f468b",
+    "file": "share/live/gw14-p230-a5123f468b.png"
    }
   }
  },
