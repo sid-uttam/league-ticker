@@ -1,6 +1,22 @@
 {
  "stories": [
   {
+   "key": "d14:dnp:229",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Tarkowski didn't play. Autosubs incoming for 3 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "3 started him",
+   "score": 30,
+   "who": [
+    3552160,
+    5706920,
+    8316989
+   ],
+   "ts": "2026-12-06T15:59:50Z",
+   "gw": 14
+  },
+  {
    "key": "l14:cs-lost:Man City",
    "kind": "live",
    "tag": "Live",
@@ -2417,20 +2433,6 @@
    ],
    "ts": "2026-11-28T16:51:26Z",
    "gw": 12
-  },
-  {
-   "key": "l12:top3:573491:736",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Nihal moves into 3rd",
-   "body": "Up from 4th.",
-   "stat": "3rd (live)",
-   "score": 63,
-   "who": [
-    573491
-   ],
-   "ts": "2026-11-28T16:17:57Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2778,7 +2780,8 @@
   "d14:onpitch:94",
   "d14:onpitch:399",
   "l14:cs-lost:Man City",
-  "l14:ret:106:1:0"
+  "l14:ret:106:1:0",
+  "d14:dnp:229"
  ],
  "done": [
   "deadline:10",
@@ -2909,10 +2912,10 @@
    "533": [
     0,
     0,
-    7,
+    8,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -2967,7 +2970,7 @@
     8,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -3814,7 +3817,7 @@
     2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -3822,10 +3825,10 @@
    "453": [
     0,
     0,
-    3,
+    2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -3880,7 +3883,7 @@
     2,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -3957,7 +3960,7 @@
     2,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -3979,7 +3982,7 @@
    "4125292": 7,
    "3506595": 8,
    "1378937": 9,
-   "4841175": 9,
+   "4841175": 10,
    "7273369": 11,
    "5489583": 12,
    "4922092": 13,
@@ -4032,7 +4035,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-06T15:49:50Z",
+ "updated": "2026-12-06T15:59:50Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -7363,7 +7366,7 @@
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost stuns the chasers. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16-point captain haul. Sid's 67 keeps Choke City within touching distance, though there's no choke yet. Hishaan's 81 Bench Boost was the standout, climbing from 10th to 7th. Tonna's Bench Boost 70 has him up to 4th. Haaland remains the league's favourite armband, backed by 17 managers again, and the chasers have ground to make up before the next deadline.",
    "GW13 between: Ayodele holds top as Hishaan's Bench Boost shakes things up. Ayodele still leads on 837, 9 clear of Sid, after a 53-point week built on Haaland's 16 captain haul. Sid's 67 keeps Choke City within touching distance, though the lead hasn't been blown yet. Tonna's Bench Boost 70 has him up to 4th, and Hishaan's 81 was the standout, climbing from 10th to 7th. Haaland remains the league's favourite armband, backed by 17 managers again. The chasers have ground to make up before the next deadline."
   ],
-  "ts": "2026-12-05T21:59:12Z",
+  "ts": "2026-12-06T15:59:50Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7506,51 +7509,52 @@
     "plots": 11
    },
    "14": {
-    "in": 1916124,
-    "out": 390803,
-    "calls": 130,
-    "refreshes": 21,
-    "desks": 42,
-    "desk_in": 1106031,
-    "desk_out": 321939,
+    "in": 1979376,
+    "out": 403828,
+    "calls": 134,
+    "refreshes": 22,
+    "desks": 43,
+    "desk_in": 1131827,
+    "desk_out": 332340,
     "plots": 2
    }
   },
   "desks": [
    {
     "headline": "Raya and Van Hecke decide who sits top",
-    "text": "Ayodele and Tonna are dead level at the top, with Haaland's armband already banked **12 points** for both of them. Ayodele needs **Raya** to deliver, while Tonna's hopes rest on **Van Hecke**, and the summit could tilt when TOT v ARS kicks off.",
+    "text": "Ayodele and Tonna are dead level at the top, with Haaland's armband already banked for both, and **Raya** and **Van Hecke** decide who sits there when TOT v ARS kicks off. Ayodele needs Raya to deliver, while Tonna's hopes rest on Van Hecke.",
     "you": {
-     "1092588": "Level with Tonna, and Raya is your only player still to come before TOT v ARS kicks off.",
-     "7471754": "Level with Ayodele, and Van Hecke is the only player you still have to come.",
-     "962024": "Evanilson's armband flopped for 2 points, though you have recovered from a dip during the day.",
-     "363548": "N.Jackson's armband brought just 2 points, with Simon just ahead.",
-     "1457736": "Ahmad is just ahead, while Bruno Fernandes, your new signing, has scored 16 points.",
-     "3219276": "Nanik is closing in behind you, with one of your players still to play.",
-     "1541394": "Cherag is just ahead of you, and Konsa is yours alone still to come.",
-     "3323262": "Nihal is snapping at your heels, with Hall still to come for you.",
-     "573491": "You've climbed during the match, but Silva's armband is worth only 2 points so far.",
-     "4125292": "Kinsky is still to come, owned by you alone among the rivals.",
-     "1378937": "Maanav is level with you, so Palmer's assist could decide it.",
-     "4841175": "Barnes is on the pitch as your captain, having passed Will today.",
+     "1092588": "Level with Tonna at the top, and Raya is your only player still to come before TOT v ARS kicks off.",
+     "7471754": "Your share of the summit now hangs on Van Hecke, your only player still to come when TOT v ARS kicks off.",
+     "3219276": "Your Calvert-Lewin armband has banked 26 points so far, and Nanik is closing in with one of your players still to play.",
+     "1541394": "Calvert-Lewin, bought by 3 of you this week, has scored, with Konsa yours alone still to come.",
+     "3323262": "Hall is still to come for you, after you dipped lower earlier today and fought back.",
+     "573491": "Your Silva armband is only worth 2 points so far, a flop after you climbed during the match.",
+     "4125292": "Cunha has scored 2 goals, and Kinsky is still to come for you alone.",
+     "3506595": "Bhavik is the manager above you, and your Haaland armband has banked 12 points so far.",
+     "1378937": "Palmer's assist is yours alone with Raushan, and Maanav is right behind you.",
+     "4841175": "Barnes is on the pitch as your captain, and passing Will today gave you a lift.",
      "7273369": "Rudoni is scoring from your bench, a Wildcard call that stings a little.",
      "5489583": "3 of your players are still to come, with Will just above you.",
-     "4922092": "Barnes has 3 points so far as your differential captain, with Simon chasing.",
-     "6619523": "Konsa is still to come for you alone, with Simon level with you.",
+     "4922092": "Barnes has banked 4 points as your differential captain, with Simon chasing you.",
+     "6619523": "Konsa is yours alone still to come, and Diop is on the pitch after 3 of you benched him.",
+     "962024": "Evanilson's armband has flopped for 4 points, though you recovered from a dip earlier today.",
+     "363548": "N.Jackson's armband brought just 2 points, and Simon is the manager just ahead.",
+     "1457736": "Your new signing B.Fernandes has scored 16 points, and only Tonna shares him.",
      "5873092": "Your N.Jackson armband has returned 2 points so far, with Pedro Porro to come only for you.",
-     "6341709": "Your Bench Boost is live, with Rice still to come for you alone.",
-     "5028423": "One of your players is still to play, with Tomisin having passed you today.",
-     "75187": "Raushan is closing in behind you, with one of your players still to play.",
-     "3359227": "Palmer's assist is still on the pitch, with Dominic just ahead of you.",
+     "6341709": "Your Bench Boost is live, and Rice is still to come for you alone.",
+     "5028423": "Tomisin has passed you today, leaving one of your players still to play.",
+     "75187": "You've slipped this gameweek, and Raushan is closing in behind you.",
+     "3359227": "Palmer's assist is on your books too, with Dominic just ahead of you.",
      "1474501": "Ajer is on the pitch, and 3 managers who benched him will be watching.",
      "383423": "Madueke is still to come, owned by you alone among the rivals.",
      "3375627": "Tin Pot spots are yours for now, with Gabriel still to come and Tomisin sharing him.",
      "3591460": "Schade is on the pitch, with 2 managers who benched him watching closely."
     },
-    "ts": "2026-12-06T15:49:50Z",
+    "ts": "2026-12-06T15:59:50Z",
     "gw": 14,
     "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:i:2-2|136:f:2-1|137:f:3-1|138:i:0-1|139:f:0-0|140:n:0-0",
+    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:i:0-1|139:f:0-0|140:n:0-0",
     "ranks": {
      "1092588": 1,
      "7471754": 1,
@@ -7561,7 +7565,7 @@
      "4125292": 7,
      "3506595": 8,
      "1378937": 9,
-     "4841175": 9,
+     "4841175": 10,
      "7273369": 11,
      "5489583": 12,
      "4922092": 13,
@@ -7586,16 +7590,16 @@
      "1092588": 870,
      "7471754": 870,
      "3219276": 864,
-     "3323262": 862,
-     "1541394": 862,
-     "573491": 859,
-     "4125292": 844,
-     "3506595": 831,
-     "1378937": 816,
-     "4841175": 816,
-     "7273369": 814,
-     "5489583": 811,
-     "4922092": 803,
+     "3323262": 861,
+     "1541394": 861,
+     "573491": 858,
+     "4125292": 843,
+     "3506595": 830,
+     "1378937": 815,
+     "4841175": 814,
+     "7273369": 813,
+     "5489583": 810,
+     "4922092": 801,
      "962024": 794,
      "6619523": 794,
      "363548": 791,
@@ -7604,7 +7608,7 @@
      "6341709": 782,
      "5028423": 780,
      "75187": 772,
-     "3359227": 769,
+     "3359227": 768,
      "1474501": 754,
      "383423": 739,
      "3375627": 735,
@@ -7655,7 +7659,7 @@
       0
      ]
     },
-    "you_full_ts": "2026-12-06T15:29:50Z",
+    "you_full_ts": "2026-12-06T15:59:50Z",
     "next": {
      "ko": "2026-12-06T16:30:00Z",
      "match": "TOT v ARS"
@@ -8271,7 +8275,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-06T15:49:50Z",
+  "desk_last_ok": "2026-12-06T15:59:50Z",
   "plots": [
    {
     "id": "title",
@@ -10748,7 +10752,7 @@
     ]
    },
    "14": {
-    "checked": 1205,
+    "checked": 1238,
     "failed": 30,
     "why": [
      "you:3506595: true: Hishaan has 0 players still to play, not one",
@@ -10766,7 +10770,7 @@
     ]
    }
   },
-  "_replaced_ts": "2026-12-06T15:39:50Z"
+  "_replaced_ts": "2026-12-06T15:49:50Z"
  },
  "league": {
   "gw": 14,
@@ -19699,8 +19703,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 3",
-      "pts": 3,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
@@ -19789,8 +19793,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 3",
-      "pts": 3,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
@@ -19807,8 +19811,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 3",
-      "pts": 3,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
@@ -19913,8 +19917,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 3",
-      "pts": 3,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Barnes"
      }
     ]
@@ -20022,7 +20026,7 @@
   "ts": "2026-12-05T11:33:46Z"
  },
  "checks": {
-  "ts": "2026-12-06T15:49:50Z",
+  "ts": "2026-12-06T15:59:50Z",
   "issues": [],
   "page": []
  },
@@ -20315,7 +20319,7 @@
    "249": "11:down",
    "464": "11:down",
    "4": "13:up",
-   "165": "13:down",
+   "165": "14:down",
    "10": "11:down",
    "388": "11:down",
    "366": "14:up",
@@ -21931,6 +21935,12 @@
     "el": 229,
     "kind": "surge",
     "net": -25155
+   },
+   {
+    "ts": "2026-12-06T15:59:50Z",
+    "el": 165,
+    "kind": "surge",
+    "net": -25171
    }
   ]
  },
