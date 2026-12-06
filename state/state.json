@@ -4065,7 +4065,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-06T18:29:50Z",
+ "updated": "2026-12-06T18:39:50Z",
  "hist": {
   "key": "14:live",
   "data": {
@@ -20324,40 +20324,9 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-06T18:29:50Z",
+  "ts": "2026-12-06T18:39:50Z",
   "issues": [],
-  "page": [
-   "briefing for Sid: \"{'body': \"You are 2nd on 828, 9 behind Ayodele and 1 ahead of Nihal.\" has a total of 828; Ayodele / Nihal / Sid are on 861, 864, 873",
-   "briefing for Sid: \"{'body': \"You are 2nd on 828, 9 behind Ayodele and 1 ahead of Nihal.\" has a gap of 1; the gaps between Ayodele / Nihal / Sid are 3, 9, 12",
-   "briefing for Nihal: \"{'body': 'You are 3rd on 827 and 1 behind Sid.\" has a total of 827; Nihal / Sid are on 861, 864",
-   "briefing for Nihal: \"{'body': 'You are 3rd on 827 and 1 behind Sid.\" has a gap of 1; the gaps between Nihal / Sid are 3",
-   "briefing for Tonna: \"{'body': \"You are 4th on 821, 6 behind Nihal.\" has a total of 821; Nihal / Tonna are on 861, 872",
-   "briefing for Tonna: \"{'body': \"You are 4th on 821, 6 behind Nihal.\" has a gap of 6; the gaps between Nihal / Tonna are 11",
-   "briefing for Nanik: \"{'body': 'You are joint 5th on 811 and level with Cherag.\" has a total of 811; Cherag / Nanik are on 867, 869",
-   "briefing for Hishaan: \"{'body': 'You are 7th on 796, 15 behind Nanik.\" has a total of 796; Hishaan / Nanik are on 830, 869",
-   "briefing for Hishaan: \"{'body': 'You are 7th on 796, 15 behind Nanik.\" has a gap of 15; the gaps between Hishaan / Nanik are 39",
-   "briefing for Edd: \"{'body': 'You are 8th on 784, 12 behind Hishaan.\" has a total of 784; Edd / Hishaan are on 818, 830",
-   "briefing for Bhavik: \"{'body': 'You are 9th on 782, 2 behind Edd.\" has a total of 782; Bhavik / Edd are on 818, 848",
-   "briefing for Bhavik: \"{'body': 'You are 9th on 782, 2 behind Edd.\" has a gap of 2; the gaps between Bhavik / Edd are 30",
-   "briefing for Omar: \"{'body': 'You are 10th on 780, 2 behind Bhavik.\" has a total of 780; Bhavik / Omar are on 818, 848",
-   "briefing for Omar: \"{'body': 'You are 10th on 780, 2 behind Bhavik.\" has a gap of 2; the gaps between Bhavik / Omar are 30",
-   "briefing for Ahmad: \"{'body': 'You are 12th on 764, 12 behind Maanav.\" has a total of 764; Ahmad / Maanav are on 796, 814",
-   "briefing for Ahmad: \"{'body': 'You are 12th on 764, 12 behind Maanav.\" has a gap of 12; the gaps between Ahmad / Maanav are 18",
-   "briefing for Ravi: \"{'body': 'You are 13th on 759, 5 behind Ahmad.\" has a total of 759; Ahmad / Ravi are on 796, 801",
-   "briefing for Will: \"{'body': 'You are 14th on 758 and used your Wildcard this week.\" has a total of 758; Will are on 813",
-   "briefing for Simon: \"{'body': 'You are 15th on 757, 1 behind Will.\" has a total of 757; Simon / Will are on 798, 813",
-   "briefing for Simon: \"{'body': 'You are 15th on 757, 1 behind Will.\" has a gap of 1; the gaps between Simon / Will are 15",
-   "briefing for Justin: \"{'body': 'You are 16th on 748, 9 behind Simon.\" has a total of 748; Justin / Simon are on 793, 798",
-   "briefing for Justin: \"{'body': 'You are 16th on 748, 9 behind Simon.\" has a gap of 9; the gaps between Justin / Simon are 5",
-   "briefing for Dominic: \"{'body': 'You are 17th on 742, level with Lavesh.\" has a total of 742; Dominic / Lavesh are on 774, 801",
-   "briefing for Raushan: \"{'body': 'You are 19th on 738, 4 behind Lavesh.\" has a total of 738; Lavesh / Raushan are on 771, 801",
-   "briefing for Raushan: \"{'body': 'You are 19th on 738, 4 behind Lavesh.\" has a gap of 4; the gaps between Lavesh / Raushan are 30",
-   "briefing for Isaiah: \"{'body': 'You are 20th on 736, 2 behind Raushan.\" has a total of 736; Isaiah / Raushan are on 771, 782",
-   "briefing for Isaiah: \"{'body': 'You are 20th on 736, 2 behind Raushan.\" has a gap of 2; the gaps between Isaiah / Raushan are 11",
-   "briefing for Tomisin: \"{'body': 'You are 21st on 733 and played your Bench Boost this week.\" has a total of 733; Tomisin are on 802",
-   "briefing for Naishadh: \"{'body': 'You are 22nd on 724, 9 behind Tomisin.\" has a total of 724; Naishadh / Tomisin are on 796, 802",
-   "briefing for Naishadh: \"{'body': 'You are 22nd on 724, 9 behind Tomisin.\" has a gap of 9; the gaps between Naishadh / Tomisin are 6"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
@@ -20704,7 +20673,7 @@
    "428": "14:up",
    "512": "13:down",
    "627": "12:down",
-   "336": "13:up"
+   "336": "14:down"
   },
   "log": [
    {
@@ -22284,6 +22253,12 @@
     "el": 8,
     "kind": "surge",
     "net": -26528
+   },
+   {
+    "ts": "2026-12-06T18:39:50Z",
+    "el": 336,
+    "kind": "surge",
+    "net": -25732
    }
   ]
  },

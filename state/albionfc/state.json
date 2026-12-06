@@ -13546,7 +13546,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-06T18:31:14Z",
+ "updated": "2026-12-06T18:40:14Z",
  "ai": {
   "briefings": {},
   "key": "14:live",
@@ -16479,7 +16479,7 @@
    "566": "13:up",
    "385": "13:up",
    "109": "13:up",
-   "336": "13:up",
+   "336": "14:down",
    "57": "13:up"
   },
   "log": [
@@ -17367,38 +17367,19 @@
     "el": 8,
     "kind": "surge",
     "net": -26528
+   },
+   {
+    "ts": "2026-12-06T18:40:14Z",
+    "el": 336,
+    "kind": "surge",
+    "net": -25732
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-06T18:31:14Z",
+  "ts": "2026-12-06T18:40:14Z",
   "issues": [],
-  "page": [
-   "briefing for Tom Preston: \"You top the table on 851 after a 60-point week, with Haaland's 16 doing the heavy lifting.\" has a total of 851; Fraser / Tom Preston are on 892, 903",
-   "briefing for Fraser: \"You are 2nd on 842, 9 behind Tom Preston after an Isak blank cost you the armband.\" has a total of 842; Fraser / Tom Preston are on 892, 903",
-   "briefing for Fraser: \"You are 2nd on 842, 9 behind Tom Preston after an Isak blank cost you the armband.\" has a gap of 9; the gaps between Fraser / Tom Preston are 11",
-   "briefing for Jack: \"You dropped from top to 3rd on 837 after a 40-point week.\" has a total of 837; Fraser / Jack are on 874, 903",
-   "briefing for Hector: \"You are 5th on 797 after a 57-point week with Haaland as captain.\" has a total of 797; Hector are on 843",
-   "briefing for Barnaby: \"You are 7th on 783, on a 51-point week while your captain Tavernier managed just 2.\" has a total of 783; Barnaby are on 841",
-   "briefing for Alex Whichelo: \"You are 8th on 748 after a 70-point Wildcard week, the best of the round.\" has a total of 748; Alex Whichelo are on 780",
-   "briefing for Sam: \"You are 8th on 748 with a 48-point week, level with Alex Whichelo.\" has a total of 748; Alex Whichelo / Sam are on 780, 821",
-   "briefing for Joe: \"You are 10th on 744 after a 39-point week, with Alex Green 4 behind.\" has a total of 744; Alex Green / Joe are on 791, 794",
-   "briefing for Alex Green: \"You are 11th on 740 after a 59-point week with Wirtz as captain for 20.\" has a total of 740; Alex Green are on 794",
-   "briefing for Dan: \"You are 12th on 731 after a 53-point week.\" has a total of 731; Dan are on 788",
-   "briefing for Arsh: \"You are 13th on 715 with a 53-point week and Haaland captained.\" has a total of 715; Arsh are on 747",
-   "briefing for Henry: \"You are 14th on 693 after a 37-point week, with Palmer's armband only worth 4.\" has a total of 693; Henry are on 770",
-   "briefing for Scott: \"You are 15th on 684 after a 42-point week, Palmer again as captain.\" has a total of 684; Scott are on 723",
-   "briefing for Tom South: \"You are 16th on 674 after a 53-point week with Haaland.\" has a total of 674; Tom South are on 729",
-   "briefing for Ryan: \"You are 17th on 667 after a 40-point week with your bench empty.\" has a total of 667; Ryan are on 731",
-   "briefing for Ade: \"You are 18th on 658 after a 47-point week with Wirtz as captain for 20.\" has a total of 658; Ade are on 695",
-   "briefing for Cameron: \"You are 18th on 658 after a 50-point week, level with Ade.\" has a total of 658; Ade / Cameron are on 691, 695",
-   "briefing for Tom Jeffries: \"You are 20th on 647 after a 56-point week, with Evanilson's armband flopping for 4.\" has a total of 647; Tom Jeffries are on 682",
-   "briefing for Stewart: \"You're 21st on 644 after a 41-point week, with Isak's armband returning 6.\" has a total of 644; Stewart are on 695",
-   "briefing for Ben: \"You are 22nd on 637 after a 47-point week.\" has a total of 637; Ben are on 705",
-   "briefing for Ben: \"Ben, you are 7 behind Stewart, so the chase is on.\" has a gap of 7; the gaps between Ben / Stewart are 10",
-   "briefing for Andrew: \"You are 4th on 834, having benched 18 points on the bench.\" has a total of 834; Andrew are on 877",
-   "briefing for James: \"You climbed to 6th on 792 with a 66-point week, the best of the week for your rank.\" has a total of 792; James are on 835"
-  ]
+  "page": []
  },
  "phase": "live",
  "next_deadline": "2026-12-12T13:30:00Z",

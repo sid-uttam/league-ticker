@@ -75698,7 +75698,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-06T18:32:24Z",
+ "updated": "2026-12-06T18:40:33Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish."
@@ -85527,39 +85527,9 @@
   }
  },
  "checks": {
-  "ts": "2026-12-06T18:32:24Z",
+  "ts": "2026-12-06T18:40:33Z",
   "issues": [],
-  "page": [
-   "briefing for Nihal: \"You are 13th on 827 with Sid 1 ahead and Kshiteesh 1 behind.\" has a total of 827; Kshiteesh / Nihal / Sid are on 861, 864, 865",
-   "briefing for Adrian: \"You're 6th on 846 after a 63-point week, 1 behind Akshat.\" has a total of 846; Adrian / Akshat are on 888, 895",
-   "briefing for Adrian: \"You're 6th on 846 after a 63-point week, 1 behind Akshat.\" has a gap of 1; the gaps between Adrian / Akshat are 7",
-   "briefing for Arshad: \"You climbed from 13th to 9th on 837 with 61 points.\" has a total of 837; Arshad are on 921",
-   "briefing for Utkarsh: \"You jumped from 6th to 2nd with a 62-point Wildcard, 22 behind Rajat Arora.\" has a gap of 22; the gaps between Rajat Arora / Utkarsh are 13",
-   "briefing for Neol: \"You are 4th on 850, 2 behind Sukrut and 3 ahead of Akshat.\" has a total of 850; Akshat / Neol / Sukrut are on 888, 895, 903",
-   "briefing for Neol: \"You are 4th on 850, 2 behind Sukrut and 3 ahead of Akshat.\" has a gap of 2; the gaps between Akshat / Neol / Sukrut are 7, 8, 15",
-   "briefing for Neol: \"You are 4th on 850, 2 behind Sukrut and 3 ahead of Akshat.\" has a gap of 3; the gaps between Akshat / Neol / Sukrut are 7, 8, 15",
-   "briefing for Sahil: \"Your Free Hit hauled 74 and you climbed to joint 6th on 846.\" has a total of 846; Sahil are on 914",
-   "briefing for Clawin: \"You are 8th on 840 after 56 points, with Wirtz a 20-point captain.\" has a total of 840; Clawin are on 909",
-   "briefing for Yash Bhatia: \"You slipped to 10th on 835, with Arshad 2 ahead.\" has a total of 835; Arshad / Yash Bhatia are on 886, 921",
-   "briefing for Aleston: \"The Free Hit took you from 43rd to 29th on 806.\" has a total of 806; Aleston are on 868",
-   "briefing for Biswadeep: \"You are 11th on 832, 3 behind Yash Bhatia.\" has a total of 832; Biswadeep / Yash Bhatia are on 886, 898",
-   "briefing for Biswadeep: \"You are 11th on 832, 3 behind Yash Bhatia.\" has a gap of 3; the gaps between Biswadeep / Yash Bhatia are 12",
-   "briefing for Sid: \"You are 4 behind Biswadeep, so keep pushing up the table.\" has a gap of 4; the gaps between Biswadeep / Sid are 34",
-   "briefing for Kshiteesh: \"You sit 14th on 826, 1 behind Nihal.\" has a total of 826; Kshiteesh / Nihal are on 861, 865",
-   "briefing for Kshiteesh: \"You sit 14th on 826, 1 behind Nihal.\" has a gap of 1; the gaps between Kshiteesh / Nihal are 4",
-   "briefing for Rajat Arora: \"You still lead on 877, 22 clear of Utkarsh, after a 55-point week.\" has a total of 877; Rajat Arora / Utkarsh are on 914, 927",
-   "briefing for Rajat Arora: \"You still lead on 877, 22 clear of Utkarsh, after a 55-point week.\" has a gap of 22; the gaps between Rajat Arora / Utkarsh are 13",
-   "briefing for Sukrut: \"You sit 3rd on 852 with Utkarsh 3 ahead and Neol 2 behind.\" has a total of 852; Neol / Sukrut / Utkarsh are on 895, 903, 914",
-   "briefing for Prathap: \"You are 15th on 825 after a 45-point week.\" has a total of 825; Prathap are on 909",
-   "briefing for Rahul: \"You are 31st on 803 after 42 points.\" has a total of 803; Rahul are on 852",
-   "briefing for Eli: \"You are 32nd on 802 after a 59-point week, but your captain Rogers only returned 4.\" has a total of 802; Eli are on 851",
-   "briefing for Tanish: \"You are 109th on 683 after 56 points, with a Maverick risk score of 92.\" has a total of 683; Tanish are on 730",
-   "briefing for Sourabh: \"You are 110th on 682 after 39 points.\" has a total of 682; Sourabh are on 727",
-   "briefing for Aritra: \"You are 111th on 638 as an inactive ghost.\" has a total of 638; Aritra are on 670",
-   "briefing for Janit: \"You are 112th on 621 as an inactive ghost.\" has a total of 621; Janit are on 666",
-   "briefing for Rohan: \"You are 112th on 621 as an inactive ghost.\" has a total of 621; Rohan are on 647",
-   "briefing for Bhavin: \"You are 29th on 806 after 47 points.\" has a total of 806; Bhavin are on 853"
-  ]
+  "page": []
  },
  "phase": "live",
  "plot_log": {
@@ -86397,7 +86367,8 @@
    "512": "13:down",
    "204": "13:down",
    "627": "14:down",
-   "445": "13:up"
+   "445": "13:up",
+   "336": "14:down"
   },
   "log": [
    {
@@ -88287,6 +88258,12 @@
     "el": 8,
     "kind": "surge",
     "net": -26528
+   },
+   {
+    "ts": "2026-12-06T18:40:33Z",
+    "el": 336,
+    "kind": "surge",
+    "net": -25732
    }
   ]
  },
