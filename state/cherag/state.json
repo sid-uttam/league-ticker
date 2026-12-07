@@ -78321,7 +78321,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-07T18:35:09Z",
+ "updated": "2026-12-07T19:05:09Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88535,9 +88535,9 @@
      "desk": 1,
      "plots": 3,
      "gaffer-draft": 1,
-     "gaffer-backfill": 15
+     "gaffer-backfill": 16
     },
-    "checks": 16
+    "checks": 17
    }
   }
  },
@@ -88556,7 +88556,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-07T18:35:09Z",
+  "ts": "2026-12-07T19:05:09Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -89312,7 +89312,7 @@
    "427": "14:down",
    "124": "13:down",
    "68": "14:down",
-   "249": "13:up",
+   "249": "14:up",
    "79": "14:down",
    "109": "14:up",
    "391": "11:down",
@@ -89403,78 +89403,6 @@
    "336": "14:down"
   },
   "log": [
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 1,
-    "kind": "flag",
-    "status": "d",
-    "chance": 75,
-    "news": "Shoulder injury - 75% chance of playing"
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 155,
-    "kind": "surge",
-    "net": -29480
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 305,
-    "kind": "back",
-    "status": "a",
-    "chance": 100,
-    "news": ""
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 565,
-    "kind": "surge",
-    "net": -31238
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 268,
-    "kind": "surge",
-    "net": -34307
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 286,
-    "kind": "surge",
-    "net": 29662
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 398,
-    "kind": "surge",
-    "net": -26082
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 403,
-    "kind": "flag",
-    "status": "i",
-    "chance": 0,
-    "news": "Hamstring injury - Unknown return date"
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 13,
-    "kind": "surge",
-    "net": -25658
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 544,
-    "kind": "surge",
-    "net": -28933
-   },
-   {
-    "ts": "2026-11-27T18:35:36Z",
-    "el": 57,
-    "kind": "surge",
-    "net": 28253
-   },
    {
     "ts": "2026-11-27T22:44:35Z",
     "el": 366,
@@ -91278,6 +91206,12 @@
     "el": 427,
     "kind": "surge",
     "net": -25162
+   },
+   {
+    "ts": "2026-12-07T19:05:09Z",
+    "el": 249,
+    "kind": "surge",
+    "net": 25145
    }
   ]
  },
