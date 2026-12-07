@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-07T12:04:49Z",
+ "updated": "2026-12-07T12:33:18Z",
  "ai": {
   "briefings": {
    "4933906": "You are 2nd on 892, 11 behind Fraser after a 41-point week. Haaland's 12 was fine but not enough, so look for a differential captain to chase the top spot.",
@@ -14935,10 +14935,10 @@
   "plots": [
    {
     "id": "title",
-    "title": "Fraser Back on Top",
+    "title": "Fraser Strikes Back",
     "status": "Twist",
-    "text": "Fraser has reclaimed the top spot, 11 ahead of Tom Preston on 903 to 892 after Preston led in GW13. He has held the crown before, and the lead has now changed hands 9 times this season.",
-    "next": "Can Tom Preston hit back before Andrew, 26 behind, gets involved?",
+    "text": "Fraser has reclaimed the top spot, 11 ahead of Tom Preston, 903 to 892, after Preston led by 9 in GW13. Andrew sits third, 26 behind the leader.",
+    "next": "Can Preston respond, or does Fraser pull further clear?",
     "who": [
      1697954,
      4933906
@@ -14946,7 +14946,7 @@
     "kind": "title race",
     "episode": 3,
     "gw": 14,
-    "ts": "2026-12-07T12:04:49Z",
+    "ts": "2026-12-07T12:33:18Z",
     "question": "Who can hold the crown?",
     "line": [
      [
@@ -14971,10 +14971,10 @@
    },
    {
     "id": "underdog:1697954",
-    "title": "Fraser's Staggering Rise",
+    "title": "From 20th to First",
     "status": "Twist",
-    "text": "Fraser has gone from 20th in GW1 to 1st of 22, climbing 19 places. He was second last week, so he has moved up into the lead.",
-    "next": "Can he stay top for longer than his earlier 3 weeks?",
+    "text": "Fraser has gone from 20th in GW1 to first of 22, climbing 19 places. He was second last week, so this is a fresh flip at the summit.",
+    "next": "Can he hold on to the top spot?",
     "low": [
      20,
      "GW1"
@@ -14985,7 +14985,7 @@
     "kind": "underdog",
     "episode": 3,
     "gw": 14,
-    "ts": "2026-12-07T12:04:49Z",
+    "ts": "2026-12-07T12:33:18Z",
     "question": "Can Fraser really win this?",
     "line": [
      [
@@ -15020,8 +15020,8 @@
     "id": "chase:1920699",
     "title": "Green Draws Level",
     "status": "Heating up",
-    "text": "Alex Green has cut Joe's lead from 54 at GW10 to nothing, with the pair level at GW14. The gap has shrunk every week since GW10, and the chase is now a straight fight.",
-    "next": "Who edges ahead first?",
+    "text": "Alex Green has caught Joe, and the 2 are level at GW14. Joe led by 41 at GW11, so Green has closed the whole gap in 3 weeks.",
+    "next": "",
     "who": [
      1920699,
      4323427
@@ -15029,7 +15029,7 @@
     "kind": "chaser",
     "episode": 2,
     "gw": 14,
-    "ts": "2026-12-07T12:04:49Z",
+    "ts": "2026-12-07T12:33:18Z",
     "question": "Can Alex Green catch Joe?",
     "line": [
      [
@@ -15055,16 +15055,16 @@
    {
     "id": "slump:6848931",
     "title": "7 Weeks Below Par",
-    "status": "Heating up",
-    "text": "Cameron has now sat below the league average for 7 weeks in a row. They scored 33 in GW14, up from 50 the week before but well short of the 58 managed in GW10.",
-    "next": "Can Cameron get back above the average, and when?",
+    "status": "Building",
+    "text": "Cameron has been below the league average for 7 weeks in a row. The latest haul was 33 points in GW14, after a 23 low in GW11.",
+    "next": "Does the run end next week?",
     "who": [
      6848931
     ],
     "kind": "slump",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-07T12:04:49Z",
+    "ts": "2026-12-07T12:33:18Z",
     "question": "Can Cameron snap out of it?",
     "line": [
      [
@@ -15093,10 +15093,10 @@
    },
    {
     "id": "rivalry:1218410-1920699",
-    "title": "Green Stretches Clear",
+    "title": "Green Edges Clear",
     "status": "Twist",
-    "text": "Alex Green now leads Alex Whichelo by 14, having been 8 behind Whichelo in GW13. The pair have swapped places 6 times this season, and this is Green's biggest lead of the recent weeks.",
-    "next": "Does Whichelo blink first, or will Green pull further away?",
+    "text": "Alex Green is 14 ahead of Alex Whichelo at GW14, after Whichelo led by 8 at GW13. The 2 have swapped places 6 times this season.",
+    "next": "Will Whichelo answer, or does Green pull further clear?",
     "who": [
      1920699,
      1218410
@@ -15104,7 +15104,7 @@
     "kind": "rivalry",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-07T12:04:49Z",
+    "ts": "2026-12-07T12:33:18Z",
     "question": "Alex Green v Alex Whichelo: who blinks first?",
     "line": [
      [
@@ -15131,22 +15131,22 @@
     "id": "award:motw:4933906",
     "title": "Preston's 4 Wins",
     "status": "Building",
-    "text": "Tom Preston has won Manager of the Week 4 times this season, and he is also top of the table. No one else has matched that tally so far.",
-    "next": "Who will be the first to match his 4 wins?",
+    "text": "Tom Preston has won Manager of the Week 4 times this season. He has also been top of the table this season, though not in the latest week.",
+    "next": "4 wins so far. Who will be the next to chase him?",
     "who": [
      4933906
     ],
     "kind": "repeat glory",
     "episode": 2,
     "gw": 14,
-    "ts": "2026-12-07T12:04:49Z",
+    "ts": "2026-12-07T12:33:18Z",
     "question": "Can anyone match Tom Preston?",
     "line": [],
     "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-07T12:04:49Z",
+  "plots_ts": "2026-12-07T12:33:18Z",
   "plots_key": "14:between",
   "plots_v": 10,
   "plots_sig": "e8bc0fd30416",
@@ -15199,7 +15199,7 @@
    "776e16103fc2": 1,
    "8307692b6726": 1,
    "e8bc0fd30416": 1,
-   "14:n:e8bc0fd30416": 1
+   "14:n:e8bc0fd30416": 2
   },
   "gaffer_draft": {
    "gw": 14,
@@ -16556,7 +16556,7 @@
    "gw": 13
   },
   "plots_scores": {
-   "ts": "2026-12-07T12:04:49Z",
+   "ts": "2026-12-07T12:33:18Z",
    "gw": 14,
    "top": [
     [
@@ -16700,9 +16700,9 @@
       "big_out": 0
      },
      "plots|haiku": {
-      "n": 3,
-      "in": 8256,
-      "out": 5932,
+      "n": 4,
+      "in": 11008,
+      "out": 8149,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16710,9 +16710,9 @@
       "big_out": 0
      },
      "plots:check|haiku": {
-      "n": 3,
-      "in": 7387,
-      "out": 2327,
+      "n": 4,
+      "in": 9807,
+      "out": 2905,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16772,15 +16772,14 @@
     },
     "runs": {
      "desk": 2,
-     "plots": 3,
+     "plots": 4,
      "refresh": 1,
      "gaffer-draft": 1,
-     "gaffer-backfill": 1
+     "gaffer-backfill": 2
     },
-    "checks": 3
+    "checks": 4
    }
-  },
-  "plots_recheck": "14:n:e8bc0fd30416"
+  }
  },
  "plot_log": {
   "title": [
@@ -16801,9 +16800,9 @@
    {
     "gw": 14,
     "day": "2026-12-07",
-    "title": "Fraser Back on Top",
-    "text": "Fraser has reclaimed the top spot, 11 ahead of Tom Preston on 903 to 892 after Preston led in GW13. He has held the crown before, and the lead has now changed hands 9 times this season.",
-    "next": "Can Tom Preston hit back before Andrew, 26 behind, gets involved?"
+    "title": "Fraser Strikes Back",
+    "text": "Fraser has reclaimed the top spot, 11 ahead of Tom Preston, 903 to 892, after Preston led by 9 in GW13. Andrew sits third, 26 behind the leader.",
+    "next": "Can Preston respond, or does Fraser pull further clear?"
    }
   ],
   "underdog:1697954": [
@@ -16824,9 +16823,9 @@
    {
     "gw": 14,
     "day": "2026-12-07",
-    "title": "Fraser's Staggering Rise",
-    "text": "Fraser has gone from 20th in GW1 to 1st of 22, climbing 19 places. He was second last week, so he has moved up into the lead.",
-    "next": "Can he stay top for longer than his earlier 3 weeks?"
+    "title": "From 20th to First",
+    "text": "Fraser has gone from 20th in GW1 to first of 22, climbing 19 places. He was second last week, so this is a fresh flip at the summit.",
+    "next": "Can he hold on to the top spot?"
    }
   ],
   "chase:4933906": [
@@ -16914,8 +16913,8 @@
     "gw": 14,
     "day": "2026-12-07",
     "title": "Green Draws Level",
-    "text": "Alex Green has cut Joe's lead from 54 at GW10 to nothing, with the pair level at GW14. The gap has shrunk every week since GW10, and the chase is now a straight fight.",
-    "next": "Who edges ahead first?"
+    "text": "Alex Green has caught Joe, and the 2 are level at GW14. Joe led by 41 at GW11, so Green has closed the whole gap in 3 weeks.",
+    "next": ""
    }
   ],
   "rivalry:1322362-1697954": [
@@ -16939,8 +16938,8 @@
     "gw": 14,
     "day": "2026-12-07",
     "title": "Preston's 4 Wins",
-    "text": "Tom Preston has won Manager of the Week 4 times this season, and he is also top of the table. No one else has matched that tally so far.",
-    "next": "Who will be the first to match his 4 wins?"
+    "text": "Tom Preston has won Manager of the Week 4 times this season. He has also been top of the table this season, though not in the latest week.",
+    "next": "4 wins so far. Who will be the next to chase him?"
    }
   ],
   "slump:6848931": [
@@ -16948,8 +16947,8 @@
     "gw": 14,
     "day": "2026-12-07",
     "title": "7 Weeks Below Par",
-    "text": "Cameron has now sat below the league average for 7 weeks in a row. They scored 33 in GW14, up from 50 the week before but well short of the 58 managed in GW10.",
-    "next": "Can Cameron get back above the average, and when?"
+    "text": "Cameron has been below the league average for 7 weeks in a row. The latest haul was 33 points in GW14, after a 23 low in GW11.",
+    "next": "Does the run end next week?"
    }
   ],
   "chase:3692278": [
@@ -16965,9 +16964,9 @@
    {
     "gw": 14,
     "day": "2026-12-07",
-    "title": "Green Stretches Clear",
-    "text": "Alex Green now leads Alex Whichelo by 14, having been 8 behind Whichelo in GW13. The pair have swapped places 6 times this season, and this is Green's biggest lead of the recent weeks.",
-    "next": "Does Whichelo blink first, or will Green pull further away?"
+    "title": "Green Edges Clear",
+    "text": "Alex Green is 14 ahead of Alex Whichelo at GW14, after Whichelo led by 8 at GW13. The 2 have swapped places 6 times this season.",
+    "next": "Will Whichelo answer, or does Green pull further clear?"
    }
   ]
  },
@@ -18319,11 +18318,9 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-07T12:04:49Z",
+  "ts": "2026-12-07T12:33:18Z",
   "issues": [],
-  "page": [
-   "storyline \"Alex Green v Alex Whichelo: who blinks first?\": \"Alex Green now leads Alex Whichelo by 14, having been 8 behind Whichelo in GW13.\" has a gap of 8; the gaps between Alex Green / Alex Whichelo / Fraser are 14, 109, 123"
-  ]
+  "page": []
  },
  "phase": "between",
  "next_deadline": "2026-12-12T13:30:00Z",
