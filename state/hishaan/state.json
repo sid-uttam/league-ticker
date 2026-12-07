@@ -14787,7 +14787,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-07T15:04:05Z",
+ "updated": "2026-12-07T15:33:46Z",
  "ai": {
   "briefings": {
    "3506595": "You dropped from 9th to 13th after 34 points, with 21 bench points lost. Inesh is 12 behind, so watch that gap.",
@@ -17995,9 +17995,9 @@
      "plots": 3,
      "refresh": 1,
      "gaffer-draft": 1,
-     "gaffer-backfill": 7
+     "gaffer-backfill": 8
     },
-    "checks": 9
+    "checks": 10
    }
   },
   "plots_recheck": "14:n:24e188604492"
@@ -19972,7 +19972,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-07T15:04:05Z",
+  "ts": "2026-12-07T15:33:46Z",
   "issues": [],
   "page": [
    "storyline \"How high can Amit go?\": \"He is 33 points behind Matt, and the top 2 are within reach if the climb continues.\" has a gap of 33; the gaps between Matt are "
@@ -20238,7 +20238,7 @@
    "391": "11:down",
    "346": "14:up",
    "94": "13:down",
-   "427": "13:down",
+   "427": "14:down",
    "165": "12:down",
    "79": "14:down",
    "236": "11:down",
@@ -21674,6 +21674,12 @@
     "el": 53,
     "kind": "surge",
     "net": -25240
+   },
+   {
+    "ts": "2026-12-07T15:33:46Z",
+    "el": 427,
+    "kind": "surge",
+    "net": -25162
    }
   ]
  },

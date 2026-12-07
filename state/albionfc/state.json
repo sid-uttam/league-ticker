@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-07T15:03:06Z",
+ "updated": "2026-12-07T15:33:06Z",
  "ai": {
   "briefings": {
    "4933906": "You are 2nd on 892, 11 behind Fraser after a 41-point week. Haaland's 12 was fine but not enough, so look for a differential captain to chase the top spot.",
@@ -16775,9 +16775,9 @@
      "plots": 4,
      "refresh": 1,
      "gaffer-draft": 1,
-     "gaffer-backfill": 7
+     "gaffer-backfill": 8
     },
-    "checks": 9
+    "checks": 10
    }
   }
  },
@@ -17285,7 +17285,7 @@
    "60": "12:up",
    "87": "14:up",
    "330": "13:up",
-   "427": "13:down",
+   "427": "14:down",
    "229": "14:down",
    "399": "14:down",
    "13": "13:down",
@@ -18314,11 +18314,17 @@
     "el": 53,
     "kind": "surge",
     "net": -25240
+   },
+   {
+    "ts": "2026-12-07T15:33:06Z",
+    "el": 427,
+    "kind": "surge",
+    "net": -25162
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-07T15:03:06Z",
+  "ts": "2026-12-07T15:33:06Z",
   "issues": [],
   "page": []
  },
