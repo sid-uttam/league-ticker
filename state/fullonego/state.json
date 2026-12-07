@@ -11682,6 +11682,26 @@
  ],
  "stories": [
   {
+   "key": "news:423:Unspecified injury - 75% chance of playing",
+   "kind": "news",
+   "tag": "News",
+   "head": "Injury watch: Shaw at 75% to play",
+   "body": "Shaw is rated 75% to play after an unspecified injury, and 2 of you own him. Keep an eye on the team sheet before the deadline.",
+   "stat": "75% to play",
+   "score": 37,
+   "who": [
+    3188980,
+    6519111
+   ],
+   "ts": "2026-12-07T15:03:29Z",
+   "gw": 14,
+   "plain": {
+    "head": "Injury watch: Shaw",
+    "body": "Unspecified injury - 75% chance of playing. 2 of you own him."
+   },
+   "ai": true
+  },
+  {
    "key": "w14",
    "kind": "wrap",
    "tag": "Wrap",
@@ -14028,21 +14048,6 @@
    ],
    "ts": "2026-11-28T17:54:04Z",
    "gw": 12
-  },
-  {
-   "key": "d12:onpitch:53",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Manzambi is on the pitch. 2 of you benched him",
-   "body": "Atharva Singh and Sudev will be watching through their fingers.",
-   "stat": "1 started him",
-   "score": 56,
-   "who": [
-    4979869,
-    5772383
-   ],
-   "ts": "2026-11-28T17:33:26Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -14233,7 +14238,8 @@
   "l14:ret:4:1:0",
   "l14:cs-lost:Spurs",
   "w14",
-  "news:423:Unspecified injury - 50% chance of playing"
+  "news:423:Unspecified injury - 50% chance of playing",
+  "news:423:Unspecified injury - 75% chance of playing"
  ],
  "done": [
   "deadline:11",
@@ -15505,7 +15511,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-07T14:33:28Z",
+ "updated": "2026-12-07T15:03:29Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -15520,34 +15526,48 @@
    "GW12 between: Sukrut holds on as Aditya Dalal's Free Hit bites. Sukrut still tops Brahmachari Sena on 797, but Aditya Dalal's Free Hit hauled 57 and cut the gap to 22. Prerana matched that 57 and sits 25 back, quietly flying under the radar as a ghost. Pradnyesh's sale of Haaland looks ugly after the striker's 9-point Arsenal haul, and Atharva Kshirsagar's 28 bench points will be talked about for a while. Calvert-Lewin got Aditya Dalal's armband bet home for 14, while Haaland's 18 under the armband kept the house captain pick very much alive."
   ],
   "preview": {
-   "headline": "Sukrut's lead under pressure as gameweek 15 looms",
+   "headline": "Gameweek 15: Sukrut holds, Aditya Dalal lurks",
    "points": [
     {
      "label": "Title race",
-     "text": "Sukrut leads Aditya Dalal by 11 points, with Aditya Dalal still holding Bench Boost and Wildcard to chase."
+     "text": "Sukrut leads Aditya Dalal by 11 points, and Aditya Dalal still has Bench Boost and Wildcard to chase with."
+    },
+    {
+     "label": "Armband dilemma",
+     "text": "Haaland was captained by 6 managers but returned only 12 each, while Calvert-Lewin's 26 proved the more profitable gamble."
+    },
+    {
+     "label": "Injury sweat",
+     "text": "Shaw is 75% to play and is owned by 2 of you, while João Pedro is out with a thigh injury and owned by 3."
     }
    ],
    "gw": 15,
-   "ts": "2026-12-07T12:10:55Z"
+   "ts": "2026-12-07T15:03:29Z"
   },
   "briefings": {
-   "2784861": "You are 8th on 794 after a 47, with Haaland's armband paying 12. Watch your 3xc, Bench Boost and Free Hit, which are all still to play.",
-   "5703947": "You dropped to 12th on 777 after a 41, with Tavernier's armband returning just 4. Watch your Bench Boost, Wildcard and Free Hit, which are still to play.",
-   "5772383": "You slipped from 12th to 15th after a 31 with Muharemović as captain, who returned 2. Sahil Phadnis sits 15 behind, so this is a Risk Taker week to rebuild.",
-   "6543415": "Your 55 and Calvert-Lewin armband that paid 26 has you 11 behind Sukrut. Watch your Bench Boost and Wildcard, as you can close the gap if Sukrut slips.",
-   "8849458": "You sit 3rd on 851 after a 40, but the Ghost tag keeps you out of the crowd stats. Watch your chips with 3xc, Bench Boost and Free Hit still available.",
-   "3504829": "You are 4th on 824 after a 33, with Barnes and Muniz on your side. Watch your Bench Boost, Wildcard and Free Hit, which are all still to play.",
-   "2994764": "You are 5th on 818 after a 37, with Haaland's armband paying 12. Watch your Free Hit, the only chip left in your set, as your bench left 20 points unused.",
-   "6519111": "You are 10th on 784 after a 62, with Palmer's armband paying 10. Watch your Wildcard, the only chip left in your set.",
-   "748886": "You are 13th on 770 after a 37, with Haaland's armband paying 12. Watch your 3xc, the last chip in your set.",
+   "2784861": "You are 8th on 794 after a 47 and a ghost account. Your chips are still available, so consider using them to climb.",
+   "5703947": "You are 12th on 777 after a 41 and fell from 10th. Your Tavernier armband returned only 4, so review your captaincy.",
+   "5772383": "You jumped from 15th to 10th with a 66, and Calvert-Lewin's armband paid 26. Next, consider whether to use Bench Boost or 3xc while Parth is level on points.",
+   "6543415": "Your 55 keeps you 11 behind Sukrut, and Calvert-Lewin's armband returning 26 is your big positive. Next, consider whether to use Bench Boost or Wildcard to chase the leader.",
+   "8849458": "You sit 3rd on 851 and a ghost account, so your position depends on whoever is active. Your 3 chips are still unused, so consider when to play them.",
+   "3504829": "You are 4th on 824 after a 33 and are 6 ahead of Anuj. Barnes's 4 armband return was disappointing, so rethink captaincy before the next deadline.",
+   "2994764": "You are 5th on 818 after a 37, with Aryamann just 6 ahead. Your Free Hit is your last chip, so save it for a key week.",
+   "6519111": "You are 10th on 784 after a 62 and a ghost account. Your Palmer armband returned 10 and you still have a Wildcard to play.",
+   "748886": "You are 13th on 770 after a 37 and are 7 behind Arya. Your 3xc chip is still available for a big week.",
    "3234443": "You slipped to 14th on 767 after a 26, with Barnes's armband paying 4. Watch your Wildcard, the only chip left in your set.",
    "1979363": "You are 15th on 757 after a 32, with Haaland's armband paying 12. Watch your 3xc, Bench Boost, Wildcard and Free Hit, all still to play.",
    "5781412": "You are 17th on 742 after a 47, with Haaland's armband paying 12. Watch your 3xc, Wildcard and Free Hit, which are all still to play.",
    "4875847": "You are 18th on 725 after a 55, with Wirtz's armband paying 4. Watch your 3xc, Bench Boost and Free Hit, all still in your set.",
-   "3188980": "You are 24th on 638 after a 50 and played Bench Boost, with N.Jackson's armband returning 2. You have no chips left in your set, so the rest of the season is about the squad."
+   "3188980": "You are 24th on 638 after a 50 and used your Bench Boost. Your N.Jackson armband returned 2, so rethink your captaincy.",
+   "224457": "You are 6th on 801 after a 54, and Haaland's 12 armband return kept you steady. Watch Aryan closing 1 point behind you.",
+   "1310155": "You are 7th on 800 after a 48, just 1 behind Kalash. Watch Atharva Kshirsagar closing 6 behind you.",
+   "8893621": "You are 9th on 785 after a 49, and Atharva Singh is only 1 point behind you. Watch your Haaland armband and bench points.",
+   "5733897": "You are 21st on 698 after a 72, the week's top score. Your Haaland armband paid 12, so build on this momentum.",
+   "10320954": "You jumped from 23rd to 22nd with a 63 from your Free Hit. Your Calvert-Lewin armband paid 26, so keep backing him.",
+   "9004622": "You are 23rd on 643 after a 34 and sit as Ice Cold. Your Isak armband returned only 4, so look for form."
   },
   "key": "14:between",
-  "ts": "2026-12-07T12:10:55Z",
+  "ts": "2026-12-07T15:03:29Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -17140,19 +17160,21 @@
   },
   "storylines": [
    {
-    "title": "Haaland armband gamble",
-    "text": "Haaland scored 8, so 16 for each of his 6 captains, with Sukrut and Aditya Dalal among the backers.",
-    "who": []
-   },
-   {
-    "title": "Doghouse watch",
-    "text": "Arya's 28 points and a Tavernier armband returning 2 dropped them to 10th and into the Doghouse.",
-    "who": []
-   },
-   {
     "title": "Title race",
-    "text": "Sukrut leads by 23 points from Aditya Dalal, who still has Bench Boost and Wildcard to chase.",
-    "who": []
+    "text": "Sukrut leads by 11 points from Aditya Dalal, who still has Bench Boost and Wildcard to chase with.",
+    "who": [
+     3991082,
+     6543415
+    ]
+   },
+   {
+    "title": "Calvert-Lewin armband pays",
+    "text": "Calvert-Lewin's armband returned 26 for Aditya Dalal, Atharva Singh and Rushikesh.",
+    "who": [
+     6543415,
+     5772383,
+     10320954
+    ]
    }
   ],
   "group": {
@@ -17951,9 +17973,10 @@
     ]
    },
    "14": {
-    "checked": 1014,
-    "failed": 20,
+    "checked": 1037,
+    "failed": 21,
     "why": [
+     "brief:3234443: true: Wildcard named but Aditya Dharap didn't play it this week || You are 14th on 767 after a 26, slipping from 9th. Your Barnes armband returned 4, so consider your Wildcard carefully.",
      "brief:3991082: true: Bench Boost named but Sukrut didn't play it this week || You still lead on 895 after a 43, but Aditya Dalal's 55 has him 11 back. Watch your chips, as your Wildcard and Bench Boost are already spent and the pressure is growing.",
      "brief:1310155: true: Bench Boost named but Aryan didn't play it this week || You are 7th on 800 after a 48, with Haaland's armband paying 12. Watch your Bench Boost and Free Hit, with the rest of your chips spent.",
      "brief:8893621: true: Bench Boost named but Pruthviraj didn't play it this week || You are 9th on 785 after a 49, with Haaland's armband paying 12. Watch your 3xc, Bench Boost and Free Hit, which all remain in your set.",
@@ -17972,7 +17995,7 @@
      "you:7244060: true: 16th to 13th isn't a real move (it was 16th to 16th)"
     ],
     "kinds": {
-     "chip": 4
+     "chip": 5
     }
    }
   },
@@ -18020,9 +18043,9 @@
       "big_out": 0
      },
      "refresh|haiku": {
-      "n": 1,
-      "in": 14779,
-      "out": 2392,
+      "n": 2,
+      "in": 29293,
+      "out": 4503,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18030,9 +18053,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 1,
-      "in": 16142,
-      "out": 2372,
+      "n": 2,
+      "in": 31659,
+      "out": 4957,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18073,11 +18096,11 @@
     "runs": {
      "desk": 1,
      "plots": 2,
-     "refresh": 1,
+     "refresh": 2,
      "gaffer-draft": 1,
-     "gaffer-backfill": 6
+     "gaffer-backfill": 7
     },
-    "checks": 7
+    "checks": 8
    }
   }
  },
@@ -18417,7 +18440,7 @@
    "110": "a|None|",
    "599": "a|None|",
    "212": "a|None|",
-   "423": "d|50|Unspecified injury - 50% chance of playing",
+   "423": "d|75|Unspecified injury - 75% chance of playing",
    "350": "a|None|",
    "356": "a|100|",
    "15": "a|None|",
@@ -18464,7 +18487,7 @@
    "335": "a|100|",
    "368": "a|100|",
    "172": "a|None|",
-   "419": "a|100|",
+   "419": "d|75|Unspecified injury - 75% chance of playing",
    "542": "i|0|Knee injury - Expected back 13 Dec",
    "159": "a|100|",
    "58": "a|None|",
@@ -18486,7 +18509,7 @@
   },
   "changed": {
    "367": "2026-11-25T12:37:30Z",
-   "423": "2026-12-05T22:31:41Z",
+   "423": "2026-12-07T15:03:29Z",
    "159": "2026-11-26T15:16:30Z",
    "78": "2026-11-29T13:37:42Z",
    "426": "2026-11-28T14:08:20Z",
@@ -18502,7 +18525,8 @@
    "586": "2026-12-05T14:36:37Z",
    "627": "2026-12-05T14:05:05Z",
    "593": "2026-12-06T15:02:42Z",
-   "268": "2026-12-06T17:01:14Z"
+   "268": "2026-12-06T17:01:14Z",
+   "419": "2026-12-07T15:03:29Z"
   },
   "price": {
    "496": 4.5,
@@ -20254,11 +20278,27 @@
     "el": 53,
     "kind": "surge",
     "net": -25240
+   },
+   {
+    "ts": "2026-12-07T15:03:29Z",
+    "el": 423,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Unspecified injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-07T15:03:29Z",
+    "el": 419,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Unspecified injury - 75% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-07T14:33:28Z",
+  "ts": "2026-12-07T15:03:29Z",
   "issues": [],
   "page": []
  },

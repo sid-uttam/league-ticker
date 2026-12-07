@@ -78321,7 +78321,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-07T14:33:20Z",
+ "updated": "2026-12-07T15:03:21Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88535,9 +88535,9 @@
      "desk": 1,
      "plots": 3,
      "gaffer-draft": 1,
-     "gaffer-backfill": 6
+     "gaffer-backfill": 7
     },
-    "checks": 7
+    "checks": 8
    }
   }
  },
@@ -88556,7 +88556,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-07T14:33:20Z",
+  "ts": "2026-12-07T15:03:21Z",
   "issues": [],
   "page": []
  },
@@ -89008,7 +89008,7 @@
    "58": "a|None|",
    "45": "a|None|",
    "627": "s|0|Suspended until 19 Dec",
-   "423": "d|50|Unspecified injury - 50% chance of playing",
+   "423": "d|75|Unspecified injury - 75% chance of playing",
    "51": "a|100|",
    "127": "a|None|",
    "237": "a|None|",
@@ -89106,7 +89106,7 @@
    "449": "2026-11-29T13:36:23Z",
    "367": "2026-12-01T14:36:55Z",
    "229": "2026-12-06T16:31:30Z",
-   "423": "2026-12-05T22:31:35Z",
+   "423": "2026-12-07T15:03:21Z",
    "114": "2026-12-02T22:32:11Z",
    "426": "2026-11-28T14:08:14Z",
    "330": "2026-12-02T22:02:11Z",
@@ -91261,6 +91261,14 @@
     "el": 53,
     "kind": "surge",
     "net": -25240
+   },
+   {
+    "ts": "2026-12-07T15:03:21Z",
+    "el": 423,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Unspecified injury - 75% chance of playing"
    }
   ]
  },
