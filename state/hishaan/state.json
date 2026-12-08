@@ -14787,7 +14787,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-08T08:39:35Z",
+ "updated": "2026-12-08T09:11:02Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, costing you 21 bench points. Fix your bench before the next deadline.",
@@ -15623,10 +15623,10 @@
   "plots": [
    {
     "id": "chase:5474293",
-    "title": "Sahil Reels Nikhil In",
+    "title": "4 Points Separate Them",
     "status": "Heating up",
-    "text": "Sahil has cut his gap to Nikhil from 60 points at GW11 to just 4 at GW14, after falling 49 and 41 behind in the 2 weeks before. Nikhil is still ahead, but the gap has narrowed every week.",
-    "next": "4 points. That's all.",
+    "text": "Nikhil's lead over Sahil has collapsed from 60 points in GW11 to just 4 in GW14. Sahil has cut the gap sharply each week, and the chase is now down to a single clash of form.",
+    "next": "Does Nikhil's lead survive one more week?",
     "who": [
      5474293,
      2321301
@@ -15634,7 +15634,7 @@
     "kind": "chaser",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-07T12:12:26Z",
+    "ts": "2026-12-08T09:11:02Z",
     "question": "Can Sahil catch Nikhil?",
     "line": [
      [
@@ -15659,10 +15659,10 @@
    },
    {
     "id": "title",
-    "title": "Matt's Lead Stretches Again",
+    "title": "Matt's Lead Balloons Again",
     "status": "Twist",
-    "text": "Matt's lead has grown from 17 to 32 since GW13, sitting at 922 to Deepak's 890 after several weeks of tightening. Amit is third, 33 points off the top, and Matt has been top for 4 weeks in this run.",
-    "next": "Can Deepak turn this 32-point gap around?",
+    "text": "Matt's lead has grown from 17 to 32 this gameweek, with 922 to Deepak's 890 after the shrinking run of recent weeks. Amit sits third, 33 points off the top, and Matt has now led for 4 weeks in this run.",
+    "next": "Can Deepak claw back 32 points before the run ends?",
     "who": [
      3029346,
      735721
@@ -15670,7 +15670,7 @@
     "kind": "title race",
     "episode": 5,
     "gw": 14,
-    "ts": "2026-12-07T12:12:26Z",
+    "ts": "2026-12-08T09:11:02Z",
     "question": "Can anyone stop Matt?",
     "line": [
      [
@@ -15710,7 +15710,7 @@
     "kind": "underdog",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-07T12:12:26Z",
+    "ts": "2026-12-08T09:11:02Z",
     "question": "How high can Amit go?",
     "line": [
      [
@@ -15744,16 +15744,17 @@
    {
     "id": "bench:7043406",
     "title": "The Bench Bleeds On",
-    "status": "Heating up",
+    "status": "Building",
     "text": "Rajiv has now left 226 points on the bench this season, up from 202 at GW13, against a league average of 130. Each week the wrong 11 goes out, the gap grows harder to explain.",
     "next": "226 points on the bench and counting.",
+    "kept": true,
     "who": [
      7043406
     ],
     "kind": "bench curse",
     "episode": 3,
     "gw": 14,
-    "ts": "2026-12-07T12:12:26Z",
+    "ts": "2026-12-08T09:11:02Z",
     "question": "Will Rajiv ever pick the right 11?",
     "line": [],
     "since": 12,
@@ -15763,15 +15764,15 @@
     "id": "fall:4487775",
     "title": "Prem's Slide Continues",
     "status": "Building",
-    "text": "Prem has fallen from 7th at GW10 to 18th at GW14, dropping a place or more in each of the last 4 weeks. The slide has not paused since his best rank in that period.",
-    "next": "18th now. Is there a floor?",
+    "text": "Prem has fallen from 7th in GW10 to 18th in GW14, and has dropped every single week since. His best rank in that stretch was the 7th he started on, so there has been no recovery yet.",
+    "next": "11 places lost since GW10. Where does the slide stop?",
     "who": [
      4487775
     ],
     "kind": "fall",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-07T12:12:26Z",
+    "ts": "2026-12-08T09:11:02Z",
     "question": "Can Prem stop the slide?",
     "line": [
      [
@@ -15800,25 +15801,24 @@
    },
    {
     "id": "award:captain:3344797",
-    "title": "Rohan's Captaincy Crown",
+    "title": "Rohan's Crown Still Stands",
     "status": "Building",
-    "text": "Rohan has held on to 5 Captain of the Week wins this season, and the total has not moved since GW10. The rest of the league is still chasing that mark, and every new captaincy pick is a chance to start closing in.",
+    "text": "Rohan's 5 Captain of the Week wins still set the bar for the whole league. Every new captaincy pick is a chance for someone to start closing that gap.",
     "next": "",
-    "kept": true,
     "who": [
      3344797
     ],
     "kind": "repeat glory",
     "episode": 4,
     "gw": 14,
-    "ts": "2026-12-07T12:12:26Z",
+    "ts": "2026-12-08T09:11:02Z",
     "question": "Can anyone match Rohan?",
     "line": [],
     "since": 10,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-07T12:12:26Z",
+  "plots_ts": "2026-12-08T09:11:02Z",
   "plots_key": "14:between",
   "verdict_tries": {
    "10:2": 1,
@@ -15850,9 +15850,10 @@
    "7": 1,
    "8": 1,
    "9": 1,
-   "10": 1
+   "10": 1,
+   "11": 1
   },
-  "plots_v": 10,
+  "plots_v": 11,
   "plots_sig": "24e188604492",
   "group": {
    "text": "*Matt holds the summit, but the chasers are circling*\nAmit's 68 and Rohan's 63 have Matt looking over his shoulder. Aashiv's Free Hit hauled 75 and climbed to 11th. Rajiv's -4 backfired badly.",
@@ -17784,7 +17785,7 @@
    "GW13 between: Hishaan's 81 shakes up the middle as Matt holds on. Hishaan's Bench Boost was the standout of GW13, a 81-point haul that rocketed him from 17th to 9th. Matt's Lammo's Lads still sit top on 872, 17 clear of Deepak, but Matt has only his Free Hit left. Haaland returned 16 for his 14 backers, while Isak and Palmer blanked for theirs, and Ravi Mahtani's bench lost 25 points. Chandru and Ravin now have Hishaan's surge to answer."
   ],
   "plots_scores": {
-   "ts": "2026-12-07T12:12:26Z",
+   "ts": "2026-12-08T09:11:02Z",
    "gw": 14,
    "top": [
     [
@@ -17928,9 +17929,9 @@
       "big_out": 0
      },
      "plots|haiku": {
-      "n": 3,
-      "in": 8280,
-      "out": 7295,
+      "n": 4,
+      "in": 11264,
+      "out": 9670,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17938,9 +17939,9 @@
       "big_out": 0
      },
      "plots:check|haiku": {
-      "n": 3,
-      "in": 7437,
-      "out": 2556,
+      "n": 4,
+      "in": 9854,
+      "out": 3405,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18000,12 +18001,12 @@
     },
     "runs": {
      "desk": 1,
-     "plots": 3,
+     "plots": 4,
      "refresh": 2,
      "gaffer-draft": 1,
-     "gaffer-backfill": 45
+     "gaffer-backfill": 46
     },
-    "checks": 47
+    "checks": 48
    }
   },
   "plots_recheck": "14:n:24e188604492"
@@ -18050,10 +18051,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-07",
-    "title": "Matt's Lead Stretches Again",
-    "text": "Matt's lead has grown from 17 to 32 since GW13, sitting at 922 to Deepak's 890 after several weeks of tightening. Amit is third, 33 points off the top, and Matt has been top for 4 weeks in this run.",
-    "next": "Can Deepak turn this 32-point gap around?"
+    "day": "2026-12-08",
+    "title": "Matt's Lead Balloons Again",
+    "text": "Matt's lead has grown from 17 to 32 this gameweek, with 922 to Deepak's 890 after the shrinking run of recent weeks. Amit sits third, 33 points off the top, and Matt has now led for 4 weeks in this run.",
+    "next": "Can Deepak claw back 32 points before the run ends?"
    }
   ],
   "rivalry:4922092-5682768": [
@@ -18172,9 +18173,9 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-07",
-    "title": "Rohan's Captaincy Crown",
-    "text": "Rohan has held on to 5 Captain of the Week wins this season, and the total has not moved since GW10. The rest of the league is still chasing that mark, and every new captaincy pick is a chance to start closing in.",
+    "day": "2026-12-08",
+    "title": "Rohan's Crown Still Stands",
+    "text": "Rohan's 5 Captain of the Week wins still set the bar for the whole league. Every new captaincy pick is a chance for someone to start closing that gap.",
     "next": ""
    }
   ],
@@ -18222,7 +18223,7 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "title": "The Bench Bleeds On",
     "text": "Rajiv has now left 226 points on the bench this season, up from 202 at GW13, against a league average of 130. Each week the wrong 11 goes out, the gap grows harder to explain.",
     "next": "226 points on the bench and counting."
@@ -18308,25 +18309,25 @@
   "chase:5474293": [
    {
     "gw": 14,
-    "day": "2026-12-07",
-    "title": "Sahil Reels Nikhil In",
-    "text": "Sahil has cut his gap to Nikhil from 60 points at GW11 to just 4 at GW14, after falling 49 and 41 behind in the 2 weeks before. Nikhil is still ahead, but the gap has narrowed every week.",
-    "next": "4 points. That's all."
+    "day": "2026-12-08",
+    "title": "4 Points Separate Them",
+    "text": "Nikhil's lead over Sahil has collapsed from 60 points in GW11 to just 4 in GW14. Sahil has cut the gap sharply each week, and the chase is now down to a single clash of form.",
+    "next": "Does Nikhil's lead survive one more week?"
    }
   ],
   "fall:4487775": [
    {
     "gw": 14,
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "title": "Prem's Slide Continues",
-    "text": "Prem has fallen from 7th at GW10 to 18th at GW14, dropping a place or more in each of the last 4 weeks. The slide has not paused since his best rank in that period.",
-    "next": "18th now. Is there a floor?"
+    "text": "Prem has fallen from 7th in GW10 to 18th in GW14, and has dropped every single week since. His best rank in that stretch was the 7th he started on, so there has been no recovery yet.",
+    "next": "11 places lost since GW10. Where does the slide stop?"
    }
   ],
   "underdog:1036311": [
    {
     "gw": 14,
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "title": "Amit's Long Climb",
     "text": "Amit has climbed 12 places from a worst of 15th in GW1 to 3rd now. He is 33 points behind Matt, and the top 2 are within reach if the climb continues.",
     "next": "If Amit keeps climbing, could he reach the top 2?"
@@ -18334,19 +18335,19 @@
   ]
  },
  "share": {
-  "key": "2596947c2b15",
+  "key": "a654c9e3e76c",
   "gw": 14,
   "files": {
-   "week": "share/gw14-2596947c2b15-week.png",
-   "motw": "share/gw14-2596947c2b15-motw.png",
-   "captain": "share/gw14-2596947c2b15-captain.png",
-   "genius": "share/gw14-2596947c2b15-genius.png",
-   "rocket": "share/gw14-2596947c2b15-rocket.png",
-   "bench": "share/gw14-2596947c2b15-bench.png",
-   "armband": "share/gw14-2596947c2b15-armband.png",
-   "gotaway": "share/gw14-2596947c2b15-gotaway.png",
-   "fall": "share/gw14-2596947c2b15-fall.png",
-   "spoon": "share/gw14-2596947c2b15-spoon.png"
+   "week": "share/gw14-a654c9e3e76c-week.png",
+   "motw": "share/gw14-a654c9e3e76c-motw.png",
+   "captain": "share/gw14-a654c9e3e76c-captain.png",
+   "genius": "share/gw14-a654c9e3e76c-genius.png",
+   "rocket": "share/gw14-a654c9e3e76c-rocket.png",
+   "bench": "share/gw14-a654c9e3e76c-bench.png",
+   "armband": "share/gw14-a654c9e3e76c-armband.png",
+   "gotaway": "share/gw14-a654c9e3e76c-gotaway.png",
+   "fall": "share/gw14-a654c9e3e76c-fall.png",
+   "spoon": "share/gw14-a654c9e3e76c-spoon.png"
   }
  },
  "phase": "between",
@@ -19980,9 +19981,10 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-08T08:39:35Z",
+  "ts": "2026-12-08T09:11:02Z",
   "issues": [],
   "page": [
+   "storyline \"Can anyone stop Matt?\": \"Matt's lead has grown from 17 to 32 this gameweek, with 922 to Deepak's 890 after the shrinking run \" has a week score of 32; Deepak / Matt scored 35, 50",
    "storyline \"How high can Amit go?\": \"He is 33 points behind Matt, and the top 2 are within reach if the climb continues.\" has a gap of 33; the gaps between Matt are "
   ]
  },
