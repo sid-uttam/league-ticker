@@ -14787,7 +14787,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-08T21:16:28Z",
+ "updated": "2026-12-08T21:46:28Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, costing you 21 bench points. Fix your bench before the next deadline.",
@@ -18004,9 +18004,9 @@
      "plots": 4,
      "refresh": 2,
      "gaffer-draft": 1,
-     "gaffer-backfill": 73
+     "gaffer-backfill": 74
     },
-    "checks": 75
+    "checks": 76
    }
   },
   "plots_recheck": "14:n:24e188604492"
@@ -19981,7 +19981,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-08T21:16:28Z",
+  "ts": "2026-12-08T21:46:28Z",
   "issues": [],
   "page": [
    "storyline \"Can anyone stop Matt?\": \"Matt's lead has grown from 17 to 32 this gameweek, with 922 to Deepak's 890 after the shrinking run \" has a week score of 32; Deepak / Matt scored 35, 50",
@@ -20247,7 +20247,7 @@
    "53": "14:down",
    "391": "11:down",
    "346": "14:up",
-   "94": "13:down",
+   "94": "14:down",
    "427": "14:down",
    "165": "12:down",
    "79": "14:down",
@@ -20309,12 +20309,6 @@
    "87": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-11-28T21:42:12Z",
-    "el": 427,
-    "kind": "surge",
-    "net": -25015
-   },
    {
     "ts": "2026-11-28T22:23:28Z",
     "el": 165,
@@ -21547,6 +21541,12 @@
     "kind": "price",
     "change": -0.1,
     "price": 5.2
+   },
+   {
+    "ts": "2026-12-08T21:46:28Z",
+    "el": 94,
+    "kind": "surge",
+    "net": -25049
    }
   ]
  },

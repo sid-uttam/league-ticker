@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-08T21:15:44Z",
+ "updated": "2026-12-08T21:45:44Z",
  "ai": {
   "briefings": {
    "4933906": "You're 2nd on 892, 11 behind Fraser after 41 points. Haaland's armband is your engine, so look for a route past Fraser.",
@@ -16808,9 +16808,9 @@
      "plots": 5,
      "refresh": 2,
      "gaffer-draft": 1,
-     "gaffer-backfill": 73
+     "gaffer-backfill": 74
     },
-    "checks": 75
+    "checks": 76
    }
   }
  },
@@ -17305,7 +17305,7 @@
    "40": "14:down",
    "166": "14:down",
    "379": "14:down",
-   "94": "13:down",
+   "94": "14:down",
    "8": "14:down",
    "112": "13:down",
    "154": "14:down",
@@ -18379,11 +18379,17 @@
     "el": 170,
     "kind": "surge",
     "net": 25048
+   },
+   {
+    "ts": "2026-12-08T21:45:44Z",
+    "el": 94,
+    "kind": "surge",
+    "net": -25049
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-08T21:15:44Z",
+  "ts": "2026-12-08T21:45:44Z",
   "issues": [],
   "page": []
  },

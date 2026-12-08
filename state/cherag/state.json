@@ -78321,7 +78321,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-08T21:16:00Z",
+ "updated": "2026-12-08T21:46:00Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88546,9 +88546,9 @@
      "desk": 1,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 73
+     "gaffer-backfill": 74
     },
-    "checks": 74
+    "checks": 75
    }
   }
  },
@@ -88567,7 +88567,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-08T21:16:00Z",
+  "ts": "2026-12-08T21:46:00Z",
   "issues": [],
   "page": []
  },
@@ -89334,7 +89334,7 @@
    "165": "14:down",
    "4": "14:up",
    "453": "14:up",
-   "94": "13:down",
+   "94": "14:down",
    "504": "14:up",
    "236": "11:down",
    "138": "14:down",
@@ -89400,7 +89400,7 @@
    "155": "11:down",
    "13": "12:down",
    "57": "13:up",
-   "295": "13:down",
+   "295": "14:up",
    "87": "14:up",
    "52": "12:up",
    "428": "12:down",
@@ -89412,12 +89412,6 @@
    "170": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-11-28T21:41:48Z",
-    "el": 427,
-    "kind": "surge",
-    "net": -25015
-   },
    {
     "ts": "2026-11-28T22:23:06Z",
     "el": 165,
@@ -91111,6 +91105,18 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-08T21:46:00Z",
+    "el": 295,
+    "kind": "surge",
+    "net": 25036
+   },
+   {
+    "ts": "2026-12-08T21:46:00Z",
+    "el": 94,
+    "kind": "surge",
+    "net": -25049
    }
   ]
  },
