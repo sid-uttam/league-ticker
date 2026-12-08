@@ -15511,7 +15511,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-08T18:44:30Z",
+ "updated": "2026-12-08T19:14:29Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -18135,9 +18135,9 @@
      "plots": 3,
      "refresh": 4,
      "gaffer-draft": 1,
-     "gaffer-backfill": 67
+     "gaffer-backfill": 68
     },
-    "checks": 68
+    "checks": 69
    }
   }
  },
@@ -18477,7 +18477,7 @@
    "110": "a|None|",
    "599": "a|None|",
    "212": "a|None|",
-   "423": "d|75|Unspecified injury - 75% chance of playing",
+   "423": "a|100|",
    "350": "a|None|",
    "356": "a|100|",
    "15": "a|None|",
@@ -18546,7 +18546,7 @@
   },
   "changed": {
    "367": "2026-11-25T12:37:30Z",
-   "423": "2026-12-07T15:03:29Z",
+   "423": "2026-12-08T19:14:29Z",
    "159": "2026-11-26T15:16:30Z",
    "78": "2026-11-29T13:37:42Z",
    "426": "2026-11-28T14:08:20Z",
@@ -20180,11 +20180,19 @@
     "kind": "price",
     "change": -0.1,
     "price": 5.2
+   },
+   {
+    "ts": "2026-12-08T19:14:29Z",
+    "el": 423,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-08T18:44:30Z",
+  "ts": "2026-12-08T19:14:29Z",
   "issues": [],
   "page": []
  },
