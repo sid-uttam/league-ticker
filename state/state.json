@@ -4077,7 +4077,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-10T14:57:43Z",
+ "updated": "2026-12-10T15:27:43Z",
  "hist": {
   "key": "14:between",
   "data": {
@@ -10914,9 +10914,9 @@
      "plots": 5,
      "refresh": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 163
+     "gaffer-backfill": 164
     },
-    "checks": 164
+    "checks": 165
    }
   }
  },
@@ -21196,7 +21196,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-10T14:57:43Z",
+  "ts": "2026-12-10T15:27:43Z",
   "issues": [],
   "page": []
  },
@@ -21475,7 +21475,7 @@
    "427": "14:down",
    "8": "14:down",
    "346": "14:up",
-   "124": "13:down",
+   "124": "14:down",
    "449": "13:up",
    "112": "13:down",
    "453": "14:up",
@@ -22698,6 +22698,12 @@
     "status": "d",
     "chance": 75,
     "news": "Knee injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-10T15:27:43Z",
+    "el": 124,
+    "kind": "surge",
+    "net": -25058
    }
   ]
  },
