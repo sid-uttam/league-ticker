@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "news:356:Knee injury - 75% chance of playing",
+   "kind": "news",
+   "tag": "News",
+   "head": "Injury watch: Virgil",
+   "body": "Knee injury - 75% chance of playing. 2 of you own him.",
+   "stat": "75% to play",
+   "score": 37,
+   "who": [
+    5706920,
+    5873092
+   ],
+   "ts": "2026-12-10T07:25:49Z",
+   "gw": 14
+  },
+  {
    "key": "w14",
    "kind": "wrap",
    "tag": "Wrap",
@@ -2441,29 +2456,6 @@
    ],
    "ts": "2026-11-29T12:15:38Z",
    "gw": 12
-  },
-  {
-   "key": "d12:bought:366:0:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Wirtz, bought by 10 of you this week, sets one up",
-   "body": "Money well spent, so far.",
-   "stat": "Bought by 10 managers",
-   "score": 66,
-   "who": [
-    573491,
-    1092588,
-    1378937,
-    3323262,
-    3506595,
-    4841175,
-    5028423,
-    6619523,
-    7273369,
-    7471754
-   ],
-   "ts": "2026-11-29T12:15:38Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2829,7 +2821,8 @@
   "l14:shuffle:2026-12-06T18",
   "w14",
   "w14:hit:3219276",
-  "w14:zones"
+  "w14:zones",
+  "news:356:Knee injury - 75% chance of playing"
  ],
  "done": [
   "deadline:10",
@@ -4084,7 +4077,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-10T06:55:50Z",
+ "updated": "2026-12-10T07:25:49Z",
  "hist": {
   "key": "14:between",
   "data": {
@@ -7415,7 +7408,7 @@
    "GW14 between: Ayodele holds on as the chasers close in. Ayodele keeps top spot on 873 after a 36-point week, but the chasers are right on his heels. Tonna's 51 leaves him just 1 point back, and Nanik's 58 with Calvert-Lewin's 26-point armband has him 3rd, 4 behind the top. Naishadh's 72 was the week's best score, and Tomisin's 69 Bench Boost climbed him 8 places to 13th. Sid's 36 slipped Choke City out of the Gold spots, though there's no choke yet.",
    "GW14 between: Ayodele holds on as Naishadh and Tomisin make noise. Ayodele keeps top spot on 873 after a 36-point week, but the chasers are closing. Tonna scored 51 to sit just 1 point back, and Nanik's 58 with Calvert-Lewin's 26-point armband haul has him 3rd. Naishadh's 72 was the week's best score, while Tomisin's 69 Bench Boost climbed him 8 places to 13th. Sid's 36 saw Choke City slip out of the Gold spots, with no choke yet but plenty of pressure."
   ],
-  "ts": "2026-12-10T00:24:10Z",
+  "ts": "2026-12-10T07:25:49Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7454,45 +7447,44 @@
    }
   ],
   "group": {
-   "text": "*Ayodele's lead is one point, and the chasers are sharpening*\nTonna's 51 puts him right on Ayodele's heels, with Nanik 4 back after his 58.\nNaishadh's 72 was the week's best, and Tomisin's Bench Boost climbed them 8 places to 13th.",
-   "ts": "2026-12-10T00:24:10Z",
+   "text": "*Ayodele's lead is one point and it's getting ugly*\nTonna's 51 leaves them 1 point back, and Nanik's 58 with Calvert-Lewin's 26-point armband has them 3rd.\nNaishadh's 72 was the week's best score, and Sid's 36 slipped Choke City to 5th. No choke yet.",
+   "ts": "2026-12-10T07:25:49Z",
    "gw": 14
   },
   "briefings": {
-   "1092588": "You still lead on 873, just 1 point clear of Tonna. Watch Tonna's armband and whether Nanik's Calvert-Lewin momentum drags them closer.",
-   "7471754": "You're 1 point behind Ayodele after a 51-point week. Keep an eye on your chasing position and whether Haaland keeps delivering.",
-   "1541394": "Your 58 with Calvert-Lewin lifted you to 3rd, 4 behind the top. Watch whether Tonna and Ayodele keep pulling away.",
-   "3219276": "You're 4th on 867 after a 52-point week, with Nanik 2 ahead. The -4 hit backfired, so be careful with transfers next time.",
-   "3323262": "Choke City slid to 5th after a 36-point week. Nihal is only 3 behind, so you need to stop the slide before GW15.",
-   "573491": "You're 6th on 861 after a 34-point week, with Choke City 3 ahead. Your Silva armband flopped, so think carefully about captaincy.",
-   "4125292": "You climbed to 7th on 848 after a 66-point week. Your Calvert-Lewin armband paid off, so keep the momentum going.",
-   "3506595": "You're 8th on 830 after a 34-point week, with Bhavik 18 ahead. Your bench scored 21, so consider your starting XI.",
-   "1378937": "You're 9th on 818 after a 34-point week, level with Omar. Watch Hishaan above you and Omar behind.",
-   "5489583": "You climbed to 9th on 818 after a 38-point week, level with Edd. Keep pushing up the table.",
-   "4841175": "You're 11th on 814 after a 38-point week. Will is 1 point behind, so defend your spot.",
-   "7273369": "You climbed to 12th on 813 with a 55-point week, including a wildcard. Watch Tomisin and Maanav closely.",
-   "6341709": "You jumped to 13th on 802 after a 69-point Bench Boost week. Your next move is to protect that chip window and push on.",
-   "6619523": "You're 14th on 801 after a 59-point week, level with Ravi. Calvert-Lewin's armband helped.",
-   "4922092": "You're 14th on 801 after a 42-point week. Your Barnes armband flopped, so rethink your next captain.",
-   "363548": "You're 17th on 796 after a 32-point week, with Naishadh level. Your N.Jackson armband flopped.",
-   "1457736": "You won GW14 with 72 points and climbed to 17th. Your Calvert-Lewin armband paid off, so keep building.",
-   "5873092": "You're 19th on 793 after a 45-point week. Your bench scored only 4, so check your selection.",
-   "5028423": "You climbed to 20th on 782 after a 46-point week. Keep chasing the mid-table pack.",
-   "75187": "You're 21st on 774 after a 32-point week. Your N.Jackson armband flopped, so reassess.",
-   "3359227": "You're 22nd on 771 after a 33-point week. Your N.Jackson armband flopped again.",
-   "1474501": "You're 23rd on 757 after a 40, with your chips all spent. Saurabh is 2 behind you.",
-   "3375627": "You're 25th on 750 after a 51-point week. Your Haaland armband banked 12.",
-   "383423": "You're 26th on 745 after a 34-point week. Your Haaland armband banked 12, and you still have chips to play.",
-   "8316989": "You're 28th on 679 after a 30-point week. Your Cherki armband gave only 2.",
-   "962024": "You're 16th on 798 after a 41. Your full set of chips is still untouched, so use them wisely.",
-   "3552160": "You're 24th on 755 after a 50-point week. Your Isak armband gave only 4.",
-   "3591460": "You're 27th on 684 after a 47-point week. Your Isak armband gave only 4.",
-   "5706920": "You're 29th on 618 after a 41-point week. Your Thiago armband gave 18."
+   "7471754": "You're 1 point behind Ayodele after a 51-point week. Your Haaland armband gave you only 12, so look at a different captain.",
+   "1541394": "You're 3rd on 869 after a 58, with Calvert-Lewin's armband doing the heavy lifting. Watch Tonna and Ayodele ahead of you.",
+   "3219276": "You're 4th on 867 after a 52, with a 4-point hit taken this week. Your Calvert-Lewin armband paid off, so keep an eye on Nanik ahead.",
+   "3323262": "You're 5th on 864 after a 36-point week, with Choke City sliding down the table. Watch Nihal closing in behind you.",
+   "573491": "You're 6th on 861 after a 34-point week, with Silva's armband only giving 2. Sid is 3 ahead, so keep watch.",
+   "4125292": "You're 7th on 848 after a 66-point week, with your Calvert-Lewin armband paying off. Nihal is 13 ahead, so the chase is on.",
+   "3506595": "You're 8th on 830 after a 34-point week, with 21 points lost on the bench. Bhavik is 18 ahead, so look to close the gap.",
+   "1378937": "You're 9th on 818 after a 34-point week, with your Haaland armband giving 12. Omar sits right behind you.",
+   "5489583": "You're 9th on 818 after a 38-point week, level with Edd on points. Maanav is 4 behind you, so keep watch.",
+   "4841175": "You're 11th on 814 after a 38-point week, with Barnes's armband giving only 4. Will is 1 behind, so check your captain.",
+   "7273369": "You're 12th on 813 after a 55-point week, with Calvert-Lewin's armband paying off. Tomisin is 11 behind, so watch the top half.",
+   "6341709": "You're 13th on 802 after a 69-point Bench Boost week. Lavesh is 1 behind, so keep your bench strong.",
+   "6619523": "You're 14th on 801 after a 59-point week, with Calvert-Lewin's armband paying off. Ravi sits level with you on points.",
+   "4922092": "You're 14th on 801 after a 42-point week, with Barnes's armband giving only 4. Simon is 3 behind, so check your captain.",
+   "363548": "You're 17th on 796 after a 32-point week, with N.Jackson's armband giving only 2. Naishadh is level, so check your captain.",
+   "1457736": "You're 17th on 796 after a 72-point week, the best of the week. Your Calvert-Lewin armband paid off, so keep your momentum.",
+   "5873092": "You're 19th on 793 after a 45-point week, with N.Jackson's armband giving only 2. Isaiah is 11 behind, so keep your bench sharp.",
+   "5028423": "You're 20th on 782 after a 46-point week, with Haaland's armband giving 12. Dominic is 8 behind, so watch your rivals.",
+   "75187": "You're 21st on 774 after a 32-point week, with N.Jackson's armband giving only 2. Raushan is 3 behind, so check your captain.",
+   "3359227": "You're 22nd on 771 after a 33-point week, with N.Jackson's armband giving only 2. Dinesh is 14 behind, so watch the chasers above.",
+   "1474501": "You're 23rd on 757 after a 40-point week, with N.Jackson's armband giving only 2. Saurabh is 2 behind, so keep watch.",
+   "3375627": "You're 25th on 750 after a 51-point week, with Haaland's armband giving 12. Tobi is 5 behind, so check your bench.",
+   "383423": "You're 26th on 745 after a 34-point week, with Haaland's armband giving 12. Iain is 61 behind, so the chasers above are close.",
+   "8316989": "You're 28th on 679 after a 30-point week, with Cherki's armband giving only 2. Sasha is 61 behind, so the bottom is tight.",
+   "962024": "You're 16th on 798 after a 41-point week, with Evanilson's armband giving only 4. Ahmad is 2 behind, so watch your captain.",
+   "3552160": "You're 24th on 755 after a 50-point week, with Isak's armband giving only 4. IB is 5 behind, so keep your pace.",
+   "3591460": "You're 27th on 684 after a 47-point week, with Isak's armband giving only 4. Elvin is 5 behind, so keep watch.",
+   "5706920": "You're 29th on 618 after a 41-point week, with Thiago's armband giving 18. You sit last, so there's a long way to climb."
   },
   "storylines": [
    {
     "title": "The Ayodele chase",
-    "text": "Ayodele leads Tonna by just 1 point, with Nanik 4 behind the top. The chasers keep narrowing the gap.",
+    "text": "Ayodele leads Tonna by 1 point, with Nanik 4 behind the top. The chasers keep narrowing the gap.",
     "who": [
      1092588,
      7471754,
@@ -7509,7 +7501,7 @@
    },
    {
     "title": "Calvert-Lewin's armband run",
-    "text": "Calvert-Lewin's 26-point armband lifted Nanik, Bhavik, Lavesh and Naishadh this week.",
+    "text": "Calvert-Lewin's 26-point armband lifted Nanik, Bhavik, Lavesh and Naishadh this week, a key template to chase.",
     "who": [
      1541394,
      4125292,
@@ -8602,23 +8594,19 @@
   "plots_v": 11,
   "plots_sig": "9bd818084970",
   "preview": {
-   "headline": "Ayodele's grip faces Tonna's push for GW15",
+   "headline": "What's at stake for gameweek 15",
    "points": [
     {
      "label": "Title race",
-     "text": "Ayodele leads Tonna by just 1 point, and Nanik is only 4 back. One good week for the chasers and the top spot changes hands."
+     "text": "Ayodele leads Tonna by just 1 point, so one differing captain pick could flip the top spot before the next deadline in 54 hours."
     },
     {
-     "label": "Armband dilemma",
-     "text": "Calvert-Lewin's 26-point armband haul changed the week, so expect plenty of managers to weigh him up again for the next deadline."
-    },
-    {
-     "label": "Choke City watch",
-     "text": "Sid's 36 dropped Choke City to 5th, with Nihal just 3 behind. The Gold spots are there for the taking."
+     "label": "Injury sweat",
+     "text": "Virgil is a 75% doubt owned by 2 managers, and Okafor is a 75% doubt owned by Naishadh."
     }
    ],
    "gw": 15,
-   "ts": "2026-12-10T00:24:10Z"
+   "ts": "2026-12-10T07:25:49Z"
   },
   "gaffer_draft": {
    "gw": 14,
@@ -10800,7 +10788,7 @@
     ]
    },
    "14": {
-    "checked": 1634,
+    "checked": 1671,
     "failed": 44,
     "why": [
      "brief:1474501: true: Dinesh's swap Rogers to Wirtz didn't pay (Wirtz 2, Rogers 3); only say a swap paid if the new player scored more than the one sold || You're 23rd on 757 after a 40-point week. Your Wirtz buy is in, so watch whether it pays off.",
@@ -10871,9 +10859,9 @@
       "big_out": 0
      },
      "refresh|haiku": {
-      "n": 4,
-      "in": 63745,
-      "out": 9108,
+      "n": 5,
+      "in": 79803,
+      "out": 11705,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10881,9 +10869,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 4,
-      "in": 68147,
-      "out": 11361,
+      "n": 5,
+      "in": 85462,
+      "out": 14784,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10924,11 +10912,11 @@
     "runs": {
      "desk": 1,
      "plots": 5,
-     "refresh": 4,
+     "refresh": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 146
+     "gaffer-backfill": 147
     },
-    "checks": 147
+    "checks": 148
    }
   }
  },
@@ -21208,9 +21196,11 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-10T06:55:50Z",
+  "ts": "2026-12-10T07:25:49Z",
   "issues": [],
-  "page": []
+  "page": [
+   "briefing for Ayodele: \"Your bench cost you 17 points this week, so check the bench before the deadline.\" has a week score of 17; Ayodele scored 36"
+  ]
  },
  "pwatch": {
   "seen": {
@@ -21280,7 +21270,7 @@
    "175": "a|100|",
    "290": "a|None|",
    "250": "a|None|",
-   "356": "a|100|",
+   "356": "d|75|Knee injury - 75% chance of playing",
    "368": "a|100|",
    "111": "a|None|",
    "499": "a|100|",
@@ -21350,7 +21340,8 @@
    "106": "2026-12-02T22:30:39Z",
    "282": "2026-12-05T14:33:45Z",
    "586": "2026-12-05T14:33:45Z",
-   "336": "2026-12-05T19:09:12Z"
+   "336": "2026-12-05T19:09:12Z",
+   "356": "2026-12-10T07:25:49Z"
   },
   "price": {
    "1": 6.2,
@@ -22725,6 +22716,14 @@
     "kind": "price",
     "change": -0.1,
     "price": 5.6
+   },
+   {
+    "ts": "2026-12-10T07:25:49Z",
+    "el": 356,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Knee injury - 75% chance of playing"
    }
   ]
  },
