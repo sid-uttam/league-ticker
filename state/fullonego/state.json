@@ -15512,7 +15512,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-10T20:00:12Z",
+ "updated": "2026-12-10T20:30:12Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Kshirsagar's rise ruffles the pack",
@@ -18160,9 +18160,9 @@
      "plots": 3,
      "refresh": 9,
      "gaffer-draft": 1,
-     "gaffer-backfill": 174
+     "gaffer-backfill": 175
     },
-    "checks": 175
+    "checks": 176
    }
   }
  },
@@ -18720,7 +18720,7 @@
    "427": "14:down",
    "165": "14:down",
    "115": "14:up",
-   "112": "13:down",
+   "112": "14:up",
    "79": "14:down",
    "109": "14:up",
    "1": "11:down",
@@ -19933,11 +19933,17 @@
     "el": 449,
     "kind": "surge",
     "net": 25020
+   },
+   {
+    "ts": "2026-12-10T20:30:12Z",
+    "el": 112,
+    "kind": "surge",
+    "net": 25000
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-10T20:00:12Z",
+  "ts": "2026-12-10T20:30:12Z",
   "issues": [],
   "page": []
  },

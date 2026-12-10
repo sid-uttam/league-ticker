@@ -78332,7 +78332,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-10T20:00:04Z",
+ "updated": "2026-12-10T20:30:04Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88563,9 +88563,9 @@
      "desk": 1,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 174
+     "gaffer-backfill": 175
     },
-    "checks": 175
+    "checks": 176
    }
   }
  },
@@ -88584,7 +88584,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-10T20:00:04Z",
+  "ts": "2026-12-10T20:30:04Z",
   "issues": [],
   "page": []
  },
@@ -89334,7 +89334,7 @@
   "surge": {
    "1": "11:down",
    "31": "14:down",
-   "112": "13:down",
+   "112": "14:up",
    "115": "14:up",
    "427": "14:down",
    "124": "14:down",
@@ -90847,6 +90847,12 @@
     "status": "d",
     "chance": 75,
     "news": "Illness - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-10T20:30:04Z",
+    "el": 112,
+    "kind": "surge",
+    "net": 25000
    }
   ]
  },

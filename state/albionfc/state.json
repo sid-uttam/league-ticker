@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-10T19:59:47Z",
+ "updated": "2026-12-10T20:29:48Z",
  "ai": {
   "briefings": {
    "4933906": "You are 2nd on 892, 11 behind Fraser after 41 this week. Keep an eye on whether Haaland keeps paying out for your rise.",
@@ -16808,9 +16808,9 @@
      "plots": 5,
      "refresh": 4,
      "gaffer-draft": 1,
-     "gaffer-backfill": 174
+     "gaffer-backfill": 175
     },
-    "checks": 176
+    "checks": 177
    }
   }
  },
@@ -17308,7 +17308,7 @@
    "379": "14:down",
    "94": "14:down",
    "8": "14:down",
-   "112": "13:down",
+   "112": "14:up",
    "154": "14:down",
    "366": "14:up",
    "79": "14:down",
@@ -18363,11 +18363,17 @@
     "el": 449,
     "kind": "surge",
     "net": 25020
+   },
+   {
+    "ts": "2026-12-10T20:29:48Z",
+    "el": 112,
+    "kind": "surge",
+    "net": 25000
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-10T19:59:47Z",
+  "ts": "2026-12-10T20:29:48Z",
   "issues": [],
   "page": []
  },
