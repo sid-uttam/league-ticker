@@ -78348,7 +78348,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-11T12:35:53Z",
+ "updated": "2026-12-11T13:05:53Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88583,9 +88583,9 @@
      "desk": 1,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 210
+     "gaffer-backfill": 211
     },
-    "checks": 211
+    "checks": 212
    }
   }
  },
@@ -88604,7 +88604,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-11T12:35:53Z",
+  "ts": "2026-12-11T13:05:53Z",
   "issues": [],
   "page": []
  },
@@ -89448,15 +89448,10 @@
    "627": "14:down",
    "445": "13:up",
    "336": "14:down",
-   "170": "14:up"
+   "170": "14:up",
+   "271": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-12-01T12:37:40Z",
-    "el": 497,
-    "kind": "surge",
-    "net": -25206
-   },
    {
     "ts": "2026-12-01T13:06:56Z",
     "el": 512,
@@ -90799,6 +90794,12 @@
     "status": "d",
     "chance": 50,
     "news": "Knee injury - 50% chance of playing"
+   },
+   {
+    "ts": "2026-12-11T13:05:53Z",
+    "el": 271,
+    "kind": "surge",
+    "net": 25154
    }
   ]
  },
