@@ -15514,7 +15514,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-11T14:07:47Z",
+ "updated": "2026-12-11T14:37:47Z",
  "ai": {
   "column": {
    "headline": "Omkar's 72 rockets up as Sukrut clings to the summit",
@@ -18157,9 +18157,9 @@
      "plots": 3,
      "refresh": 11,
      "gaffer-draft": 1,
-     "gaffer-backfill": 214
+     "gaffer-backfill": 215
     },
-    "checks": 215
+    "checks": 216
    }
   }
  },
@@ -18546,7 +18546,7 @@
    "335": "d|75|Hip injury - 75% chance of playing",
    "368": "a|100|",
    "172": "a|None|",
-   "419": "d|75|Unspecified injury - 75% chance of playing",
+   "419": "d|25|Unspecified injury - 25% chance of playing",
    "542": "i|0|Knee injury - Expected back 13 Dec",
    "159": "a|100|",
    "58": "a|None|",
@@ -18583,7 +18583,7 @@
    "627": "2026-12-05T14:05:05Z",
    "593": "2026-12-06T15:02:42Z",
    "268": "2026-12-11T10:36:02Z",
-   "419": "2026-12-07T15:03:29Z",
+   "419": "2026-12-11T14:37:47Z",
    "356": "2026-12-11T11:36:45Z",
    "335": "2026-12-11T13:37:46Z"
   },
@@ -18780,12 +18780,6 @@
    "271": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-12-01T14:37:08Z",
-    "el": 605,
-    "kind": "surge",
-    "net": -25251
-   },
    {
     "ts": "2026-12-01T16:09:27Z",
     "el": 350,
@@ -19895,11 +19889,19 @@
     "status": "d",
     "chance": 75,
     "news": "Hip injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-11T14:37:47Z",
+    "el": 419,
+    "kind": "flag",
+    "status": "d",
+    "chance": 25,
+    "news": "Unspecified injury - 25% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-11T14:07:47Z",
+  "ts": "2026-12-11T14:37:47Z",
   "issues": [],
   "page": []
  },

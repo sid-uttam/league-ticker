@@ -78348,7 +78348,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-11T14:07:37Z",
+ "updated": "2026-12-11T14:37:37Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88583,9 +88583,9 @@
      "desk": 1,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 214
+     "gaffer-backfill": 215
     },
-    "checks": 215
+    "checks": 216
    }
   }
  },
@@ -88604,7 +88604,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-11T14:07:37Z",
+  "ts": "2026-12-11T14:37:37Z",
   "issues": [],
   "page": []
  },
@@ -89108,7 +89108,7 @@
    "10": "a|100|",
    "46": "a|100|",
    "350": "a|None|",
-   "200": "i|0|Hamstring injury - Unknown return date",
+   "200": "a|100|",
    "529": "a|None|",
    "581": "a|None|",
    "501": "a|100|",
@@ -89174,7 +89174,8 @@
    "593": "2026-12-06T15:01:12Z",
    "268": "2026-12-11T10:35:53Z",
    "356": "2026-12-11T11:36:17Z",
-   "643": "2026-12-10T19:00:04Z"
+   "643": "2026-12-10T19:00:04Z",
+   "200": "2026-12-11T14:37:37Z"
   },
   "price": {
    "1": 6.2,
@@ -89452,20 +89453,6 @@
    "271": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-12-01T14:36:55Z",
-    "el": 204,
-    "kind": "surge",
-    "net": -25148
-   },
-   {
-    "ts": "2026-12-01T14:36:55Z",
-    "el": 367,
-    "kind": "news",
-    "status": "i",
-    "chance": 0,
-    "news": "Calf injury - Expected back 5 Dec"
-   },
    {
     "ts": "2026-12-01T16:09:12Z",
     "el": 286,
@@ -90788,6 +90775,14 @@
     "status": "i",
     "chance": 0,
     "news": "Thigh injury - Expected back 1 Jan"
+   },
+   {
+    "ts": "2026-12-11T14:37:37Z",
+    "el": 200,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
