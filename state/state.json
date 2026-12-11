@@ -4079,7 +4079,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-11T13:06:57Z",
+ "updated": "2026-12-11T13:36:57Z",
  "hist": {
   "key": "14:between",
   "data": {
@@ -10915,9 +10915,9 @@
      "plots": 5,
      "refresh": 7,
      "gaffer-draft": 1,
-     "gaffer-backfill": 212
+     "gaffer-backfill": 213
     },
-    "checks": 213
+    "checks": 214
    }
   }
  },
@@ -21197,7 +21197,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-11T13:06:57Z",
+  "ts": "2026-12-11T13:36:57Z",
   "issues": [],
   "page": []
  },
@@ -21317,7 +21317,7 @@
    "597": "a|None|",
    "60": "a|None|",
    "34": "a|100|",
-   "336": "d|75|Knock - 75% chance of playing",
+   "336": "i|0|Thigh injury - Expected back 1 Jan",
    "52": "a|100|",
    "539": "a|None|",
    "623": "a|None|",
@@ -21339,7 +21339,7 @@
    "106": "2026-12-02T22:30:39Z",
    "282": "2026-12-05T14:33:45Z",
    "586": "2026-12-05T14:33:45Z",
-   "336": "2026-12-05T19:09:12Z",
+   "336": "2026-12-11T13:36:57Z",
    "356": "2026-12-11T11:35:16Z"
   },
   "price": {
@@ -22615,6 +22615,14 @@
     "status": "d",
     "chance": 50,
     "news": "Knee injury - 50% chance of playing"
+   },
+   {
+    "ts": "2026-12-11T13:36:57Z",
+    "el": 336,
+    "kind": "flag",
+    "status": "i",
+    "chance": 0,
+    "news": "Thigh injury - Expected back 1 Jan"
    }
   ]
  },

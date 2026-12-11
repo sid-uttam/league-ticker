@@ -78348,7 +78348,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-11T13:07:37Z",
+ "updated": "2026-12-11T13:37:36Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88583,9 +88583,9 @@
      "desk": 1,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 212
+     "gaffer-backfill": 213
     },
-    "checks": 213
+    "checks": 214
    }
   }
  },
@@ -88604,7 +88604,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-11T13:07:37Z",
+  "ts": "2026-12-11T13:37:36Z",
   "issues": [],
   "page": []
  },
@@ -89139,7 +89139,7 @@
    "567": "a|None|",
    "54": "a|100|",
    "271": "a|None|",
-   "336": "d|75|Knock - 75% chance of playing",
+   "336": "i|0|Thigh injury - Expected back 1 Jan",
    "230": "a|100|",
    "64": "a|None|",
    "582": "a|100|"
@@ -89169,7 +89169,7 @@
    "204": "2026-12-10T19:00:04Z",
    "586": "2026-12-05T14:35:25Z",
    "627": "2026-12-05T14:04:58Z",
-   "336": "2026-12-05T19:10:52Z",
+   "336": "2026-12-11T13:37:36Z",
    "257": "2026-12-06T14:30:57Z",
    "593": "2026-12-06T15:01:12Z",
    "268": "2026-12-11T10:35:53Z",
@@ -90794,6 +90794,14 @@
     "el": 271,
     "kind": "surge",
     "net": 25154
+   },
+   {
+    "ts": "2026-12-11T13:37:36Z",
+    "el": 336,
+    "kind": "flag",
+    "status": "i",
+    "chance": 0,
+    "news": "Thigh injury - Expected back 1 Jan"
    }
   ]
  },

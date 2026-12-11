@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-11T13:07:19Z",
+ "updated": "2026-12-11T13:37:18Z",
  "ai": {
   "briefings": {
    "4933906": "You are 2nd on 892, 11 behind Fraser after a 41-point week. Keep close to Fraser and find a route past him before the run-in.",
@@ -16808,9 +16808,9 @@
      "plots": 5,
      "refresh": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 212
+     "gaffer-backfill": 213
     },
-    "checks": 214
+    "checks": 215
    }
   }
  },
@@ -17152,7 +17152,7 @@
    "591": "a|100|",
    "45": "a|None|",
    "320": "a|None|",
-   "336": "d|75|Knock - 75% chance of playing",
+   "336": "i|0|Thigh injury - Expected back 1 Jan",
    "356": "d|50|Knee injury - 50% chance of playing",
    "82": "a|None|",
    "579": "a|None|",
@@ -17189,7 +17189,7 @@
    "552": "2026-12-03T13:35:46Z",
    "282": "2026-12-05T14:34:34Z",
    "627": "2026-12-05T14:04:39Z",
-   "336": "2026-12-05T19:10:02Z",
+   "336": "2026-12-11T13:37:18Z",
    "229": "2026-12-06T16:30:37Z",
    "356": "2026-12-11T11:36:00Z"
   },
@@ -18310,11 +18310,19 @@
     "status": "d",
     "chance": 50,
     "news": "Knee injury - 50% chance of playing"
+   },
+   {
+    "ts": "2026-12-11T13:37:18Z",
+    "el": 336,
+    "kind": "flag",
+    "status": "i",
+    "chance": 0,
+    "news": "Thigh injury - Expected back 1 Jan"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-11T13:07:19Z",
+  "ts": "2026-12-11T13:37:18Z",
   "issues": [],
   "page": []
  },
