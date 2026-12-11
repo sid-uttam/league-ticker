@@ -15512,7 +15512,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-11T10:06:01Z",
+ "updated": "2026-12-11T10:36:02Z",
  "ai": {
   "column": {
    "headline": "Omkar's 72 rockets up as Sukrut clings to the summit",
@@ -18160,9 +18160,9 @@
      "plots": 3,
      "refresh": 10,
      "gaffer-draft": 1,
-     "gaffer-backfill": 205
+     "gaffer-backfill": 206
     },
-    "checks": 206
+    "checks": 207
    }
   }
  },
@@ -18520,7 +18520,7 @@
    "498": "a|None|",
    "469": "a|100|",
    "60": "a|None|",
-   "268": "d|75|Ankle injury - 75% chance of playing",
+   "268": "i|0|Ankle injury - Expected back 16 Jan",
    "295": "a|100|",
    "362": "a|100|",
    "272": "a|None|",
@@ -18585,7 +18585,7 @@
    "586": "2026-12-05T14:36:37Z",
    "627": "2026-12-05T14:05:05Z",
    "593": "2026-12-06T15:02:42Z",
-   "268": "2026-12-06T17:01:14Z",
+   "268": "2026-12-11T10:36:02Z",
    "419": "2026-12-07T15:03:29Z",
    "356": "2026-12-10T07:27:16Z"
   },
@@ -19884,11 +19884,19 @@
     "el": 356,
     "kind": "surge",
     "net": -25051
+   },
+   {
+    "ts": "2026-12-11T10:36:02Z",
+    "el": 268,
+    "kind": "flag",
+    "status": "i",
+    "chance": 0,
+    "news": "Ankle injury - Expected back 16 Jan"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-11T10:06:01Z",
+  "ts": "2026-12-11T10:36:02Z",
   "issues": [],
   "page": []
  },
