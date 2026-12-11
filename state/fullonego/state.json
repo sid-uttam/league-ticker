@@ -15514,7 +15514,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-11T18:09:51Z",
+ "updated": "2026-12-11T18:39:51Z",
  "ai": {
   "column": {
    "headline": "Omkar's 72 rockets up as Sukrut clings to the summit",
@@ -18157,9 +18157,9 @@
      "plots": 3,
      "refresh": 11,
      "gaffer-draft": 1,
-     "gaffer-backfill": 223
+     "gaffer-backfill": 224
     },
-    "checks": 224
+    "checks": 225
    }
   }
  },
@@ -18530,7 +18530,7 @@
    "279": "a|100|",
    "379": "a|100|",
    "455": "a|100|",
-   "605": "i|0|Unspecified injury - Unknown return date",
+   "605": "i|0|Knee injury - Unknown return date",
    "229": "s|0|Suspended until 13 Dec",
    "151": "a|100|",
    "526": "a|None|",
@@ -18547,7 +18547,7 @@
    "368": "a|100|",
    "172": "a|None|",
    "419": "d|25|Unspecified injury - 25% chance of playing",
-   "542": "i|0|Knee injury - Expected back 13 Dec",
+   "542": "i|0|Knee injury - Unknown return date",
    "159": "a|100|",
    "58": "a|None|",
    "565": "a|None|",
@@ -18576,7 +18576,7 @@
    "449": "2026-11-29T13:37:42Z",
    "504": "2026-12-02T20:03:42Z",
    "13": "2026-12-02T19:33:31Z",
-   "542": "2026-11-30T16:57:41Z",
+   "542": "2026-12-11T18:39:51Z",
    "295": "2026-12-05T17:03:21Z",
    "106": "2026-12-02T22:32:48Z",
    "586": "2026-12-05T14:36:37Z",
@@ -18585,7 +18585,8 @@
    "268": "2026-12-11T10:36:02Z",
    "419": "2026-12-11T14:37:47Z",
    "356": "2026-12-11T11:36:45Z",
-   "335": "2026-12-11T13:37:46Z"
+   "335": "2026-12-11T13:37:46Z",
+   "605": "2026-12-11T18:39:51Z"
   },
   "price": {
    "496": 4.5,
@@ -18780,12 +18781,6 @@
    "271": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-12-01T18:36:50Z",
-    "el": 565,
-    "kind": "surge",
-    "net": -25226
-   },
    {
     "ts": "2026-12-01T19:05:30Z",
     "el": 453,
@@ -19867,11 +19862,27 @@
     "el": 268,
     "kind": "surge",
     "net": -25463
+   },
+   {
+    "ts": "2026-12-11T18:39:51Z",
+    "el": 605,
+    "kind": "news",
+    "status": "i",
+    "chance": 0,
+    "news": "Knee injury - Unknown return date"
+   },
+   {
+    "ts": "2026-12-11T18:39:51Z",
+    "el": 542,
+    "kind": "news",
+    "status": "i",
+    "chance": 0,
+    "news": "Knee injury - Unknown return date"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-11T18:09:51Z",
+  "ts": "2026-12-11T18:39:51Z",
   "issues": [],
   "page": []
  },

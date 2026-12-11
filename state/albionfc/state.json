@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-11T18:09:17Z",
+ "updated": "2026-12-11T18:39:16Z",
  "ai": {
   "briefings": {
    "4933906": "You are 2nd on 892, 11 behind Fraser after a 41-point week. Keep close to Fraser and find a route past him before the run-in.",
@@ -16808,9 +16808,9 @@
      "plots": 5,
      "refresh": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 223
+     "gaffer-backfill": 224
     },
-    "checks": 225
+    "checks": 226
    }
   }
  },
@@ -17354,7 +17354,8 @@
    "57": "13:up",
    "183": "14:up",
    "170": "14:up",
-   "391": "14:down"
+   "391": "14:down",
+   "236": "14:up"
   },
   "log": [
    {
@@ -18290,11 +18291,17 @@
     "status": "d",
     "chance": 75,
     "news": "Muscular injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-11T18:39:16Z",
+    "el": 236,
+    "kind": "surge",
+    "net": 25083
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-11T18:09:17Z",
+  "ts": "2026-12-11T18:39:16Z",
   "issues": [],
   "page": []
  },
