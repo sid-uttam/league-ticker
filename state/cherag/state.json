@@ -78348,7 +78348,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-11T18:39:40Z",
+ "updated": "2026-12-11T19:09:23Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -88583,9 +88583,9 @@
      "desk": 1,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 224
+     "gaffer-backfill": 225
     },
-    "checks": 225
+    "checks": 226
    }
   }
  },
@@ -88604,7 +88604,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-11T18:39:40Z",
+  "ts": "2026-12-11T19:09:23Z",
   "issues": [],
   "page": []
  },
@@ -89399,7 +89399,7 @@
    "552": "11:down",
    "167": "10:up",
    "566": "13:up",
-   "385": "13:up",
+   "385": "14:down",
    "412": "12:down",
    "544": "11:down",
    "399": "14:down",
@@ -89451,13 +89451,6 @@
    "271": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-12-01T19:03:42Z",
-    "el": 464,
-    "kind": "price",
-    "change": -0.1,
-    "price": 5.8
-   },
    {
     "ts": "2026-12-02T00:04:30Z",
     "el": 480,
@@ -90747,6 +90740,12 @@
     "status": "i",
     "chance": 0,
     "news": "Hip injury - Unknown return date"
+   },
+   {
+    "ts": "2026-12-11T19:09:23Z",
+    "el": 385,
+    "kind": "surge",
+    "net": -25301
    }
   ]
  },

@@ -4079,7 +4079,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-11T18:38:45Z",
+ "updated": "2026-12-11T19:08:46Z",
  "hist": {
   "key": "14:between",
   "data": {
@@ -10915,9 +10915,9 @@
      "plots": 5,
      "refresh": 7,
      "gaffer-draft": 1,
-     "gaffer-backfill": 224
+     "gaffer-backfill": 225
     },
-    "checks": 225
+    "checks": 226
    }
   }
  },
@@ -21197,7 +21197,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-11T18:38:45Z",
+  "ts": "2026-12-11T19:08:46Z",
   "issues": [],
   "page": []
  },
@@ -21508,7 +21508,7 @@
    "330": "13:up",
    "167": "13:down",
    "566": "13:up",
-   "385": "13:up",
+   "385": "14:down",
    "412": "12:down",
    "399": "14:down",
    "305": "11:down",
@@ -22580,6 +22580,12 @@
     "status": "i",
     "chance": 0,
     "news": "Thigh injury - Expected back 1 Jan"
+   },
+   {
+    "ts": "2026-12-11T19:08:46Z",
+    "el": 385,
+    "kind": "surge",
+    "net": -25301
    }
   ]
  },

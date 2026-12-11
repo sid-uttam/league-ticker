@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-11T18:39:16Z",
+ "updated": "2026-12-11T19:09:06Z",
  "ai": {
   "briefings": {
    "4933906": "You are 2nd on 892, 11 behind Fraser after a 41-point week. Keep close to Fraser and find a route past him before the run-in.",
@@ -16808,9 +16808,9 @@
      "plots": 5,
      "refresh": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 224
+     "gaffer-backfill": 225
     },
-    "checks": 226
+    "checks": 227
    }
   }
  },
@@ -17348,7 +17348,7 @@
    "31": "14:down",
    "346": "14:up",
    "566": "13:up",
-   "385": "13:up",
+   "385": "14:down",
    "109": "14:up",
    "336": "14:down",
    "57": "13:up",
@@ -18297,11 +18297,17 @@
     "el": 236,
     "kind": "surge",
     "net": 25083
+   },
+   {
+    "ts": "2026-12-11T19:09:06Z",
+    "el": 385,
+    "kind": "surge",
+    "net": -25301
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-11T18:39:16Z",
+  "ts": "2026-12-11T19:09:06Z",
   "issues": [],
   "page": []
  },
