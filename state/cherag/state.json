@@ -14668,22 +14668,22 @@
     "event_total": 5
    },
    {
-    "entry": 4616626,
-    "player_name": "Sanket Khandekar",
-    "entry_name": "KFA Xtreme",
-    "rank": 84,
-    "last_rank": 91,
-    "total": 809,
-    "event_total": 20
-   },
-   {
     "entry": 907691,
     "player_name": "Aditya Lal",
     "entry_name": "Goal Diggers FC",
-    "rank": 85,
+    "rank": 84,
     "last_rank": 84,
     "total": 809,
     "event_total": 11
+   },
+   {
+    "entry": 4616626,
+    "player_name": "Sanket Khandekar",
+    "entry_name": "KFA Xtreme",
+    "rank": 85,
+    "last_rank": 91,
+    "total": 808,
+    "event_total": 19
    },
    {
     "entry": 4811914,
@@ -14862,8 +14862,8 @@
     "entry_name": "Janak's Trass",
     "rank": 105,
     "last_rank": 105,
-    "total": 751,
-    "event_total": 15
+    "total": 752,
+    "event_total": 16
    },
    {
     "entry": 6571548,
@@ -77851,7 +77851,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -77906,7 +77906,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -78412,7 +78412,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -78423,7 +78423,7 @@
     7,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -78431,10 +78431,10 @@
    "159": [
     0,
     0,
-    1,
     0,
     0,
-    23,
+    0,
+    34,
     0,
     0,
     0
@@ -78467,7 +78467,7 @@
     1,
     0,
     0,
-    23,
+    25,
     0,
     0,
     0
@@ -79006,7 +79006,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -79028,7 +79028,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -79039,7 +79039,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -79061,7 +79061,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -79083,7 +79083,7 @@
     1,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -79278,10 +79278,10 @@
    "481": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    23,
+    34,
     0,
     0,
     0
@@ -79482,8 +79482,8 @@
    "1967440": 80,
    "1854010": 82,
    "2932096": 83,
-   "4616626": 84,
    "907691": 84,
+   "4616626": 85,
    "4811914": 86,
    "8603432": 87,
    "4372346": 88,
@@ -79597,8 +79597,8 @@
    "1967440": null,
    "1854010": null,
    "2932096": null,
-   "4616626": null,
    "907691": null,
+   "4616626": null,
    "4811914": null,
    "8603432": null,
    "4372346": null,
@@ -79629,7 +79629,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T17:57:18Z",
+ "updated": "2026-12-12T18:06:44Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -79658,7 +79658,7 @@
    "1902223": "You are 15th on 881 after a 62, with B.Fernandes on the armband for 32. Your Free Hit is still available, so think about how to use it."
   },
   "key": "15:live",
-  "ts": "2026-12-12T17:37:45Z",
+  "ts": "2026-12-12T18:06:44Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -89411,7 +89411,7 @@
     }
    },
    "15": {
-    "checked": 413,
+    "checked": 415,
     "failed": 99,
     "why": [
      "you:573491: true: Quseem took no hits this week (one swap that didn't pay is not a hit) || Quseem has passed you today, and your -4 hit is now biting.",
@@ -89576,9 +89576,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 9,
-      "in": 157455,
-      "out": 10773,
+      "n": 10,
+      "in": 174840,
+      "out": 12993,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89586,9 +89586,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 9,
-      "in": 148783,
-      "out": 5431,
+      "n": 10,
+      "in": 165218,
+      "out": 6250,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89677,11 +89677,11 @@
      }
     },
     "runs": {
-     "refresh": 9,
+     "refresh": 10,
      "desk": 10,
      "plots": 1
     },
-    "checks": 15
+    "checks": 16
    }
   }
  },
@@ -89700,8 +89700,10 @@
   }
  },
  "checks": {
-  "ts": "2026-12-12T17:57:18Z",
-  "issues": [],
+  "ts": "2026-12-12T18:06:44Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...ther Nanik nor Yash Bhatia has these ·  1 pts       Haa...",
@@ -90267,7 +90269,7 @@
    "222": "a|100|",
    "28": "a|100|",
    "539": "a|None|",
-   "170": "a|100|",
+   "170": "d|75|Thigh injury - 75% chance of playing",
    "467": "a|None|",
    "579": "a|None|",
    "465": "a|100|",
@@ -90326,7 +90328,8 @@
    "356": "2026-12-11T11:36:17Z",
    "643": "2026-12-10T19:00:04Z",
    "200": "2026-12-11T14:37:37Z",
-   "87": "2026-12-12T14:35:13Z"
+   "87": "2026-12-12T14:35:13Z",
+   "170": "2026-12-12T18:06:44Z"
   },
   "price": {
    "1": 6.2,
@@ -92037,6 +92040,14 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-12T18:06:44Z",
+    "el": 170,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Thigh injury - 75% chance of playing"
    }
   ]
  },
@@ -94500,8 +94511,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Caicedo"
      },
      {
@@ -96349,8 +96360,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Caicedo"
      },
      {
