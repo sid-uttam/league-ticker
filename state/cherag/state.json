@@ -78141,10 +78141,10 @@
    "32831": 21,
    "1541394": 22,
    "263779": 23,
-   "3219276": 24,
-   "2429776": 25,
-   "5685525": 25,
-   "3323262": 27,
+   "3219276": 27,
+   "2429776": 24,
+   "5685525": 24,
+   "3323262": 26,
    "3234577": 28,
    "573491": 29,
    "2557772": 30,
@@ -78162,13 +78162,13 @@
    "6034028": 40,
    "57776": 43,
    "3214478": 43,
-   "1662734": 43,
-   "1305406": 46,
-   "1425044": 47,
-   "3566356": 48,
-   "44532": 48,
-   "2554077": 50,
-   "3389995": 51,
+   "1662734": 46,
+   "1305406": 45,
+   "1425044": 50,
+   "3566356": 47,
+   "44532": 47,
+   "2554077": 49,
+   "3389995": 50,
    "6830291": 52,
    "383029": 53,
    "698784": 53,
@@ -78191,11 +78191,11 @@
    "1967440": 71,
    "2569620": 72,
    "4134138": 72,
-   "11673": 72,
-   "1443362": 75,
-   "2723973": 76,
-   "438967": 77,
-   "4592187": 78,
+   "11673": 77,
+   "1443362": 74,
+   "2723973": 75,
+   "438967": 76,
+   "4592187": 77,
    "1854010": 79,
    "686561": 80,
    "2932096": 80,
@@ -78206,18 +78206,18 @@
    "4811914": 86,
    "8603432": 87,
    "1737924": 88,
-   "3298199": 89,
-   "2680660": 90,
-   "4616626": 91,
+   "3298199": 91,
+   "2680660": 89,
+   "4616626": 90,
    "4372346": 92,
    "2922453": 93,
    "174952": 94,
-   "8779992": 94,
+   "8779992": 95,
    "5734029": 96,
    "3942185": 96,
-   "1497357": 98,
-   "1474501": 99,
-   "3350036": 100,
+   "1497357": 99,
+   "1474501": 98,
+   "3350036": 99,
    "4905114": 101,
    "3794959": 101,
    "1183002": 103,
@@ -78348,7 +78348,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T13:14:30Z",
+ "updated": "2026-12-12T13:34:27Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -78356,7 +78356,6 @@
    "780469": "You are 3rd on 914, 7 behind Arshad, and Calvert-Lewin's armband returned 26 for you. Your bench scored 19, so review your starting choices before the next deadline.",
    "2671682": "You moved up to 5th on 909 with a 69, sitting just 5 behind Utkarsh. Your Free Hit and 3xc are still available, so consider them as you chase the top.",
    "1273065": "A 84 has jumped you up to 5th on 909, level with Clawin. Your Balanced approach has worked well, so keep watching Wirtz and Tavernier as you build on it.",
-   "305234": "You are 7th on 903 after a 53 and a 4-point hit that backfired. Your Free Hit is still loaded, so use it to close the gap on the leaders.",
    "1312692": "You are 9th on 895 after a 49, just 3 behind Biswadeep. Your Free Hit is still available, so consider it to make a late push.",
    "3991082": "You are level with Adrian on 895 after a 43, with Barnes blanking as captain. Your chips are all used, so focus on squad choices to climb back.",
    "136653": "You rocketed up to 11th on 891 with a 75 and B.Fernandes on the armband for 32. Your Balanced style is working, so keep the momentum going.",
@@ -78450,10 +78449,406 @@
    "13:t:223ff02d0f68": 1,
    "13:t:b278c8e4eb69": 1,
    "14:t:7ba156bb1019": 1,
-   "14:7": 2,
-   "14:t:0ceb817490da": 1
+   "14:7": 3,
+   "14:t:0ceb817490da": 1,
+   "14:t:57975ece33ed": 1
   },
   "desks": [
+   {
+    "headline": "Arshad wins week on 84; Rajat Arora leads by 6",
+    "text": "**Arshad** banked **84 points**, sharing the top score and climbing 7 places into second. **Rajat Arora** still leads, **6 clear** at the summit. Before kick-off we said Kunaal could pass Cherag if B.Fernandes hauled, and Kunaal finished ahead.",
+    "you": {
+     "5949580": "Arshad outscored you by 34 this week, yet you still hold the top, 6 clear.",
+     "18991": "Your 84 points won Manager of the Week, lifting you 7 places into second.",
+     "780469": "Calvert-Lewin's 26 points as captain kept you level with Utkarsh, while Arshad gained 16 on you.",
+     "3949616": "Sahil gained 9 on you this week, leaving you level on points at third.",
+     "2671682": "Your captain B.Fernandes paid 32 points, yet Prathap gained 15 on you and drew level.",
+     "1273065": "Your 84-point week was the top score, lifting you 10 places into 5th.",
+     "4722308": "Your Free Hit scored 66 points, 29 more than your old team would have managed.",
+     "1312692": "Biswadeep pulled 17 clear of you this week, leaving you 3 behind them now.",
+     "3991082": "Aryan Khamankar's 32-point gain on you dropped you from third to 9th.",
+     "136653": "A 75-point week lifted you up the table, with Akshat only 3 behind.",
+     "1325491": "Aryan Khamankar's 34-point gain pushed you 3 behind them, a sharp fall.",
+     "13978": "Your 10-point gain on Akshat was undone as Anurag gained 13 on you.",
+     "393940": "Your 13-point gain on Yash Bhatia has you 2 behind them now.",
+     "1902223": "Your Transfer Genius swap, bringing in B.Fernandes, was worth 19 points.",
+     "3404613": "Your Wildcard week saw 7 points gained on Karan Singh, climbing 11 places.",
+     "710718": "Kunaal closed to 2 behind you with an 8-point gain this week.",
+     "119217": "A huge climb of 18 places puts Nishit only 2 ahead of you now.",
+     "2985014": "Kunaal's 24-point gain on you left you level on points, a sore one.",
+     "248721": "Your Free Hit scored 69 points, reeling in Saeel by 19.",
+     "1541394": "Sidharth's 21-point gain left you 1 behind them.",
+     "263779": "Nanik is just 1 point ahead, after your 4-point gain on them.",
+     "5685525": "Your 8-point gain on Kshiteesh drew you level with them.",
+     "3323262": "Mudit's 11-point gain on you left you 1 behind them.",
+     "3219276": "A 4-point hit dented your week, though you still gained 16 on Sid.",
+     "573491": "Kaushik's 18-point gain left you 1 behind, a rough week.",
+     "2557772": "Your 25-point gain on Nihal brought you within 2 of them.",
+     "3479732": "Your Free Hit and B.Fernandes' 32 on the armband gained you 10 places, and you stayed 3 behind Quseem.",
+     "257074": "B.Fernandes' 32 on the armband lifted you 14 places, though Sahilk still sits just ahead of you.",
+     "42960": "Calvert-Lewin's 13 was your best, but Shahaan's 19-point climb pushed you a place below them.",
+     "3654448": "Calvert-Lewin's 26 points helped you gain 15 on Bhavin, and Rahul is breathing down your neck.",
+     "6543092": "Level with Rahul on 49 points, the week left you feeling the pressure from Sagar's 8-point gain.",
+     "480904": "Your Free Hit hauled 65 points and 12 places, putting you 2 behind Sagar.",
+     "3560542": "Haaland's armband paid only 12 and Nehal's Free Hit pulled them clear of you this week.",
+     "6034028": "A 15-place slide hurt, with Kabeerr's 28-point gain coming up right behind you.",
+     "3239284": "Your 65 points saw you climb 14 places, now level with Aryan Apte at 40th.",
+     "107315": "Your 39 points saw Kabeerr gain on you, and Adwait's Free Hit pulled the ground from under you.",
+     "1662734": "Tanmay is 3 above you after a 50-point week, with Jackey close behind.",
+     "3566356": "Your Free Hit put 57 points on the board, but Ketan's 21-point gain left you looking over your shoulder.",
+     "3389995": "Your Free Hit put 62 points on the board, but Karan P Nanda's 20-point gain sits just behind you.",
+     "249619": "Karan P Nanda's 31-point gain on you hurt, though you gained 6 on Vishva.",
+     "698784": "Barnes' armband paid just 4 and you finished level with Vishva, a quiet week.",
+     "10615": "Calvert-Lewin's armband paid 26 points and you climbed 6 places, a solid week.",
+     "3086063": "Your Bench Boost finished on 47 and you are level with Ram, still with work to do.",
+     "26707": "Your Free Hit squad scored 72 and Branthwaite's assist carried you 17 places up, leaving Manu just 3 ahead of you.",
+     "2868149": "Vidur's 84 points pushed you a place behind them, and a Haaland armband couldn't stop Akash slipping 16 places.",
+     "2119331": "Akash's slip left you one place above Hardik, and a 40 point week kept you hanging on at 66th.",
+     "48343": "Ajay's 40 points left you one place behind them at 67th, a steady week after a tough recent run.",
+     "5640988": "Mendy's 8 points from the bench went to waste when Evanilson's armband failed, and you tumbled 21 places to 67th.",
+     "4151180": "Haaland's armband helped you gain 11 points on Sundar, but you still slipped to 69th overall.",
+     "675013": "Haaland's armband came up short against Swapnil's Free Hit, and you slid 12 places to 70th.",
+     "2569620": "Swapnil's Free Hit left you one place behind them at 72nd, and Calvert-Lewin's 13 points didn't quite close the gap.",
+     "1443362": "Your 41 points kept you a place behind Rishab at 74th, but Arnav's 21 point gain has you looking over your shoulder.",
+     "2932096": "Evanilson's armband paid just 4 points, and Pranav's 23 point gain has you chasing from behind at 80th.",
+     "2424472": "B.Fernandes' 32 point armband carried you 12 places up to 82nd, a huge climb.",
+     "2037953": "Haaland's armband paid 12 points, but Apoorvo's 35 point gain dropped you 11 places to 83rd.",
+     "4632544": "Calvert-Lewin's 26 point armband lifted your Wildcard squad and you are level with Aditya in 84th.",
+     "4811914": "Evanilson's armband dragged your 38 points down, and Sajeet's 20 point gain left you 86th.",
+     "8603432": "Haaland's armband paid 12 points, but Tzolakis's 11 points from the bench stung you at 87th.",
+     "1737924": "Haaland's armband kept you ticking over at 88th, though Tzolakis's bench points stung.",
+     "4616626": "Haaland's 12-point armband kept you ticking over, but Mohit still sits one place above you at the finish.",
+     "3298199": "Haaland's armband paid 12 points, but a 13 place drop left you 91st, with Sanket Khandekar still 1 above you.",
+     "2922453": "Your Triple Captain on Barnes returned 6, and Shantanu still held you off, 1 place above.",
+     "3942185": "Selling Tzolakis cost you 11 points, but your 53-point week still moved you 5 places up to 96th.",
+     "5734029": "Haaland's armband gave you 12 points, but Sanket Nahata's 53 moved them clear of you.",
+     "3794959": "Haaland's armband made your 47-point week a good one, and you are now level with Anuj.",
+     "699330": "Haaland's armband carried you to 35 points, but the Wildcard didn't stop you dropping 4 places.",
+     "358907": "Tanish is 1 above you after a 45-point week that left you level with Sourabh.",
+     "4800825": "Your 45 points took you 2 places up to 108th, and you finished level with Vinil.",
+     "4527650": "Wirtz's 4-point armband left you 9 behind Sourabh, though you finished level with Neil."
+    },
+    "ts": "2026-12-12T13:34:27Z",
+    "gw": 14,
+    "moment": "gameweek_over",
+    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:f:0-1|139:f:0-0|140:f:1-1",
+    "ranks": {
+     "5949580": 1,
+     "18991": 2,
+     "780469": 3,
+     "3949616": 3,
+     "1273065": 5,
+     "2671682": 5,
+     "305234": 7,
+     "4722308": 8,
+     "3991082": 9,
+     "1312692": 9,
+     "136653": 11,
+     "1325491": 12,
+     "13978": 13,
+     "393940": 14,
+     "1902223": 15,
+     "3404613": 16,
+     "710718": 17,
+     "119217": 18,
+     "2985014": 18,
+     "248721": 20,
+     "32831": 21,
+     "1541394": 22,
+     "263779": 23,
+     "3219276": 27,
+     "2429776": 24,
+     "5685525": 24,
+     "3323262": 26,
+     "3234577": 28,
+     "573491": 29,
+     "2557772": 30,
+     "3479732": 31,
+     "257074": 32,
+     "42960": 33,
+     "3654448": 34,
+     "4558790": 34,
+     "6543092": 36,
+     "13951": 36,
+     "480904": 38,
+     "3560542": 39,
+     "107315": 40,
+     "3239284": 40,
+     "6034028": 40,
+     "57776": 43,
+     "3214478": 43,
+     "1662734": 46,
+     "1305406": 45,
+     "1425044": 50,
+     "3566356": 47,
+     "44532": 47,
+     "2554077": 49,
+     "3389995": 50,
+     "6830291": 52,
+     "383029": 53,
+     "698784": 53,
+     "249619": 53,
+     "119259": 56,
+     "10615": 57,
+     "10821": 58,
+     "3086063": 58,
+     "4314690": 60,
+     "26707": 61,
+     "4683090": 61,
+     "4540238": 61,
+     "5660348": 61,
+     "2868149": 65,
+     "2119331": 66,
+     "5640988": 67,
+     "48343": 67,
+     "4151180": 69,
+     "675013": 70,
+     "1967440": 71,
+     "2569620": 72,
+     "4134138": 72,
+     "11673": 77,
+     "1443362": 74,
+     "2723973": 75,
+     "438967": 76,
+     "4592187": 77,
+     "1854010": 79,
+     "686561": 80,
+     "2932096": 80,
+     "2424472": 82,
+     "2037953": 83,
+     "907691": 84,
+     "4632544": 84,
+     "4811914": 86,
+     "8603432": 87,
+     "1737924": 88,
+     "3298199": 91,
+     "2680660": 89,
+     "4616626": 90,
+     "4372346": 92,
+     "2922453": 93,
+     "174952": 94,
+     "8779992": 95,
+     "5734029": 96,
+     "3942185": 96,
+     "1497357": 99,
+     "1474501": 98,
+     "3350036": 99,
+     "4905114": 101,
+     "3794959": 101,
+     "1183002": 103,
+     "699330": 104,
+     "7613031": 105,
+     "6571548": 106,
+     "358907": 107,
+     "4800825": 108,
+     "4439544": 109,
+     "4527650": 109,
+     "531033": 111,
+     "9531391": 112,
+     "6598615": 113
+    },
+    "totals": {
+     "5949580": 927,
+     "18991": 921,
+     "780469": 914,
+     "3949616": 914,
+     "1273065": 909,
+     "2671682": 909,
+     "305234": 899,
+     "4722308": 898,
+     "3991082": 895,
+     "1312692": 895,
+     "136653": 891,
+     "1325491": 888,
+     "13978": 886,
+     "393940": 884,
+     "1902223": 881,
+     "3404613": 877,
+     "710718": 875,
+     "119217": 873,
+     "2985014": 873,
+     "248721": 871,
+     "32831": 870,
+     "1541394": 869,
+     "263779": 868,
+     "3219276": 863,
+     "2429776": 865,
+     "5685525": 865,
+     "3323262": 864,
+     "3234577": 862,
+     "573491": 861,
+     "2557772": 859,
+     "3479732": 856,
+     "257074": 854,
+     "42960": 853,
+     "3654448": 852,
+     "4558790": 852,
+     "6543092": 851,
+     "13951": 851,
+     "480904": 849,
+     "3560542": 848,
+     "107315": 846,
+     "3239284": 846,
+     "6034028": 846,
+     "57776": 844,
+     "3214478": 844,
+     "1662734": 840,
+     "1305406": 843,
+     "1425044": 836,
+     "3566356": 839,
+     "44532": 839,
+     "2554077": 837,
+     "3389995": 836,
+     "6830291": 834,
+     "383029": 832,
+     "698784": 832,
+     "249619": 832,
+     "119259": 830,
+     "10615": 829,
+     "10821": 828,
+     "3086063": 828,
+     "4314690": 827,
+     "26707": 824,
+     "4683090": 824,
+     "4540238": 824,
+     "5660348": 824,
+     "2868149": 823,
+     "2119331": 822,
+     "5640988": 821,
+     "48343": 821,
+     "4151180": 819,
+     "675013": 817,
+     "1967440": 815,
+     "2569620": 814,
+     "4134138": 814,
+     "11673": 810,
+     "1443362": 813,
+     "2723973": 812,
+     "438967": 811,
+     "4592187": 810,
+     "1854010": 807,
+     "686561": 805,
+     "2932096": 805,
+     "2424472": 803,
+     "2037953": 799,
+     "907691": 798,
+     "4632544": 798,
+     "4811914": 797,
+     "8603432": 794,
+     "1737924": 793,
+     "3298199": 788,
+     "2680660": 790,
+     "4616626": 789,
+     "4372346": 786,
+     "2922453": 785,
+     "174952": 769,
+     "8779992": 765,
+     "5734029": 760,
+     "3942185": 760,
+     "1497357": 755,
+     "1474501": 757,
+     "3350036": 755,
+     "4905114": 754,
+     "3794959": 754,
+     "1183002": 750,
+     "699330": 749,
+     "7613031": 736,
+     "6571548": 733,
+     "358907": 732,
+     "4800825": 727,
+     "4439544": 718,
+     "4527650": 718,
+     "531033": 683,
+     "9531391": 681,
+     "6598615": 664
+    },
+    "ga": {
+     "512": [
+      1,
+      0
+     ],
+     "4": [
+      1,
+      0
+     ],
+     "553": [
+      0,
+      1
+     ],
+     "52": [
+      1,
+      0
+     ],
+     "582": [
+      1,
+      0
+     ],
+     "598": [
+      0,
+      1
+     ],
+     "106": [
+      1,
+      0
+     ],
+     "154": [
+      0,
+      1
+     ],
+     "156": [
+      0,
+      1
+     ],
+     "170": [
+      1,
+      0
+     ],
+     "183": [
+      1,
+      0
+     ],
+     "230": [
+      0,
+      1
+     ],
+     "236": [
+      1,
+      0
+     ],
+     "249": [
+      1,
+      0
+     ],
+     "271": [
+      0,
+      1
+     ],
+     "286": [
+      1,
+      0
+     ],
+     "346": [
+      2,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "426": [
+      1,
+      2
+     ],
+     "502": [
+      0,
+      1
+     ]
+    },
+    "v": 7,
+    "deadline": "2026-12-12T13:30:00Z",
+    "first_ts": "2026-12-07T11:45:12Z",
+    "update_why": "with FPL's final scores"
+   },
    {
     "headline": "Rajat Arora 6 clear of Arshad as Top prizes tighten",
     "text": "**Arshad**, Prathap and Vidur all banked 84 points, with Arshad leaping 7 places into second. Rajat Arora holds the summit at **6 clear**, as Utkarsh slipped to third. We predicted Kunaal would pass Cherag if B.Fernandes hauled; he got 16 and Kunaal finished ahead.",
@@ -80109,414 +80504,10 @@
      ]
     },
     "you_full_ts": "2026-12-06T17:51:23Z"
-   },
-   {
-    "headline": "Kudus scores after Chander sold him; Robertson sets up",
-    "text": "**Kudus** scored 9 points after Chander sold him this week, and **Robertson** assisted for 6 points from the bench of Biswadeep. **Rajat Arora** still leads with Arshad closing, and with TOT v ARS in play, **Raya** is the hope to swing the top spot back.",
-    "you": {
-     "18991": "You have passed Utkarsh and Clawin today, leaving only Rajat ahead of you.",
-     "3949616": "Arshad has passed you today. Sahil is right behind you now.",
-     "780469": "You have passed Clawin today. Utkarsh is right ahead of you.",
-     "2671682": "Arshad has passed you today. Sahil did too.",
-     "305234": "A -4 hit cost you 4 points. Biswadeep is right behind you.",
-     "4722308": "You benched Robertson, who set up a goal for 6 points, on your **Free Hit**.",
-     "1273065": "You have passed Adrian today. Sukrut slipping out of the top prizes helps you.",
-     "1312692": "Prathap has passed you today. Sukrut is right behind you.",
-     "3991082": "You have passed Aryan Khamankar and Yash Bhatia today. Adrian is right ahead of you.",
-     "136653": "Dedić, whom you benched, has been sent off. Sukrut has passed you today.",
-     "1902223": "Barry scored 8 points for you. He carried you past Akshat, Zishan and Nishit today.",
-     "1325491": "Dedić, whom you started, was sent off, costing you 2 points. Karan Singh has passed you.",
-     "3404613": "Isidor, whom you benched, has set up a goal on your Wildcard week.",
-     "393940": "You have passed Raj and Aleston today. Nishit is right behind you.",
-     "710718": "Karan Singh and Zishan have passed you today. Kunaal is right behind you.",
-     "119217": "Dewsbury-Hall, whom you started, has scored 10 points for you.",
-     "248721": "Dewsbury-Hall, sold by you this week, has scored 10 points.",
-     "263779": "Palmer, whom you benched, has set up a goal for someone else.",
-     "3219276": "Kunaal and Saeel have both passed you today.",
-     "2429776": "Kunaal, Saeel and Nanik have passed you today.",
-     "3234577": "Tavernier, your captain, has banked 4 points on your armband.",
-     "3323262": "Saeel has passed you today, though your armband has banked 12 points.",
-     "573491": "Silva's armband gave you just 2 points.",
-     "32831": "Saeel has passed you today. Your armband has banked 32 points.",
-     "3479732": "Your **Free Hit** has delivered 65 points this gameweek.",
-     "257074": "Saeel has passed you today, but Fernandes' armband is banked at 32 points with nothing left for you to play.",
-     "42960": "Palmer, the player you and Aleston benched, has set up a goal since Saeel passed you today.",
-     "4558790": "Saeel has passed you today, but Haaland's armband is banked at 12 points with one of your players still to come.",
-     "13951": "Saeel and Rahul have passed you today, but Calvert-Lewin's armband is banked at 26 points.",
-     "6034028": "Neto, the player you sold this week, has set up a goal, and you have passed Sikander and Sahej today.",
-     "57776": "Dewsbury-Hall scored after you and Raj sold him, and your Free Hit has put 63 points on the board.",
-     "1662734": "Aryan Apte and Sandeepan have passed you today, and Haaland's armband is banked at 12 points.",
-     "1305406": "Sandeepan and Adwait have passed you today, with one of your players still to play.",
-     "3654448": "Sandeepan has passed you today, but Calvert-Lewin's armband is banked at 26 points.",
-     "3566356": "Sandeepan has passed you today, and your Free Hit has put 57 points on the board.",
-     "1425044": "Sandeepan, Hitesh and Jackey have passed you today, with one of your players still to come.",
-     "3389995": "Hitesh has passed you today, and your Free Hit has put 62 points on the board.",
-     "3239284": "Hitesh has passed you today, with 3 of your players still to play.",
-     "2554077": "Hitesh has passed you today, but Haaland's armband has banked 12 points with 2 players still to play.",
-     "383029": "Hitesh has passed you today, and Elvedi's assist for Vishva is a reminder of the moments that matter.",
-     "698784": "You have passed Rahil today, and Barnes' armband has been paid out at 4 points.",
-     "119259": "Hitesh and Zorawar have passed you today, and no players of yours are left to play.",
-     "10615": "You were as high as 55th today and now sit 56th, with Calvert-Lewin's armband banked at 26 points.",
-     "10821": "Maanas is just above you, and Tavernier's armband is banked at 4 points with a fight still on.",
-     "3086063": "You have passed SHARAN and Ajay today, with 2 of your players still playing and your Bench Boost in play.",
-     "26707": "Barry scored after you benched him, and Branthwaite's assist for your new signing has added more.",
-     "4683090": "Manu and S.M. have both passed you today, and with no players left to play, N.Jackson's armband has only paid 2 points.",
-     "6830291": "Calvert-Lewin's 13 points became 26 on your armband, but Krishnaji passed you today and 2 of your players are still playing.",
-     "2119331": "Manu, S.M. and Krishnaji have all passed you today, and with no players left to play, your gameweek is now down to what's already banked.",
-     "4540238": "Krishnaji and Karan P Nanda have passed you today, but Haaland's 6 points became 12 on your armband and 2 of your players are still playing.",
-     "48343": "You were as high as 64th today and are now 66th, with Haaland's armband paying 12 points and one player still to play.",
-     "5640988": "Hardik is 1 above you, and with 2 players still playing you have a chance to close that gap.",
-     "4151180": "Barry, bought by 3 of you this week, scores, and Haaland's armband has paid 12 points with 3 of your players still playing.",
-     "1967440": "Rudoni, which you sold this week, has scored, and your Free Hit squad has no players left to play.",
-     "11673": "Yash Gawai's -4 has paid for itself, and B.Fernandes's 16 points became 32 on your armband, with no players left to play.",
-     "675013": "Kashish has passed you today, but with 3 players still playing, Haaland's 12 armband points could still add to your total.",
-     "2723973": "Haaland, which you sold this week, has scored, and Calvert-Lewin's 13 points became 26 on your armband.",
-     "5660348": "Your Bench Boost squad got 72 points today, and Kashish has passed you since, with 3 players still to play.",
-     "4134138": "Kashish has passed you today, but Haaland's armband is paying 12 points and 2 of your players are still playing.",
-     "1443362": "Muniz sets one up for you alone, and you have passed Avin and Shahan today with one player still to play.",
-     "4592187": "Haaland's 6 points became 12 on your armband, and your gameweek has 57 points with no players still to play.",
-     "438967": "Kashish, Adit and Suraj have all passed you today, but Calvert-Lewin's armband has paid 26 and 2 of your players are still playing.",
-     "1854010": "Kashish, Suraj and Udit have passed you today, and with one player still to play your chance to climb is small.",
-     "2932096": "Shahan is 3 above you, and Evanilson's armband has paid only 4, with 2 of your players still playing.",
-     "4811914": "Manzambi is on the pitch after 2 of you benched him, and Kunal is 3 above you with the gap still open.",
-     "686561": "Madjo scores for you alone, and you have passed Apoorvo and M today, with one player still to play.",
-     "4632544": "Calvert-Lewin's 13 points gave your armband 26, and your Wildcard is still playing for a late push.",
-     "2037953": "You have passed M today, and Haaland's armband has paid 12 points with 3 players still to play.",
-     "2424472": "Pranav has passed you today, but Apoorvo's B.Fernandes armband has paid 32 points, with 2 players still playing.",
-     "8603432": "Pranav and Umang have passed you today, but with one player still to play Haaland's armband has returned 12 points.",
-     "3298199": "Emegha scores after you benched him, and Haaland's armband has paid 12 points with one player still to play.",
-     "2680660": "Dedić is on the pitch after 2 of you benched him, and Abu is 1 above you with one player still to play.",
-     "1737924": "Mohit is 1 above you, and with 3 of your players still playing you have a real chance to close the gap.",
-     "2922453": "Your Triple Captain on Barnes has only returned 6 points, so the big gamble has shrunk on the scoreboard.",
-     "8779992": "Barry scored for the 3 of you who own him, and you have already passed Abhishek Thard today.",
-     "174952": "Kartik has passed you today, but Mykolenko and Gvardiol are on the pitch while 2 of your managers benched them.",
-     "1497357": "Calvert-Lewin's armband has delivered 26 points, and you are level with Sanket Nahata.",
-     "3942185": "Your Evanilson armband gave you 4 points, and Monty is right above you, so every point matters.",
-     "1474501": "You have passed Avinash, Anuj and Chander today, and Man City conceding costs 2 rivals a clean sheet.",
-     "3350036": "You passed Anuj today, but Dinesh has moved above you.",
-     "4905114": "Dinesh and Avinash have passed you today, and N.Jackson's armband has only given you 2 points.",
-     "3794959": "Kudus scored after you sold him this week, while Haaland's armband has delivered 12 points.",
-     "699330": "Your Wildcard is still in the mix, and Haaland's armband has delivered 12 points to hold your place.",
-     "1183002": "Dinesh and Chander have passed you today, but Haaland's armband has delivered 12 points for you.",
-     "4800825": "Vinil has passed you today, and you are on the pitch with 3 players still playing."
-    },
-    "ts": "2026-12-06T17:11:30Z",
-    "gw": 14,
-    "moment": "matches_on",
-    "sig": "131:f:3-3|132:f:0-2|133:f:1-1|134:f:3-0|135:f:2-2|136:f:2-1|137:f:3-1|138:f:0-1|139:f:0-0|140:i:1-0",
-    "ranks": {
-     "5949580": 1,
-     "18991": 2,
-     "3949616": 3,
-     "780469": 4,
-     "2671682": 5,
-     "305234": 6,
-     "4722308": 7,
-     "1273065": 7,
-     "1312692": 9,
-     "3991082": 10,
-     "136653": 11,
-     "13978": 12,
-     "1902223": 13,
-     "1325491": 14,
-     "3404613": 15,
-     "710718": 16,
-     "393940": 16,
-     "119217": 18,
-     "2985014": 19,
-     "248721": 20,
-     "263779": 21,
-     "3219276": 22,
-     "1541394": 23,
-     "2429776": 24,
-     "3323262": 25,
-     "3234577": 25,
-     "5685525": 27,
-     "32831": 28,
-     "573491": 28,
-     "3479732": 30,
-     "257074": 31,
-     "42960": 32,
-     "4558790": 33,
-     "2557772": 34,
-     "6543092": 34,
-     "13951": 34,
-     "480904": 37,
-     "3560542": 37,
-     "6034028": 39,
-     "57776": 40,
-     "107315": 40,
-     "1662734": 40,
-     "1305406": 43,
-     "3214478": 44,
-     "3654448": 44,
-     "3566356": 46,
-     "1425044": 47,
-     "44532": 48,
-     "3389995": 49,
-     "3239284": 50,
-     "2554077": 51,
-     "383029": 52,
-     "698784": 52,
-     "119259": 54,
-     "249619": 55,
-     "10615": 56,
-     "10821": 57,
-     "4314690": 58,
-     "3086063": 58,
-     "26707": 60,
-     "4683090": 60,
-     "6830291": 62,
-     "2119331": 63,
-     "4540238": 64,
-     "2868149": 65,
-     "48343": 66,
-     "5640988": 67,
-     "4151180": 68,
-     "1967440": 69,
-     "11673": 70,
-     "675013": 71,
-     "2723973": 71,
-     "5660348": 71,
-     "2569620": 74,
-     "4134138": 74,
-     "1443362": 74,
-     "4592187": 77,
-     "438967": 78,
-     "1854010": 79,
-     "2932096": 80,
-     "4811914": 81,
-     "686561": 82,
-     "2037953": 82,
-     "907691": 82,
-     "4632544": 82,
-     "8603432": 86,
-     "2424472": 86,
-     "3298199": 88,
-     "2680660": 89,
-     "1737924": 90,
-     "4616626": 91,
-     "2922453": 92,
-     "4372346": 93,
-     "8779992": 94,
-     "174952": 95,
-     "3942185": 96,
-     "1497357": 96,
-     "5734029": 98,
-     "1474501": 98,
-     "3350036": 100,
-     "4905114": 101,
-     "3794959": 101,
-     "1183002": 103,
-     "699330": 103,
-     "6571548": 105,
-     "358907": 106,
-     "7613031": 108,
-     "4800825": 107,
-     "4439544": 109,
-     "4527650": 110,
-     "531033": 111,
-     "9531391": 112,
-     "6598615": 113
-    },
-    "totals": {
-     "5949580": 926,
-     "18991": 919,
-     "3949616": 914,
-     "780469": 911,
-     "2671682": 909,
-     "305234": 901,
-     "4722308": 898,
-     "1273065": 898,
-     "1312692": 895,
-     "3991082": 891,
-     "136653": 888,
-     "13978": 884,
-     "1902223": 880,
-     "1325491": 879,
-     "3404613": 877,
-     "710718": 875,
-     "393940": 875,
-     "119217": 873,
-     "2985014": 871,
-     "248721": 869,
-     "263779": 866,
-     "3219276": 865,
-     "1541394": 864,
-     "2429776": 863,
-     "3323262": 862,
-     "3234577": 862,
-     "5685525": 861,
-     "32831": 859,
-     "573491": 859,
-     "3479732": 856,
-     "257074": 854,
-     "42960": 851,
-     "4558790": 850,
-     "2557772": 849,
-     "6543092": 849,
-     "13951": 849,
-     "480904": 847,
-     "3560542": 847,
-     "6034028": 846,
-     "57776": 844,
-     "107315": 844,
-     "1662734": 844,
-     "1305406": 842,
-     "3214478": 841,
-     "3654448": 841,
-     "3566356": 839,
-     "1425044": 838,
-     "44532": 837,
-     "3389995": 836,
-     "3239284": 835,
-     "2554077": 834,
-     "383029": 832,
-     "698784": 832,
-     "119259": 830,
-     "249619": 829,
-     "10615": 827,
-     "10821": 826,
-     "4314690": 825,
-     "3086063": 825,
-     "26707": 824,
-     "4683090": 824,
-     "6830291": 823,
-     "2119331": 822,
-     "4540238": 821,
-     "2868149": 820,
-     "48343": 819,
-     "5640988": 818,
-     "4151180": 816,
-     "1967440": 815,
-     "11673": 814,
-     "675013": 812,
-     "2723973": 812,
-     "5660348": 812,
-     "2569620": 811,
-     "4134138": 811,
-     "1443362": 811,
-     "4592187": 810,
-     "438967": 809,
-     "1854010": 805,
-     "2932096": 802,
-     "4811914": 797,
-     "686561": 796,
-     "2037953": 796,
-     "907691": 796,
-     "4632544": 796,
-     "8603432": 793,
-     "2424472": 793,
-     "3298199": 790,
-     "2680660": 789,
-     "1737924": 788,
-     "4616626": 785,
-     "2922453": 783,
-     "4372346": 782,
-     "8779992": 769,
-     "174952": 768,
-     "3942185": 759,
-     "1497357": 759,
-     "5734029": 755,
-     "1474501": 755,
-     "3350036": 753,
-     "4905114": 751,
-     "3794959": 751,
-     "1183002": 749,
-     "699330": 749,
-     "6571548": 729,
-     "358907": 727,
-     "7613031": 722,
-     "4800825": 723,
-     "4439544": 717,
-     "4527650": 714,
-     "531033": 669,
-     "9531391": 666,
-     "6598615": 647
-    },
-    "ga": {
-     "512": [
-      1,
-      0
-     ],
-     "553": [
-      0,
-      1
-     ],
-     "52": [
-      1,
-      0
-     ],
-     "582": [
-      1,
-      0
-     ],
-     "598": [
-      0,
-      1
-     ],
-     "106": [
-      1,
-      0
-     ],
-     "154": [
-      0,
-      1
-     ],
-     "156": [
-      0,
-      1
-     ],
-     "170": [
-      1,
-      0
-     ],
-     "183": [
-      1,
-      0
-     ],
-     "230": [
-      0,
-      1
-     ],
-     "236": [
-      1,
-      0
-     ],
-     "249": [
-      1,
-      0
-     ],
-     "271": [
-      0,
-      1
-     ],
-     "286": [
-      1,
-      0
-     ],
-     "346": [
-      2,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "426": [
-      1,
-      2
-     ],
-     "502": [
-      0,
-      1
-     ]
-    },
-    "you_full_ts": "2026-12-06T16:31:30Z"
    }
   ],
   "desk_day": {
-   "date": "2026-12-07",
+   "date": "2026-12-12",
    "ranks": {
     "5949580": 1,
     "18991": 2,
@@ -80541,10 +80532,10 @@
     "32831": 21,
     "1541394": 22,
     "263779": 23,
-    "3219276": 24,
-    "2429776": 25,
-    "5685525": 25,
-    "3323262": 27,
+    "3219276": 27,
+    "2429776": 24,
+    "5685525": 24,
+    "3323262": 26,
     "3234577": 28,
     "573491": 29,
     "2557772": 30,
@@ -80562,13 +80553,13 @@
     "6034028": 40,
     "57776": 43,
     "3214478": 43,
-    "1662734": 43,
-    "1305406": 46,
-    "1425044": 47,
-    "3566356": 48,
-    "44532": 48,
-    "2554077": 50,
-    "3389995": 51,
+    "1662734": 46,
+    "1305406": 45,
+    "1425044": 50,
+    "3566356": 47,
+    "44532": 47,
+    "2554077": 49,
+    "3389995": 50,
     "6830291": 52,
     "383029": 53,
     "698784": 53,
@@ -80591,11 +80582,11 @@
     "1967440": 71,
     "2569620": 72,
     "4134138": 72,
-    "11673": 72,
-    "1443362": 75,
-    "2723973": 76,
-    "438967": 77,
-    "4592187": 78,
+    "11673": 77,
+    "1443362": 74,
+    "2723973": 75,
+    "438967": 76,
+    "4592187": 77,
     "1854010": 79,
     "686561": 80,
     "2932096": 80,
@@ -80606,18 +80597,18 @@
     "4811914": 86,
     "8603432": 87,
     "1737924": 88,
-    "3298199": 89,
-    "2680660": 90,
-    "4616626": 91,
+    "3298199": 91,
+    "2680660": 89,
+    "4616626": 90,
     "4372346": 92,
     "2922453": 93,
     "174952": 94,
-    "8779992": 94,
+    "8779992": 95,
     "5734029": 96,
     "3942185": 96,
-    "1497357": 98,
-    "1474501": 99,
-    "3350036": 100,
+    "1497357": 99,
+    "1474501": 98,
+    "3350036": 99,
     "4905114": 101,
     "3794959": 101,
     "1183002": 103,
@@ -80633,7 +80624,7 @@
     "6598615": 113
    }
   },
-  "desk_last_ok": "2026-12-07T11:45:12Z",
+  "desk_last_ok": "2026-12-12T13:34:27Z",
   "plots_v_tries": {
    "6": 2,
    "7": 1,
@@ -80707,10 +80698,10 @@
   "plots": [
    {
     "id": "title",
-    "title": "Arora's Lead Almost Gone",
+    "title": "Arora's Lead Collapses",
     "status": "Heating up",
-    "text": "Rajat Arora leads Arshad 927 to 921, a 6-point gap cut from 40 last week. He has topped the table for 8 weeks, and the lead has changed hands 4 times this season.",
-    "next": "6 points. That's the whole gap.",
+    "text": "Rajat Arora's lead has shrunk from 40 to 6 in a week, with Arshad on 921 to his 927. Sahil sits 13 points further back in third.",
+    "next": "Can Arora hold on, or will Arshad take the top spot?",
     "who": [
      5949580,
      18991
@@ -80718,7 +80709,7 @@
     "kind": "title race",
     "episode": 3,
     "gw": 14,
-    "ts": "2026-12-08T09:13:03Z",
+    "ts": "2026-12-12T13:34:27Z",
     "question": "Can anyone stop Rajat Arora?",
     "line": [
      [
@@ -80743,10 +80734,10 @@
    },
    {
     "id": "underdog:1312692",
-    "title": "Adrian Slips Out of 6",
+    "title": "Adrian Slips Back",
     "status": "Twist",
-    "text": "Adrian has dropped to 9th out of 113 after a 6th-place finish last week, though he is still 87 places above his worst of 96th in GW1. The climb has stalled, and the top 6 is now the target to get back to.",
-    "next": "Can Adrian get back into the top 6?",
+    "text": "Adrian has dropped from 6th to 9th this week, after climbing 87 places from a worst of 96th in GW1. The climb is still one of the season's biggest.",
+    "next": "If Adrian slips further, the top 10 is at stake.",
     "low": [
      96,
      "GW1"
@@ -80757,7 +80748,7 @@
     "kind": "underdog",
     "episode": 3,
     "gw": 14,
-    "ts": "2026-12-08T09:13:03Z",
+    "ts": "2026-12-12T13:34:27Z",
     "question": "How high can Adrian go?",
     "line": [
      [
@@ -80790,17 +80781,17 @@
    },
    {
     "id": "hot:18991",
-    "title": "Arshad's Best Week Yet",
+    "title": "Arshad's Hot Streak",
     "status": "Heating up",
-    "text": "Arshad has been above the league average for 7 weeks in a row. Their 84 points in GW14 is the best of the run, up from 64 in GW12 and 61 in GW13.",
-    "next": "Can Arshad top 84 next week?",
+    "text": "Arshad has now been above the league average for 7 weeks in a row. The 84 points in GW14 is their best of the run, up from 61 in GW13.",
+    "next": "Can Arshad repeat 84 points and stretch the streak further?",
     "who": [
      18991
     ],
     "kind": "hot streak",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-08T09:13:03Z",
+    "ts": "2026-12-12T13:34:27Z",
     "question": "How long can Arshad stay hot?",
     "line": [
      [
@@ -80829,17 +80820,17 @@
    },
    {
     "id": "slump:249619",
-    "title": "Mayuresh Starts Climbing",
+    "title": "Mayuresh Still Struggling",
     "status": "Building",
-    "text": "Mayuresh has been below the league average for 7 weeks in a row. Their 51 in GW14 is the highest since 57 in GW10, and a small improvement on last week's 46.",
-    "next": "",
+    "text": "Mayuresh has now been below the league average for 7 weeks in a row. Their 51 points in GW14 is an improvement on 46 in GW13, but the run continues.",
+    "next": "8 weeks below average would make this slump even longer.",
     "who": [
      249619
     ],
     "kind": "slump",
     "episode": 1,
     "gw": 14,
-    "ts": "2026-12-08T09:13:03Z",
+    "ts": "2026-12-12T13:34:27Z",
     "question": "Can Mayuresh snap out of it?",
     "line": [
      [
@@ -80868,10 +80859,10 @@
    },
    {
     "id": "rivalry:2671682-4722308",
-    "title": "Clawin Pulls Further Ahead",
+    "title": "Clawin Pulls Clear",
     "status": "Building",
-    "text": "Clawin leads Biswadeep by 11, up from 8 last week. The rivalry has swapped places 8 times this season, and Biswadeep led by 17 back in GW12.",
-    "next": "11 points is the gap Biswadeep must claw back.",
+    "text": "Clawin now leads Biswadeep by 11, up from 8 last week. The rivalry has swapped places 8 times this season, so no lead has been safe.",
+    "next": "Does Biswadeep have an answer, or does Clawin pull further clear?",
     "who": [
      2671682,
      4722308
@@ -80879,7 +80870,7 @@
     "kind": "rivalry",
     "episode": 2,
     "gw": 14,
-    "ts": "2026-12-08T09:13:03Z",
+    "ts": "2026-12-12T13:34:27Z",
     "question": "Clawin v Biswadeep: who blinks first?",
     "line": [
      [
@@ -80904,10 +80895,10 @@
    },
    {
     "id": "gold",
-    "title": "Sukrut Level With Adrian",
+    "title": "Sukrut Clings On",
     "status": "Heating up",
-    "text": "Sukrut holds the last top-prize place on the same points as Adrian, who is first out of the zone. Prathap and Biswadeep came into the zone this week, while Akshat dropped out.",
-    "next": "Sukrut has been inside the zone for 5 weeks running.",
+    "text": "Sukrut holds the last top-prize place, level on points with Adrian, who is first out. Prathap and Biswadeep moved in this week while Akshat dropped out.",
+    "next": "Sukrut has spent 5 of the last 5 weeks in the zone.",
     "who": [
      3991082,
      1312692,
@@ -80918,7 +80909,7 @@
     "kind": "zone line",
     "episode": 5,
     "gw": 14,
-    "ts": "2026-12-08T09:13:03Z",
+    "ts": "2026-12-12T13:34:27Z",
     "question": "Who holds the last big-prize place?",
     "line": [
      [
@@ -80942,41 +80933,49 @@
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-08T09:13:03Z",
+  "plots_ts": "2026-12-12T13:34:27Z",
   "plots_key": "14:between",
   "plots_v": 11,
-  "plots_sig": "0ceb817490da",
+  "plots_sig": "57975ece33ed",
   "gaffer_draft": {
    "gw": 14,
    "v": 4,
-   "ts": "2026-12-07T12:06:44Z",
+   "ts": "2026-12-12T13:34:27Z",
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "ARSHAD CLOSES IN AS ARORA'S CROWN SLIPS",
-    "standfirst": "Fernandes armbands lifted the chasers while Haaland's 37 captains shrugged. Arora's cushion at the top is down to 6.",
-    "big_picture": "Rajat Arora: Alone at the top for 8 weeks in a row, since GW7. Utkarsh: 7th in GW6, down to 11th by GW11, back up to 3rd now.",
-    "best_call": "Arshad skipped the Haaland armband and gave it to B.Fernandes: 32 points against 12. 20 clear on one decision, and he nearly caught the leader with it.",
-    "worst_call": "Nehal picked the wrong 11 and left 27 points on the bench, even with a Free Hit played. That is a full week's average sitting in the dugout.",
-    "one_to_watch": "",
+    "headline": "ARORA'S LEAD SHRINKS TO 6 AS ARSHAD SURGES",
+    "standfirst": "Arshad hits 84, Rajat Arora blinks on 50, and the gap at the top is down to 6.",
+    "big_picture": "Rajat Arora scored 50 and still leads, but Arshad's 84 turned a 22-point cushion into 6. Arshad has beaten the leader in 9 of 14 weeks. Prathap and Biswadeep also broke into the Top prizes. Utkarsh sits 3rd, and the title race is suddenly a live one.",
+    "best_call": "Arshad skipped Haaland and put the armband on B.Fernandes: 32 against 12. That is 20 points of pure judgement. Credit where it is due.",
+    "worst_call": "Nehal left 27 points on the bench. Even the Free Hit could not hide that. Check the team sheet before the deadline.",
+    "one_to_watch": "6 points separate Rajat Arora and Arshad. If Arshad keeps beating the average and the leader has another quiet week, the top spot could change hands.",
     "winners": [
      {
+      "name": "Arshad",
+      "verdict": "7 weeks above average, and 75th back in GW7 is now a distant memory. That is a climb with a plan, not a lucky week."
+     },
+     {
       "name": "Prathap",
-      "verdict": "3 poor weeks, then a Fernandes armband and a transfer swap that both landed. Prathap is back on the 5th-place shelf."
+      "verdict": "A fortnight of sliding from 7th to 15th, then back up to 5th. The transfers scored 10 more than the players sold, with no hit. Smart."
      },
      {
       "name": "Vidur",
-      "verdict": "3 weeks stuck near 91st, then a Bench Boost and Calvert-Lewin on the armband. The biggest jump of the week, up to 61st."
+      "verdict": "From 91st to 61st in one week, with a Bench Boost worth 8. Rocket is the right award, though 61st leaves plenty of road."
      }
     ],
     "losers": [
      {
+      "name": "Neil",
+      "verdict": "Doghouse again, with 19 on the bench and Trafford a lonely armband pick. 7 weeks below average is a rough run. Better days are due."
+     },
+     {
       "name": "Abhishek Thard",
-      "verdict": "4 weeks down from 83rd, and Apoorvo went past this time. N.Jackson on the armband gave 2 points, and that slide needs a new plan, not more patience."
+      "verdict": "Abhishek Thard's slide from 83rd continued, and Apoorvo went past this week. The Wirtz, Barnes and Hill swap scored 4 fewer than the players sold."
      },
      {
       "name": "Tanmay",
-      "verdict": "Tavernier as captain gave 4, and the Gibbs-White, Silva and Wirtz swap scored fewer than the players sold. A 24-place drop is a heavy bill for one week of tinkering."
+      "verdict": "Last week's recovery lasted 7 days. Tavernier on the armband gave 4, and 24 places vanished. Free Fall fits."
      }
     ]
    },
@@ -80985,7 +80984,7 @@
      "name": "Arshad",
      "rating": 10,
      "points": 84,
-     "line": "From 19th 4 weeks ago to second. Fernandes on the armband finished the job.",
+     "line": "7 weeks of beating the average, and a 2nd place nobody saw coming in GW7.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81019,7 +81018,7 @@
      "name": "Prathap",
      "rating": 10,
      "points": 84,
-     "line": "3 weeks below average, and that run is finally over. The comeback is on.",
+     "line": "15th to 5th. Captain of the Week, and the Barnes swap helped.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81049,8 +81048,8 @@
      "name": "Vidur",
      "rating": 10,
      "points": 84,
-     "line": "Rocket of the week. Bench Boost and Calvert-Lewin dragged a sinking season upward.",
-     "plain": false,
+     "line": "79th in GW7, down to 93rd by GW11, back up to 61st now.",
+     "plain": true,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -81075,7 +81074,7 @@
      "name": "Karan P Nanda",
      "rating": 9,
      "points": 82,
-     "line": "Belloumi was a call nobody else made. Bench Boost made it count.",
+     "line": "A cold spell ended with a Bench Boost worth 14. Belloumi was a solo pick.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81101,7 +81100,7 @@
      "name": "Sidharth",
      "rating": 9,
      "points": 79,
-     "line": "Fernandes on the armband and a swap that paid. The slide from 39th is history.",
+     "line": "42nd to 21st. Fernandes on the armband and in the swap.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81135,7 +81134,7 @@
      "name": "Aryan Khamankar",
      "rating": 9,
      "points": 75,
-     "line": "Wirtz was last week's story. This week Fernandes drags the slide to a halt.",
+     "line": "A once-leader finding the way back. The Fernandes swap scored 15 more than the player sold.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81165,7 +81164,7 @@
      "name": "Kunaal",
      "rating": 9,
      "points": 74,
-     "line": "Climbed 18 places on a Fernandes armband. The run above average keeps growing.",
+     "line": "Quietly doubled the pace: 36th to 18th, with the armband doing the heavy lifting.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81195,7 +81194,7 @@
      "name": "Apoorvo",
      "rating": 9,
      "points": 73,
-     "line": "Fernandes on the armband and a rebound from 95th. Passed Abhishek Thard on the way up.",
+     "line": "Captain of the Week lifted a slide from 95th. A good recovery.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81221,7 +81220,7 @@
      "name": "Manav",
      "rating": 9,
      "points": 67,
-     "line": "Paid the hit, got it back with interest. The slide stops here.",
+     "line": "A hit paid off. The slide from 63rd is over.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81255,7 +81254,7 @@
      "name": "Shahaan",
      "rating": 9,
      "points": 66,
-     "line": "Fernandes on the armband arrived just in time. 46th in GW12 was the low.",
+     "line": "46th to 32nd. Fernandes on the armband paid.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81281,7 +81280,7 @@
      "name": "Kabeerr",
      "rating": 9,
      "points": 65,
-     "line": "Calvert-Lewin armband delivered, and 54th is now behind. A nice steady rebuild.",
+     "line": "Calvert-Lewin on the armband did the job. Up from 54th.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81307,7 +81306,7 @@
      "name": "Yash Gawai",
      "rating": 9,
      "points": 63,
-     "line": "Hit taken for the second week running, and this time it paid off.",
+     "line": "Another hit, and this one paid back. Last week's grumbles are answered.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81337,7 +81336,7 @@
      "name": "Karan Singh",
      "rating": 9,
      "points": 62,
-     "line": "Transfer Genius, and the Barry swap deserves the credit. 4 managers passed in the process.",
+     "line": "Transfer Genius. Barry and Fernandes added 19 over the sold players.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81367,7 +81366,7 @@
      "name": "Ketan",
      "rating": 8,
      "points": 78,
-     "line": "4 weeks above average and 82nd now looks like a distant memory.",
+     "line": "Best place of the season was 4th, back in GW3. The route back has started.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81397,7 +81396,7 @@
      "name": "Krishnaji",
      "rating": 8,
      "points": 72,
-     "line": "Free Hit played, Branthwaite backed alone. A nice little differential.",
+     "line": "Free Hit and a Branthwaite solo pick. 83rd is behind now.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81427,7 +81426,7 @@
      "name": "Raj",
      "rating": 8,
      "points": 69,
-     "line": "3 up in a row. A Free Hit and a Fernandes armband kept it moving.",
+     "line": "Free Hit helped. Third week above average, and the climb is quiet.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81457,7 +81456,7 @@
      "name": "Zishan",
      "rating": 8,
      "points": 69,
-     "line": "Wildcard played, Fernandes captained, yet 21 points sat on the bench. A bigger leap was there.",
+     "line": "Wildcard played, form held. A long way from the 64th of GW11.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81487,7 +81486,7 @@
      "name": "Biswadeep",
      "rating": 8,
      "points": 66,
-     "line": "Free Hit gained a fair chunk. Passed Sukrut, Adrian, Akshat and Yash Bhatia.",
+     "line": "Free Hit steadied things after a bruising fall from 2nd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81517,7 +81516,7 @@
      "name": "Swapnil",
      "rating": 8,
      "points": 66,
-     "line": "Fernandes armband and a Free Hit lifted the climb. Vidur still flew past.",
+     "line": "Free Hit and a captain who delivered. Passed by Vidur, but still moving.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81547,7 +81546,7 @@
      "name": "Sahilk",
      "rating": 8,
      "points": 65,
-     "line": "A Free Hit stopped the slide from 17th. The Fernandes armband was the right call.",
+     "line": "Free Hit and a Fernandes armband stopped the slide from 17th.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81577,7 +81576,7 @@
      "name": "Anurag",
      "rating": 8,
      "points": 64,
-     "line": "Gibbs-White, Calvert-Lewin and Barnes all came good. No armband bonus needed.",
+     "line": "Gibbs-White, Calvert-Lewin and Barnes added 13 over the players sold. A neat repair.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81607,7 +81606,7 @@
      "name": "Abhimanyu",
      "rating": 8,
      "points": 62,
-     "line": "Calvert-Lewin armband brought an 11-place leap. Shahaan passed on the way.",
+     "line": "Calvert-Lewin on the armband did the work. Up from 50th.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81633,7 +81632,7 @@
      "name": "Arnav",
      "rating": 8,
      "points": 62,
-     "line": "A Free Hit and a steady climb from 90th. The slide looks properly over.",
+     "line": "Free Hit plus Calvert-Lewin's armband. The 90th-place low is behind.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81663,7 +81662,7 @@
      "name": "Utkarsh",
      "rating": 8,
      "points": 59,
-     "line": "Last week's Wildcard keeps working. Arshad passed on the way, but 3rd is still a view.",
+     "line": "Third place, and the Calvert-Lewin swap added 11. Wildcard still paying.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81693,7 +81692,7 @@
      "name": "Nanik",
      "rating": 8,
      "points": 58,
-     "line": "4th week running in the 20s. Sidharth sits one point up, so a nudge would do it.",
+     "line": "Calvert-Lewin added 12 over the player sold. Steady in the 20s.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81723,7 +81722,7 @@
      "name": "Sagar",
      "rating": 8,
      "points": 57,
-     "line": "Calvert-Lewin gave 26, but the table barely moved. Comfortable, perhaps too comfortable.",
+     "line": "A quiet climb of 2 places. Calvert-Lewin on the armband kept things afloat.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81749,7 +81748,7 @@
      "name": "Clawin",
      "rating": 7,
      "points": 69,
-     "line": "Best place of the season. Fernandes on the armband fired, and 17 benched points hurt.",
+     "line": "5th is a season high. Passing 4 rivals in the Top prizes race earns it.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81783,7 +81782,7 @@
      "name": "Sahil",
      "rating": 7,
      "points": 68,
-     "line": "Left 19 on the bench. Otherwise the climb from 28th would be a sprint.",
+     "line": "Passed Neol, Sukrut and Akshat. Arshad is next, 7 points up.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81813,7 +81812,7 @@
      "name": "Nishit",
      "rating": 7,
      "points": 66,
-     "line": "3 weeks of climbing, and Zishan went past anyway. Bench held it back.",
+     "line": "Zishan passed Nishit, but 16 benched points are the real regret.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81843,7 +81842,7 @@
      "name": "Nehal",
      "rating": 7,
      "points": 65,
-     "line": "A 4-week run below average ended, but 27 benched points are a crime.",
+     "line": "Free Hit played and the run of bad weeks is over. The bench hurt.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81873,7 +81872,7 @@
      "name": "Monty",
      "rating": 7,
      "points": 64,
-     "line": "Ended the bad run with Calvert-Lewin's armband. Still 98th, so the repair is far from done.",
+     "line": "Out of the cold run at last. Janak-style bench waste of 16 still stings.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81903,7 +81902,7 @@
      "name": "Adwait",
      "rating": 7,
      "points": 63,
-     "line": "Chip played, 43rd reached. 15 points on the bench kept it modest.",
+     "line": "A Free Hit lifted the week. 15 on the bench hurt.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81933,7 +81932,7 @@
      "name": "Aleston",
      "rating": 7,
      "points": 62,
-     "line": "Once alone on top, now 23rd. 3 passed him, but the rebuild is on.",
+     "line": "3 managers passed on the way. Once leader, now rebuilding in 23rd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81963,7 +81962,7 @@
      "name": "Sajeet",
      "rating": 7,
      "points": 58,
-     "line": "A Wildcard ended a 5-week run below average. Last week's Doghouse feels far away.",
+     "line": "Wildcard played, and the long dip ended. 91st was the low.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -81993,7 +81992,7 @@
      "name": "Maanas",
      "rating": 7,
      "points": 56,
-     "line": "4 weeks of slow, steady climbing. Ketan and Karan P Nanda went past.",
+     "line": "Another step up after last week's. Rahil sits just one point ahead.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82023,7 +82022,7 @@
      "name": "Avin",
      "rating": 7,
      "points": 53,
-     "line": "Calvert-Lewin armband and a decent swap bought nothing. Rooted near 77th for a month.",
+     "line": "Rooted near 77th again. The Hill, Petrović and Calvert-Lewin swap was a small win.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82057,7 +82056,7 @@
      "name": "Pranav",
      "rating": 6,
      "points": 58,
-     "line": "Back up from 87th without a single armband story. Quiet recovery, still going.",
+     "line": "Back up to 80th. A modest, sensible recovery.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82083,7 +82082,7 @@
      "name": "Jackey",
      "rating": 6,
      "points": 57,
-     "line": "The chip paid off, then Kabeerr, Adwait and Manav went straight past.",
+     "line": "Free Hit gave a small lift. Kabeerr, Adwait and Manav still went past.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82109,7 +82108,7 @@
      "name": "Cherag",
      "rating": 6,
      "points": 52,
-     "line": "Hit taken, and the swap scored fewer than the players sold. That is the slump deepening.",
+     "line": "Hit taken, 4 points lost on the swap. A slow slide from 10th.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82135,7 +82134,7 @@
      "name": "Stephen",
      "rating": 5,
      "points": 62,
-     "line": "27 benched points, the joint worst call of the week. The Free Hit deserved better.",
+     "line": "Free Hit used, 27 on the bench. The bench cost plenty.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82165,7 +82164,7 @@
      "name": "Quseem",
      "rating": 5,
      "points": 59,
-     "line": "Kunaal and Sidharth went past. 17 benched points cost a bigger recovery from 34th.",
+     "line": "The cold run is over. The bench kept 17 back, though.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82195,7 +82194,7 @@
      "name": "Udit",
      "rating": 5,
      "points": 57,
-     "line": "Parked in the high 70s, a stone's throw from the season low. Going nowhere.",
+     "line": "Parked in the high 70s for a month. Comfortable, but going nowhere.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82221,7 +82220,7 @@
      "name": "SHARAN",
      "rating": 5,
      "points": 50,
-     "line": "Jackson armband flopped. The Calvert-Lewin and Barnes swap rescued a shaky afternoon.",
+     "line": "Jackson on the armband scored 2. The swap barely helped either.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82247,8 +82246,8 @@
      "name": "Tanish",
      "rating": 5,
      "points": 50,
-     "line": "106th is the highest place of the season so far.",
-     "plain": true,
+     "line": "Season high of 106th. Vinil, Neil and Krishna were all passed.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -82277,7 +82276,7 @@
      "name": "Eli",
      "rating": 5,
      "points": 49,
-     "line": "Wirtz and friends made the swap work. Sahej, Aryan Apte and Tanmay were passed, yet 36th is a slide.",
+     "line": "The swap worked. Falling 4 places while passing 3 is harsh.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82311,7 +82310,7 @@
      "name": "Neol",
      "rating": 4,
      "points": 53,
-     "line": "Calvert-Lewin gave 26. A hit and a long bench then undid it, and 4 passed him.",
+     "line": "7th after a spell at 2nd. Calvert-Lewin delivered, but the hit did not.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82345,7 +82344,7 @@
      "name": "Mayuresh",
      "rating": 4,
      "points": 51,
-     "line": "7 below-average weeks running. 16 benched points are the obvious leak.",
+     "line": "The longest cold run in the league. 4 managers passed on the way.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82375,7 +82374,7 @@
      "name": "Shrivar",
      "rating": 4,
      "points": 51,
-     "line": "A modest step up, though the swap scored less than the players sold. Neutral week.",
+     "line": "Up 2 places. The N.Jackson and Wirtz swap was a wash.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82409,8 +82408,8 @@
      "name": "Rajat Arora",
      "rating": 4,
      "points": 50,
-     "line": "Alone at the top for 8 weeks in a row, since GW7.",
-     "plain": true,
+     "line": "8 weeks on top. The Barnes armband was the one dull note.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -82439,7 +82438,7 @@
      "name": "Adrian",
      "rating": 4,
      "points": 49,
-     "line": "A climb from 20th hit a wall. Biswadeep sits just ahead, so the repair job continues.",
+     "line": "The good run cooled. Biswadeep sits 3 points ahead for the taking.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82469,7 +82468,7 @@
      "name": "Kartik",
      "rating": 4,
      "points": 48,
-     "line": "The hit paid off in the swap. Jackson's armband still sank a decent plan.",
+     "line": "Paid a hit for Alysson and Barry. The swap earned it back.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82503,7 +82502,7 @@
      "name": "Kashish",
      "rating": 4,
      "points": 44,
-     "line": "4th drop in a row. Passing Amar was the only scalp.",
+     "line": "4th straight drop. Amar was passed, but little else went right.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82529,7 +82528,7 @@
      "name": "Rishab",
      "rating": 4,
      "points": 44,
-     "line": "Williams was a lone punt nobody copied. Passed Suraj, but 4 weeks of slipping go on.",
+     "line": "Williams was nobody else's pick. Lonely, and 44th feels far away.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82555,7 +82554,7 @@
      "name": "Hardik",
      "rating": 4,
      "points": 43,
-     "line": "Amar was passed, but 8 places went the other way. The slide continues.",
+     "line": "8 places lost in one go. Ajay is one point ahead.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82581,7 +82580,7 @@
      "name": "Mohit",
      "rating": 4,
      "points": 43,
-     "line": "Down again, one place at a time. Drift is turning into a pattern.",
+     "line": "Drift from 81st, with no dramatic dive.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82607,7 +82606,7 @@
      "name": "Manu",
      "rating": 3,
      "points": 54,
-     "line": "Barnes on the armband gave 4. The bench left 23 behind.",
+     "line": "23 points on the bench is the whole story. Barnes armband was no help.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82637,7 +82636,7 @@
      "name": "Sanket Nahata",
      "rating": 3,
      "points": 53,
-     "line": "Won The One That Got Away. 4 passed, though Evanilson as captain barely helped.",
+     "line": "Passed 4 and took The One That Got Away. The creep up from 105th goes on.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82671,7 +82670,7 @@
      "name": "Kaushik",
      "rating": 3,
      "points": 52,
-     "line": "Dead average, and the slow drift away from the early 20s goes on.",
+     "line": "Dead on average and down 4 places. The Tavernier armband did nothing.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82697,7 +82696,7 @@
      "name": "Sandeepan",
      "rating": 3,
      "points": 51,
-     "line": "4 overtaken in the table, but the bench wasted a big chunk of the gain.",
+     "line": "Passed 4, yet 26 benched points are the tale. A good week left unfinished.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82727,8 +82726,8 @@
      "name": "Yash Bhatia",
      "rating": 3,
      "points": 51,
-     "line": "Down in 3 of the last 4 weeks, from 4th to 13th.",
-     "plain": true,
+     "line": "Prathap, Biswadeep and Aryan Khamankar all went past. A slow fade from 4th.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -82761,7 +82760,7 @@
      "name": "Hitesh",
      "rating": 3,
      "points": 50,
-     "line": "Topped the league once, back in GW4. Passing Tanmay and Soham is small comfort now.",
+     "line": "Once alone on top in GW4. Now a long fall to 43rd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82791,7 +82790,7 @@
      "name": "Saeel",
      "rating": 3,
      "points": 50,
-     "line": "Barnes armband gave little. A steady-ish 18th, yet last week's glow has faded.",
+     "line": "Barnes on the armband gave 4. Saeel stays in the high teens.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82821,7 +82820,7 @@
      "name": "Sikander",
      "rating": 3,
      "points": 50,
-     "line": "A hit that bought nothing. Passed Tanmay and Soham, but the slide hit 4 weeks.",
+     "line": "A hit that did not pay, and another place lost. 4 straight drops from 23rd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82855,7 +82854,7 @@
      "name": "Varun",
      "rating": 3,
      "points": 50,
-     "line": "Parked around 103rd for weeks. The swap scored 6 fewer than the players sold.",
+     "line": "Rayan and Justin scored fewer than the players sold. Still camped around 103rd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82885,8 +82884,8 @@
      "name": "Zorawar",
      "rating": 3,
      "points": 49,
-     "line": "Barnes on the armband gave 4. 4 weeks of decline say the captain choice needs rethinking.",
-     "plain": false,
+     "line": "Captain Barnes: 4 points (captains here averaged 15).",
+     "plain": true,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -82915,7 +82914,7 @@
      "name": "Mudit",
      "rating": 3,
      "points": 47,
-     "line": "Barnes flopped on the armband. Sid and Nihal were passed, but 25th is still a drop.",
+     "line": "Barnes on the armband gave 4. Passing Sid and Nihal barely softened it.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82941,7 +82940,7 @@
      "name": "Shahan",
      "rating": 3,
      "points": 45,
-     "line": "Kunal went past, but the fall from 63rd is well established.",
+     "line": "Tavernier armband gave 4. Kunal was passed, small consolation.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -82967,7 +82966,7 @@
      "name": "Shantanu",
      "rating": 3,
      "points": 43,
-     "line": "4 new signings outscored the sold players. Still, the table kept sinking.",
+     "line": "4 swaps scored more than the players sold. The week still ended 92nd.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83001,8 +83000,8 @@
      "name": "Sukrut",
      "rating": 3,
      "points": 43,
-     "line": "Captain Barnes: 4 points (captains here averaged 15).",
-     "plain": true,
+     "line": "A long good run ended with the season's worst week. Top prizes line is shaky.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -83027,7 +83026,7 @@
      "name": "Adit",
      "rating": 3,
      "points": 42,
-     "line": "Bogle was a lone captain pick and it gave 4. Lonely, and 72nd for it.",
+     "line": "The only manager on Bogle. He gave 4. Down again from the 52nd peak.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83053,8 +83052,8 @@
      "name": "Akshat",
      "rating": 3,
      "points": 41,
-     "line": "Captain Barnes: 4 points (captains here averaged 15).",
-     "plain": true,
+     "line": "Out of the Top prizes. Barnes on the armband gave 4, and 3rd was the high.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -83105,7 +83104,7 @@
      "name": "Kshiteesh",
      "rating": 3,
      "points": 39,
-     "line": "11 places lost in a week. Sid and Nihal were passed, so the damage hurts more.",
+     "line": "A wobble from 10th has become a proper slide to 25th.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83131,7 +83130,7 @@
      "name": "Umang",
      "rating": 3,
      "points": 38,
-     "line": "Last week's climb undone in one go. 11 benched points did not help.",
+     "line": "11 benched points stung. 83rd undoes a good run.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83161,7 +83160,7 @@
      "name": "Ram",
      "rating": 3,
      "points": 36,
-     "line": "17 places gone in one afternoon. Tavernier as captain did little to soften it.",
+     "line": "Tavernier on the armband gave 4. A 17-place drop followed.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83191,7 +83190,7 @@
      "name": "Rahul",
      "rating": 2,
      "points": 49,
-     "line": "The swap lost ground and the bench cost more. Tanmay and co. passed, but only briefly.",
+     "line": "The swap went backwards. Passed 3, but the peak at 22nd is long gone.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83225,7 +83224,7 @@
      "name": "Bhavin",
      "rating": 2,
      "points": 47,
-     "line": "Tavernier armband gave 4. A small slip from a best-place high at 24th.",
+     "line": "Tavernier on the armband gave 4. Shahaan is one point ahead, so the repair is close.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83255,7 +83254,7 @@
      "name": "Chander",
      "rating": 2,
      "points": 47,
-     "line": "Wirtz and Barnes scored 11 fewer than the players sold. 16 benched points added to it.",
+     "line": "Wirtz and Barnes scored 11 fewer than the sold players. Stuck near 100th.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83285,7 +83284,7 @@
      "name": "S.M.",
      "rating": 2,
      "points": 47,
-     "line": "Bench Boost gave only 7. Passed Akash, Ajay and Sundar, though Guéhi hurt.",
+     "line": "Bench Boost gave 7 points and still ended the week down. Passed 3.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83315,7 +83314,7 @@
      "name": "Aditya",
      "rating": 2,
      "points": 45,
-     "line": "Tavernier armband gave 4. 7 places lost, but Aniket and Abu were passed.",
+     "line": "Hill and Barnes scored fewer than the players sold. Tavernier on the armband gave 4.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83345,8 +83344,8 @@
      "name": "Rajat Bhalla",
      "rating": 2,
      "points": 45,
-     "line": "7 weeks under the average and still going. Abu got passed, small mercy.",
-     "plain": false,
+     "line": "Down in 3 of the last 4 weeks, from 75th to 88th.",
+     "plain": true,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -83375,7 +83374,7 @@
      "name": "Sourabh",
      "rating": 2,
      "points": 45,
-     "line": "Jackson on the armband returned 2. 21 benched points sting.",
+     "line": "Jackson on the armband scored 2. 21 points sat on the bench.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83405,7 +83404,7 @@
      "name": "Vinil",
      "rating": 2,
      "points": 45,
-     "line": "Sole owner of Rogers as captain, and he paid off. Egan was a private gem too.",
+     "line": "Backed Rogers alone and Egan alone. The bench swallowed the good work.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83431,7 +83430,7 @@
      "name": "Vishva",
      "rating": 2,
      "points": 45,
-     "line": "Elvedi was a secret only Vishva kept. The best place of the season slipped away.",
+     "line": "Elvedi was a private bet that paid. The rest of the squad didn't.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83461,7 +83460,7 @@
      "name": "M",
      "rating": 2,
      "points": 44,
-     "line": "The Wirtz swap went backwards and no hit was taken. A free mistake, but still a mistake.",
+     "line": "A swap that cost 9 and no hit taken. Wirtz didn't help.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83495,7 +83494,7 @@
      "name": "Abhishek Yerra",
      "rating": 2,
      "points": 42,
-     "line": "Triple Captain on Barnes bought just 2 extra points. Vidur, Apoorvo and Sajeet all went past.",
+     "line": "Triple Captain on Barnes returned just 2 extra. Rough timing.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83529,7 +83528,7 @@
      "name": "Sanket Khandekar",
      "rating": 2,
      "points": 41,
-     "line": "Last week's best score now looks like a one-off. 24 benched points did the damage.",
+     "line": "Last week's top score looks like a one-off. 24 benched points did the damage.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83559,8 +83558,8 @@
      "name": "Ajay",
      "rating": 2,
      "points": 40,
-     "line": "Evanilson on the armband, then 14 places gone. Akash is one point ahead, so revenge is close.",
-     "plain": false,
+     "line": "Captain Evanilson: 4 points (captains here averaged 15).",
+     "plain": true,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -83589,7 +83588,7 @@
      "name": "Dinesh",
      "rating": 2,
      "points": 40,
-     "line": "O'Nien came good, yet nobody else rated him. Jackson as captain undid the credit.",
+     "line": "O'Nien was a lone wolf pick that worked. Jackson as captain undid it.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83615,7 +83614,7 @@
      "name": "Rahil",
      "rating": 2,
      "points": 39,
-     "line": "Tavernier as captain sealed a week the season hasn't matched for misery.",
+     "line": "The lowest score of the season so far. 33rd feels a long way off.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83641,7 +83640,7 @@
      "name": "Sahej",
      "rating": 2,
      "points": 39,
-     "line": "Last week's slump was answered, then this week asked the question again. Tanmay was passed on the way.",
+     "line": "Slump returned after one good week. Tanmay was the only one passed.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83667,7 +83666,7 @@
      "name": "Amar",
      "rating": 2,
      "points": 38,
-     "line": "Wirtz was meant to halt the slide. 3 weeks of falling say otherwise.",
+     "line": "Wirtz was meant to halt the slide. It carried on instead.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83697,7 +83696,7 @@
      "name": "Aniket",
      "rating": 2,
      "points": 38,
-     "line": "3 good weeks ended abruptly. Evanilson as captain turned a climb into a stumble.",
+     "line": "3 good weeks ended with the season's worst. 74th was a brief high.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83723,7 +83722,7 @@
      "name": "Akash",
      "rating": 2,
      "points": 37,
-     "line": "Sundar was passed, little else to cheer. Vidur sits one point above, so the chase is on.",
+     "line": "Sundar was passed, but 16 places went the other way.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83753,7 +83752,7 @@
      "name": "Aryan Apte",
      "rating": 2,
      "points": 37,
-     "line": "26 points benched is the whole story. The season's best place now feels far away.",
+     "line": "26 benched points cost dearly. The season's best place of 25th did not last.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83787,8 +83786,8 @@
      "name": "Soham",
      "rating": 2,
      "points": 37,
-     "line": "Down 4 weeks in a row, from 19th to 50th.",
-     "plain": true,
+     "line": "Fell from 22nd to 50th in a month. Still no sign of a brake.",
+     "plain": false,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -83817,7 +83816,7 @@
      "name": "Abu",
      "rating": 2,
      "points": 36,
-     "line": "Climbing from 93rd stalled. Rajat Bhalla sits above, one point away.",
+     "line": "Comeback from 93rd stalled with the lowest score of the season.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83847,7 +83846,7 @@
      "name": "Anuj",
      "rating": 2,
      "points": 36,
-     "line": "3 managers went past. Jackson as captain did no favours.",
+     "line": "Gibbs-White, Calvert-Lewin and Barnes arrived for free. Still 101st, so no reward.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83873,7 +83872,7 @@
      "name": "Sid",
      "rating": 2,
      "points": 36,
-     "line": "Wirtz bought a climb last week, then this fall undid it. 13 benched points did not help.",
+     "line": "Last week's climb to 12th was thrown away in one bad week.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83903,8 +83902,8 @@
      "name": "Kunal",
      "rating": 2,
      "points": 35,
-     "line": "Evanilson on the armband, and the slide from 57th continues. Shahan is 2 points up.",
-     "plain": false,
+     "line": "Down in 3 of the last 4 weeks, from 58th to 80th.",
+     "plain": true,
      "breakdown": {
       "start": 5.5,
       "parts": [
@@ -83929,7 +83928,7 @@
      "name": "Pratik",
      "rating": 2,
      "points": 35,
-     "line": "Wildcard played, and still down 4 weeks running. Sanket Nahata, Monty, Chander and Varun went past.",
+     "line": "Wildcard played, 20 points benched. Reset button, wrong result.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83959,7 +83958,7 @@
      "name": "Vivek",
      "rating": 2,
      "points": 35,
-     "line": "18 points sat on the bench. Kartik went past, and Sanket Nahata is level on points.",
+     "line": "Level with Sanket Nahata until Kartik went past. 18 on the bench stung.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -83989,7 +83988,7 @@
      "name": "Krishna",
      "rating": 2,
      "points": 34,
-     "line": "Wirtz on the armband gave 4. Stuck around 109th, so a nudge upward is overdue.",
+     "line": "Wirtz on the armband gave 4. Camped around 109th again.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84019,7 +84018,7 @@
      "name": "Nihal",
      "rating": 2,
      "points": 34,
-     "line": "Silva as a lone captain pick returned 2. The season high of 13th lasted one week.",
+     "line": "Silva as a lone captain scored 2. The season's best 13th is gone.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84049,7 +84048,7 @@
      "name": "Sundar",
      "rating": 2,
      "points": 33,
-     "line": "21 places lost with Evanilson on the armband and 17 points on the bench.",
+     "line": "Down 21 places. Evanilson on the armband did little to stop the fall.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84079,7 +84078,7 @@
      "name": "Avinash",
      "rating": 2,
      "points": 32,
-     "line": "6 weeks below average. Kartik, Sanket Nahata, Monty and Dinesh all went past.",
+     "line": "4 managers went past. 100th is getting lonely.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84109,7 +84108,7 @@
      "name": "Tanmay",
      "rating": 2,
      "points": 32,
-     "line": "Won Free Fall. The 3-man swap scored less than the players sold.",
+     "line": "Won Free Fall. 22nd to 46th in one go.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84143,7 +84142,7 @@
      "name": "Abhishek Thard",
      "rating": 2,
      "points": 30,
-     "line": "Wirtz, Barnes and Hill swapped in and scored less. Jackson on the armband gave 2.",
+     "line": "N.Jackson captained for 2. Falling since 83rd, with no hit to blame.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84173,7 +84172,7 @@
      "name": "Neil",
      "rating": 1,
      "points": 27,
-     "line": "Trafford as a lone captain gave 4. 19 benched points made it worse.",
+     "line": "Trafford was a lonely armband choice. Doghouse winner, with 19 benched.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -84204,508 +84203,505 @@
     {
      "item": "big_picture",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "Rajat Arora has been alone on top for 8 weeks in a row. A fortnight ago the lead looked safe, and it was 22 before this week. Then he scored below the league average with Barnes on the armband, and Arshad, up from 75th, arrived with the week's best score. The gap is 6 now. The chasers have stopped hoping and started hunting.",
-     "after": "Rajat Arora has held the top spot for 8 weeks running. This week he captained Barnes, who scored 4, and the cushion went from 22 to 6. Arshad took the week with 84, a climb from 75th. Sahil is 3rd, one more good week from the chasers and this turns into a proper race."
+     "before": "Rajat Arora has been alone on top for 8 weeks. A week ago the lead was 22. Now it is 6. Nobody had made the leader pay for an ordinary week until this one. The chasers finally have a real target, and the title race has stopped being a procession.",
+     "after": "Rajat Arora scored 50 and still leads, but Arshad's 84 turned a 22-point cushion into 6. Arshad has beaten the leader in 9 of 14 weeks. Prathap and Biswadeep also broke into the Top prizes. Utkarsh sits 3rd, and the title race is suddenly a live one."
     },
     {
-     "item": "one_to_watch",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "Rajat Arora leads Arshad by only 6. If Arshad keeps his form and Arora has another quiet week, the lead could change hands. Adrian and Sukrut are level on the last Top prizes place.",
-     "after": null,
-     "still": "fresh: copies an example or an earlier line"
-    },
-    {
-     "item": "winners:1",
-     "reason": "numbers: 4 numbers, at most 3; fresh: copies an example or an earlier line; true: 7th to 15th isn't a real move (it was 15th to 5th)",
-     "before": "A 3-week dip ended in one big week, 7th down to 15th and back to 5th. The Fernandes armband and the transfers both landed. Skill, with a bit of luck.",
-     "after": "3 poor weeks, then a Fernandes armband and a transfer swap that both landed. Prathap is back on the 5th-place shelf."
+     "item": "worst_call",
+     "reason": "true: \"twice\" hides a number the sheet can't confirm; use the digit",
+     "before": "Nehal picked the wrong 11 and left 27 points on the bench. Even a Free Hit could not fix that. Check the team sheet twice.",
+     "after": "Nehal left 27 points on the bench. Even the Free Hit could not hide that. Check the team sheet before the deadline."
     },
     {
      "item": "winners:2",
-     "reason": "true: numbers not in the sheet ['90']",
-     "before": "Stuck in the low 90s for 3 weeks, then the Bench Boost and Calvert-Lewin as captain did the rest. Rocket of the week, and a timing masterclass.",
-     "after": null,
-     "still": "true: 93rd to 61st isn't a real move (it was 91st to 61st)"
+     "reason": "true: 93rd to 61st isn't a real move (it was 91st to 61st)",
+     "before": "From 93rd to 61st in one week, with a Bench Boost worth 8 along the way. Proper rocket fuel, though 61st leaves plenty of road.",
+     "after": "From 91st to 61st in one week, with a Bench Boost worth 8. Rocket is the right award, though 61st leaves plenty of road."
     },
     {
-     "item": "losers:0",
+     "item": "losers:2",
+     "reason": "numbers: 4 numbers, at most 3",
+     "before": "Last week's recovery to 22nd lasted 7 days. Tavernier on the armband gave 4, and 24 places vanished. Free Fall is the right name.",
+     "after": "Last week's recovery lasted 7 days. Tavernier on the armband gave 4, and 24 places vanished. Free Fall fits."
+    },
+    {
+     "item": "rating:Arshad",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "Trafford on the armband, and nobody else in the league had him. A rotten week, and 7 below average in a row, but the lonely call was a brave one.",
-     "after": null,
-     "still": "fresh: copies an example or an earlier line"
+     "before": "7 weeks above average and still climbing. The quiet charge is now loud.",
+     "after": "7 weeks of beating the average, and a 2nd place nobody saw coming in GW7."
     },
     {
      "item": "rating:Vidur",
      "reason": "true: numbers not in the sheet ['90']",
-     "before": "From the low 90s to the top of the week. The Bench Boost earned its keep.",
-     "after": "Rocket of the week. Bench Boost and Calvert-Lewin dragged a sinking season upward."
+     "before": "90-odd to 61st. The Rocket award fits.",
+     "after": null,
+     "still": "true: numbers not in the sheet ['3', '90']"
     },
     {
      "item": "rating:Kunaal",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "6 weeks above average and counting. The quiet climb is getting loud.",
-     "after": "Climbed 18 places on a Fernandes armband. The run above average keeps growing."
+     "reason": "numbers: 3 numbers, at most 2; fresh: copies an example or an earlier line",
+     "before": "6 weeks above average, and 36th became 18th. Steady and rising.",
+     "after": "Quietly doubled the pace: 36th to 18th, with the armband doing the heavy lifting."
+    },
+    {
+     "item": "rating:Ketan",
+     "reason": "fresh: copies an example or an earlier line; fresh: \"weeks above...\" already opens 2 other lines; fresh: \"above average and\" is already in 2 other lines; find this manager's own story",
+     "before": "4 weeks above average, and the climb from 82nd goes on.",
+     "after": "Best place of the season was 4th, back in GW3. The route back has started."
     },
     {
      "item": "rating:Zishan",
      "reason": "fresh: copies an example or an earlier line; fresh: \"weeks above...\" already opens 2 other lines; fresh: \"weeks above average\" is already in 2 other lines; find this manager's own story",
-     "before": "6 weeks above average, a Wildcard played, and 21 points left on the bench.",
-     "after": "Wildcard played, Fernandes captained, yet 21 points sat on the bench. A bigger leap was there."
+     "before": "6 weeks above average. The Wildcard has become a long run of form.",
+     "after": "Wildcard played, form held. A long way from the 64th of GW11."
+    },
+    {
+     "item": "rating:Biswadeep",
+     "reason": "true: numbers not in the sheet ['29']; numbers: 3 numbers, at most 2",
+     "before": "The Free Hit gained 29 and put 2nd-to-11th behind. A bounce-back week.",
+     "after": "Free Hit steadied things after a bruising fall from 2nd."
     },
     {
      "item": "rating:Swapnil",
-     "reason": "true: numbers not in the sheet ['90']; fresh: \"free hit...\" already opens 2 other lines",
-     "before": "Free Hit plus Fernandes armband and a climb out of the 90s. Vidur still went past.",
-     "after": "Fernandes armband and a Free Hit lifted the climb. Vidur still flew past."
+     "reason": "true: numbers not in the sheet ['90']; fresh: \"weeks above...\" already opens 2 other lines; fresh: \"weeks above average\" is already in 2 other lines; find this manager's own story",
+     "before": "3 weeks above average. The Free Hit lifted a climb from the 90s.",
+     "after": "Free Hit and a captain who delivered. Passed by Vidur, but still moving."
     },
     {
-     "item": "rating:Sahilk",
-     "reason": "fresh: \"free hit...\" already opens 2 other lines",
-     "before": "Free Hit steadied the drop from 17th. Fernandes armband was the right call.",
-     "after": "A Free Hit stopped the slide from 17th. The Fernandes armband was the right call."
-    },
-    {
-     "item": "rating:Nanik",
+     "item": "rating:Arnav",
      "reason": "fresh: \"weeks above...\" already opens 2 other lines; fresh: \"weeks above average\" is already in 2 other lines; find this manager's own story",
-     "before": "3 weeks above average, parked in the low 20s. Steady, but Sidharth is one place up.",
-     "after": "4th week running in the 20s. Sidharth sits one point up, so a nudge would do it."
+     "before": "3 weeks above average. The slide from 90th is firmly over.",
+     "after": "Free Hit plus Calvert-Lewin's armband. The 90th-place low is behind."
     },
     {
      "item": "rating:Sagar",
-     "reason": "fresh: \"calvert lewin...\" already opens 2 other lines; fresh: \"calvert lewin armband\" is already in 2 other lines; find this manager's own story",
-     "before": "Calvert-Lewin armband helped, and 36th is a quiet, comfortable spot.",
-     "after": "Calvert-Lewin gave 26, but the table barely moved. Comfortable, perhaps too comfortable."
+     "reason": "fresh: \"calvert lewin on\" is already in 2 other lines; find this manager's own story",
+     "before": "A quiet climb of 2 places. Calvert-Lewin on the armband kept things afloat.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "true: numbers not in the sheet ['30']"
+    },
+    {
+     "item": "rating:Clawin",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "The highest place of the season, passing 4. 17 benched points kept it from more.",
+     "after": "5th is a season high. Passing 4 rivals in the Top prizes race earns it."
+    },
+    {
+     "item": "rating:Sahil",
+     "reason": "fresh: \"climb from th\" is already in 2 other lines; find this manager's own story",
+     "before": "Third place and a long climb from 28th. The bench left 19 behind.",
+     "after": "Passed Neol, Sukrut and Akshat. Arshad is next, 7 points up."
+    },
+    {
+     "item": "rating:Nishit",
+     "reason": "fresh: \"weeks above...\" already opens 2 other lines; fresh: \"weeks above average\" is already in 2 other lines; find this manager's own story",
+     "before": "3 weeks above average. 16 benched points hurt a good week.",
+     "after": "Zishan passed Nishit, but 16 benched points are the real regret."
     },
     {
      "item": "rating:Monty",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "4 weeks below average are over. A modest climb, still deep in the pack.",
-     "after": "Ended the bad run with Calvert-Lewin's armband. Still 98th, so the repair is far from done."
+     "before": "4 weeks below average are over. The bench still wasted 16.",
+     "after": "Out of the cold run at last. Janak-style bench waste of 16 still stings."
     },
     {
      "item": "rating:Adwait",
-     "reason": "fresh: \"free hit...\" already opens 2 other lines",
-     "before": "Free Hit played, 43rd reached. Passed no one big, but the drift upward is real.",
-     "after": "Chip played, 43rd reached. 15 points on the bench kept it modest."
-    },
-    {
-     "item": "rating:Avin",
-     "reason": "fresh: \"calvert lewin...\" already opens 2 other lines; fresh: \"calvert lewin armband\" is already in 2 other lines; find this manager's own story",
-     "before": "Calvert-Lewin armband and a good swap, yet still stuck near 77th. Parked.",
-     "after": "Calvert-Lewin armband and a decent swap bought nothing. Rooted near 77th for a month."
-    },
-    {
-     "item": "rating:Jackey",
-     "reason": "fresh: \"free hit...\" already opens 2 other lines; fresh: \"free hit played\" is already in 2 other lines; find this manager's own story",
-     "before": "Free Hit played and it paid. Kabeerr, Adwait and Manav still went past.",
-     "after": "The chip paid off, then Kabeerr, Adwait and Manav went straight past."
-    },
-    {
-     "item": "rating:Stephen",
-     "reason": "fresh: copies an example or an earlier line; fresh: \"a free hit\" is already in 2 other lines; find this manager's own story",
-     "before": "27 points on the bench with a Free Hit. Imagine if they were used.",
-     "after": "27 benched points, the joint worst call of the week. The Free Hit deserved better."
-    },
-    {
-     "item": "rating:Quseem",
-     "reason": "fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "4 weeks below average ended. Climbing from the 34th-place hole, though Kunaal and Sidharth went past.",
-     "after": "Kunaal and Sidharth went past. 17 benched points cost a bigger recovery from 34th."
-    },
-    {
-     "item": "rating:Tanish",
-     "reason": "fresh: copies an example or an earlier line",
-     "before": "Highest place of the season, and Vinil, Neil and Krishna were passed on the way.",
-     "after": null,
+     "reason": "fresh: \"a free...\" already opens 2 other lines; fresh: \"a free hit\" is already in 2 other lines; find this manager's own story",
+     "before": "A Free Hit lifted the week. 15 on the bench hurt.",
+     "after": "(kept: the rewrite was worse)",
      "still": "fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Neol",
-     "reason": "fresh: \"calvert lewin...\" already opens 2 other lines; fresh: \"calvert lewin armband\" is already in 2 other lines; find this manager's own story",
-     "before": "Calvert-Lewin armband delivered 26. The hit and a long bench then undid it.",
-     "after": "Calvert-Lewin gave 26. A hit and a long bench then undid it, and 4 passed him."
-    },
-    {
-     "item": "rating:Mayuresh",
-     "reason": "fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "7 weeks below average and counting. This is a habit now, not a blip.",
-     "after": "7 below-average weeks running. 16 benched points are the obvious leak."
-    },
-    {
-     "item": "rating:Adrian",
-     "reason": "fresh: \"climb from th\" is already in 2 other lines; find this manager's own story",
-     "before": "A climb from 20th hit a wall. Biswadeep sits just ahead, so the repair job continues.",
-     "after": "(kept: the rewrite was worse)",
-     "still": "clean: banned phrase \"surge\""
-    },
-    {
-     "item": "rating:Kashish",
-     "reason": "fresh: \"weeks of...\" already opens 2 other lines",
-     "before": "4 weeks of sliding, and Amar was the only scalp. Sundar is 2 points ahead.",
-     "after": "4th drop in a row. Passing Amar was the only scalp."
-    },
-    {
-     "item": "rating:Hitesh",
-     "reason": "true: Hitesh's time on top was 1 week, not 5 weeks; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "Once top of the league, now 5 weeks below average. Tanmay and Soham are the only comfort.",
-     "after": "Topped the league once, back in GW4. Passing Tanmay and Soham is small comfort now."
-    },
-    {
-     "item": "rating:Zorawar",
-     "reason": "fresh: copies an example or an earlier line; fresh: \"barnes armband...\" already opens 2 other lines; fresh: \"barnes armband gave\" is already in 2 other lines; find this manager's own story",
-     "before": "Barnes armband gave 4. 4 weeks below average and no sign of a turnaround.",
-     "after": "Barnes on the armband gave 4. 4 weeks of decline say the captain choice needs rethinking."
-    },
-    {
-     "item": "rating:Mudit",
-     "reason": "fresh: \"barnes armband...\" already opens 2 other lines",
-     "before": "Barnes armband flopped. Sid and Nihal were passed, but 25th is still a drop.",
-     "after": "Barnes flopped on the armband. Sid and Nihal were passed, but 25th is still a drop."
-    },
-    {
-     "item": "rating:Shahan",
-     "reason": "fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "7 weeks below average. Kunal went past, but the fall is well established.",
-     "after": "Kunal went past, but the fall from 63rd is well established."
-    },
-    {
-     "item": "rating:Chander",
-     "reason": "fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "The Wirtz and Barnes swap lost 11. 3 weeks below average and sinking.",
-     "after": "Wirtz and Barnes scored 11 fewer than the players sold. 16 benched points added to it."
-    },
-    {
-     "item": "rating:Sanket Khandekar",
-     "reason": "fresh: \"last week's...\" already opens 2 other lines",
-     "before": "Last week's best score now looks like a one-off. The comeback needs a second chapter.",
-     "after": "Last week's best score now looks like a one-off. 24 benched points did the damage."
-    },
-    {
-     "item": "rating:Rahil",
+     "item": "rating:Aleston",
      "reason": "fresh: copies an example or an earlier line",
-     "before": "Down from 33rd in 2 weeks. Tavernier captaincy sealed the worst week of the season.",
-     "after": "Tavernier as captain sealed a week the season hasn't matched for misery."
+     "before": "A decent week, but 3 managers passed on the way. The climb from 43rd continues.",
+     "after": "3 managers passed on the way. Once leader, now rebuilding in 23rd."
     },
     {
-     "item": "rating:Sahej",
-     "reason": "fresh: \"last week's...\" already opens 2 other lines",
-     "before": "Last week's slump was answered, then this week asked the question again. Tanmay was passed on the way.",
-     "after": "Last week's slump was answered, then this week asked the question again. Tanmay was passed on the way."
-    },
-    {
-     "item": "rating:Soham",
-     "reason": "numbers: 3 numbers, at most 2; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
-     "before": "4 straight drops from 19th, now 5 weeks below average. The run needs a break.",
+     "item": "rating:Sajeet",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "The Wildcard ended a 5-week slump. A first real step up from 91st.",
      "after": null,
      "still": "numbers: 3 numbers, at most 2"
     },
     {
-     "item": "rating:Abu",
-     "reason": "fresh: \"is one point\" is already in 2 other lines; find this manager's own story",
-     "before": "Climbing from 93rd stalled with the season's worst week. Rajat is one point ahead.",
-     "after": "Climbing from 93rd stalled. Rajat Bhalla sits above, one point away."
+     "item": "rating:Maanas",
+     "reason": "fresh: \"climb from th\" is already in 2 other lines; find this manager's own story",
+     "before": "Last week's step up is followed by another. The climb from 75th is real.",
+     "after": "Another step up after last week's. Rahil sits just one point ahead."
     },
     {
-     "item": "rating:Anuj",
-     "reason": "fresh: \"is one point\" is already in 2 other lines; find this manager's own story",
-     "before": "3 managers went past, Avinash is one point ahead. Jackson as captain did no favours.",
-     "after": "3 managers went past. Jackson as captain did no favours."
+     "item": "rating:Jackey",
+     "reason": "fresh: \"a free...\" already opens 2 other lines; fresh: \"a free hit\" is already in 2 other lines; find this manager's own story",
+     "before": "A Free Hit gave a small lift. The 32nd-place high is still a long way off.",
+     "after": "Free Hit gave a small lift. Kabeerr, Adwait and Manav still went past."
     },
     {
-     "item": "rating:Sid",
-     "reason": "fresh: \"the season's worst\" is already in 2 other lines; find this manager's own story",
-     "before": "Wirtz bought a climb last week, then this fall undid it. The season's worst score.",
-     "after": "Wirtz bought a climb last week, then this fall undid it. 13 benched points did not help."
+     "item": "rating:Cherag",
+     "reason": "numbers: 3 numbers, at most 2",
+     "before": "A hit that did not pay. Down in 3 of 4 weeks, from 10th.",
+     "after": "Hit taken, 4 points lost on the swap. A slow slide from 10th."
     },
     {
-     "item": "rating:Sundar",
-     "reason": "clean: stock phrase \"worst week yet\"; say what actually happened",
-     "before": "21 places lost, the worst week yet for 39th's best. Evanilson captaincy hardly helped.",
-     "after": "21 places lost with Evanilson on the armband and 17 points on the bench."
+     "item": "rating:Tanish",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Highest place of the season. Janak is the next scalp.",
+     "after": "Season high of 106th. Vinil, Neil and Krishna were all passed."
     },
     {
-     "item": "rating:Abhishek Thard",
-     "reason": "fresh: \"weeks of falling\" is already in 2 other lines; find this manager's own story",
-     "before": "Wirtz, Barnes and Hill swapped in and scored less. 4 weeks of falling now.",
-     "after": "Wirtz, Barnes and Hill swapped in and scored less. Jackson on the armband gave 2."
+     "item": "rating:Mayuresh",
+     "reason": "fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
+     "before": "7 weeks below average and counting. Karan P Nanda is 2 points up the road.",
+     "after": "The longest cold run in the league. 4 managers passed on the way."
     },
     {
-     "item": "rating:Neil",
-     "reason": "fresh: \"a lone captain\" is already in 2 other lines; find this manager's own story",
-     "before": "Trafford as a lone captain gave 4. 7 weeks under the average, so patience helps.",
-     "after": "Trafford as a lone captain gave 4. 19 benched points made it worse."
+     "item": "rating:Kartik",
+     "reason": "fresh: \"the armband did\" is already in 2 other lines; find this manager's own story",
+     "before": "Paid a hit, and the swap earned it back. Jackson on the armband did not help.",
+     "after": "Paid a hit for Alysson and Barry. The swap earned it back."
     },
     {
-     "item": "rating:Arshad",
-     "reason": "fresh: \"leader\" is already in their verdict above; make a different point",
-     "before": "4 weeks ago 19th. Now the leader can hear the footsteps.",
-     "after": "From 19th 4 weeks ago to second. Fernandes on the armband finished the job."
+     "item": "rating:Kashish",
+     "reason": "numbers: 3 numbers, at most 2",
+     "before": "4 straight drops from 37th. Sundar is 2 points ahead, so the gap is small.",
+     "after": "4th straight drop. Amar was passed, but little else went right."
     },
     {
-     "item": "standfirst",
-     "reason": "true: Haaland 'blanked again' is supported by 6 points and 37 captains; 'Arora's cushion down to 6' is supported. Passing.",
-     "before": "Fernandes armbands rescued the chasers while Haaland blanked again. Arora's cushion at the top is down to 6.",
+     "item": "rating:Rishab",
+     "reason": "fresh: \"slide from th\" is already in 2 other lines; find this manager's own story",
+     "before": "Nobody else started Williams. Lonely pick, but the slide from 44th carries on.",
+     "after": "Williams was nobody else's pick. Lonely, and 44th feels far away."
+    },
+    {
+     "item": "rating:Hitesh",
+     "reason": "fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
+     "before": "5 weeks below average. Once alone on top in GW4, a long way back.",
+     "after": "Once alone on top in GW4. Now a long fall to 43rd."
+    },
+    {
+     "item": "rating:Sikander",
+     "reason": "fresh: \"a hit...\" already opens 2 other lines",
+     "before": "A hit that did not pay, and another place lost. 4 straight drops from 23rd.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "clear: \"Hit taken, and Tanmay and Soham passed\" reads as if they passed Sikander; say \"Passed Tanmay and Soham\""
+    },
+    {
+     "item": "rating:Zorawar",
+     "reason": "fresh: copies an example or an earlier line; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
+     "before": "Barnes armband gave little. 4 weeks below average and still counting.",
      "after": null,
-     "still": "empty"
+     "still": "true: numbers not in the sheet ['50']"
     },
     {
-     "item": "winners:0",
-     "reason": "true: 'Outscored the leader in 9 of 14 weeks' matches SHEET; 'Arora can hear it' is a joke, fine.",
-     "before": "Outscored the leader in 9 of 14 weeks, and the last climb came with the armband on Fernandes. That is nerve backed by skill, and Arora can hear it.",
-     "after": null,
-     "still": "true: 7th to 2nd isn't a real move (it was 9th to 2nd)"
+     "item": "rating:Shahan",
+     "reason": "fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
+     "before": "7 weeks below average. Tavernier armband gave nothing back.",
+     "after": "Tavernier armband gave 4. Kunal was passed, small consolation."
     },
     {
-     "item": "rating:Yash Bhatia",
-     "reason": "true: '4th to 13th in a month' is supported (4th in an earlier week); 'a month' is not in SHEET.",
-     "before": "From 4th to 13th in a month. Prathap, Biswadeep and Aryan Khamankar all went past.",
-     "after": null,
-     "still": "true: 4th to 13th isn't a real move (it was 10th to 13th)"
+     "item": "rating:Umang",
+     "reason": "fresh: \"last week's...\" already opens 2 other lines",
+     "before": "Last week's gains handed back and then some. 11 on the bench stung.",
+     "after": "11 benched points stung. 83rd undoes a good run."
     },
     {
-     "item": "rating:Biswadeep",
-     "reason": "true: 'Back in the Top prizes after a one-week wobble' is not shown; sheet shows it entered this week, not returned.",
-     "before": "Free Hit gained a fair chunk. Back in the Top prizes after a one-week wobble.",
-     "after": null,
-     "still": "true: numbers not in the sheet ['29']"
+     "item": "rating:Chander",
+     "reason": "numbers: 3 numbers, at most 2; fresh: \"the swap...\" already opens 2 other lines",
+     "before": "The swap cost 11 points. Parked at 101st for 2 weeks now.",
+     "after": "Wirtz and Barnes scored 11 fewer than the sold players. Stuck near 100th."
     },
     {
-     "item": "rating:Rajat Arora",
-     "reason": "true: '9th week' alone on top conflicts with SHEET's 8 weeks in a row from GW7 plus 9 total; 'Barnes captain gave the chasers hope' is unsupported.",
-     "before": "Still alone on top for a 9th week. Barnes as captain gave the chasers hope.",
+     "item": "rating:Abhishek Yerra",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Triple Captain on Barnes, and 3 managers went past anyway. Rough timing.",
+     "after": "Triple Captain on Barnes returned just 2 extra. Rough timing."
+    },
+    {
+     "item": "rating:Sanket Khandekar",
+     "reason": "fresh: \"last week's...\" already opens 2 other lines",
+     "before": "Last week's best score looks like a one-off. The comeback needs a sequel.",
+     "after": "Last week's top score looks like a one-off. 24 benched points did the damage."
+    },
+    {
+     "item": "rating:Sahej",
+     "reason": "fresh: \"last week's...\" already opens 2 other lines",
+     "before": "Last week's answer to the slump didn't last. Tanmay was passed, small comfort.",
+     "after": "Slump returned after one good week. Tanmay was the only one passed."
+    },
+    {
+     "item": "rating:Akash",
+     "reason": "fresh: \"one point ahead\" is already in 2 other lines; find this manager's own story",
+     "before": "Sundar was passed, but 16 places went the other way. Vidur is one point ahead.",
+     "after": "Sundar was passed, but 16 places went the other way."
+    },
+    {
+     "item": "rating:Soham",
+     "reason": "numbers: 3 numbers, at most 2; true: a 4-week run against the average isn't right (the real run: 5)",
+     "before": "4 weeks falling from 18th, now 5 below average. The run needs breaking.",
      "after": null,
      "still": "numbers: 3 numbers, at most 2; fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Shantanu",
-     "reason": "true: 'The big 4-man swap' is not what SHEET says; shows 11 points more, not a clear 4-man claim.",
-     "before": "The big 4-man swap scored more than the sold players. Still the table kept sinking.",
-     "after": null,
-     "still": "numbers: 4 numbers, at most 2"
-    },
-    {
-     "item": "rating:Sukrut",
-     "reason": "true: '6-week good run ended in the season's worst' is not supported; the sheet shows a 6-week run above average, but worst of season is not stated for him.",
-     "before": "A 6-week good run ended in the season's worst. Barnes captaincy added to the pain.",
+     "item": "rating:Abu",
+     "reason": "fresh: copies an example or an earlier line",
+     "before": "Worst week of the season, just as the comeback from 93rd looked real.",
      "after": null,
      "still": "fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Akshat",
-     "reason": "true: 'Wirtz Triple Captain glory last week' is not in SHEET for Akshat; the Triple Captain is listed for Ketan context only.",
-     "before": "Wirtz Triple Captain glory last week, then Barnes as captain and a slump from 5th.",
-     "after": null,
+     "item": "rating:Anuj",
+     "reason": "fresh: \"is one point\" is already in 2 other lines; find this manager's own story",
+     "before": "3 managers went past. Monty is one point ahead, so the answer is close.",
+     "after": "Gibbs-White, Calvert-Lewin and Barnes arrived for free. Still 101st, so no reward."
+    },
+    {
+     "item": "rating:Sid",
+     "reason": "fresh: \"last week's...\" already opens 2 other lines",
+     "before": "Last week's climb to 12th was thrown away in one bad week.",
+     "after": "(kept: the rewrite was worse)",
      "still": "numbers: 3 numbers, at most 2; fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Karan P Nanda",
-     "reason": "true: 'Bench Boost made it count' is supported; 'Belloumi was a call nobody else made' is supported.",
-     "before": "Belloumi was a call nobody else made, and Bench Boost made it count.",
-     "after": "Belloumi was a call nobody else made. Bench Boost made it count."
+     "item": "rating:Pratik",
+     "reason": "fresh: \"managers went past\" is already in 2 other lines; find this manager's own story",
+     "before": "Wildcard played, and 4 managers went past anyway. The reset hasn't worked yet.",
+     "after": "Wildcard played, 20 points benched. Reset button, wrong result."
     },
     {
-     "item": "rating:Sahil",
-     "reason": "true: '19 on the bench. Otherwise the climb from 28th would be a sprint' is supported.",
-     "before": "19 on the bench. Otherwise the climb from 28th would be a sprint.",
-     "after": "Left 19 on the bench. Otherwise the climb from 28th would be a sprint."
+     "item": "rating:Krishna",
+     "reason": "fresh: \"after last week's\" is already in 2 other lines; find this manager's own story",
+     "before": "Wirtz armband gave 4 after last week's big return. Still hanging around 109th, no shame.",
+     "after": "Wirtz on the armband gave 4. Camped around 109th again."
     },
     {
-     "item": "rating:Rishab",
-     "reason": "true: 'Williams was a lone punt nobody copied' is supported; 'Suraj was the only scalp' is supported.",
-     "before": "Williams was a lone punt nobody copied. 4 weeks down, and Suraj was the only scalp.",
+     "item": "rating:Sundar",
+     "reason": "fresh: \"the armband did\" is already in 2 other lines; find this manager's own story",
+     "before": "Down 21 places. Evanilson on the armband did little to stop the fall.",
+     "after": "(kept: the rewrite was worse)",
+     "still": "numbers: 3 numbers, at most 2"
+    },
+    {
+     "item": "rating:Avinash",
+     "reason": "numbers: 3 numbers, at most 2; fresh: \"weeks below...\" already opens 2 other lines; fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
+     "before": "6 weeks below average. 4 managers overtook, and 100th is getting lonely.",
      "after": null,
-     "still": "clear: \"Down 4 weeks running, with only Suraj passed\" reads as if they passed Rishab; say \"Passed Suraj\""
+     "still": "numbers: 3 numbers, at most 2"
     },
     {
-     "item": "rating:Manu",
-     "reason": "true: 'Barnes armband gave 4 and the bench held back a lot more' is supported (23 on bench).",
-     "before": "Barnes armband gave 4 and the bench held back a lot more. Costly choices.",
-     "after": "Barnes on the armband gave 4. The bench left 23 behind."
+     "item": "rating:Tanmay",
+     "reason": "fresh: \"the swap earned\" is already in 2 other lines; find this manager's own story",
+     "before": "Won Free Fall, and the swap earned nothing. 22nd is a memory now.",
+     "after": "Won Free Fall. 22nd to 46th in one go."
     },
     {
-     "item": "rating:Clawin",
-     "reason": "true: 'Best place of the season' is supported; 'the Fernandes armband fired' is supported.",
-     "before": "Best place of the season. Fernandes armband fired, but a big bench held back more.",
+     "item": "rating:Abhishek Thard",
+     "reason": "fresh: \"weeks falling...\" already opens 2 other lines; fresh: \"weeks falling from\" is already in 2 other lines; find this manager's own story",
+     "before": "4 weeks falling from 83rd. Wirtz, Barnes and Hill all missed.",
+     "after": "N.Jackson captained for 2. Falling since 83rd, with no hit to blame."
+    },
+    {
+     "item": "rating:Neil",
+     "reason": "fresh: \"weeks below average\" is already in 2 other lines; find this manager's own story",
+     "before": "Won the Doghouse with Trafford on the armband, alone. 7 weeks below average.",
+     "after": "Trafford was a lonely armband choice. Doghouse winner, with 19 benched."
+    },
+    {
+     "item": "headline",
+     "reason": "true: 'Haunts' implies a rivalry/pattern not in SHEET beyond Arshad's 6-point gap; weak but borderline. Keep fail on 'the leader' being haunted is a stretch",
+     "before": "ARSHAD HAUNTS THE LEADER",
+     "after": "ARORA'S LEAD SHRINKS TO 6 AS ARSHAD SURGES"
+    },
+    {
+     "item": "losers:1",
+     "reason": "true: Apoorvo went past Abhishek Thard is supported, but 'Wirtz, Barnes and Hill swap scored 4 fewer' matches sheet for Abhishek Thard, not this manager; this l",
+     "before": "4 weeks of sliding from 83rd, and Apoorvo went past this week. The Wirtz, Barnes and Hill swap scored 4 fewer than the players sold.",
+     "after": "Abhishek Thard's slide from 83rd continued, and Apoorvo went past this week. The Wirtz, Barnes and Hill swap scored 4 fewer than the players sold."
+    },
+    {
+     "item": "rating:Prathap",
+     "reason": "fresh: opens with 'A 3-week dip ended' repeating the arc, reads like a stock phrase; 'The comeback is complete' is generic",
+     "before": "A 3-week dip ended in style. The comeback is complete.",
+     "after": "15th to 5th. Captain of the Week, and the Barnes swap helped."
+    },
+    {
+     "item": "rating:Sidharth",
+     "reason": "true: 'Fernandes swap did the heavy lifting' is supported.",
+     "before": "Climbing from 42nd to 21st. The Fernandes swap did the heavy lifting.",
+     "after": "42nd to 21st. Fernandes on the armband and in the swap."
+    },
+    {
+     "item": "rating:Apoorvo",
+     "reason": "true: 'Back to 82nd, where the week began' is wrong; sheet says 82nd is a climb from 94th, not where the week began.",
+     "before": "Back to 82nd, where the week began. Captain of the Week helped.",
      "after": null,
      "still": "fresh: copies an example or an earlier line"
     },
     {
      "item": "rating:Shahaan",
-     "reason": "true: 'Fernandes armband lifted a sinking ship. A dip to 46th was the low' is supported.",
-     "before": "Fernandes armband lifted a sinking ship. A dip to 46th was the low.",
-     "after": "Fernandes on the armband arrived just in time. 46th in GW12 was the low."
+     "reason": "true: '46th to 32nd' supported; 'captain pick earned its keep' supported.",
+     "before": "A climb from 46th to 32nd. The captain pick earned its keep.",
+     "after": "46th to 32nd. Fernandes on the armband paid."
     },
     {
-     "item": "rating:Tanmay",
-     "reason": "true: 'Gibbs-White, Silva and Wirtz swap scored fewer' is supported; 'Free Fall' claim not in rating.",
-     "before": "Won Free Fall, and the swap lost ground. A cruel way to leave 22nd.",
-     "after": null,
-     "still": "numbers: 3 numbers, at most 2"
+     "item": "rating:Kabeerr",
+     "reason": "true: 'a tidy step up from 54th' supported.",
+     "before": "Calvert-Lewin on the armband did the job. A tidy step up from 54th.",
+     "after": "Calvert-Lewin on the armband did the job. Up from 54th."
     },
     {
-     "item": "rating:Varun",
-     "reason": "true: 'Stuck around 103rd for weeks' is supported; 'bench is no help' is supported (13 on bench).",
-     "before": "Stuck around 103rd for weeks. The swap went backwards, and the bench is no help.",
-     "after": "Parked around 103rd for weeks. The swap scored 6 fewer than the players sold."
+     "item": "rating:Karan Singh",
+     "reason": "true: 'Transfer Genius' supported; 'added 19' supported.",
+     "before": "Transfer Genius. Barry and Fernandes added 19 over the sold players.",
+     "after": "Transfer Genius. Barry and Fernandes added 19 over the sold players."
     },
     {
-     "item": "rating:Sikander",
-     "reason": "true: 'A hit that bought nothing' is supported (-4 hit, swap lost 5 points).",
-     "before": "A hit that bought nothing. 4 weeks of falling, and Tanmay and Soham only softened it.",
-     "after": null,
-     "still": "clear: \"Down 4 weeks running, with Tanmay and Soham the only ones passed\" reads as if they passed Sikander; say \"Passed Tanmay and Soham\""
+     "item": "rating:Krishnaji",
+     "reason": "true: 'Free Hit used... Branthwaite solo pick' supported; '83rd is firmly behind' fine.",
+     "before": "Free Hit used, a Branthwaite solo pick, and 83rd is firmly behind.",
+     "after": "Free Hit and a Branthwaite solo pick. 83rd is behind now."
     },
     {
-     "item": "rating:Sajeet",
-     "reason": "true: 'Shantanu is 3 ahead' is not in SHEET for this manager.",
-     "before": "A Wildcard ended a 5-week cold run. Last week's doghouse feels far away.",
-     "after": "A Wildcard ended a 5-week run below average. Last week's Doghouse feels far away."
+     "item": "rating:Raj",
+     "reason": "true: 'third week above average' supported.",
+     "before": "A Free Hit helped, and a third week above average. Quietly climbing.",
+     "after": "Free Hit helped. Third week above average, and the climb is quiet."
     },
     {
-     "item": "rating:Suraj",
-     "reason": "true: 'Slide runs to 4 weeks' is supported; 'Left 24 points on the bench' is not in SHEET for Suraj.",
-     "before": "4 weeks down, and Barnes did not help. Yash Gawai is one point ahead.",
-     "after": null,
-     "still": "fresh: copies an example or an earlier line"
+     "item": "rating:Sahilk",
+     "reason": "true: 'Free Hit and a captain's haul' supported; 'stopped the slide from 17th' supported.",
+     "before": "A Free Hit and a captain's haul stopped the slide from 17th.",
+     "after": "Free Hit and a Fernandes armband stopped the slide from 17th."
     },
     {
-     "item": "rating:Umang",
-     "reason": "true: 'Wirtz outscored the sold players by 10' is not in SHEET for Umang.",
-     "before": "Last week's climb undone in one go. 11 benched points did not help.",
-     "after": null,
-     "still": "numbers: 3 numbers, at most 2"
+     "item": "rating:Anurag",
+     "reason": "true: '3 transfers paid 13 more' supported.",
+     "before": "3 transfers paid 13 more than the players sold. A neat repair.",
+     "after": "Gibbs-White, Calvert-Lewin and Barnes added 13 over the players sold. A neat repair."
     },
     {
-     "item": "rating:Nihal",
-     "reason": "true: 'A season high of 13th, but Sid went past' is supported.",
-     "before": "Silva as a lone captain pick was a lonely one. The season high of 13th is gone.",
-     "after": "Silva as a lone captain pick returned 2. The season high of 13th lasted one week."
+     "item": "rating:Abhimanyu",
+     "reason": "true: 'Calvert-Lewin on the armband' supported.",
+     "before": "A steady climb from 50th. Calvert-Lewin on the armband did the work.",
+     "after": "Calvert-Lewin on the armband did the work. Up from 50th."
     },
     {
-     "item": "rating:Avinash",
-     "reason": "true: 'Won Armband Agony' is not in SHEET for Avinash.",
-     "before": "6 weeks under average. 4 managers went past, Dinesh among them.",
-     "after": "6 weeks below average. Kartik, Sanket Nahata, Monty and Dinesh all went past."
+     "item": "rating:Utkarsh",
+     "reason": "true: 'third place', 'Wildcard keeps paying' supported; 'Calvert-Lewin swap added 11' supported.",
+     "before": "Third place, and the Wildcard keeps paying. The Calvert-Lewin swap added 11.",
+     "after": "Third place, and the Calvert-Lewin swap added 11. Wildcard still paying."
     },
     {
-     "item": "rating:Abhishek Yerra",
-     "reason": "true: 'Passing Sajeet was the only bright spot' is not in SHEET for this manager.",
-     "before": "Triple Captain on Barnes bought 2 extra points. 3 managers sailed past.",
-     "after": "Triple Captain on Barnes bought just 2 extra points. Vidur, Apoorvo and Sajeet all went past."
+     "item": "rating:Nanik",
+     "reason": "true: 'third week above average' supported.",
+     "before": "A third week above average. Calvert-Lewin added 12 over the player sold.",
+     "after": "Calvert-Lewin added 12 over the player sold. Steady in the 20s."
     },
     {
-     "item": "rating:Aniket",
-     "reason": "true: '7 weeks of climbing' is not supported by SHEET for Aniket.",
-     "before": "3 good weeks ended abruptly. Evanilson as captain turned a climb into a stumble.",
+     "item": "rating:Nehal",
+     "reason": "true: '27 benched points are the only grumble' supported; '4-week slump ended' supported.",
+     "before": "A 4-week slump ended. 27 benched points are the only grumble.",
      "after": null,
      "still": "fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Pratik",
-     "reason": "true: '4 weeks in a row falling' is supported; 'Sanket Khandekar, Anuj and Dinesh went past' is supported.",
-     "before": "Wildcard played, and the table still fell. 4 managers passed on the way down.",
-     "after": "Wildcard played, and still down 4 weeks running. Sanket Nahata, Monty, Chander and Varun went past."
+     "item": "rating:Avin",
+     "reason": "true: 'Rooted near 77th again' supported.",
+     "before": "Rooted near 77th again. The Hill, Petrović and Calvert-Lewin swap was a small win.",
+     "after": "Rooted near 77th again. The Hill, Petrović and Calvert-Lewin swap was a small win."
     },
     {
-     "item": "rating:Vivek",
-     "reason": "true: 'Apoorvo slipped past, now 5 clear' is not in SHEET for Vivek.",
-     "before": "18 benched points and a slow drift. Kartik went past, Sanket Nahata is level.",
-     "after": "18 points sat on the bench. Kartik went past, and Sanket Nahata is level on points."
+     "item": "rating:Pranav",
+     "reason": "true: 'Back up to 80th' supported.",
+     "before": "Back up to 80th after last week's dip. A modest and sensible recovery.",
+     "after": "Back up to 80th. A modest, sensible recovery."
     },
     {
-     "item": "rating:Krishna",
-     "reason": "true: 'Wirtz armband returned 20' is not in SHEET for Krishna; not supported.",
-     "before": "Wirtz as captain gave 4. Stuck around 109th, so a gentle nudge upward is overdue.",
+     "item": "rating:Stephen",
+     "reason": "true: 'Free Hit used, 27 on the bench' supported.",
+     "before": "Free Hit used, 27 on the bench. Steady climb, but the bench cost plenty.",
+     "after": "Free Hit used, 27 on the bench. The bench cost plenty."
+    },
+    {
+     "item": "rating:Quseem",
+     "reason": "true: '4 weeks below average ended' supported.",
+     "before": "4 weeks below average finally ended. Back from 34th, though the bench kept some back.",
      "after": null,
      "still": "fresh: copies an example or an earlier line"
     },
     {
-     "item": "rating:Sourabh",
-     "reason": "kind: mocks 'polite way to say it' while Sourabh is not marked go_easy; borderline, but acceptable.",
-     "before": "Jackson on the armband returned 2. Up 2 places is a polite way to say it.",
+     "item": "rating:Udit",
+     "reason": "true: 'Parked in the high 70s for a month' roughly supported by sheet's 77-79 range.",
+     "before": "Parked in the high 70s for a month. Comfortable, but going nowhere.",
+     "after": "Parked in the high 70s for a month. Comfortable, but going nowhere."
+    },
+    {
+     "item": "rating:SHARAN",
+     "reason": "true: 'Jackson's armband let it down' supported.",
+     "before": "No hit taken, and the swap still paid. Jackson's armband let it down.",
      "after": null,
-     "still": "numbers: 3 numbers, at most 2"
+     "still": "true: SHARAN's swap Rogers to Barnes didn't pay (Barnes 2, Rogers 3); only say a swap paid if the new player scored more than the one sold"
     },
     {
-     "item": "winners:2",
-     "reason": "second try",
-     "before": "Stuck in the low 90s for 3 weeks, then the Bench Boost and Calvert-Lewin as captain did the rest. Rocket of the week, and a timing masterclass.",
-     "after": "3 weeks stuck near 91st, then a Bench Boost and Calvert-Lewin on the armband. The biggest jump of the week, up to 61st."
+     "item": "rating:Eli",
+     "reason": "true: 'Falling 4 places while passing 3' supported.",
+     "before": "The swap worked. Falling 4 places while passing 3 is a harsh trade.",
+     "after": "The swap worked. Falling 4 places while passing 3 is harsh."
     },
     {
-     "item": "standfirst",
-     "reason": "second try",
-     "before": "Fernandes armbands rescued the chasers while Haaland blanked again. Arora's cushion at the top is down to 6.",
-     "after": "Fernandes armbands lifted the chasers while Haaland's 37 captains shrugged. Arora's cushion at the top is down to 6."
+     "item": "rating:Neol",
+     "reason": "true: '7th after a spell at 2nd' supported; 'the hit did not' supported.",
+     "before": "7th after a spell at 2nd. Calvert-Lewin armband delivered, but the hit did not.",
+     "after": "7th after a spell at 2nd. Calvert-Lewin delivered, but the hit did not."
     },
     {
-     "item": "rating:Biswadeep",
-     "reason": "second try",
-     "before": "Free Hit gained a fair chunk. Back in the Top prizes after a one-week wobble.",
-     "after": "Free Hit gained a fair chunk. Passed Sukrut, Adrian, Akshat and Yash Bhatia."
+     "item": "rating:Shrivar",
+     "reason": "true: 'small step up after tumble' supported.",
+     "before": "A small step up after last week's tumble. The swap was a wash.",
+     "after": "Up 2 places. The N.Jackson and Wirtz swap was a wash."
     },
     {
-     "item": "rating:Shantanu",
-     "reason": "second try",
-     "before": "The big 4-man swap scored more than the sold players. Still the table kept sinking.",
-     "after": "4 new signings outscored the sold players. Still, the table kept sinking."
+     "item": "rating:Rajat Arora",
+     "reason": "true: '8 weeks on top' supported; 'Barnes armband was the one dull note' supported.",
+     "before": "8 weeks on top. The Barnes armband was the one dull note.",
+     "after": "8 weeks on top. The Barnes armband was the one dull note."
     },
     {
-     "item": "rating:Rishab",
-     "reason": "second try",
-     "before": "Williams was a lone punt nobody copied. 4 weeks down, and Suraj was the only scalp.",
-     "after": "Williams was a lone punt nobody copied. Passed Suraj, but 4 weeks of slipping go on."
+     "item": "rating:Adrian",
+     "reason": "true: 'Biswadeep sits 3 points ahead' supported.",
+     "before": "A good run cooled off. Biswadeep sits 3 points ahead for the taking.",
+     "after": "The good run cooled. Biswadeep sits 3 points ahead for the taking."
     },
     {
-     "item": "rating:Clawin",
-     "reason": "second try",
-     "before": "Best place of the season. Fernandes armband fired, but a big bench held back more.",
-     "after": "Best place of the season. Fernandes on the armband fired, and 17 benched points hurt."
+     "item": "rating:Hardik",
+     "reason": "true: '8 places lost' supported; 'Ajay is one point ahead' supported.",
+     "before": "8 places lost in one go. Ajay is one point ahead, so a quick fix exists.",
+     "after": "8 places lost in one go. Ajay is one point ahead."
     },
     {
-     "item": "rating:Tanmay",
-     "reason": "second try",
-     "before": "Won Free Fall, and the swap lost ground. A cruel way to leave 22nd.",
-     "after": "Won Free Fall. The 3-man swap scored less than the players sold."
+     "item": "rating:Mohit",
+     "reason": "true: '4 weeks of small drops' supported.",
+     "before": "4 weeks of small drops. Drift from 81st, with no dramatic dive.",
+     "after": "Drift from 81st, with no dramatic dive."
     },
     {
-     "item": "rating:Sikander",
-     "reason": "second try",
-     "before": "A hit that bought nothing. 4 weeks of falling, and Tanmay and Soham only softened it.",
-     "after": "A hit that bought nothing. Passed Tanmay and Soham, but the slide hit 4 weeks."
+     "item": "rating:Manu",
+     "reason": "true: '23 points on the bench' supported.",
+     "before": "23 points on the bench is the whole story. Barnes armband was no help either.",
+     "after": "23 points on the bench is the whole story. Barnes armband was no help."
     },
     {
-     "item": "rating:Umang",
-     "reason": "second try",
-     "before": "Last week's climb undone in one go. 11 benched points did not help.",
-     "after": "Last week's climb undone in one go. 11 benched points did not help."
-    },
-    {
-     "item": "rating:Aniket",
-     "reason": "second try",
-     "before": "3 good weeks ended abruptly. Evanilson as captain turned a climb into a stumble.",
-     "after": "3 good weeks ended abruptly. Evanilson as captain turned a climb into a stumble."
-    },
-    {
-     "item": "rating:Krishna",
-     "reason": "second try",
-     "before": "Wirtz as captain gave 4. Stuck around 109th, so a gentle nudge upward is overdue.",
-     "after": "Wirtz on the armband gave 4. Stuck around 109th, so a nudge upward is overdue."
-    },
-    {
-     "item": "rating:Sourabh",
-     "reason": "second try",
-     "before": "Jackson on the armband returned 2. Up 2 places is a polite way to say it.",
-     "after": "Jackson on the armband returned 2. 21 benched points sting."
-    },
-    "big_picture: \"This week he captained Barnes, who scored 4, and the cushion went from 22 to 6.\" says Barnes scored 4; he scored 2"
+     "item": "rating:Kaushik",
+     "reason": "true: 'Dead on average and down 4 places' supported.",
+     "before": "Dead on average and down 4 places. The Tavernier armband did nothing.",
+     "after": "Dead on average and down 4 places. The Tavernier armband did nothing."
+    }
    ],
    "usage": {
-    "in": 277580,
-    "out": 13018,
-    "calls": 8
+    "in": 320704,
+    "out": 13645,
+    "calls": 9
    },
-   "sent_back": 67,
+   "sent_back": 101,
    "unknown_names": [],
    "top_3": [
     {
@@ -84731,11 +84727,14 @@
     "Janit",
     "Rohan"
    ],
-   "tries": 1,
-   "sig": "0ceb817490da",
-   "resigned": false,
-   "bd": "ok",
-   "published": "2026-12-07T12:06:44Z"
+   "tries": 2,
+   "sig": "57975ece33ed",
+   "resigned": true,
+   "published": "2026-12-07T12:06:44Z",
+   "updated": "2026-12-12T13:34:27Z",
+   "update_why": "FPL corrected the final scores after he first wrote",
+   "was": "ARSHAD CLOSES IN AS ARORA'S CROWN SLIPS",
+   "bd": "ok"
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -84764,7 +84763,8 @@
    "13:n:b278c8e4eb69": 1,
    "5d94625d6307": 1,
    "0ceb817490da": 1,
-   "14:n:0ceb817490da": 2
+   "14:n:0ceb817490da": 2,
+   "57975ece33ed": 1
   },
   "gaffer_candidate": {
    "gw": 13,
@@ -88328,7 +88328,7 @@
    ]
   },
   "plots_scores": {
-   "ts": "2026-12-08T09:13:03Z",
+   "ts": "2026-12-12T13:34:27Z",
    "gw": 14,
    "top": [
     [
@@ -88425,9 +88425,11 @@
     ]
    },
    "14": {
-    "checked": 2014,
-    "failed": 153,
+    "checked": 2049,
+    "failed": 155,
     "why": [
+     "you:2429776: true: 14th to 24th isn't a real move (it was 14th to 25th) || Aleston's gain sent you tumbling from 14th to 24th in the table.",
+     "you:3234577: true: Kaushik is 1 behind Cherag, not level || You drew level with Cherag this week, yet you still sit 1 behind.",
      "brief:780469: true: Arshad is 7 ahead of Utkarsh, not level || You sit third on 914, 7 behind Arshad and level with Utkarsh, so you are in the thick of it. Calvert-Lewin's 26 helped you, so keep an eye on your bench as you go for the top.",
      "brief:3479732: true: Sahilk took no hits this week (one swap that didn't pay is not a hit) || You climbed to 31st on 856 after using your Free Hit for a 65-point week, and B.Fernandes returned 32 on your armband. You have no chips left, so your squad needs to keep delivering.",
      "column: true: Wildcard named but Utkarsh didn't play it this week || Rajat holds, Arshad lurks as Haaland haunts again. Rajat Arora keeps the summit on 927, but Arshad's 84-point week has made the top spot feel shakier than it looks. Only 6 points separate them, and B.",
@@ -88445,14 +88447,12 @@
      "brief:3949616: true: Wildcard named but Utkarsh didn't play it this week || You are tied on 914 with Sahil in third, but your Wildcard is already gone. Watch Calvert-Lewin on the armband and whether your bench options can keep pace.",
      "column: true: Wildcard named but Utkarsh didn't play it this week || Rajat holds, Arshad bares teeth, Haaland haunts again. Rajat Arora keeps the summit on 927 after a 50-point week, but Arshad's 84 has put the league on notice. Arshad climbed from 9th to 2nd, 6 behind",
      "column: true: Wildcard named but Utkarsh didn't play it this week || Arshad's armband haul puts Rajat on notice. Rajat Arora keeps the summit on 927, but Arshad is breathing down his neck after an 84-point week that rocketed him from 9th to 2nd. B.Fernandes scored 16, ",
-     "brief:3949616: true: Bench Boost named but Utkarsh didn't play it this week || You are tied on 914 with Sahil and have no Wildcard left to play. Watch your Bench Boost and the chasers behind you.",
-     "brief:3949616: true: Wildcard named but Utkarsh didn't play it this week || You are tied on 914 but your Wildcard is already spent. Your bboost is still available, so look for a double gameweek to chase the leaders.",
-     "brief:3991082: true: Free Hit named but Sukrut didn't play it this week || You are level with Adrian in 9th on 895, with your Wildcard and Free Hit already spent. Your captain Barnes blanked, so pick a stronger armband next time."
+     "brief:3949616: true: Bench Boost named but Utkarsh didn't play it this week || You are tied on 914 with Sahil and have no Wildcard left to play. Watch your Bench Boost and the chasers behind you."
     ],
     "kinds": {
-     "chip": 22,
-     "true": 2,
-     "level": 1
+     "level": 2,
+     "true": 3,
+     "chip": 22
     }
    }
   },
@@ -88480,9 +88480,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 1,
-      "in": 18701,
-      "out": 6192,
+      "n": 2,
+      "in": 37671,
+      "out": 14129,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88490,9 +88490,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 1,
-      "in": 17604,
-      "out": 3084,
+      "n": 2,
+      "in": 35179,
+      "out": 5991,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88500,9 +88500,9 @@
       "big_out": 0
      },
      "desk/you|haiku": {
-      "n": 3,
-      "in": 51244,
-      "out": 3917,
+      "n": 6,
+      "in": 103517,
+      "out": 7804,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88510,9 +88510,9 @@
       "big_out": 0
      },
      "desk/you:check|haiku": {
-      "n": 3,
-      "in": 47895,
-      "out": 10985,
+      "n": 6,
+      "in": 96039,
+      "out": 19045,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88520,9 +88520,9 @@
       "big_out": 0
      },
      "plots|haiku": {
-      "n": 5,
-      "in": 15978,
-      "out": 13123,
+      "n": 6,
+      "in": 19404,
+      "out": 15526,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88530,9 +88530,9 @@
       "big_out": 0
      },
      "plots:check|haiku": {
-      "n": 5,
-      "in": 14058,
-      "out": 4261,
+      "n": 6,
+      "in": 16885,
+      "out": 4874,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88540,29 +88540,29 @@
       "big_out": 0
      },
      "gaffer-draft|sonnet": {
-      "n": 1,
-      "in": 41467,
-      "out": 3245,
-      "cr": 0,
-      "cw": 0,
+      "n": 2,
+      "in": 42993,
+      "out": 6841,
+      "cr": 3495,
+      "cw": 36696,
       "big": 0,
       "big_in": 0,
       "big_out": 0
      },
      "gaffer-draft/ratings|sonnet": {
-      "n": 2,
-      "in": 28462,
-      "out": 2684,
-      "cr": 0,
+      "n": 4,
+      "in": 50398,
+      "out": 5119,
+      "cr": 6990,
       "cw": 0,
       "big": 0,
       "big_in": 0,
       "big_out": 0
      },
      "gaffer-draft/editor|haiku": {
-      "n": 2,
-      "in": 77997,
-      "out": 2872,
+      "n": 4,
+      "in": 155470,
+      "out": 5782,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88570,10 +88570,10 @@
       "big_out": 0
      },
      "gaffer-draft/rewrite|sonnet": {
-      "n": 3,
-      "in": 129654,
-      "out": 4217,
-      "cr": 0,
+      "n": 7,
+      "in": 141478,
+      "out": 8921,
+      "cr": 160764,
       "cw": 0,
       "big": 0,
       "big_in": 0,
@@ -88582,33 +88582,37 @@
     },
     "runs": {
      "refresh": 15,
-     "desk": 1,
-     "plots": 5,
-     "gaffer-draft": 1,
-     "gaffer-backfill": 264
+     "desk": 2,
+     "plots": 6,
+     "gaffer-draft": 2,
+     "gaffer-backfill": 265
     },
-    "checks": 265
+    "checks": 266
    }
   }
  },
  "share": {
-  "key": "e3ef652457c6",
+  "key": "1f0ec5f17c53",
   "gw": 14,
   "files": {
-   "week": "share/gw14-e3ef652457c6-week.png",
-   "motw": "share/gw14-e3ef652457c6-motw.png",
-   "captain": "share/gw14-e3ef652457c6-captain.png",
-   "genius": "share/gw14-e3ef652457c6-genius.png",
-   "rocket": "share/gw14-e3ef652457c6-rocket.png",
-   "gotaway": "share/gw14-e3ef652457c6-gotaway.png",
-   "fall": "share/gw14-e3ef652457c6-fall.png",
-   "spoon": "share/gw14-e3ef652457c6-spoon.png"
+   "week": "share/gw14-1f0ec5f17c53-week.png",
+   "motw": "share/gw14-1f0ec5f17c53-motw.png",
+   "captain": "share/gw14-1f0ec5f17c53-captain.png",
+   "genius": "share/gw14-1f0ec5f17c53-genius.png",
+   "rocket": "share/gw14-1f0ec5f17c53-rocket.png",
+   "gotaway": "share/gw14-1f0ec5f17c53-gotaway.png",
+   "fall": "share/gw14-1f0ec5f17c53-fall.png",
+   "spoon": "share/gw14-1f0ec5f17c53-spoon.png"
   }
  },
  "checks": {
-  "ts": "2026-12-12T13:14:30Z",
+  "ts": "2026-12-12T13:34:27Z",
   "issues": [],
-  "page": []
+  "page": [
+   "line for Shantanu: \"Your 43 points pulled you 7 clear of Abu's gap to the directly-above spot, though Abhishek Yerra sit\" has a gap of 7; the gaps between Abhishek Yerra / Abu / Shantanu are 1, 2, 3",
+   "line for Tanish: \"A 50-point week took you 3 places up to 106th, and you pulled 10 clear of Janak.\" has a gap of 10; the gaps between Janak / Tanish are 3",
+   "briefing for Neol: \"You are 7th on 903 after a 53 and a 4-point hit that backfired.\" has a total of 903; Neol are on 899"
+  ]
  },
  "phase": "between",
  "plot_log": {
@@ -88629,10 +88633,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-08",
-    "title": "Arora's Lead Almost Gone",
-    "text": "Rajat Arora leads Arshad 927 to 921, a 6-point gap cut from 40 last week. He has topped the table for 8 weeks, and the lead has changed hands 4 times this season.",
-    "next": "6 points. That's the whole gap."
+    "day": "2026-12-12",
+    "title": "Arora's Lead Collapses",
+    "text": "Rajat Arora's lead has shrunk from 40 to 6 in a week, with Arshad on 921 to his 927. Sahil sits 13 points further back in third.",
+    "next": "Can Arora hold on, or will Arshad take the top spot?"
    }
   ],
   "underdog:4722308": [
@@ -88697,10 +88701,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-08",
-    "title": "Sukrut Level With Adrian",
-    "text": "Sukrut holds the last top-prize place on the same points as Adrian, who is first out of the zone. Prathap and Biswadeep came into the zone this week, while Akshat dropped out.",
-    "next": "Sukrut has been inside the zone for 5 weeks running."
+    "day": "2026-12-12",
+    "title": "Sukrut Clings On",
+    "text": "Sukrut holds the last top-prize place, level on points with Adrian, who is first out. Prathap and Biswadeep moved in this week while Akshat dropped out.",
+    "next": "Sukrut has spent 5 of the last 5 weeks in the zone."
    }
   ],
   "champions": [
@@ -88884,10 +88888,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-08",
-    "title": "Adrian Slips Out of 6",
-    "text": "Adrian has dropped to 9th out of 113 after a 6th-place finish last week, though he is still 87 places above his worst of 96th in GW1. The climb has stalled, and the top 6 is now the target to get back to.",
-    "next": "Can Adrian get back into the top 6?"
+    "day": "2026-12-12",
+    "title": "Adrian Slips Back",
+    "text": "Adrian has dropped from 6th to 9th this week, after climbing 87 places from a worst of 96th in GW1. The climb is still one of the season's biggest.",
+    "next": "If Adrian slips further, the top 10 is at stake."
    }
   ],
   "rivalry:1967440-5660348": [
@@ -88918,10 +88922,10 @@
    },
    {
     "gw": 14,
-    "day": "2026-12-08",
-    "title": "Clawin Pulls Further Ahead",
-    "text": "Clawin leads Biswadeep by 11, up from 8 last week. The rivalry has swapped places 8 times this season, and Biswadeep led by 17 back in GW12.",
-    "next": "11 points is the gap Biswadeep must claw back."
+    "day": "2026-12-12",
+    "title": "Clawin Pulls Clear",
+    "text": "Clawin now leads Biswadeep by 11, up from 8 last week. The rivalry has swapped places 8 times this season, so no lead has been safe.",
+    "next": "Does Biswadeep have an answer, or does Clawin pull further clear?"
    }
   ],
   "rivalry:1312692-2671682": [
@@ -88954,19 +88958,19 @@
   "hot:18991": [
    {
     "gw": 14,
-    "day": "2026-12-08",
-    "title": "Arshad's Best Week Yet",
-    "text": "Arshad has been above the league average for 7 weeks in a row. Their 84 points in GW14 is the best of the run, up from 64 in GW12 and 61 in GW13.",
-    "next": "Can Arshad top 84 next week?"
+    "day": "2026-12-12",
+    "title": "Arshad's Hot Streak",
+    "text": "Arshad has now been above the league average for 7 weeks in a row. The 84 points in GW14 is their best of the run, up from 61 in GW13.",
+    "next": "Can Arshad repeat 84 points and stretch the streak further?"
    }
   ],
   "slump:249619": [
    {
     "gw": 14,
-    "day": "2026-12-08",
-    "title": "Mayuresh Starts Climbing",
-    "text": "Mayuresh has been below the league average for 7 weeks in a row. Their 51 in GW14 is the highest since 57 in GW10, and a small improvement on last week's 46.",
-    "next": ""
+    "day": "2026-12-12",
+    "title": "Mayuresh Still Struggling",
+    "text": "Mayuresh has now been below the league average for 7 weeks in a row. Their 51 points in GW14 is an improvement on 46 in GW13, but the run continues.",
+    "next": "8 weeks below average would make this slump even longer."
    }
   ]
  },
@@ -91440,7 +91444,7 @@
       "Hall": 2,
       "Isak": 2
      },
-     "rank": 27
+     "rank": 26
     }
    },
    "1273065": {
@@ -91616,7 +91620,7 @@
      "pts": {
       "Konsa": 3
      },
-     "rank": 25
+     "rank": 24
     }
    },
    "136653": {
@@ -91690,7 +91694,7 @@
       "Szoboszlai": 2,
       "Rayan": 2
      },
-     "rank": 24
+     "rank": 27
     }
    },
    "1305406": {
@@ -91727,7 +91731,7 @@
       "Trafford": 2,
       "Isak": 2
      },
-     "rank": 46
+     "rank": 45
     }
    },
    "1541394": {
@@ -92024,7 +92028,7 @@
       "Isak": 2,
       "Van Hecke": 2
      },
-     "rank": 50
+     "rank": 49
     }
    },
    "119217": {
@@ -92135,7 +92139,7 @@
       "Virgil": 1,
       "Vuskovic": 9
      },
-     "rank": 43
+     "rank": 46
     }
    },
    "3214478": {
@@ -92572,7 +92576,7 @@
       "Trafford": 2,
       "Hall": 2
      },
-     "rank": 48
+     "rank": 47
     }
    },
    "57776": {
@@ -92889,7 +92893,7 @@
       "Trafford": 2,
       "B.Fernandes": 16
      },
-     "rank": 51
+     "rank": 50
     }
    },
    "4314690": {
@@ -92963,7 +92967,7 @@
       "B.Fernandes": 16,
       "Trafford": 2
      },
-     "rank": 47
+     "rank": 50
     }
    },
    "1443362": {
@@ -93002,7 +93006,7 @@
       "Muniz": 4,
       "Kinsky": 3
      },
-     "rank": 75
+     "rank": 74
     }
    },
    "2932096": {
@@ -93178,7 +93182,7 @@
       "B.Fernandes": 16,
       "Rudoni": 8
      },
-     "rank": 48
+     "rank": 47
     }
    },
    "4811914": {
@@ -93243,7 +93247,7 @@
       "Ødegaard": 2,
       "Petrović": 1
      },
-     "rank": 77
+     "rank": 76
     }
    },
    "3298199": {
@@ -93282,7 +93286,7 @@
       "Okafor": 1,
       "Isak": 2
      },
-     "rank": 89
+     "rank": 91
     }
    },
    "4592187": {
@@ -93319,7 +93323,7 @@
       "Alysson": 6,
       "Dewsbury-Hall": 10
      },
-     "rank": 78
+     "rank": 77
     }
    },
    "907691": {
@@ -93458,7 +93462,7 @@
       "B.Fernandes": 16,
       "Rudoni": 8
      },
-     "rank": 72
+     "rank": 77
     }
    },
    "8603432": {
@@ -93532,7 +93536,7 @@
       "Trafford": 2,
       "Hall": 2
      },
-     "rank": 76
+     "rank": 75
     }
    },
    "1967440": {
@@ -93643,7 +93647,7 @@
       "Neto": 7,
       "Gvardiol": 1
      },
-     "rank": 91
+     "rank": 90
     }
    },
    "2680660": {
@@ -93671,7 +93675,7 @@
      "pts": {
       "Bogle": 2
      },
-     "rank": 90
+     "rank": 89
     }
    },
    "4372346": {
@@ -93884,7 +93888,7 @@
       "Justin": 1,
       "Hall": 2
      },
-     "rank": 100
+     "rank": 99
     }
    },
    "8779992": {
@@ -93921,7 +93925,7 @@
       "Alysson": 6,
       "Barry": 8
      },
-     "rank": 94
+     "rank": 95
     }
    },
    "4905114": {
@@ -93997,7 +94001,7 @@
       "Isak": 2,
       "O'Nien": 8
      },
-     "rank": 99
+     "rank": 98
     }
    },
    "699330": {
@@ -94184,7 +94188,7 @@
       "Vuskovic": 9,
       "Mbeumo": 2
      },
-     "rank": 98
+     "rank": 99
     }
    },
    "4439544": {
@@ -96858,8 +96862,8 @@
   "file": "share/card/league-b6fbf96462.jpg"
  },
  "share_cards": {
-  "week": "share/link/gw14-week-4b6016cb2e.jpg",
-  "gaffer": "share/link/gw14-gaffer-af1ba7b77e.jpg",
+  "week": "share/link/gw14-week-8e8f375302.jpg",
+  "gaffer": "share/link/gw14-gaffer-7fb25fe906.jpg",
   "race": "share/link/gw14-race-240dd8e18c.jpg",
   "race-pic": "share/link/gw14-race-pic-fb9c6dac56.png"
  }
