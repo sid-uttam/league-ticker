@@ -14525,7 +14525,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-12T14:15:12Z",
+ "updated": "2026-12-12T14:24:52Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14549,8 +14549,8 @@
    "3138956": "Scott, you're 17th on 723 after 39 points, with 15 bench points lost. Your Mbeumo armband flopped and returned only 4, so consider a stronger captain choice.",
    "8678175": "Ade, you're 19th on 695 after 37 points. Your Wirtz armband returned only 4, and Stewart is level with you on points."
   },
-  "key": "14:between",
-  "ts": "2026-12-12T12:44:14Z",
+  "key": "15:live",
+  "ts": "2026-12-12T14:24:52Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -16505,7 +16505,7 @@
     }
    },
    "15": {
-    "checked": 18,
+    "checked": 21,
     "failed": 9,
     "why": [
      "you:422906: true: 4th to 3rd isn't a real move (it was 3rd to 4th) || If Thomas and McGinn both haul, you could climb from 4th to 3rd. Thomas is yours alone.",
@@ -16629,9 +16629,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 2,
-      "in": 33844,
-      "out": 5008,
+      "n": 3,
+      "in": 51510,
+      "out": 6596,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16657,13 +16657,23 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "refresh:check|haiku": {
+      "n": 1,
+      "in": 16741,
+      "out": 687,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
-     "refresh": 2,
+     "refresh": 3,
      "desk": 1
     },
-    "checks": 2
+    "checks": 3
    }
   }
  },
@@ -18197,7 +18207,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-12T14:15:12Z",
+  "ts": "2026-12-12T14:24:52Z",
   "issues": [],
   "page": []
  },
