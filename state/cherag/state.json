@@ -79615,7 +79615,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T17:16:43Z",
+ "updated": "2026-12-12T17:27:09Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -81667,10 +81667,10 @@
   "plots": [
    {
     "id": "underdog:1312692",
-    "title": "Adrian Slips Back",
-    "status": "Twist",
-    "text": "Adrian has dropped from 6th to 9th this week, after climbing 87 places from a worst of 96th in GW1. The climb is still one of the season's biggest.",
-    "next": "If Adrian slips further, the top 10 is at stake.",
+    "title": "Adrian Climbs Back Up",
+    "status": "Heating up",
+    "text": "Adrian is up to 8th live in GW15, one place better than his finished-week 9th, with 8 players still to play. He has climbed from a worst of 96th in GW1 and sits inside the top 10 of 113.",
+    "next": "Can Adrian reach the top 6 again?",
     "low": [
      96,
      "GW1"
@@ -81679,9 +81679,9 @@
      1312692
     ],
     "kind": "underdog",
-    "episode": 3,
-    "gw": 14,
-    "ts": "2026-12-12T13:34:27Z",
+    "episode": 4,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:09Z",
     "question": "How high can Adrian go?",
     "line": [
      [
@@ -81713,18 +81713,54 @@
     "streak": null
    },
    {
+    "id": "title",
+    "title": "Utkarsh Seizes The Crown",
+    "status": "Twist",
+    "text": "Utkarsh moved 7 ahead of Rajat Arora live in GW15, ending Arora's run of 8 weeks at the top since GW7. The lead has changed hands 5 times this season, and Utkarsh is the first to lead in this run.",
+    "next": "7 points. That's the margin to overturn.",
+    "who": [
+     3949616,
+     5949580
+    ],
+    "kind": "title race",
+    "episode": 3,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:09Z",
+    "question": "Who can hold the crown?",
+    "line": [
+     [
+      "GW12",
+      "Rajat"
+     ],
+     [
+      "GW13",
+      "Rajat"
+     ],
+     [
+      "GW14",
+      "Rajat"
+     ],
+     [
+      "GW15",
+      "Utkarsh"
+     ]
+    ],
+    "since": 10,
+    "streak": null
+   },
+   {
     "id": "hot:18991",
-    "title": "Arshad's Hot Streak",
+    "title": "Arshad's Streak Under Threat",
     "status": "Heating up",
-    "text": "Arshad has now been above the league average for 7 weeks in a row. The 84 points in GW14 is their best of the run, up from 61 in GW13.",
-    "next": "Can Arshad repeat 84 points and stretch the streak further?",
+    "text": "Arshad's run of 7 weeks above the league average is under threat live, with 8 points to the league average's 11 and 8 players still to play. Their 84 in GW14 remains the best of the run.",
+    "next": "",
     "who": [
      18991
     ],
     "kind": "hot streak",
-    "episode": 1,
-    "gw": 14,
-    "ts": "2026-12-12T13:34:27Z",
+    "episode": 2,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:09Z",
     "question": "How long can Arshad stay hot?",
     "line": [
      [
@@ -81753,17 +81789,17 @@
    },
    {
     "id": "slump:249619",
-    "title": "Mayuresh Still Struggling",
+    "title": "Mayuresh Still Sinking",
     "status": "Building",
-    "text": "Mayuresh has now been below the league average for 7 weeks in a row. Their 51 points in GW14 is an improvement on 46 in GW13, but the run continues.",
-    "next": "8 weeks below average would make this slump even longer.",
+    "text": "Mayuresh has 1 point live against a league average of 11 so far, with 8 players still to play. Another week below average would make it 8 in a row, and 51 in GW14 did not break the run.",
+    "next": "Does Mayuresh finally break out?",
     "who": [
      249619
     ],
     "kind": "slump",
-    "episode": 1,
-    "gw": 14,
-    "ts": "2026-12-12T13:34:27Z",
+    "episode": 2,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:09Z",
     "question": "Can Mayuresh snap out of it?",
     "line": [
      [
@@ -81791,85 +81827,82 @@
     "streak": 7
    },
    {
-    "id": "rivalry:2671682-4722308",
-    "title": "Clawin Pulls Clear",
-    "status": "Building",
-    "text": "Clawin now leads Biswadeep by 11, up from 8 last week. The rivalry has swapped places 8 times this season, so no lead has been safe.",
-    "next": "Does Biswadeep have an answer, or does Clawin pull further clear?",
+    "id": "rivalry:3991082-4722308",
+    "title": "Sukrut Flips Back Ahead",
+    "status": "Twist",
+    "text": "Sukrut is 2 ahead of Biswadeep live in GW15, flipping the 3-point lead Biswadeep held after GW14. They have swapped places 9 times this season, and this is the latest switch.",
+    "next": "",
     "who": [
-     2671682,
+     3991082,
      4722308
     ],
     "kind": "rivalry",
-    "episode": 2,
-    "gw": 14,
-    "ts": "2026-12-12T13:34:27Z",
-    "question": "Clawin v Biswadeep: who blinks first?",
+    "episode": 1,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:09Z",
+    "question": "Sukrut v Biswadeep: who blinks first?",
     "line": [
      [
-      "GW11",
-      "Biswadeep +8"
-     ],
-     [
       "GW12",
-      "Biswadeep +17"
+      "Biswadeep +4"
      ],
      [
       "GW13",
-      "Clawin +8"
+      "Sukrut +20"
      ],
      [
       "GW14",
-      "Clawin +11"
+      "Biswadeep +3"
+     ],
+     [
+      "GW15",
+      "Sukrut +2"
      ]
     ],
-    "since": 13,
+    "since": 15,
     "streak": null
    },
    {
-    "id": "gold",
-    "title": "Sukrut Clings On",
+    "id": "chase:710718",
+    "title": "Nishit Closes In Fast",
     "status": "Heating up",
-    "text": "Sukrut holds the last top-prize place, level on points with Adrian, who is first out. Prathap and Biswadeep moved in this week while Akshat dropped out.",
-    "next": "Sukrut has spent 5 of the last 5 weeks in the zone.",
+    "text": "Nishit is 1 point behind Yash Bhatia live in GW15, down from 11 after GW14 and 39 in GW12. The gap has shrunk in every week shown since GW12.",
+    "next": "1 point. That's all.",
     "who": [
-     3991082,
-     1312692,
-     1325491,
-     1273065,
-     4722308
+     710718,
+     13978
     ],
-    "kind": "zone line",
-    "episode": 5,
-    "gw": 14,
-    "ts": "2026-12-12T13:34:27Z",
-    "question": "Who holds the last big-prize place?",
+    "kind": "chaser",
+    "episode": 1,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:09Z",
+    "question": "Can Nishit catch Yash Bhatia?",
     "line": [
      [
-      "GW11",
-      "Sukrut +31"
-     ],
-     [
       "GW12",
-      "Sukrut +14"
+      "Yash +39"
      ],
      [
       "GW13",
-      "Sukrut +6"
+      "Yash +26"
      ],
      [
       "GW14",
-      "level"
+      "Yash +11"
+     ],
+     [
+      "GW15",
+      "Yash +1"
      ]
     ],
-    "since": 10,
+    "since": 15,
     "streak": null
    }
   ],
-  "plots_ts": "",
-  "plots_key": "14:between",
+  "plots_ts": "2026-12-12T17:27:09Z",
+  "plots_key": "15:live",
   "plots_v": 11,
-  "plots_sig": "57975ece33ed",
+  "plots_sig": "2ce526d742f9",
   "gaffer_draft": {
    "gw": 14,
    "v": 4,
@@ -89261,19 +89294,19 @@
    ]
   },
   "plots_scores": {
-   "ts": "2026-12-12T13:34:27Z",
-   "gw": 14,
+   "ts": "2026-12-12T17:27:09Z",
+   "gw": 15,
    "top": [
-    [
-     "title",
-     "title race",
-     119,
-     true
-    ],
     [
      "underdog:1312692",
      "underdog",
      112.2,
+     true
+    ],
+    [
+     "title",
+     "title race",
+     100,
      true
     ],
     [
@@ -89289,20 +89322,20 @@
      true
     ],
     [
-     "rivalry:2671682-4722308",
+     "rivalry:3991082-4722308",
      "rivalry",
-     88,
+     85,
+     true
+    ],
+    [
+     "chase:710718",
+     "chaser",
+     80,
      true
     ],
     [
      "gold",
      "zone line",
-     85,
-     true
-    ],
-    [
-     "chase:1312692",
-     "chaser",
      73,
      false
     ],
@@ -89632,13 +89665,34 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "plots|haiku": {
+      "n": 1,
+      "in": 3436,
+      "out": 3936,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
+     },
+     "plots:check|haiku": {
+      "n": 1,
+      "in": 2866,
+      "out": 809,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
      "refresh": 8,
-     "desk": 8
+     "desk": 8,
+     "plots": 1
     },
-    "checks": 12
+    "checks": 13
    }
   }
  },
@@ -89657,7 +89711,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-12T17:16:43Z",
+  "ts": "2026-12-12T17:27:09Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -89682,6 +89736,13 @@
     "title": "Arora's Lead Narrows",
     "text": "Rajat Arora leads Utkarsh 877 to 855, a gap of 22 that shrank from 29 last gameweek. He has topped the table for 7 weeks, and the lead has changed hands 4 times.",
     "next": "Can Utkarsh keep shrinking the gap?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Utkarsh Seizes The Crown",
+    "text": "Utkarsh moved 7 ahead of Rajat Arora live in GW15, ending Arora's run of 8 weeks at the top since GW7. The lead has changed hands 5 times this season, and Utkarsh is the first to lead in this run.",
+    "next": "7 points. That's the margin to overturn."
    }
   ],
   "underdog:4722308": [
@@ -89937,6 +89998,13 @@
     "title": "Adrian Slips Back",
     "text": "Adrian has dropped from 6th to 9th this week, after climbing 87 places from a worst of 96th in GW1. The climb is still one of the season's biggest.",
     "next": "If Adrian slips further, the top 10 is at stake."
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Adrian Climbs Back Up",
+    "text": "Adrian is up to 8th live in GW15, one place better than his finished-week 9th, with 8 players still to play. He has climbed from a worst of 96th in GW1 and sits inside the top 10 of 113.",
+    "next": "Can Adrian reach the top 6 again?"
    }
   ],
   "rivalry:1967440-5660348": [
@@ -90007,6 +90075,13 @@
     "title": "Arshad's Hot Streak",
     "text": "Arshad has now been above the league average for 7 weeks in a row. The 84 points in GW14 is their best of the run, up from 61 in GW13.",
     "next": "Can Arshad repeat 84 points and stretch the streak further?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Arshad's Streak Under Threat",
+    "text": "Arshad's run of 7 weeks above the league average is under threat live, with 8 points to the league average's 11 and 8 players still to play. Their 84 in GW14 remains the best of the run.",
+    "next": ""
    }
   ],
   "slump:249619": [
@@ -90016,6 +90091,31 @@
     "title": "Mayuresh Still Struggling",
     "text": "Mayuresh has now been below the league average for 7 weeks in a row. Their 51 points in GW14 is an improvement on 46 in GW13, but the run continues.",
     "next": "8 weeks below average would make this slump even longer."
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Mayuresh Still Sinking",
+    "text": "Mayuresh has 1 point live against a league average of 11 so far, with 8 players still to play. Another week below average would make it 8 in a row, and 51 in GW14 did not break the run.",
+    "next": "Does Mayuresh finally break out?"
+   }
+  ],
+  "rivalry:3991082-4722308": [
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Sukrut Flips Back Ahead",
+    "text": "Sukrut is 2 ahead of Biswadeep live in GW15, flipping the 3-point lead Biswadeep held after GW14. They have swapped places 9 times this season, and this is the latest switch.",
+    "next": ""
+   }
+  ],
+  "chase:710718": [
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Nishit Closes In Fast",
+    "text": "Nishit is 1 point behind Yash Bhatia live in GW15, down from 11 after GW14 and 39 in GW12. The gap has shrunk in every week shown since GW12.",
+    "next": "1 point. That's all."
    }
   ]
  },

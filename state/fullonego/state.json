@@ -15634,7 +15634,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-12T17:16:48Z",
+ "updated": "2026-12-12T17:27:35Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -15694,7 +15694,7 @@
    "6519111": "You're level on 784 with Atharva Singh after a 62, climbing from 14th. Palmer's armband returned 10, so consider your captain choice for next week."
   },
   "key": "15:live",
-  "ts": "2026-12-12T16:59:34Z",
+  "ts": "2026-12-12T17:27:35Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -15743,17 +15743,17 @@
   "plots": [
    {
     "id": "hot:6543415",
-    "title": "11 Weeks Above Average",
-    "status": "Building",
-    "text": "Aditya Dalal's run above the league average now stands at 11 weeks, after 55 points in GW14. The 37 low of GW11 is still the bumpiest point of the streak.",
-    "next": "Will the 37 of GW11 stay the worst score of the run?",
+    "title": "Streak Faces Its Test",
+    "status": "Heating up",
+    "text": "Aditya Dalal's 11-week run above the league average is under live pressure: 5 points so far in GW15 against a league average of 10. If the final scores don't lift them, the streak could end.",
+    "next": "9 players still to play could settle it.",
     "who": [
      6543415
     ],
     "kind": "hot streak",
-    "episode": 4,
-    "gw": 14,
-    "ts": "2026-12-08T09:10:19Z",
+    "episode": 5,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:35Z",
     "question": "How long can Aditya Dalal stay hot?",
     "line": [
      [
@@ -15782,24 +15782,20 @@
    },
    {
     "id": "title",
-    "title": "Sukrut's Lead Narrows",
-    "status": "Heating up",
-    "text": "Sukrut's lead has shrunk from 23 to 11 points, 895 to Aditya Dalal's 884. Sukrut has been top for 6 weeks, but the lead has changed hands 5 times this season.",
-    "next": "Can Aditya Dalal turn an 11-point gap into a lead?",
+    "title": "Sukrut's Lead Grows Again",
+    "status": "Twist",
+    "text": "Sukrut's lead grew from 11 to 15 points, 904 to Aditya Dalal's 889, after shrinking last week. Sukrut has been top for 7 weeks, and the lead has changed hands 5 times this season.",
+    "next": "Could the lead change hands a 6th time?",
     "who": [
      3991082,
      6543415
     ],
     "kind": "title race",
-    "episode": 1,
-    "gw": 14,
-    "ts": "2026-12-08T09:10:19Z",
+    "episode": 2,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:35Z",
     "question": "Can anyone stop Sukrut?",
     "line": [
-     [
-      "GW11",
-      "Sukrut"
-     ],
      [
       "GW12",
       "Sukrut"
@@ -15811,6 +15807,10 @@
      [
       "GW14",
       "Sukrut"
+     ],
+     [
+      "GW15",
+      "Sukrut"
      ]
     ],
     "since": 14,
@@ -15818,11 +15818,10 @@
    },
    {
     "id": "underdog:3504829",
-    "title": "Holding 4th Place",
+    "title": "Aryamann Stalls in 4th",
     "status": "Building",
-    "text": "Aryamann sits 4th of 24 in GW14, unchanged from GW12 and GW13, after climbing 16 places from 20th in GW2. The climb has paused in the middle of the table.",
-    "next": "Will Aryamann break into the top 3?",
-    "kept": true,
+    "text": "Aryamann is 4th of 24 live, up 16 places from 20th in GW2, with no places gained so far this week. That is a third straight finished week in 4th, after climbing from 7th to 4th since GW10.",
+    "next": "Can Aryamann climb past the top 3?",
     "low": [
      20,
      "GW2"
@@ -15831,9 +15830,9 @@
      3504829
     ],
     "kind": "underdog",
-    "episode": 4,
-    "gw": 14,
-    "ts": "2026-12-08T09:10:19Z",
+    "episode": 5,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:35Z",
     "question": "How high can Aryamann go?",
     "line": [
      [
@@ -15866,53 +15865,35 @@
    },
    {
     "id": "award:bench:2784861",
-    "title": "Bench Disaster Strikes Again",
+    "title": "Another Bench Disaster Threat",
     "status": "Building",
-    "text": "6 Bench Disaster wins this season. A 7th would turn a habit into a pattern nobody can ignore.",
+    "text": "Atharva Kshirsagar has 6 Bench Disaster wins this season, and the count has stayed at 6 since GW13. A 7th win would turn a habit into a pattern nobody can ignore.",
     "next": "",
     "who": [
      2784861
     ],
     "kind": "repeat shame",
-    "episode": 2,
-    "gw": 14,
-    "ts": "2026-12-08T09:10:19Z",
+    "episode": 3,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:35Z",
     "question": "Can Atharva Kshirsagar shake off the Bench Disaster habit?",
     "line": [],
     "since": 13,
     "streak": null
    },
    {
-    "id": "bench:4979869",
-    "title": "Points Lost on the Bench",
-    "status": "Building",
-    "text": "Sudev has left 192 points on the bench this season, nearly double the league average of 106. Every week the wrong 11 starts, that gap could grow.",
-    "next": "Can Sudev cut that bench total closer to 106?",
-    "who": [
-     4979869
-    ],
-    "kind": "bench curse",
-    "episode": 1,
-    "gw": 14,
-    "ts": "2026-12-08T09:10:19Z",
-    "question": "Will Sudev ever pick the right 11?",
-    "line": [],
-    "since": 14,
-    "streak": null
-   },
-   {
     "id": "slump:9004622",
-    "title": "Sahil Gore's 6-Week Slide",
+    "title": "Sahil Gore's Slide Continues",
     "status": "Building",
-    "text": "Sahil Gore has been below the league average for 6 weeks in a row, with 34 points in GW14. His best score of the slump was 49 in GW10, so a bounce back is possible.",
-    "next": "Can a score above 49 finally break the run?",
+    "text": "Sahil Gore is in a 6-week slump below the league average, with 8 points so far in GW15 against an average of 10. The 34 points of GW14 sit well short of the 49 best score of the slump in GW10.",
+    "next": "Will the slump reach a 7th week?",
     "who": [
      9004622
     ],
     "kind": "slump",
-    "episode": 1,
-    "gw": 14,
-    "ts": "2026-12-08T09:10:19Z",
+    "episode": 2,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:35Z",
     "question": "Can Sahil Gore snap out of it?",
     "line": [
      [
@@ -15938,12 +15919,30 @@
     ],
     "since": 14,
     "streak": 6
+   },
+   {
+    "id": "bench:4979869",
+    "title": "Sudev's Bench Problem",
+    "status": "Building",
+    "text": "Sudev has left 192 points on the bench this season, nearly double the league average of 106. The question is whether the starting 11 finally gets picked right before the season ends.",
+    "next": "Can the next 11 be the right one?",
+    "who": [
+     4979869
+    ],
+    "kind": "bench curse",
+    "episode": 2,
+    "gw": 15,
+    "ts": "2026-12-12T17:27:35Z",
+    "question": "Will Sudev ever pick the right 11?",
+    "line": [],
+    "since": 14,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-08T09:10:19Z",
-  "plots_key": "14:between",
+  "plots_ts": "2026-12-12T17:27:35Z",
+  "plots_key": "15:live",
   "plots_v": 11,
-  "plots_sig": "c958852a3fb2",
+  "plots_sig": "b22823947291",
   "gaffer_draft": {
    "gw": 14,
    "v": 4,
@@ -17816,8 +17815,8 @@
    "14:t:c958852a3fb2": 1
   },
   "plots_scores": {
-   "ts": "2026-12-08T09:10:19Z",
-   "gw": 14,
+   "ts": "2026-12-12T17:27:35Z",
+   "gw": 15,
    "top": [
     [
      "hot:6543415",
@@ -17844,21 +17843,21 @@
      true
     ],
     [
+     "slump:9004622",
+     "slump",
+     82,
+     true
+    ],
+    [
      "bench:4979869",
      "bench curse",
      81.2,
      true
     ],
     [
-     "slump:9004622",
-     "slump",
-     74,
-     true
-    ],
-    [
      "rivalry:224457-1310155",
      "rivalry",
-     65,
+     75,
      false
     ],
     [
@@ -17868,21 +17867,21 @@
      false
     ],
     [
+     "hits:3234443",
+     "hits bill",
+     56.0,
+     false
+    ],
+    [
      "gold",
      "zone line",
-     57,
+     53,
      false
     ],
     [
      "tinpot",
      "zone line",
      53,
-     false
-    ],
-    [
-     "hits:3234443",
-     "hits bill",
-     52.0,
      false
     ],
     [
@@ -17931,7 +17930,7 @@
     }
    },
    "15": {
-    "checked": 136,
+    "checked": 139,
     "failed": 9,
     "why": [
      "you:1310155: true: 7th to 5th isn't a real move (it was 7th to 7th) || If Gibbs-White and B.Fernandes both haul, you could climb from 7th to 5th.",
@@ -18055,9 +18054,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 3,
-      "in": 52889,
-      "out": 5497,
+      "n": 4,
+      "in": 70516,
+      "out": 6295,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18065,9 +18064,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 3,
-      "in": 50195,
-      "out": 2220,
+      "n": 4,
+      "in": 66950,
+      "out": 2833,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18113,13 +18112,34 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "plots|haiku": {
+      "n": 1,
+      "in": 3663,
+      "out": 2601,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
+     },
+     "plots:check|haiku": {
+      "n": 1,
+      "in": 3092,
+      "out": 497,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
-     "refresh": 3,
-     "desk": 7
+     "refresh": 4,
+     "desk": 7,
+     "plots": 1
     },
-    "checks": 7
+    "checks": 8
    }
   },
   "_replaced_ts": "2026-12-12T16:47:45Z"
@@ -18153,6 +18173,13 @@
     "title": "11 Weeks Above Average",
     "text": "Aditya Dalal's run above the league average now stands at 11 weeks, after 55 points in GW14. The 37 low of GW11 is still the bumpiest point of the streak.",
     "next": "Will the 37 of GW11 stay the worst score of the run?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Streak Faces Its Test",
+    "text": "Aditya Dalal's 11-week run above the league average is under live pressure: 5 points so far in GW15 against a league average of 10. If the final scores don't lift them, the streak could end.",
+    "next": "9 players still to play could settle it."
    }
   ],
   "bench:2784861": [
@@ -18206,6 +18233,13 @@
     "title": "Holding 4th Place",
     "text": "Aryamann sits 4th of 24 in GW14, unchanged from GW12 and GW13, after climbing 16 places from 20th in GW2. The climb has paused in the middle of the table.",
     "next": "Will Aryamann break into the top 3?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Aryamann Stalls in 4th",
+    "text": "Aryamann is 4th of 24 live, up 16 places from 20th in GW2, with no places gained so far this week. That is a third straight finished week in 4th, after climbing from 7th to 4th since GW10.",
+    "next": "Can Aryamann climb past the top 3?"
    }
   ],
   "chase:3234443": [
@@ -18224,6 +18258,13 @@
     "title": "Sukrut's Lead Narrows",
     "text": "Sukrut's lead has shrunk from 23 to 11 points, 895 to Aditya Dalal's 884. Sukrut has been top for 6 weeks, but the lead has changed hands 5 times this season.",
     "next": "Can Aditya Dalal turn an 11-point gap into a lead?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Sukrut's Lead Grows Again",
+    "text": "Sukrut's lead grew from 11 to 15 points, 904 to Aditya Dalal's 889, after shrinking last week. Sukrut has been top for 7 weeks, and the lead has changed hands 5 times this season.",
+    "next": "Could the lead change hands a 6th time?"
    }
   ],
   "gold": [
@@ -18317,6 +18358,13 @@
     "title": "Bench Disaster Strikes Again",
     "text": "6 Bench Disaster wins this season. A 7th would turn a habit into a pattern nobody can ignore.",
     "next": ""
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Another Bench Disaster Threat",
+    "text": "Atharva Kshirsagar has 6 Bench Disaster wins this season, and the count has stayed at 6 since GW13. A 7th win would turn a habit into a pattern nobody can ignore.",
+    "next": ""
    }
   ],
   "bench:4979869": [
@@ -18326,6 +18374,13 @@
     "title": "Points Lost on the Bench",
     "text": "Sudev has left 192 points on the bench this season, nearly double the league average of 106. Every week the wrong 11 starts, that gap could grow.",
     "next": "Can Sudev cut that bench total closer to 106?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Sudev's Bench Problem",
+    "text": "Sudev has left 192 points on the bench this season, nearly double the league average of 106. The question is whether the starting 11 finally gets picked right before the season ends.",
+    "next": "Can the next 11 be the right one?"
    }
   ],
   "slump:9004622": [
@@ -18335,6 +18390,13 @@
     "title": "Sahil Gore's 6-Week Slide",
     "text": "Sahil Gore has been below the league average for 6 weeks in a row, with 34 points in GW14. His best score of the slump was 49 in GW10, so a bounce back is possible.",
     "next": "Can a score above 49 finally break the run?"
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-12",
+    "title": "Sahil Gore's Slide Continues",
+    "text": "Sahil Gore is in a 6-week slump below the league average, with 8 points so far in GW15 against an average of 10. The 34 points of GW14 sit well short of the 49 best score of the slump in GW10.",
+    "next": "Will the slump reach a 7th week?"
    }
   ]
  },
@@ -19896,7 +19958,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-12T17:16:48Z",
+  "ts": "2026-12-12T17:27:35Z",
   "issues": [],
   "page": []
  },
