@@ -79635,7 +79635,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T20:56:44Z",
+ "updated": "2026-12-12T21:06:44Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -89742,7 +89742,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-12T20:56:44Z",
+  "ts": "2026-12-12T21:06:44Z",
   "issues": [],
   "page": []
  },
@@ -90322,7 +90322,7 @@
    "222": "a|100|",
    "28": "a|100|",
    "539": "a|None|",
-   "170": "d|75|Thigh injury - 75% chance of playing",
+   "170": "d|50|Hamstring injury - 50% chance of playing",
    "467": "a|None|",
    "579": "a|None|",
    "465": "a|100|",
@@ -90382,7 +90382,7 @@
    "643": "2026-12-10T19:00:04Z",
    "200": "2026-12-11T14:37:37Z",
    "87": "2026-12-12T14:35:13Z",
-   "170": "2026-12-12T18:06:44Z"
+   "170": "2026-12-12T21:06:44Z"
   },
   "price": {
    "1": 6.2,
@@ -92081,6 +92081,14 @@
     "el": 166,
     "kind": "surge",
     "net": -25028
+   },
+   {
+    "ts": "2026-12-12T21:06:44Z",
+    "el": 170,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Hamstring injury - 50% chance of playing"
    }
   ]
  },
