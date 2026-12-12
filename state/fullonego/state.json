@@ -15514,7 +15514,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-12T09:13:38Z",
+ "updated": "2026-12-12T09:43:14Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -18161,9 +18161,9 @@
      "plots": 3,
      "refresh": 15,
      "gaffer-draft": 1,
-     "gaffer-backfill": 255
+     "gaffer-backfill": 256
     },
-    "checks": 256
+    "checks": 257
    }
   }
  },
@@ -18781,7 +18781,8 @@
    "445": "13:up",
    "627": "14:down",
    "183": "14:up",
-   "271": "14:up"
+   "271": "14:up",
+   "159": "14:up"
   },
   "log": [
    {
@@ -19925,11 +19926,17 @@
     "el": 330,
     "kind": "surge",
     "net": -25212
+   },
+   {
+    "ts": "2026-12-12T09:43:14Z",
+    "el": 159,
+    "kind": "surge",
+    "net": 25001
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-12T09:13:38Z",
+  "ts": "2026-12-12T09:43:14Z",
   "issues": [],
   "page": []
  },
