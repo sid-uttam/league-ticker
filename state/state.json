@@ -44,21 +44,6 @@
    "gw": 15
   },
   {
-   "key": "z15:3323262:gold",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Sid breaks into the Gold spots",
-   "body": "Up to 2nd. Cherag drops out to make room.",
-   "stat": "2nd (live)",
-   "score": 70,
-   "who": [
-    3219276,
-    3323262
-   ],
-   "ts": "2026-12-12T15:24:35Z",
-   "gw": 15
-  },
-  {
    "key": "l15:shuffle:2026-12-12T15",
    "kind": "live",
    "tag": "Table",
@@ -222,7 +207,7 @@
    "key": "d15:chip-clash:freehit",
    "kind": "deadline",
    "tag": "Chips",
-   "head": "Free Hit showdown: Maanav and Edd",
+   "head": "Free Hit showdown: Edd and Maanav",
    "body": "2 managers pressed the same button this week.",
    "stat": "2 × Free Hit",
    "score": 65,
@@ -2878,7 +2863,7 @@
     0,
     0,
     0,
-    28,
+    42,
     0,
     0,
     0
@@ -3109,7 +3094,7 @@
     -2,
     0,
     0,
-    28,
+    42,
     0,
     1,
     0
@@ -3120,7 +3105,7 @@
     0,
     0,
     0,
-    28,
+    42,
     0,
     0,
     0
@@ -3131,7 +3116,7 @@
     0,
     0,
     0,
-    28,
+    42,
     0,
     0,
     0
@@ -3241,7 +3226,7 @@
     1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3307,7 +3292,7 @@
     1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3318,7 +3303,7 @@
     1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3329,7 +3314,7 @@
     1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3384,7 +3369,7 @@
     1,
     0,
     0,
-    32,
+    43,
     0,
     0,
     0
@@ -3406,7 +3391,7 @@
     1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3428,7 +3413,7 @@
     4,
     0,
     0,
-    32,
+    43,
     0,
     0,
     0
@@ -3461,7 +3446,7 @@
     1,
     0,
     0,
-    32,
+    43,
     0,
     0,
     0
@@ -3469,10 +3454,10 @@
    "362": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3491,10 +3476,10 @@
    "366": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3527,7 +3512,7 @@
     1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3557,10 +3542,10 @@
    "379": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3612,10 +3597,10 @@
    "385": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    33,
+    42,
     0,
     0,
     0
@@ -3846,7 +3831,7 @@
     2,
     0,
     0,
-    28,
+    42,
     0,
     0,
     0
@@ -3868,7 +3853,7 @@
     1,
     0,
     0,
-    28,
+    42,
     0,
     0,
     0
@@ -4022,7 +4007,7 @@
     0,
     0,
     0,
-    32,
+    43,
     0,
     0,
     0
@@ -4033,24 +4018,24 @@
    "_bench": {}
   },
   "ranks": {
-   "1541394": 2,
    "1092588": 1,
+   "1541394": 2,
    "7471754": 3,
    "3219276": 4,
-   "3323262": 4,
+   "3323262": 5,
    "573491": 6,
    "4125292": 7,
    "3506595": 8,
-   "4841175": 9,
    "1378937": 9,
    "5489583": 9,
+   "4841175": 11,
    "7273369": 12,
    "4922092": 13,
    "6619523": 14,
-   "6341709": 16,
+   "6341709": 15,
    "962024": 15,
    "1457736": 17,
-   "363548": 17,
+   "363548": 18,
    "5873092": 19,
    "5028423": 20,
    "75187": 21,
@@ -4064,17 +4049,17 @@
    "5706920": 29
   },
   "zones": {
-   "1541394": "gold",
    "1092588": "gold",
+   "1541394": "gold",
    "7471754": "gold",
    "3219276": "gold",
-   "3323262": "gold",
+   "3323262": "silver",
    "573491": "silver",
    "4125292": "silver",
    "3506595": "silver",
-   "4841175": null,
    "1378937": null,
    "5489583": null,
+   "4841175": null,
    "7273369": null,
    "4922092": null,
    "6619523": null,
@@ -4095,7 +4080,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-12T15:34:35Z",
+ "updated": "2026-12-12T15:44:36Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7784,6 +7769,113 @@
   },
   "desks": [
    {
+    "headline": "Ayodele and Nanik battle for top spot as Haaland looms",
+    "text": "Ayodele leads the top spot as Nanik closes in, and Haaland, captain for both, is still to play when MCI v CHE kicks off. **Ayodele still has 5 players only they own to come, including Gabriel and Mbeumo**, while Nanik's **Konsa, Rogers and Groß** are the counter-punches.",
+    "you": {
+     "3506595": "Suzuki is still to play, and nobody else here starts him, a rare chance to gain.",
+     "1378937": "Your Free Hit is in a showdown with Maanav's, and Jair Cunha is still to come for you alone.",
+     "5489583": "Level with Edd, Konsa, Van Hecke and Tavernier are the players still to come that only you own.",
+     "4841175": "Wirtz is your captain, scoring 1 so far, which means 2 points on your armband.",
+     "7273369": "Maanav is just above you, and Kinsky, O'Nien and Rudoni are still to come for you alone.",
+     "4922092": "You have passed Tomisin today, and Kudus is still to play for you alone.",
+     "1457736": "Ahmad is just below you, and Manzambi is still to come for you alone.",
+     "363548": "You have dropped back today after climbing, with Tavernier and Belloumi still to come.",
+     "5873092": "Ahmad is just above you, and Pedro Porro is still to come for you alone.",
+     "5028423": "Justin is above you, with Tavernier and Alysson still to come.",
+     "75187": "Raushan is just behind you, and Alysson and Vuskovic are still to come.",
+     "3359227": "Dominic is just above you, and Pau and Palmer are still to come for you alone.",
+     "3591460": "Ayari is still to play, and only you have him, a chance to gain.",
+     "1092588": "Nanik is right on your heels, and Gomez is still to come, with nobody else here starting him.",
+     "1541394": "You have overtaken Tonna today, with 7 players still to come for you.",
+     "4125292": "Your differential captain Cunha is still to play, and only 1 other manager shares him.",
+     "1474501": "Saurabh is just behind you, and McBurnie is still to come for you alone.",
+     "3375627": "O.Dango's assist is yours alone, and Kayode is still to come for you alone.",
+     "383423": "Bogle is on the pitch and 2 of you benched him, which could sting if he hauls.",
+     "3219276": "You have passed Sid today. Tavernier is still to come, and only you own him.",
+     "3323262": "Isak has scored 1, so your armband has earned 2 points so far. Cherag is still ahead of you.",
+     "573491": "Your 4-point hit is the story so far. Haaland, still to play, could change that.",
+     "6619523": "Tomisin is behind you today, and Giles is the one player still to come who only you start.",
+     "962024": "You dipped briefly today before climbing back. Hall and Mbeumo are still to come for you.",
+     "6341709": "Ravi and Lavesh have both passed you today. Ajayi and Rice are still to come, and nobody else here starts them."
+    },
+    "ts": "2026-12-12T15:44:36Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:i:0-2|146:n:0-0|147:i:0-3|148:i:0-0|149:n:0-0|150:n:0-0",
+    "ranks": {
+     "1092588": 1,
+     "1541394": 2,
+     "7471754": 3,
+     "3219276": 4,
+     "3323262": 5,
+     "573491": 6,
+     "4125292": 7,
+     "3506595": 8,
+     "1378937": 9,
+     "5489583": 9,
+     "4841175": 11,
+     "7273369": 12,
+     "4922092": 13,
+     "6619523": 14,
+     "6341709": 15,
+     "962024": 15,
+     "1457736": 17,
+     "363548": 18,
+     "5873092": 19,
+     "5028423": 20,
+     "75187": 21,
+     "3359227": 22,
+     "1474501": 23,
+     "3552160": 24,
+     "3375627": 25,
+     "383423": 26,
+     "3591460": 27,
+     "8316989": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 875,
+     "1541394": 873,
+     "7471754": 872,
+     "3219276": 871,
+     "3323262": 870,
+     "573491": 860,
+     "4125292": 851,
+     "3506595": 834,
+     "1378937": 820,
+     "5489583": 820,
+     "4841175": 818,
+     "7273369": 817,
+     "4922092": 805,
+     "6619523": 804,
+     "6341709": 803,
+     "962024": 803,
+     "1457736": 798,
+     "363548": 797,
+     "5873092": 795,
+     "5028423": 783,
+     "75187": 776,
+     "3359227": 773,
+     "1474501": 759,
+     "3552160": 758,
+     "3375627": 757,
+     "383423": 746,
+     "3591460": 688,
+     "8316989": 681,
+     "5706920": 621
+    },
+    "ga": {
+     "95": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-12T17:30:00Z",
+     "match": "MCI v CHE"
+    }
+   },
+   {
     "headline": "O.Dango sets one up, and only IB owns him",
     "text": "**O.Dango** has set one up in FUL v BRE, and only IB owns him, so the assist and his **4 points** are IB's alone. Ayodele and Nanik are still locked in a fight at the top, with **Haaland** still to play for both. Everyone else can only watch.",
     "you": {
@@ -8128,7 +8220,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-12T15:14:36Z",
+  "desk_last_ok": "2026-12-12T15:44:36Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -10534,7 +10626,7 @@
     }
    },
    "15": {
-    "checked": 93,
+    "checked": 103,
     "failed": 21,
     "why": [
      "you:7471754: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If B.Fernandes and Tavernier both haul, you could climb from 2nd to 1st. B.Fernandes is your captain.",
@@ -10709,9 +10801,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 2,
-      "in": 23551,
-      "out": 9237,
+      "n": 3,
+      "in": 31727,
+      "out": 12215,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10719,9 +10811,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 2,
-      "in": 20907,
-      "out": 6163,
+      "n": 3,
+      "in": 27339,
+      "out": 7680,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10731,9 +10823,9 @@
     },
     "runs": {
      "refresh": 6,
-     "desk": 3
+     "desk": 4
     },
-    "checks": 6
+    "checks": 7
    }
   }
  },
@@ -10742,31 +10834,31 @@
   "name": "Shoaru's Revenge",
   "managers": [
    {
-    "entry": 1541394,
-    "player_name": "Nanik Samtani",
-    "entry_name": "Red Devils",
-    "rank": 1,
-    "last_rank": 3,
-    "total": 876,
-    "event_total": 7
-   },
-   {
     "entry": 1092588,
     "player_name": "Ayodele Moses",
     "entry_name": "Ay",
-    "rank": 2,
+    "rank": 1,
     "last_rank": 1,
     "total": 875,
     "event_total": 2
    },
    {
+    "entry": 1541394,
+    "player_name": "Nanik Samtani",
+    "entry_name": "Red Devils",
+    "rank": 2,
+    "last_rank": 3,
+    "total": 873,
+    "event_total": 4
+   },
+   {
     "entry": 7471754,
     "player_name": "Tonna Egbuchunam",
     "entry_name": "Tonnatus",
-    "rank": 2,
+    "rank": 3,
     "last_rank": 2,
-    "total": 875,
-    "event_total": 3
+    "total": 872,
+    "event_total": 0
    },
    {
     "entry": 3219276,
@@ -10774,8 +10866,8 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 4,
     "last_rank": 4,
-    "total": 874,
-    "event_total": 7
+    "total": 871,
+    "event_total": 4
    },
    {
     "entry": 3323262,
@@ -10801,8 +10893,8 @@
     "entry_name": "Shawshank Relegation",
     "rank": 7,
     "last_rank": 7,
-    "total": 854,
-    "event_total": 6
+    "total": 851,
+    "event_total": 3
    },
    {
     "entry": 3506595,
@@ -10810,23 +10902,14 @@
     "entry_name": "Jacquet Potato",
     "rank": 8,
     "last_rank": 8,
-    "total": 837,
-    "event_total": 7
-   },
-   {
-    "entry": 4841175,
-    "player_name": "Maanav Sagar",
-    "entry_name": "Brewmore",
-    "rank": 9,
-    "last_rank": 11,
-    "total": 821,
-    "event_total": 7
+    "total": 834,
+    "event_total": 4
    },
    {
     "entry": 1378937,
     "player_name": "Edd Moore",
     "entry_name": "Wirtz My Jacquet",
-    "rank": 10,
+    "rank": 9,
     "last_rank": 10,
     "total": 820,
     "event_total": 2
@@ -10835,10 +10918,19 @@
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
-    "rank": 10,
+    "rank": 9,
     "last_rank": 9,
     "total": 820,
     "event_total": 2
+   },
+   {
+    "entry": 4841175,
+    "player_name": "Maanav Sagar",
+    "entry_name": "Brewmore",
+    "rank": 11,
+    "last_rank": 11,
+    "total": 818,
+    "event_total": 4
    },
    {
     "entry": 7273369,
@@ -19990,8 +20082,8 @@
     "branch": "both",
     "status": {
      "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "label": "Playing · 1",
+     "pts": 1
     }
    },
    {
@@ -20083,8 +20175,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Jacquet"
      },
      {
@@ -20276,8 +20368,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Jacquet"
      }
     ]
@@ -20735,8 +20827,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Wirtz"
      },
      {
@@ -20813,8 +20905,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Wirtz"
      },
      {
@@ -20878,8 +20970,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Wirtz"
      }
     ]
@@ -20948,22 +21040,20 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-12T15:34:35Z",
-  "issues": [
-   "desk written from older totals (24 managers changed since)"
-  ],
+  "ts": "2026-12-12T15:44:36Z",
+  "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Ayodele nor Tonna has these ·  1 pts       Jac...",
    "wording (1 points): ...Neither Sid nor Bhavik has these ·  1 pts       Wir...",
-   "wording (1 points): ...Neither Omar nor Ravi has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Bhavik nor Edd has these ·  1 pts       Jac...",
+   "wording (1 points): ...Neither Omar nor Will has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Maanav nor Ravi has these ·  1 pts       Bar...",
    "wording (1 points): ...Neither Will nor Lavesh has these ·  1 pts       Isa...",
    "wording (1 points): ...Neither Ravi nor Simon has these ·  1 pts       Wir...",
-   "wording (1 points): ...Neither Simon nor Ahmad has these ·  1 pts       Cal...",
-   "wording (1 points): ...either Naishadh nor Isaiah has these ·  1 pts       Szo...",
-   "wording (1 points): ...Neither Dominic nor Dinesh has these ·  1 pts       Isa...",
-   "wording (1 points): ...Neither Dinesh nor IB has these ·  1 pts       Isa...",
-   "wording (1 points): ...haul swings the table.    Barnes NEWC   1 pts so far..."
+   "wording (1 points): ...either Naishadh nor Justin has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Dominic nor Dinesh has these ·  1 pts       Bar...",
+   "wording (1 points): ...either Raushan nor Saurabh has these ·  1 pts       Wir..."
   ]
  },
  "pwatch": {
