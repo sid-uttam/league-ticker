@@ -14787,7 +14787,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-12T04:41:34Z",
+ "updated": "2026-12-12T05:11:35Z",
  "ai": {
   "briefings": {
    "3506595": "You dropped to 13th on 830 after 34 points and 21 bench points. Inesh is 12 behind, so the next week matters.",
@@ -17999,9 +17999,9 @@
      "plots": 4,
      "refresh": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 245
+     "gaffer-backfill": 246
     },
-    "checks": 247
+    "checks": 248
    }
   },
   "plots_recheck": "14:n:24e188604492"
@@ -19976,7 +19976,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-12T04:41:34Z",
+  "ts": "2026-12-12T05:11:35Z",
   "issues": [],
   "page": [
    "storyline \"Can anyone stop Matt?\": \"Matt's lead has grown from 17 to 32 this gameweek, with 922 to Deepak's 890 after the shrinking run \" has a week score of 32; Deepak / Matt scored 35, 50",
@@ -20289,7 +20289,7 @@
    "579": "11:up",
    "237": "11:down",
    "332": "13:up",
-   "86": "11:up",
+   "86": "14:up",
    "362": "12:up",
    "13": "11:down",
    "57": "13:up",
@@ -21260,6 +21260,12 @@
     "kind": "price",
     "change": -0.1,
     "price": 7.6
+   },
+   {
+    "ts": "2026-12-12T05:11:35Z",
+    "el": 86,
+    "kind": "surge",
+    "net": 25025
    }
   ]
  },
