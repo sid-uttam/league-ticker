@@ -14787,7 +14787,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-12T12:16:10Z",
+ "updated": "2026-12-12T12:45:13Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -18005,9 +18005,9 @@
      "plots": 4,
      "refresh": 11,
      "gaffer-draft": 1,
-     "gaffer-backfill": 262
+     "gaffer-backfill": 263
     },
-    "checks": 264
+    "checks": 265
    }
   },
   "plots_recheck": "14:n:24e188604492"
@@ -19982,7 +19982,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-12T12:16:10Z",
+  "ts": "2026-12-12T12:45:13Z",
   "issues": [],
   "page": [
    "storyline \"Can anyone stop Matt?\": \"Matt's lead has grown from 17 to 32 this gameweek, with 922 to Deepak's 890 after the shrinking run \" has a week score of 32; Deepak / Matt scored 35, 50",
@@ -20273,7 +20273,7 @@
    "305": "11:down",
    "469": "10:down",
    "316": "10:down",
-   "512": "13:down",
+   "512": "14:up",
    "497": "13:down",
    "496": "13:down",
    "480": "14:up",
@@ -21278,6 +21278,12 @@
     "el": 330,
     "kind": "surge",
     "net": -25212
+   },
+   {
+    "ts": "2026-12-12T12:45:13Z",
+    "el": 512,
+    "kind": "surge",
+    "net": 25124
    }
   ]
  },
