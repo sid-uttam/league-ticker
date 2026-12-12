@@ -14007,8 +14007,8 @@
     "entry_name": "Easter Disaster",
     "rank": 10,
     "last_rank": 14,
-    "total": 902,
-    "event_total": 18
+    "total": 903,
+    "event_total": 19
    },
    {
     "entry": 4722308,
@@ -14025,8 +14025,8 @@
     "entry_name": "Bombay Reds",
     "rank": 12,
     "last_rank": 15,
-    "total": 900,
-    "event_total": 19
+    "total": 901,
+    "event_total": 20
    },
    {
     "entry": 1325491,
@@ -14155,22 +14155,22 @@
     "event_total": 11
    },
    {
-    "entry": 2557772,
-    "player_name": "Quseem Chaudhary",
-    "entry_name": "QCH 11",
-    "rank": 27,
-    "last_rank": 30,
-    "total": 874,
-    "event_total": 15
-   },
-   {
     "entry": 263779,
     "player_name": "Aleston Fernandes",
     "entry_name": "Notsela Boys",
-    "rank": 28,
+    "rank": 27,
     "last_rank": 23,
     "total": 874,
     "event_total": 10
+   },
+   {
+    "entry": 2557772,
+    "player_name": "Quseem Chaudhary",
+    "entry_name": "QCH 11",
+    "rank": 28,
+    "last_rank": 30,
+    "total": 873,
+    "event_total": 14
    },
    {
     "entry": 248721,
@@ -14457,14 +14457,14 @@
     "entry_name": "arnav3ggmu",
     "rank": 60,
     "last_rank": 76,
-    "total": 835,
-    "event_total": 23
+    "total": 836,
+    "event_total": 24
    },
    {
     "entry": 4314690,
     "player_name": "Manu P",
     "entry_name": "Kotoshi Gambare",
-    "rank": 60,
+    "rank": 61,
     "last_rank": 60,
     "total": 835,
     "event_total": 8
@@ -14502,8 +14502,8 @@
     "entry_name": "Brian Boobey",
     "rank": 65,
     "last_rank": 82,
-    "total": 830,
-    "event_total": 27
+    "total": 831,
+    "event_total": 28
    },
    {
     "entry": 26707,
@@ -14803,6 +14803,15 @@
     "event_total": 10
    },
    {
+    "entry": 1183002,
+    "player_name": "Varun Singh",
+    "entry_name": "Tony Singh ke 11",
+    "rank": 99,
+    "last_rank": 103,
+    "total": 766,
+    "event_total": 16
+   },
+   {
     "entry": 4905114,
     "player_name": "Anuj Joglekar",
     "entry_name": "Summer Tzolstis",
@@ -14815,19 +14824,10 @@
     "entry": 699330,
     "player_name": "Pratik Bhatewara",
     "entry_name": "Batinho XI",
-    "rank": 100,
+    "rank": 101,
     "last_rank": 104,
     "total": 766,
     "event_total": 17
-   },
-   {
-    "entry": 1183002,
-    "player_name": "Varun Singh",
-    "entry_name": "Tony Singh ke 11",
-    "rank": 101,
-    "last_rank": 103,
-    "total": 765,
-    "event_total": 15
    },
    {
     "entry": 3942185,
@@ -74268,6 +74268,72 @@
  },
  "stories": [
   {
+   "key": "d15:capflop:453",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Barnes blanks. 13 armbands wasted",
+   "body": "13 of you captained him and got 6. The 100 who went elsewhere just gained ground.",
+   "stat": "13 captained him",
+   "score": 85,
+   "who": [
+    48343,
+    174952,
+    698784,
+    699330,
+    2569620,
+    2985014,
+    3350036,
+    3949616,
+    3991082,
+    4134138,
+    4527650,
+    6034028,
+    6830291
+   ],
+   "ts": "2026-12-12T16:58:01Z",
+   "gw": 15,
+   "img": "share/live/gw15-p453-4b146453b9.png"
+  },
+  {
+   "key": "d15:capflop:366",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Wirtz blanks. 6 armbands wasted",
+   "body": "6 of you captained him and got 6. The 107 who went elsewhere just gained ground.",
+   "stat": "6 captained him",
+   "score": 70,
+   "who": [
+    57776,
+    1325491,
+    4372346,
+    4439544,
+    4905114,
+    6543092
+   ],
+   "ts": "2026-12-12T16:58:01Z",
+   "gw": 15,
+   "img": "share/live/gw15-p366-3a481e1579.png"
+  },
+  {
+   "key": "d15:dnp:356",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Virgil didn't play. Autosubs incoming for 6 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "6 started him",
+   "score": 40,
+   "who": [
+    119259,
+    531033,
+    1662734,
+    1967440,
+    4439544,
+    6571548
+   ],
+   "ts": "2026-12-12T16:58:01Z",
+   "gw": 15
+  },
+  {
    "key": "l15:lead:3949616:938",
    "kind": "live",
    "tag": "Live",
@@ -77045,52 +77111,6 @@
    ],
    "ts": "2026-12-05T14:25:29Z",
    "gw": 14
-  },
-  {
-   "key": "d14:regret:170:1:0",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Abu benched Emegha. Emegha scores",
-   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
-   "stat": "Benched by 1 manager",
-   "score": 66,
-   "who": [
-    3298199
-   ],
-   "ts": "2026-12-05T14:14:26Z",
-   "gw": 14
-  },
-  {
-   "key": "l14:shuffle:2026-12-05T14",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Hardik drops 3 places to 55th",
-   "body": "Down: Hardik 55th, Sahej 26th, Sikander 43rd.",
-   "stat": "3 on the move",
-   "score": 30,
-   "who": [
-    48343,
-    107315,
-    1662734
-   ],
-   "ts": "2026-12-05T14:14:26Z",
-   "gw": 14
-  },
-  {
-   "key": "l14:red:627",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Red card: Barcola sent off",
-   "body": "Costly for Akash, Yash Gawai and Rohan.",
-   "stat": "Sent off",
-   "score": 45,
-   "who": [
-    11673,
-    2868149,
-    6598615
-   ],
-   "ts": "2026-12-05T13:55:17Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -77674,7 +77694,10 @@
   "l15:shuffle:2026-12-12T16",
   "l15:lead:3949616:938",
   "d15:onpitch:94",
-  "l15:climb:480904:858"
+  "l15:climb:480904:858",
+  "d15:capflop:453",
+  "d15:capflop:366",
+  "d15:dnp:356"
  ],
  "done": [
   "deadline:10",
@@ -78039,7 +78062,7 @@
     8,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78124,7 +78147,7 @@
    "86": [
     1,
     0,
-    11,
+    10,
     1,
     0,
     75,
@@ -78149,7 +78172,7 @@
     6,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78171,7 +78194,7 @@
     6,
     1,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -78182,7 +78205,7 @@
     0,
     0,
     0,
-    24,
+    29,
     0,
     0,
     0
@@ -78226,7 +78249,7 @@
     2,
     1,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -78380,7 +78403,7 @@
     3,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -78633,7 +78656,7 @@
     1,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -78655,7 +78678,7 @@
     1,
     0,
     0,
-    8,
+    13,
     0,
     0,
     0
@@ -78710,7 +78733,7 @@
     2,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -78831,7 +78854,7 @@
     1,
     0,
     0,
-    89,
+    90,
     0,
     0,
     0
@@ -78875,7 +78898,7 @@
     6,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78886,7 +78909,7 @@
     6,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78897,7 +78920,7 @@
     8,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78919,7 +78942,7 @@
     2,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78930,7 +78953,7 @@
     6,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78952,7 +78975,7 @@
     8,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78963,7 +78986,7 @@
     3,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -78974,7 +78997,7 @@
     3,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -79004,10 +79027,10 @@
    "385": [
     0,
     0,
-    10,
+    11,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -79161,7 +79184,7 @@
     6,
     1,
     0,
-    89,
+    90,
     0,
     0,
     0
@@ -79172,7 +79195,7 @@
     9,
     1,
     0,
-    89,
+    90,
     0,
     0,
     0
@@ -79205,7 +79228,7 @@
     1,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0
@@ -79399,7 +79422,7 @@
    "1312692": 8,
    "3991082": 9,
    "393940": 10,
-   "4722308": 10,
+   "4722308": 11,
    "1902223": 12,
    "1325491": 13,
    "2985014": 13,
@@ -79415,9 +79438,9 @@
    "5685525": 24,
    "32831": 25,
    "2429776": 26,
-   "2557772": 27,
    "263779": 27,
-   "248721": 29,
+   "2557772": 28,
+   "248721": 28,
    "4558790": 30,
    "3479732": 31,
    "573491": 32,
@@ -79448,8 +79471,8 @@
    "4683090": 57,
    "48343": 58,
    "2119331": 59,
-   "2723973": 60,
-   "4314690": 60,
+   "2723973": 59,
+   "4314690": 61,
    "10821": 62,
    "119259": 63,
    "249619": 63,
@@ -79487,9 +79510,9 @@
    "8779992": 96,
    "3350036": 97,
    "1497357": 98,
+   "1183002": 99,
    "4905114": 99,
    "699330": 99,
-   "1183002": 101,
    "3942185": 102,
    "1474501": 103,
    "3794959": 104,
@@ -79530,8 +79553,8 @@
    "5685525": "silver",
    "32831": "silver",
    "2429776": "silver",
-   "2557772": "silver",
    "263779": "silver",
+   "2557772": "silver",
    "248721": "silver",
    "4558790": "silver",
    "3479732": null,
@@ -79602,9 +79625,9 @@
    "8779992": null,
    "3350036": null,
    "1497357": null,
+   "1183002": null,
    "4905114": null,
    "699330": null,
-   "1183002": null,
    "3942185": null,
    "1474501": null,
    "3794959": null,
@@ -79619,7 +79642,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T16:47:40Z",
+ "updated": "2026-12-12T16:58:01Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -79648,7 +79671,7 @@
    "1902223": "You are 15th on 881 after a 62, with B.Fernandes on the armband for 32. Your Free Hit is still available, so think about how to use it."
   },
   "key": "15:live",
-  "ts": "2026-12-12T16:27:01Z",
+  "ts": "2026-12-12T16:58:01Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -79725,6 +79748,363 @@
    "14:t:57975ece33ed": 1
   },
   "desks": [
+   {
+    "headline": "Barnes blanks: 13 armbands wasted, Utkarsh holds top spot",
+    "text": "**Barnes blanks** with 3 points, so the **13 armbands** who captained him got only 6 each, while Utkarsh still holds top spot on that armband. Haaland is still to play for Rajat Arora, with Mbeumo, Konsa and De Cuyper still to come for them alone.",
+    "you": {
+     "3949616": "**Rajat Arora and Arshad are behind you today.** Barnes's armband has already given you 6 points.",
+     "5949580": "**Utkarsh has passed you today.** Mbeumo, Konsa and De Cuyper are still to come for you alone.",
+     "18991": "**Utkarsh has passed you today.** Haaland is still to play, with 8 players still to come for you.",
+     "2671682": "**You have passed Sahil today.** Verbruggen, Rogers and N.Jackson are still to come for you alone.",
+     "780469": "**Clawin has passed you today.** Utkarsh is the manager still in your sights.",
+     "1273065": "You were briefly higher today, but you have slipped a place since. Haaland is still to play for you.",
+     "305234": "**Prathap is just above you.** Jacquet and Vuskovic are the players you need to haul.",
+     "1312692": "**You have passed Biswadeep today.** De Cuyper and Gibbs-White are the players only you still have to play.",
+     "3991082": "**You have passed Biswadeep today.** Barnes's armband has already given you 6 points.",
+     "393940": "You have passed Biswadeep, Akshat and Aryan Khamankar today. Barry and Vuskovic are still to come for you.",
+     "4722308": "**Your -4 hit has paid for itself.** Adrian and Sukrut have passed you today.",
+     "1902223": "**You have passed Akshat, Aryan Khamankar and Yash Bhatia today.** 9 players are still to come for you.",
+     "1325491": "**Anurag and Karan Singh have passed you today.** Wirtz's armband has already given you 6 points.",
+     "2985014": "**You have passed Aryan Khamankar, Zishan and Yash Bhatia today.** Barnes's armband has given you 6 points.",
+     "136653": "**Anurag, Karan Singh and Akshat have passed you today.** B.Fernandes is still to play as your captain.",
+     "3404613": "**You passed Yash Bhatia today.** Saeel has passed you, and Isidor is your only differential still to play.",
+     "1541394": "**You have passed Yash Bhatia, Nishit and Kunaal today.** Jacquet and Muharemović are still to come.",
+     "13978": "**Anurag, Karan Singh and Saeel have passed you today.** Your Free Hit is live with 10 players still to come.",
+     "710718": "**Saeel and Nanik have passed you today.** 8 players are still to come for your chase back.",
+     "3219276": "**You have passed Kunaal, Mudit and Sidharth today.** Szoboszlai and Jacquet are still to come.",
+     "3323262": "**You have passed Kunaal, Mudit and Sidharth today.** Isak's armband has already given you 4 points.",
+     "119217": "**Nanik, Cherag and Sid have passed you today.** Your Free Hit is live, with B.Fernandes as your captain.",
+     "3234577": "**You have passed Mudit, Sidharth and Kshiteesh today.** O.Dango set up a goal after you sold him this week.",
+     "5685525": "**Cherag and Sid have passed you today.** You still passed Sidharth and Aleston earlier.",
+     "32831": "**You have passed Raj today.** Nanik, Cherag and Sid have passed you since. Vuskovic is the player you need to haul.",
+     "2429776": "**You have passed Aleston and Raj today.** Cherag and Sid have passed you since.",
+     "263779": "**You have passed Raj today.** Your -4 hit is the cost you still have to recover.",
+     "2557772": "**You have passed Nihal today.** Lewis-Potter's goal is yours alone. You are the only manager who started him.",
+     "248721": "**Nanik, Cherag and Sid have passed you today.** Egan is your only differential still to play.",
+     "4558790": "**You have passed Sahilk, Nihal and Shahaan today.** Your squad still has 7 players to come.",
+     "3479732": "Sahilk, you passed Nihal today, but Rahul passed you, and Haaland is still to play on your armband.",
+     "573491": "Your -4 hit is weighing on you with Quseem, Rahul and Sahilk all passing you today, and 8 players still to come.",
+     "13951": "You have passed Abhimanyu and Bhavin today, and Haaland is still to play on your armband.",
+     "257074": "Rahul passed you today, but J.Timber is one of your differentials still to play.",
+     "3654448": "Sagar passed you today, and your Wildcard has been doing the work.",
+     "42960": "Rahul and Sagar have passed you today, and Haaland is still to play on your armband.",
+     "6543092": "Schade is on the pitch and 3 of you benched him, while your Wirtz armband has already given 6 points.",
+     "57776": "You have passed Nehal, Sahej and Kabeerr today, and Wirtz is already playing on your armband.",
+     "480904": "Adwait passed you today, and Haaland is still to play on your armband.",
+     "107315": "You passed Sandeepan today, but Adwait passed you, with 8 players still to come.",
+     "3239284": "You passed Sandeepan today, but Adwait passed you, and Isak is already playing on your armband.",
+     "1305406": "You have passed Hitesh today, and Haaland is still to play on your armband.",
+     "3560542": "Adwait, Sahej and Kabeerr have all passed you today, with Haaland still to play.",
+     "6034028": "Adwait passed you today, and Barnes is already playing on your armband.",
+     "44532": "You have passed Sikander and Hitesh today, and B.Fernandes is still to play on your armband.",
+     "1662734": "You passed Hitesh today, but Ketan passed you, with 7 players still to come.",
+     "6830291": "You have passed Hitesh, Soham and Jackey today, and Barnes is already playing on your armband.",
+     "3214478": "Sikander and Tanmay passed you today, but 9 players are still to come for you.",
+     "2554077": "Karan P Nanda passed you today, and Haaland is still to play on your armband.",
+     "3566356": "Karan P Nanda and Soham passed you today, and Haaland is still to play on your armband.",
+     "383029": "You have passed Manav and Stephen today, and Haaland is still to play on your armband.",
+     "698784": "You have passed Manav and Stephen today, and Barnes is already playing on your armband.",
+     "10615": "You have passed Stephen, Mayuresh and Rahil today, with 7 players still to come.",
+     "1425044": "Karan P Nanda, Vishva and Zorawar passed you today, with B.Fernandes still to play.",
+     "3389995": "Karan P Nanda, Vishva and Zorawar passed you today, and your players still to come decide the next move.",
+     "3086063": "You have passed Mayuresh and Rahil today, with Haaland still to play.",
+     "4683090": "You have passed Manu, Ram and Mayuresh today, with Haaland still to play.",
+     "48343": "You have passed Ajay, Manu and Ram today, and Barnes is already playing on your armband.",
+     "2119331": "Hardik passed you today, while you passed Manu, Ram and Mayuresh.",
+     "2723973": "Schade is on the pitch and 3 of you benched him, while you have 7 players still to come.",
+     "4314690": "Manu, your captain Haaland is still to play, and 8 players are still to come for you as MCI v CHE kicks off.",
+     "10821": "Ram, your Free Hit is live with Cunha as captain, and Dubravka is the one differential still to come for you.",
+     "249619": "Mayuresh, a 4-point hit has weighed on your gameweek, but Haaland is still to play and 8 players are still to come.",
+     "119259": "Rahil, Maanas, S.M. and SHARAN have passed you today, and Haaland is still to play with 9 players to come.",
+     "2424472": "Apoorvo, your Triple Captain on Haaland is still to play at MCI v CHE, so it's all or nothing for you.",
+     "26707": "Krishnaji, Schade is on the pitch, a sting for the 3 of you who benched him, and Haaland is still to play for you.",
+     "4592187": "Udit, O.Dango set up a goal for a player 3 of you bought this week, and Isak is your captain on 4 points.",
+     "2868149": "Akash, you passed Vidur today, but Hardik and Ajay passed you.",
+     "5640988": "Sundar, you passed Vidur today, but Arnav and Apoorvo passed you.",
+     "5660348": "Vidur, Hardik has passed you today, but with 10 players still to come, a fightback is possible.",
+     "675013": "Amar, your Bench Boost is in play and you have 1 differential still to come out of 12.",
+     "11673": "Yash Gawai, Solanke is your only differential still to play, out of 9 players.",
+     "4151180": "Kashish, Arnav, Apoorvo and Udit have passed you today, with Silva and Barry your next names to watch.",
+     "4134138": "Rishab, you passed Swapnil today, and Barnes is your captain on 3 points, 6 with the armband.",
+     "1443362": "Suraj, you passed Adit and Swapnil today, with 8 players still to come to build on it.",
+     "2569620": "Adit, your Free Hit could answer Udit passing you today, with Barnes as captain.",
+     "686561": "Pranav, O.Dango set up a goal, and Madjo is your one differential still to play.",
+     "1967440": "Swapnil, a 4-point hit has pushed your gameweek to -1, a painful start with B.Fernandes still to play.",
+     "438967": "Avin, Apoorvo, Udit and Yash Gawai have passed you today, so your 10 players still to come are key.",
+     "2037953": "Umang, you have passed Kunal today, and Haaland is your captain with 8 players still to come.",
+     "1854010": "Shahan, Apoorvo and Pranav have passed you today, and your 8 players still to come are your chance to respond.",
+     "2932096": "Kunal, Apoorvo and Umang have passed you today, and 10 players are still to come.",
+     "4616626": "Sanket Khandekar, you have passed Aditya, Aniket and Sajeet today, and Caicedo is your one differential still to come.",
+     "907691": "Aditya, Kunal is 2 above you and Haaland is your captain with 8 players to come.",
+     "4811914": "Aniket, you passed Sajeet today, but Sanket Khandekar passed you, with 8 players to come.",
+     "4632544": "Sajeet, B.Fernandes is still to play on your armband, and you have 9 players to come.",
+     "4372346": "Shantanu, Wirtz is your captain on 3 points, 6 with the armband, and you have passed M, Rajat Bhalla and Mohit today.",
+     "1737924": "Rajat Bhalla, your Bench Boost is in play, and Mukiele is your only differential still to come out of 12.",
+     "2680660": "Pau is one of your few players still to come that nobody else starts, and your Free Hit squad still has 8 to play.",
+     "3298199": "Gibbs-White is still to play on your armband, and Mykolenko is the one player still to come that nobody else in the league starts.",
+     "2922453": "Your -4 hit has been paid back already, with Haaland still to play on your armband for a big finish.",
+     "174952": "Barnes is already on 6 with your armband, and Vivek is breathing down your neck from just behind.",
+     "8779992": "Haaland is still to play on your Free Hit squad, and Cunha and Ndiaye are the only players nobody else starts.",
+     "3350036": "Barnes is already on 6 with your armband, and Sanket Nahata and Dinesh are both behind you today.",
+     "1497357": "You have passed Sanket Nahata and Dinesh today, and Haaland is still to play on your armband.",
+     "4905114": "O.Dango's assist has set up a goal for you, and Maddison is the one player still to come that nobody else starts.",
+     "3942185": "Groß is still to play on your armband, and Monty, Avinash and Anuj have all passed you today.",
+     "1474501": "Monty and Anuj have passed you today, and O'Nien is the only player still to come that nobody else starts.",
+     "3794959": "Pratik and Varun have passed you today, and Haaland is still to play on your armband.",
+     "4527650": "Barnes is already on 6 with your armband, and you have passed Sourabh today.",
+     "358907": "Haaland is still to play as your captain, and you are level with Krishna in a close fight.",
+     "4800825": "Krishna has passed you today, and Haaland is still to play on your armband.",
+     "4439544": "Wirtz is already on 6 with your armband, but Aritra is well behind you."
+    },
+    "ts": "2026-12-12T16:58:01Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:i:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:n:0-0|150:n:0-0",
+    "ranks": {
+     "3949616": 1,
+     "5949580": 2,
+     "18991": 3,
+     "2671682": 4,
+     "780469": 5,
+     "1273065": 6,
+     "305234": 7,
+     "1312692": 8,
+     "3991082": 9,
+     "393940": 10,
+     "4722308": 11,
+     "1902223": 12,
+     "1325491": 13,
+     "2985014": 13,
+     "3404613": 15,
+     "136653": 15,
+     "1541394": 17,
+     "13978": 18,
+     "710718": 19,
+     "3323262": 20,
+     "3219276": 20,
+     "119217": 22,
+     "3234577": 23,
+     "5685525": 24,
+     "32831": 25,
+     "2429776": 26,
+     "263779": 27,
+     "2557772": 28,
+     "248721": 28,
+     "4558790": 30,
+     "3479732": 31,
+     "573491": 32,
+     "13951": 33,
+     "257074": 33,
+     "3654448": 35,
+     "42960": 35,
+     "6543092": 37,
+     "57776": 38,
+     "480904": 39,
+     "107315": 39,
+     "3239284": 41,
+     "1305406": 42,
+     "3560542": 43,
+     "6034028": 44,
+     "44532": 45,
+     "1662734": 46,
+     "6830291": 47,
+     "2554077": 48,
+     "3214478": 48,
+     "3566356": 50,
+     "383029": 51,
+     "698784": 51,
+     "10615": 53,
+     "1425044": 53,
+     "3389995": 55,
+     "3086063": 56,
+     "4683090": 57,
+     "48343": 58,
+     "2119331": 59,
+     "2723973": 59,
+     "4314690": 61,
+     "10821": 62,
+     "119259": 63,
+     "249619": 63,
+     "2424472": 65,
+     "26707": 66,
+     "4540238": 66,
+     "4592187": 68,
+     "2868149": 69,
+     "5640988": 69,
+     "5660348": 71,
+     "675013": 72,
+     "11673": 72,
+     "4151180": 74,
+     "4134138": 74,
+     "1443362": 76,
+     "2569620": 77,
+     "686561": 78,
+     "1967440": 78,
+     "2037953": 80,
+     "438967": 80,
+     "1854010": 82,
+     "2932096": 83,
+     "4616626": 83,
+     "907691": 85,
+     "4811914": 86,
+     "4372346": 87,
+     "4632544": 87,
+     "8603432": 89,
+     "1737924": 90,
+     "2680660": 91,
+     "3298199": 92,
+     "2922453": 93,
+     "174952": 94,
+     "5734029": 95,
+     "8779992": 96,
+     "3350036": 97,
+     "1497357": 98,
+     "1183002": 99,
+     "4905114": 99,
+     "699330": 99,
+     "3942185": 102,
+     "1474501": 103,
+     "3794959": 104,
+     "7613031": 105,
+     "6571548": 106,
+     "358907": 107,
+     "4527650": 107,
+     "4800825": 109,
+     "4439544": 110,
+     "531033": 111,
+     "9531391": 112,
+     "6598615": 113
+    },
+    "totals": {
+     "3949616": 942,
+     "5949580": 935,
+     "18991": 929,
+     "2671682": 922,
+     "780469": 919,
+     "1273065": 917,
+     "305234": 916,
+     "1312692": 908,
+     "3991082": 904,
+     "393940": 903,
+     "4722308": 902,
+     "1902223": 901,
+     "1325491": 899,
+     "2985014": 899,
+     "3404613": 898,
+     "136653": 898,
+     "1541394": 891,
+     "13978": 889,
+     "710718": 888,
+     "3323262": 883,
+     "3219276": 883,
+     "119217": 881,
+     "3234577": 880,
+     "5685525": 879,
+     "32831": 877,
+     "2429776": 876,
+     "263779": 874,
+     "2557772": 873,
+     "248721": 873,
+     "4558790": 868,
+     "3479732": 867,
+     "573491": 865,
+     "13951": 864,
+     "257074": 864,
+     "3654448": 863,
+     "42960": 863,
+     "6543092": 862,
+     "57776": 860,
+     "480904": 859,
+     "107315": 859,
+     "3239284": 858,
+     "1305406": 857,
+     "3560542": 856,
+     "6034028": 855,
+     "44532": 854,
+     "1662734": 852,
+     "6830291": 851,
+     "2554077": 850,
+     "3214478": 850,
+     "3566356": 849,
+     "383029": 848,
+     "698784": 848,
+     "10615": 845,
+     "1425044": 845,
+     "3389995": 844,
+     "3086063": 843,
+     "4683090": 841,
+     "48343": 839,
+     "2119331": 836,
+     "2723973": 836,
+     "4314690": 835,
+     "10821": 834,
+     "119259": 833,
+     "249619": 833,
+     "2424472": 831,
+     "26707": 829,
+     "4540238": 829,
+     "4592187": 828,
+     "2868149": 827,
+     "5640988": 827,
+     "5660348": 826,
+     "675013": 825,
+     "11673": 825,
+     "4151180": 822,
+     "4134138": 822,
+     "1443362": 821,
+     "2569620": 820,
+     "686561": 814,
+     "1967440": 814,
+     "2037953": 813,
+     "438967": 813,
+     "1854010": 812,
+     "2932096": 808,
+     "4616626": 808,
+     "907691": 806,
+     "4811914": 805,
+     "4372346": 804,
+     "4632544": 804,
+     "8603432": 803,
+     "1737924": 801,
+     "2680660": 798,
+     "3298199": 797,
+     "2922453": 796,
+     "174952": 778,
+     "5734029": 777,
+     "8779992": 772,
+     "3350036": 770,
+     "1497357": 769,
+     "1183002": 766,
+     "4905114": 766,
+     "699330": 766,
+     "3942185": 764,
+     "1474501": 762,
+     "3794959": 760,
+     "7613031": 748,
+     "6571548": 739,
+     "358907": 737,
+     "4527650": 737,
+     "4800825": 736,
+     "4439544": 727,
+     "531033": 691,
+     "9531391": 683,
+     "6598615": 676
+    },
+    "ga": {
+     "86": [
+      1,
+      0
+     ],
+     "95": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-12T17:30:00Z",
+     "match": "MCI v CHE"
+    }
+   },
    {
     "headline": "Utkarsh takes top spot as Barnes's armband fires",
     "text": "**Utkarsh** has taken top spot as Barnes's armband has already given them **6 points**, while Rajat Arora's Haaland is still to play. Gibbs-White and Tavernier are still to come for Utkarsh, with Mbeumo, Konsa and De Cuyper still to come for Rajat Arora.",
@@ -81089,347 +81469,6 @@
      "ko": "2026-12-12T17:30:00Z",
      "match": "MCI v CHE"
     }
-   },
-   {
-    "headline": "GW15: what could happen",
-    "text": "Every team is locked in. These are the results that could shake up the table this week.",
-    "you": {
-     "5949580": "If Mbeumo and Konsa both haul, you could stay top.",
-     "18991": "If B.Fernandes and Szoboszlai both haul, you could climb from 2nd to 1st.",
-     "780469": "If Rudoni and Tzolakis both haul, you could climb from 3rd to 2nd.",
-     "3949616": "If Hall and Muharemović both haul, you could climb from 3rd to 1st.",
-     "2671682": "If B.Fernandes and Jacquet both haul, you could climb from 5th to 4th.",
-     "305234": "If Jacquet and Vuskovic both haul, you could climb from 7th to 6th.",
-     "4722308": "If Kinsky and Manzambi both haul, you could climb from 10th to 8th.",
-     "3991082": "If Kinsky and Barry both haul, you could climb from 8th to 7th.",
-     "136653": "If B.Fernandes and Alysson both haul, you could climb from 11th to 8th.",
-     "1325491": "If Gabriel and Rogers both haul, you could climb from 12th to 8th.",
-     "13978": "If B.Fernandes and Mateta both haul, you could climb from 13th to 8th.",
-     "393940": "If Barry and Vuskovic both haul, you could climb from 14th to 9th.",
-     "3404613": "If B.Fernandes and Isidor both haul, you could climb from 16th to 12th.",
-     "710718": "If Kinsky and Muharemović both haul, you could climb from 17th to 14th.",
-     "119217": "If B.Fernandes and Rudoni both haul, you could climb from 18th to 11th.",
-     "2985014": "If Barry and Hall both haul, you could climb from 18th to 14th.",
-     "248721": "If Silva and Dewsbury-Hall both haul, you could climb from 20th to 17th.",
-     "32831": "If B.Fernandes and Vuskovic both haul, you could climb from 21st to 17th.",
-     "1541394": "If Jacquet and Muharemović both haul, you could climb from 22nd to 19th.",
-     "263779": "If Evanilson and Muharemović both haul, you could climb from 26th to 19th.",
-     "3219276": "If Szoboszlai and Jacquet both haul, you could climb from 23rd to 18th.",
-     "2429776": "If Thiaw and Manzambi both haul, you could climb from 24th to 18th.",
-     "5685525": "If Ajer and Jacquet both haul, you could climb from 24th to 20th.",
-     "3323262": "If Hall hauls, you could climb from 26th to 23rd.",
-     "3234577": "If Rudoni and Ajer both haul, you could climb from 28th to 20th.",
-     "573491": "If Vuskovic and Rogers both haul, you could climb from 30th to 25th.",
-     "2557772": "If Lewis-Potter and Dewsbury-Hall both haul, you could climb from 29th to 27th.",
-     "3479732": "If Szoboszlai and Jacquet both haul, you could climb from 31st to 29th.",
-     "257074": "If B.Fernandes and Szoboszlai both haul, you could climb from 32nd to 27th.",
-     "42960": "If Rudoni and Ajer both haul, you could climb from 33rd to 27th.",
-     "3654448": "If Szoboszlai and Vuskovic both haul, you could climb from 34th to 26th.",
-     "4558790": "If Muharemović hauls, you could climb from 34th to 28th.",
-     "6543092": "If Silva hauls, you could climb from 36th to 27th.",
-     "13951": "If Jacquet and Rogers both haul, you could climb from 36th to 28th.",
-     "3560542": "If Dewsbury-Hall hauls, you could climb from 39th to 29th.",
-     "107315": "If Belloumi and Jacquet both haul, you could climb from 40th to 36th.",
-     "3239284": "If Gabriel hauls, you could climb from 40th to 36th.",
-     "6034028": "If B.Fernandes and Dewsbury-Hall both haul, you could climb from 40th to 27th.",
-     "57776": "If Dewsbury-Hall and Kinsky both haul, you could climb from 43rd to 38th.",
-     "3214478": "If Barry and Gabriel both haul, you could climb from 43rd to 34th.",
-     "1662734": "If Kinsky and Vuskovic both haul, you could climb from 43rd to 28th.",
-     "1305406": "If Rudoni and Hall both haul, you could climb from 46th to 37th.",
-     "1425044": "If B.Fernandes and Kinsky both haul, you could climb from 47th to 40th.",
-     "44532": "If B.Fernandes and Rudoni both haul, you could climb from 48th to 33rd.",
-     "2554077": "If Jacquet and Vuskovic both haul, you could climb from 50th to 49th.",
-     "3389995": "If B.Fernandes and Ajer both haul, you could climb from 51st to 33rd.",
-     "6830291": "If Hume and Belloumi both haul, you could climb from 52nd to 35th.",
-     "698784": "If Silva and Muharemović both haul, you could climb from 53rd to 46th.",
-     "249619": "If Ajer and B.Fernandes both haul, you could climb from 57th to 51st.",
-     "119259": "If Manzambi and Virgil both haul, you could climb from 55th to 46th.",
-     "10615": "If Jacquet and Vuskovic both haul, you could climb from 56th to 46th.",
-     "10821": "If Cunha and Mateta both haul, you could climb from 57th to 46th.",
-     "3086063": "If Ajer and Murillo both haul, you could climb from 57th to 52nd.",
-     "4314690": "If B.Fernandes and Szoboszlai both haul, you could climb from 60th to 51st.",
-     "4683090": "If Alysson and Evanilson both haul, you could climb from 61st to 43rd.",
-     "4540238": "If Vuskovic and Rogers both haul, you could climb from 61st to 55th.",
-     "5660348": "If Rudoni and Gabriel both haul, you could climb from 61st to 50th.",
-     "2119331": "If Ajer and Muharemović both haul, you could climb from 66th to 51st.",
-     "5640988": "If Kinsky and Gomez both haul, you could climb from 67th to 52nd.",
-     "48343": "If B.Fernandes and Hall both haul, you could climb from 67th to 54th.",
-     "4151180": "If Silva and Barry both haul, you could climb from 69th to 65th.",
-     "675013": "If Slater and Kinsky both haul, you could climb from 70th to 52nd.",
-     "1967440": "If B.Fernandes and Rudoni both haul, you could climb from 76th to 65th.",
-     "2569620": "If Rudoni and Ajer both haul, you could climb from 71st to 65th.",
-     "11673": "If B.Fernandes and Rudoni both haul, you could climb from 71st to 59th.",
-     "1443362": "If Muniz and Kinsky both haul, you could climb from 74th to 66th.",
-     "2723973": "If Ajayi and Muharemović both haul, you could climb from 75th to 70th.",
-     "438967": "If Thomas and Ødegaard both haul, you could climb from 76th to 69th.",
-     "4592187": "If O.Dango and Silva both haul, you could climb from 78th to 73rd.",
-     "1854010": "If Tzolakis and Schade both haul, you could climb from 79th to 72nd.",
-     "686561": "If O.Dango and Szoboszlai both haul, you could climb from 80th to 76th.",
-     "2932096": "If Evanilson and Mbeumo both haul, you could climb from 80th to 77th.",
-     "2424472": "If B.Fernandes and Mateta both haul, you could climb from 82nd to 76th.",
-     "2037953": "If Hall and Doku both haul, you could climb from 83rd to 82nd.",
-     "907691": "If Hill and Vuskovic both haul, you could climb from 84th to 76th.",
-     "4632544": "If B.Fernandes and Mateta both haul, you could climb from 84th to 71st.",
-     "4811914": "If Hill and Evanilson both haul, you could climb from 86th to 72nd.",
-     "8603432": "If Ajer and Kayode both haul, you could climb from 87th to 85th.",
-     "1737924": "If Tzolakis and Ajayi both haul, you could climb from 88th to 72nd.",
-     "3298199": "If Cunha and Manzambi both haul, you could climb from 89th to 86th.",
-     "2680660": "If B.Fernandes and Pau both haul, you could climb from 90th to 84th.",
-     "4616626": "If Caicedo and B.Fernandes both haul, you could climb from 91st to 90th.",
-     "4372346": "If Ajayi and Kinsky both haul, you could climb from 92nd to 86th.",
-     "2922453": "If Kinsky and Hall both haul, you could climb from 93rd to 91st.",
-     "5734029": "If Muniz and Kinsky both haul, you could climb from 96th to 94th.",
-     "1497357": "If Kinsky and Muharemović both haul, you could climb from 98th to 97th.",
-     "1474501": "If O'Nien and Konsa both haul, you could climb from 99th to 97th.",
-     "3350036": "If Evanilson and Hall both haul, you could climb from 100th to 97th.",
-     "4905114": "If O.Dango and Maddison both haul, you could climb from 101st to 97th.",
-     "3794959": "If Rudoni and Vuskovic both haul, you could climb from 101st to 97th.",
-     "1183002": "If Rudoni and Vuskovic both haul, you could climb from 103rd to 101st.",
-     "699330": "If Evanilson and Bogle both haul, you could climb from 104th to 97th.",
-     "6571548": "If Tzolakis and Szoboszlai both haul, you could climb from 106th to 105th.",
-     "358907": "If Barry and Vuskovic both haul, you could climb from 107th to 105th.",
-     "4800825": "If Hall and Rogers both haul, you could climb from 108th to 107th.",
-     "4439544": "If Slater and Gabriel both haul, you could climb from 109th to 105th.",
-     "4527650": "If Jacquet and Konsa both haul, you could climb from 109th to 105th.",
-     "9531391": "If B.Fernandes and Rushworth both haul, you could climb from 112th to 111th."
-    },
-    "lines": {},
-    "ts": "2026-12-12T14:06:34Z",
-    "gw": 15,
-    "moment": "preview",
-    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:n:0-0|146:n:0-0|147:n:0-0|148:n:0-0|149:n:0-0|150:n:0-0",
-    "plain": true,
-    "ranks": {
-     "5949580": 1,
-     "18991": 2,
-     "780469": 3,
-     "3949616": 3,
-     "1273065": 5,
-     "2671682": 5,
-     "305234": 7,
-     "4722308": 10,
-     "3991082": 8,
-     "1312692": 8,
-     "136653": 11,
-     "1325491": 12,
-     "13978": 13,
-     "393940": 14,
-     "1902223": 15,
-     "3404613": 16,
-     "710718": 17,
-     "119217": 18,
-     "2985014": 18,
-     "248721": 20,
-     "32831": 21,
-     "1541394": 22,
-     "263779": 26,
-     "3219276": 23,
-     "2429776": 24,
-     "5685525": 24,
-     "3323262": 26,
-     "3234577": 28,
-     "573491": 30,
-     "2557772": 29,
-     "3479732": 31,
-     "257074": 32,
-     "42960": 33,
-     "3654448": 34,
-     "4558790": 34,
-     "6543092": 36,
-     "13951": 36,
-     "480904": 38,
-     "3560542": 39,
-     "107315": 40,
-     "3239284": 40,
-     "6034028": 40,
-     "57776": 43,
-     "3214478": 43,
-     "1662734": 43,
-     "1305406": 46,
-     "1425044": 47,
-     "3566356": 48,
-     "44532": 48,
-     "2554077": 50,
-     "3389995": 51,
-     "6830291": 52,
-     "383029": 53,
-     "698784": 53,
-     "249619": 57,
-     "119259": 55,
-     "10615": 56,
-     "10821": 57,
-     "3086063": 57,
-     "4314690": 60,
-     "26707": 61,
-     "4683090": 61,
-     "4540238": 61,
-     "5660348": 61,
-     "2868149": 65,
-     "2119331": 66,
-     "5640988": 67,
-     "48343": 67,
-     "4151180": 69,
-     "675013": 70,
-     "1967440": 76,
-     "2569620": 71,
-     "4134138": 71,
-     "11673": 71,
-     "1443362": 74,
-     "2723973": 75,
-     "438967": 76,
-     "4592187": 78,
-     "1854010": 79,
-     "686561": 80,
-     "2932096": 80,
-     "2424472": 82,
-     "2037953": 83,
-     "907691": 84,
-     "4632544": 84,
-     "4811914": 86,
-     "8603432": 87,
-     "1737924": 88,
-     "3298199": 89,
-     "2680660": 90,
-     "4616626": 91,
-     "4372346": 92,
-     "2922453": 93,
-     "174952": 94,
-     "8779992": 94,
-     "5734029": 96,
-     "3942185": 96,
-     "1497357": 98,
-     "1474501": 99,
-     "3350036": 100,
-     "4905114": 101,
-     "3794959": 101,
-     "1183002": 103,
-     "699330": 104,
-     "7613031": 105,
-     "6571548": 106,
-     "358907": 107,
-     "4800825": 108,
-     "4439544": 109,
-     "4527650": 109,
-     "531033": 111,
-     "9531391": 112,
-     "6598615": 113
-    },
-    "totals": {
-     "5949580": 927,
-     "18991": 921,
-     "780469": 914,
-     "3949616": 914,
-     "1273065": 909,
-     "2671682": 909,
-     "305234": 903,
-     "4722308": 894,
-     "3991082": 895,
-     "1312692": 895,
-     "136653": 891,
-     "1325491": 888,
-     "13978": 886,
-     "393940": 884,
-     "1902223": 881,
-     "3404613": 877,
-     "710718": 875,
-     "119217": 873,
-     "2985014": 873,
-     "248721": 871,
-     "32831": 870,
-     "1541394": 869,
-     "263779": 864,
-     "3219276": 867,
-     "2429776": 865,
-     "5685525": 865,
-     "3323262": 864,
-     "3234577": 862,
-     "573491": 857,
-     "2557772": 859,
-     "3479732": 856,
-     "257074": 854,
-     "42960": 853,
-     "3654448": 852,
-     "4558790": 852,
-     "6543092": 851,
-     "13951": 851,
-     "480904": 849,
-     "3560542": 848,
-     "107315": 846,
-     "3239284": 846,
-     "6034028": 846,
-     "57776": 844,
-     "3214478": 844,
-     "1662734": 844,
-     "1305406": 843,
-     "1425044": 840,
-     "3566356": 839,
-     "44532": 839,
-     "2554077": 837,
-     "3389995": 836,
-     "6830291": 834,
-     "383029": 832,
-     "698784": 832,
-     "249619": 828,
-     "119259": 830,
-     "10615": 829,
-     "10821": 828,
-     "3086063": 828,
-     "4314690": 827,
-     "26707": 824,
-     "4683090": 824,
-     "4540238": 824,
-     "5660348": 824,
-     "2868149": 823,
-     "2119331": 822,
-     "5640988": 821,
-     "48343": 821,
-     "4151180": 819,
-     "675013": 817,
-     "1967440": 811,
-     "2569620": 814,
-     "4134138": 814,
-     "11673": 814,
-     "1443362": 813,
-     "2723973": 812,
-     "438967": 811,
-     "4592187": 810,
-     "1854010": 807,
-     "686561": 805,
-     "2932096": 805,
-     "2424472": 803,
-     "2037953": 799,
-     "907691": 798,
-     "4632544": 798,
-     "4811914": 797,
-     "8603432": 794,
-     "1737924": 793,
-     "3298199": 792,
-     "2680660": 790,
-     "4616626": 789,
-     "4372346": 786,
-     "2922453": 781,
-     "174952": 769,
-     "8779992": 769,
-     "5734029": 760,
-     "3942185": 760,
-     "1497357": 759,
-     "1474501": 757,
-     "3350036": 755,
-     "4905114": 754,
-     "3794959": 754,
-     "1183002": 750,
-     "699330": 749,
-     "7613031": 736,
-     "6571548": 733,
-     "358907": 732,
-     "4800825": 727,
-     "4439544": 718,
-     "4527650": 718,
-     "531033": 683,
-     "9531391": 681,
-     "6598615": 664
-    },
-    "ga": {}
    }
   ],
   "desk_day": {
@@ -81550,7 +81589,7 @@
     "6598615": 113
    }
   },
-  "desk_last_ok": "2026-12-12T16:36:44Z",
+  "desk_last_ok": "2026-12-12T16:58:01Z",
   "plots_v_tries": {
    "6": 2,
    "7": 1,
@@ -89346,7 +89385,7 @@
     }
    },
    "15": {
-    "checked": 298,
+    "checked": 335,
     "failed": 99,
     "why": [
      "you:573491: true: Quseem took no hits this week (one swap that didn't pay is not a hit) || Quseem has passed you today, and your -4 hit is now biting.",
@@ -89511,9 +89550,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 6,
-      "in": 105122,
-      "out": 7252,
+      "n": 7,
+      "in": 122590,
+      "out": 9348,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89521,9 +89560,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 6,
-      "in": 99245,
-      "out": 3093,
+      "n": 7,
+      "in": 115781,
+      "out": 3899,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89551,9 +89590,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 5,
-      "in": 88173,
-      "out": 31184,
+      "n": 6,
+      "in": 106164,
+      "out": 38162,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89561,9 +89600,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 5,
-      "in": 83889,
-      "out": 16821,
+      "n": 6,
+      "in": 101213,
+      "out": 20073,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89571,9 +89610,9 @@
       "big_out": 0
      },
      "desk/you|haiku": {
-      "n": 7,
-      "in": 112037,
-      "out": 8680,
+      "n": 10,
+      "in": 161290,
+      "out": 12411,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89581,9 +89620,9 @@
       "big_out": 0
      },
      "desk/you:check|haiku": {
-      "n": 7,
-      "in": 103960,
-      "out": 15032,
+      "n": 10,
+      "in": 150051,
+      "out": 20431,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -89592,10 +89631,10 @@
      }
     },
     "runs": {
-     "refresh": 6,
-     "desk": 6
+     "refresh": 7,
+     "desk": 7
     },
-    "checks": 10
+    "checks": 11
    }
   }
  },
@@ -89614,10 +89653,8 @@
   }
  },
  "checks": {
-  "ts": "2026-12-12T16:47:40Z",
-  "issues": [
-   "desk written from older totals (19 managers changed since)"
-  ],
+  "ts": "2026-12-12T16:58:01Z",
+  "issues": [],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Varun nor Dinesh has these ·  -1 pts       Wir...",
@@ -91913,6 +91950,16 @@
     "key": "l15:lead:3949616:938",
     "sig": "615be85cec",
     "file": "share/live/gw15-lead-615be85cec.png"
+   },
+   "p453": {
+    "key": "d15:capflop:453",
+    "sig": "4b146453b9",
+    "file": "share/live/gw15-p453-4b146453b9.png"
+   },
+   "p366": {
+    "key": "d15:capflop:366",
+    "sig": "3a481e1579",
+    "file": "share/live/gw15-p366-3a481e1579.png"
    }
   }
  },
@@ -91950,9 +91997,9 @@
     "label": "Title race",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 3",
-     "pts": 3
+     "state": "neither",
+     "pts": 3,
+     "label": "Quiet · 3"
     }
    },
    {
@@ -92015,9 +92062,9 @@
     "label": "Swing player",
     "branch": "blank",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    },
    {
@@ -92084,9 +92131,9 @@
     "label": "Top prizes line",
     "branch": "both",
     "status": {
-     "state": "playing",
-     "label": "Playing · 3",
-     "pts": 3
+     "state": "neither",
+     "pts": 3,
+     "label": "Quiet · 3"
     }
    }
   ],
@@ -92139,9 +92186,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      }
     ]
@@ -92189,15 +92236,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -92223,9 +92270,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      }
     ]
@@ -92246,9 +92293,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      },
      {
@@ -92470,9 +92517,9 @@
       "player": "Kinsky"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -92525,9 +92572,9 @@
       "player": "Barry"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -92602,15 +92649,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -92636,9 +92683,9 @@
       "player": "Evanilson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -92659,15 +92706,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      }
     ]
@@ -92688,9 +92735,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 6",
+      "state": "neither",
       "pts": 6,
+      "label": "Returned · 6",
       "player": "Thiaw"
      },
      {
@@ -92722,9 +92769,9 @@
       "player": "Ajer"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      }
     ]
@@ -92743,9 +92790,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -92824,8 +92871,8 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 11",
-      "pts": 11,
+      "label": "Hauling · 10",
+      "pts": 10,
       "player": "Lewis-Potter"
      },
      {
@@ -92851,15 +92898,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      }
     ]
@@ -92885,9 +92932,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      }
     ]
@@ -92936,9 +92983,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      },
      {
@@ -92962,9 +93009,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -93005,9 +93052,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      },
      {
@@ -93058,9 +93105,9 @@
       "player": "Belloumi"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      }
     ]
@@ -93214,9 +93261,9 @@
       "player": "Rudoni"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -93291,9 +93338,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      },
      {
@@ -93381,9 +93428,9 @@
       "player": "Silva"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -93437,9 +93484,9 @@
       "player": "Manzambi"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Virgil"
      }
     ]
@@ -93460,9 +93507,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      },
      {
@@ -93548,9 +93595,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      }
     ]
@@ -93658,9 +93705,9 @@
       "player": "Ajer"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -93713,9 +93760,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -93905,9 +93952,9 @@
       "player": "Ajayi"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -94017,9 +94064,9 @@
       "player": "O.Dango"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      }
     ]
@@ -94094,9 +94141,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      },
      {
@@ -94378,9 +94425,9 @@
       "player": "Kinsky"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -94434,9 +94481,9 @@
       "player": "Kinsky"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Muharemović"
      }
     ]
@@ -94491,9 +94538,9 @@
       "player": "Evanilson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -94605,9 +94652,9 @@
       "player": "Evanilson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 6",
+      "state": "neither",
       "pts": 6,
+      "label": "Returned · 6",
       "player": "Bogle"
      }
     ]
@@ -94633,9 +94680,9 @@
       "player": "Tzolakis"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      }
     ]
@@ -94683,9 +94730,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      },
      {
@@ -94738,9 +94785,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Jacquet"
      },
      {
@@ -94811,9 +94858,9 @@
     "text": "Sahil's dream week: if Wirtz and Rudoni both haul, Sahil could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      },
      {
@@ -94834,9 +94881,9 @@
     "text": "Utkarsh's dream week: if Barnes hauls, Utkarsh could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -94852,9 +94899,9 @@
     "text": "Prathap's dream week: if Barnes hauls, Prathap could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -94894,9 +94941,9 @@
     "text": "Sukrut's dream week: if Barnes hauls, Sukrut could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -94953,9 +95000,9 @@
     "text": "Akshat's dream week: if Barnes hauls, Akshat could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -94988,9 +95035,9 @@
     "text": "Anurag's dream week: if Wirtz hauls, Anurag could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95006,9 +95053,9 @@
     "text": "Zishan's dream week: if Barnes hauls, Zishan could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95026,9 +95073,9 @@
     "text": "Nishit's dream week: if Wirtz and Gibbs-White both haul, Nishit could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      },
      {
@@ -95124,9 +95171,9 @@
     "text": "Cherag's dream week: if Calvert-Lewin hauls, Cherag could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
     ]
@@ -95159,9 +95206,9 @@
     "text": "Mudit's dream week: if Barnes hauls, Mudit could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95201,9 +95248,9 @@
     "text": "Sid's dream week: if Barnes hauls, Sid could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95236,9 +95283,9 @@
     "text": "Nihal's dream week: if Barnes hauls, Nihal could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95256,9 +95303,9 @@
     "text": "Sahilk's dream week: if Szoboszlai and Verbruggen both haul, Sahilk could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Szoboszlai"
      },
      {
@@ -95315,15 +95362,15 @@
     "text": "Abhimanyu's dream week: if Barnes and Wirtz both haul, Abhimanyu could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95339,9 +95386,9 @@
     "text": "Rahul's dream week: if Calvert-Lewin hauls, Rahul could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
     ]
@@ -95357,9 +95404,9 @@
     "text": "Eli's dream week: if their captain Wirtz hauls, Eli could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95375,9 +95422,9 @@
     "text": "Sandeepan's dream week: if Barnes hauls, Sandeepan could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95395,9 +95442,9 @@
     "text": "Aryan Apte's dream week: if their captain Barnes and B.Fernandes both haul, Aryan Apte could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      },
      {
@@ -95420,9 +95467,9 @@
     "text": "Kabeerr's dream week: if Calvert-Lewin and Gibbs-White both haul, Kabeerr could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      },
      {
@@ -95467,9 +95514,9 @@
     "text": "Adwait's dream week: if their captain Wirtz hauls, Adwait could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95485,9 +95532,9 @@
     "text": "Hitesh's dream week: if Barnes hauls, Hitesh could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95503,9 +95550,9 @@
     "text": "Sikander's dream week: if Calvert-Lewin hauls, Sikander could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
     ]
@@ -95572,9 +95619,9 @@
     "text": "Karan P Nanda's dream week: if their captain Barnes hauls, Karan P Nanda could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95590,9 +95637,9 @@
     "text": "Zorawar's dream week: if Barnes hauls, Zorawar could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95610,9 +95657,9 @@
     "text": "Rahil's dream week: if Wirtz and Gibbs-White both haul, Rahil could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      },
      {
@@ -95633,9 +95680,9 @@
     "text": "Maanas's dream week: if Barnes hauls, Maanas could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95703,9 +95750,9 @@
     "text": "Manu's dream week: if Calvert-Lewin hauls, Manu could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
     ]
@@ -95721,9 +95768,9 @@
     "text": "SHARAN's dream week: if Wirtz hauls, SHARAN could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95780,9 +95827,9 @@
     "text": "Ajay's dream week: if Barnes hauls, Ajay could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -95800,9 +95847,9 @@
     "text": "Hardik's dream week: if their captain Barnes and B.Fernandes both haul, Hardik could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      },
      {
@@ -95864,9 +95911,9 @@
     "text": "Amar's dream week: if Wirtz hauls, Amar could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95899,9 +95946,9 @@
     "text": "Suraj's dream week: if Wirtz hauls, Suraj could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -95959,9 +96006,9 @@
       "player": "O.Dango"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Isak"
      }
     ]
@@ -95979,9 +96026,9 @@
     "text": "Shahan's dream week: if Wirtz and Gibbs-White both haul, Shahan could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      },
      {
@@ -96068,9 +96115,9 @@
     "text": "Aditya's dream week: if Barnes hauls, Aditya could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96103,9 +96150,9 @@
     "text": "Aniket's dream week: if Calvert-Lewin hauls, Aniket could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Calvert-Lewin"
      }
     ]
@@ -96121,9 +96168,9 @@
     "text": "Rajat Bhalla's dream week: if Barnes hauls, Rajat Bhalla could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96163,9 +96210,9 @@
       "player": "Caicedo"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -96181,9 +96228,9 @@
     "text": "Shantanu's dream week: if their captain Wirtz hauls, Shantanu could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -96247,9 +96294,9 @@
     "text": "Vivek's dream week: if Barnes hauls, Vivek could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96265,9 +96312,9 @@
     "text": "Dinesh's dream week: if Wirtz hauls, Dinesh could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
@@ -96283,9 +96330,9 @@
     "text": "Avinash's dream week: if Barnes hauls, Avinash could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96301,9 +96348,9 @@
     "text": "Chander's dream week: if Barnes hauls, Chander could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96319,9 +96366,9 @@
     "text": "Pratik's dream week: if Barnes hauls, Pratik could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96337,9 +96384,9 @@
     "text": "Tanish's dream week: if Barnes hauls, Tanish could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96362,9 +96409,9 @@
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 9",
+      "state": "neither",
       "pts": 9,
+      "label": "Returned · 9",
       "player": "Hall"
      }
     ]
@@ -96380,9 +96427,9 @@
     "text": "Krishna's dream week: if Barnes hauls, Krishna could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Barnes"
      }
     ]
@@ -96398,9 +96445,9 @@
     "text": "Neil's dream week: if their captain Wirtz hauls, Neil could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 3",
+      "state": "neither",
       "pts": 3,
+      "label": "Quiet · 3",
       "player": "Wirtz"
      }
     ]
