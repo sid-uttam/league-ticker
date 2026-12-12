@@ -3277,31 +3277,31 @@
     "event_total": 4
    },
    {
-    "entry": 2321301,
-    "player_name": "Nikhil Chainani",
-    "entry_name": "Umm Suqeim FC",
-    "rank": 7,
-    "last_rank": 7,
-    "total": 864,
-    "event_total": 2
-   },
-   {
     "entry": 1921902,
     "player_name": "Ravin Melwani",
     "entry_name": "Robby's Rebels",
-    "rank": 8,
+    "rank": 7,
     "last_rank": 9,
-    "total": 863,
-    "event_total": 5
+    "total": 868,
+    "event_total": 10
    },
    {
     "entry": 5474293,
     "player_name": "Sahil Mirchandani",
     "entry_name": "Flick Ball",
-    "rank": 9,
+    "rank": 8,
     "last_rank": 8,
-    "total": 861,
-    "event_total": 3
+    "total": 866,
+    "event_total": 8
+   },
+   {
+    "entry": 2321301,
+    "player_name": "Nikhil Chainani",
+    "entry_name": "Umm Suqeim FC",
+    "rank": 9,
+    "last_rank": 7,
+    "total": 864,
+    "event_total": 2
    },
    {
     "entry": 5682768,
@@ -3412,21 +3412,21 @@
     "event_total": 4
    },
    {
-    "entry": 3314780,
-    "player_name": "Ravi Bhojwani",
-    "entry_name": "Five Star XI",
-    "rank": 22,
-    "last_rank": 23,
-    "total": 779,
-    "event_total": 6
-   },
-   {
     "entry": 7043406,
     "player_name": "Rajiv Chainani",
     "entry_name": "Rajiv's Team",
-    "rank": 23,
+    "rank": 22,
     "last_rank": 21,
     "total": 779,
+    "event_total": 5
+   },
+   {
+    "entry": 3314780,
+    "player_name": "Ravi Bhojwani",
+    "entry_name": "Five Star XI",
+    "rank": 23,
+    "last_rank": 23,
+    "total": 778,
     "event_total": 5
    },
    {
@@ -11126,6 +11126,36 @@
  },
  "stories": [
   {
+   "key": "l15:ret:86:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Lewis-Potter scores. Only Ravin and Sahil own him",
+   "body": "A private payday: the rest of you get nothing from it.",
+   "stat": "2 of 26 own him",
+   "score": 75,
+   "who": [
+    1921902,
+    5474293
+   ],
+   "ts": "2026-12-12T15:17:18Z",
+   "gw": 15
+  },
+  {
+   "key": "l15:shuffle:2026-12-12T15",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Nikhil drops 2 places to 9th",
+   "body": "Down: Nikhil 9th, Ravi Bhojwani 23rd.",
+   "stat": "2 on the move",
+   "score": 30,
+   "who": [
+    2321301,
+    3314780
+   ],
+   "ts": "2026-12-12T15:17:18Z",
+   "gw": 15
+  },
+  {
    "key": "l15:top3:3344797:892",
    "kind": "live",
    "tag": "Live",
@@ -11166,20 +11196,6 @@
     865376,
     5682768,
     6051923
-   ],
-   "ts": "2026-12-12T15:09:06Z",
-   "gw": 15
-  },
-  {
-   "key": "z15:3314780:tin",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Ravi Bhojwani climbs out of the Tin Pot",
-   "body": "Up to 21st.",
-   "stat": "21st (live)",
-   "score": 62,
-   "who": [
-    3314780
    ],
    "ts": "2026-12-12T15:09:06Z",
    "gw": 15
@@ -13504,20 +13520,6 @@
    ],
    "ts": "2026-11-29T16:02:58Z",
    "gw": 12
-  },
-  {
-   "key": "d12:capflop:124",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Sunny's armband flops: Groß gets 2",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "1 captained him",
-   "score": 73,
-   "who": [
-    1655993
-   ],
-   "ts": "2026-11-29T16:02:58Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -13844,7 +13846,9 @@
   "l15:top3:3344797:892",
   "d15:onpitch:332",
   "d15:onpitch:259",
-  "z15:3314780:tin"
+  "z15:3314780:tin",
+  "l15:ret:86:1:0",
+  "l15:shuffle:2026-12-12T15"
  ],
  "done": [
   "deadline:10",
@@ -13887,10 +13891,10 @@
    "259": [
     0,
     0,
-    1,
     0,
     0,
-    7,
+    0,
+    15,
     0,
     0,
     0
@@ -14074,21 +14078,21 @@
    "304": [
     0,
     0,
+    -2,
+    0,
+    0,
+    15,
+    0,
     1,
-    0,
-    0,
-    7,
-    0,
-    0,
     0
    ],
    "305": [
     0,
     0,
-    1,
     0,
     0,
-    7,
+    0,
+    15,
     0,
     0,
     0
@@ -14096,10 +14100,10 @@
    "306": [
     0,
     0,
-    1,
     0,
     0,
-    7,
+    0,
+    15,
     0,
     0,
     0
@@ -14176,7 +14180,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14220,7 +14224,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14231,7 +14235,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14242,7 +14246,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14264,7 +14268,7 @@
     1,
     0,
     0,
-    6,
+    14,
     0,
     0,
     0
@@ -14281,12 +14285,12 @@
     0
    ],
    "86": [
-    0,
-    0,
     1,
     0,
-    0,
     6,
+    0,
+    0,
+    14,
     0,
     0,
     0
@@ -14308,7 +14312,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14330,7 +14334,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14352,7 +14356,7 @@
     1,
     0,
     0,
-    6,
+    14,
     0,
     0,
     0
@@ -14363,7 +14367,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14385,7 +14389,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14418,7 +14422,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14462,7 +14466,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14495,7 +14499,7 @@
     1,
     0,
     0,
-    6,
+    15,
     0,
     0,
     0
@@ -14536,10 +14540,10 @@
    "650": [
     0,
     0,
-    1,
     0,
     0,
-    6,
+    0,
+    14,
     0,
     0,
     0
@@ -14693,7 +14697,7 @@
     1,
     0,
     0,
-    7,
+    15,
     0,
     0,
     0
@@ -14704,7 +14708,7 @@
     1,
     0,
     0,
-    7,
+    15,
     0,
     0,
     0
@@ -14899,10 +14903,10 @@
    "250": [
     0,
     0,
-    1,
     0,
     0,
-    6,
+    0,
+    14,
     0,
     0,
     0
@@ -14919,9 +14923,9 @@
    "1036311": 2,
    "2687116": 5,
    "1655993": 6,
-   "2321301": 7,
-   "1921902": 8,
-   "5474293": 9,
+   "1921902": 7,
+   "5474293": 8,
+   "2321301": 9,
    "5682768": 10,
    "75778": 11,
    "3350483": 12,
@@ -14934,8 +14938,8 @@
    "865376": 19,
    "4922092": 20,
    "6159011": 21,
-   "3314780": 21,
    "7043406": 21,
+   "3314780": 23,
    "6476662": 24,
    "6051923": 25,
    "6279027": 25
@@ -14947,9 +14951,9 @@
    "1036311": "gold",
    "2687116": "silver",
    "1655993": "silver",
-   "2321301": "silver",
    "1921902": "silver",
-   "5474293": null,
+   "5474293": "silver",
+   "2321301": null,
    "5682768": null,
    "75778": null,
    "3350483": null,
@@ -14962,14 +14966,14 @@
    "865376": null,
    "4922092": null,
    "6159011": null,
-   "3314780": null,
    "7043406": null,
+   "3314780": "tinpot",
    "6476662": "tinpot",
    "6051923": "tinpot",
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-12T15:09:06Z",
+ "updated": "2026-12-12T15:17:18Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -14999,7 +15003,7 @@
    "2321301": "You are 7th on 862 after a weak 30-point week, with Wirtz's armband only worth 4. Ravin is 4 behind, so your Free Hit could be the key to climbing back."
   },
   "key": "15:live",
-  "ts": "2026-12-12T15:09:06Z",
+  "ts": "2026-12-12T15:17:18Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -15053,6 +15057,108 @@
    }
   },
   "desks": [
+   {
+    "headline": "Lewis-Potter's goal is a private payday for Ravin and Sahil",
+    "text": "Lewis-Potter scored for Fulham's clash with Brentford, a private payday worth **6 points** to Ravin and Sahil alone. Everyone else in the league gets nothing from it, and the **top spot fight** is still open, with Haaland to come for Matt and Amit.",
+    "you": {
+     "3029346": "Justin is on the pitch, with 2 managers having benched him, and Gabriel is still yours alone to come.",
+     "1036311": "Your day has dipped and recovered, and **Rogers** is one of the 2 players only you still have to play.",
+     "735721": "Level with Amit on points, you have Ndiaye, your only differential still to play.",
+     "3344797": "Your climb has come while Muharemović is still in the match, with 7 players of yours still to come.",
+     "2687116": "Rohan is just ahead of you, and Manzambi and Gomez both hauling would give you a real chance to climb.",
+     "75778": "You have passed Aashiv today, and Belloumi could take you further up if he hauls.",
+     "3350483": "Marcel passed you today, and Szoboszlai could help you get back ahead.",
+     "3506595": "Suzuki and Gvardiol are yours alone still to come, so both matter to your week.",
+     "2934546": "Inesh is just behind you, with 7 players of yours still to come.",
+     "2465483": "You were higher earlier today, and Thomas is your only differential still to play.",
+     "3072827": "Isak scored 1, so **2 on your armband**, with 5 managers sharing him.",
+     "6892917": "Sunil is just above you, and Kudus and A.Becker are your hopes to climb.",
+     "4487775": "Isak scored 1, so 2 on your armband, while van Ewijk is your solo differential still to come.",
+     "865376": "Diop is on the pitch, and you were one of the 3 managers who benched him.",
+     "4922092": "Isak scored 1, so 2 on your armband, while Lakshay is just above you.",
+     "7043406": "Your -4 hit still stings, and Barnes is on the pitch now.",
+     "6051923": "Your Free Hit is in play, with Cunha the one differential still to come.",
+     "6279027": "Level with Alia on points, Isak scored 1, so 2 on your armband.",
+     "1655993": "Your lone **Wirtz** captaincy is yours alone, worth 2 on your armband while his match is still going.",
+     "1921902": "**Lewis-Potter's goal** is yours to share with Sahil, worth 6 points to you so far.",
+     "5474293": "**Lewis-Potter's goal** is a shared payday with Ravin, worth 6 points to you so far.",
+     "2321301": "Ravin and Sahil have both gone past you today, while your Free Hit still has 9 players to come.",
+     "5682768": "Your rogue **B.Fernandes** armband stands alone, and he needs to haul with 9 players still to come.",
+     "6159011": "Level with Rajiv on points, your Isak captaincy is worth 2 on your armband so far.",
+     "3314780": "Your Barnes captaincy is worth 2 on your armband while his match is still going.",
+     "6476662": "Alia is closing right behind you, and Kinsky is still to come as one of your differentials."
+    },
+    "ts": "2026-12-12T15:17:18Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:i:0-2|146:n:0-0|147:i:0-3|148:i:0-0|149:n:0-0|150:n:0-0",
+    "ranks": {
+     "3029346": 1,
+     "735721": 2,
+     "3344797": 2,
+     "1036311": 2,
+     "2687116": 5,
+     "1655993": 6,
+     "1921902": 7,
+     "5474293": 8,
+     "2321301": 9,
+     "5682768": 10,
+     "75778": 11,
+     "3350483": 12,
+     "3506595": 13,
+     "2934546": 14,
+     "2465483": 15,
+     "3072827": 15,
+     "6892917": 17,
+     "4487775": 17,
+     "865376": 19,
+     "4922092": 20,
+     "6159011": 21,
+     "7043406": 21,
+     "3314780": 23,
+     "6476662": 24,
+     "6051923": 25,
+     "6279027": 25
+    },
+    "totals": {
+     "3029346": 924,
+     "735721": 892,
+     "3344797": 892,
+     "1036311": 892,
+     "2687116": 888,
+     "1655993": 873,
+     "1921902": 868,
+     "5474293": 866,
+     "2321301": 864,
+     "5682768": 860,
+     "75778": 858,
+     "3350483": 857,
+     "3506595": 834,
+     "2934546": 822,
+     "2465483": 821,
+     "3072827": 821,
+     "6892917": 818,
+     "4487775": 818,
+     "865376": 809,
+     "4922092": 805,
+     "6159011": 779,
+     "7043406": 779,
+     "3314780": 778,
+     "6476662": 774,
+     "6051923": 773,
+     "6279027": 773
+    },
+    "ga": {
+     "86": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-12T17:30:00Z",
+     "match": "MCI v CHE"
+    }
+   },
    {
     "headline": "Matt leads the top spot, with Haaland still to play",
     "text": "**Matt leads the top spot**, with Haaland still to play for both Matt and Amit, who is closing. Matt's 3 solo players still to come, Gabriel, Manzambi and B.Fernandes, could hold the lead, while Amit's 2, Gibbs-White and Rogers, could turn it when MCI v CHE kicks off.",
@@ -15276,7 +15382,7 @@
     "6279027": 25
    }
   },
-  "desk_last_ok": "2026-12-12T15:09:06Z",
+  "desk_last_ok": "2026-12-12T15:17:18Z",
   "plots": [
    {
     "id": "underdog:1036311",
@@ -17629,7 +17735,7 @@
     }
    },
    "15": {
-    "checked": 62,
+    "checked": 77,
     "failed": 17,
     "why": [
      "you:1036311: true: 3rd to 2nd isn't a real move (it was 3rd to 3rd) || If Rogers hauls, you could climb from 3rd to 2nd.",
@@ -17761,9 +17867,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 2,
-      "in": 36841,
-      "out": 5421,
+      "n": 3,
+      "in": 55075,
+      "out": 7675,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17771,9 +17877,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 2,
-      "in": 35170,
-      "out": 1974,
+      "n": 3,
+      "in": 52460,
+      "out": 2541,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17821,9 +17927,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 1,
-      "in": 14112,
-      "out": 5847,
+      "n": 2,
+      "in": 22955,
+      "out": 8920,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17831,9 +17937,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 1,
-      "in": 13097,
-      "out": 2637,
+      "n": 2,
+      "in": 20275,
+      "out": 3781,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17842,11 +17948,11 @@
      }
     },
     "runs": {
-     "refresh": 2,
-     "desk": 2,
+     "refresh": 3,
+     "desk": 3,
      "plots": 1
     },
-    "checks": 2
+    "checks": 3
    }
   }
  },
@@ -18555,8 +18661,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Lewis-Potter"
      },
      {
@@ -19201,7 +19307,7 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-12T15:09:06Z",
+  "ts": "2026-12-12T15:17:18Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -19209,9 +19315,9 @@
    "wording (1 points): ...Neither Amit nor Rohan has these ·  1 pts       Wir...",
    "wording (1 points): ...Neither Matt nor Deepak has these ·  1 pts       Jac...",
    "wording (1 points): ...Neither Rohan nor Sunny has these ·  1 pts       Jac...",
-   "wording (1 points): ...Neither Sunny nor Ravin has these ·  1 pts       Bar...",
-   "wording (1 points): ...Neither Ravin nor Vanessa has these ·  1 pts       Hal...",
-   "wording (1 points): ...Neither Sahil nor Marcel has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Chandru nor Ravin has these ·  1 pts       Wir...",
+   "wording (1 points): ...Neither Ravin nor Nikhil has these ·  1 pts       Lew...",
+   "wording (1 points): ...Neither Sahil nor Vanessa has these ·  1 pts       Bar...",
    "wording (1 points): ...Neither Marcel nor Hishaan has these ·  1 pts       Szo...",
    "wording (1 points): ...Neither Naresh nor Sunil has these ·  1 pts       Hal...",
    "wording (1 points): ...Neither Sunil nor Prem has these ·  1 pts       A.B..."

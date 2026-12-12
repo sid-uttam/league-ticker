@@ -2726,6 +2726,15 @@
     "event_total": 3
    },
    {
+    "entry": 467107,
+    "player_name": "James Tippett",
+    "entry_name": "Charli xGx",
+    "rank": 6,
+    "last_rank": 7,
+    "total": 842,
+    "event_total": 7
+   },
+   {
     "entry": 3686348,
     "player_name": "Barnaby Day",
     "entry_name": "Sean is rubbish",
@@ -2733,15 +2742,6 @@
     "last_rank": 6,
     "total": 842,
     "event_total": 1
-   },
-   {
-    "entry": 467107,
-    "player_name": "James Tippett",
-    "entry_name": "Charli xGx",
-    "rank": 7,
-    "last_rank": 7,
-    "total": 839,
-    "event_total": 4
    },
    {
     "entry": 8560172,
@@ -2839,8 +2839,8 @@
     "entry_name": "Red Djed Redemption",
     "rank": 18,
     "last_rank": 18,
-    "total": 707,
-    "event_total": 2
+    "total": 706,
+    "event_total": 1
    },
    {
     "entry": 4015596,
@@ -11069,6 +11069,49 @@
  ],
  "stories": [
   {
+   "key": "l15:ret:95:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "O.Dango sets one up. Only James owns him",
+   "body": "Points the rest of the league can only watch.",
+   "stat": "1 of 22 own him",
+   "score": 75,
+   "who": [
+    467107
+   ],
+   "ts": "2026-12-12T15:15:21Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:sold:95:0:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "James, James, James and James sold O.Dango this week. O.Dango sets one up",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 4 managers",
+   "score": 72,
+   "who": [
+    467107
+   ],
+   "ts": "2026-12-12T15:15:21Z",
+   "gw": 15,
+   "img": "share/live/gw15-p95-b3a5147dd7.png"
+  },
+  {
+   "key": "d15:bought:95:0:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "O.Dango, bought by 5 of you this week, sets one up",
+   "body": "That's how you justify a transfer.",
+   "stat": "Bought by 5 managers",
+   "score": 58,
+   "who": [
+    467107
+   ],
+   "ts": "2026-12-12T15:15:21Z",
+   "gw": 15
+  },
+  {
    "key": "d15:onpitch:305",
    "kind": "live",
    "tag": "Bench",
@@ -13309,7 +13352,10 @@
   "d15:bandwagon:366",
   "d15:template",
   "d15:onpitch:305",
-  "d15:onpitch:330"
+  "d15:onpitch:330",
+  "l15:ret:95:0:1",
+  "d15:sold:95:0:1",
+  "d15:bought:95:0:1"
  ],
  "done": [
   "deadline:12",
@@ -13359,10 +13405,10 @@
    "259": [
     0,
     0,
-    1,
     0,
     0,
-    4,
+    0,
+    13,
     0,
     0,
     0
@@ -13579,21 +13625,21 @@
    "304": [
     0,
     0,
+    -2,
+    0,
+    0,
+    13,
+    0,
     1,
-    0,
-    0,
-    4,
-    0,
-    0,
     0
    ],
    "305": [
     0,
     0,
-    1,
     0,
     0,
-    4,
+    0,
+    13,
     0,
     0,
     0
@@ -13648,7 +13694,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -13681,7 +13727,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13703,7 +13749,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13736,7 +13782,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13747,7 +13793,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13769,7 +13815,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13791,7 +13837,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -13802,7 +13848,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13835,7 +13881,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -13857,7 +13903,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13875,11 +13921,11 @@
    ],
    "95": [
     0,
-    0,
     1,
+    4,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -13890,7 +13936,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13912,7 +13958,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -13923,7 +13969,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13956,7 +14002,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -13989,7 +14035,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14022,7 +14068,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14044,7 +14090,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14286,7 +14332,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14297,7 +14343,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14308,7 +14354,7 @@
     1,
     0,
     0,
-    4,
+    13,
     0,
     0,
     0
@@ -14492,10 +14538,10 @@
    "250": [
     0,
     0,
-    1,
     0,
     0,
-    3,
+    0,
+    13,
     0,
     0,
     0
@@ -14514,8 +14560,8 @@
    "1322362": 3,
    "422906": 4,
    "592236": 5,
+   "467107": 6,
    "3686348": 6,
-   "467107": 7,
    "8560172": 8,
    "1920699": 9,
    "4323427": 10,
@@ -14538,8 +14584,8 @@
    "1322362": "gold",
    "422906": "gold",
    "592236": "silver",
-   "3686348": "silver",
    "467107": "silver",
+   "3686348": "silver",
    "8560172": "silver",
    "1920699": null,
    "4323427": null,
@@ -14557,7 +14603,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-12T15:05:44Z",
+ "updated": "2026-12-12T15:15:21Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14582,7 +14628,7 @@
    "8678175": "Ade, you're 19th on 695 after 37 points. Your Wirtz armband returned only 4, and Stewart is level with you on points."
   },
   "key": "15:live",
-  "ts": "2026-12-12T15:05:44Z",
+  "ts": "2026-12-12T15:15:21Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -14628,6 +14674,92 @@
    "14:t:5f635790be32": 1
   },
   "desks": [
+   {
+    "headline": "O.Dango sets one up, and only James reaps it",
+    "text": "**O.Dango has 4 points** after setting one up in FUL v BRE, and only James owns him. 4 sales of O.Dango this week will sting now, but James can still gain if **Haaland hauls** when MCI v CHE kicks off.",
+    "you": {
+     "1697954": "Barnes is already on 2 points for you on the armband, with 5 players only you own still to come.",
+     "4933906": "Davis is on the pitch, though 2 managers left him on the bench.",
+     "1322362": "Your captain Isak is already on 2 points on the armband, with Andrew right behind you.",
+     "422906": "Your -4 hit already cost you, and Haaland, still to play, is your captain.",
+     "592236": "Yeremy is yours alone and still to play, so he could decide your run.",
+     "3692278": "Your Bench Boost is live, so every player on your bench counts this week.",
+     "1218410": "Dan is directly above you, and the gap can change with every goal still to come.",
+     "2283156": "Davis is on the pitch after you benched him, so that decision is being watched.",
+     "308209": "Bogle is on the pitch after you benched him, a decision worth watching.",
+     "4015596": "Your captain Isak is on 2 armband points, with Ade level with you.",
+     "6848931": "Your Wildcard is in play with N.Jackson as your captain still to come.",
+     "3853476": "Barnes is on the armband for you, already on 2 points.",
+     "3686348": "Level with James, your closest fight, and Rogers, your captain, is still to come.",
+     "467107": "**Only you own O.Dango**, who has just set up a goal worth 4 points.",
+     "1920699": "Silva is the one player only you start who is still to play.",
+     "3138956": "You took a -4 hit, and your Triple Captain on B.Fernandes is still to come to cover it.",
+     "3904109": "Muñoz and Kamada are the differentials only you start, and both are still to come.",
+     "8678175": "Your closest fight is level with Stewart, and Cunha is still to come for you alone."
+    },
+    "ts": "2026-12-12T15:15:21Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:i:0-2|146:n:0-0|147:i:0-3|148:i:0-0|149:n:0-0|150:n:0-0",
+    "ranks": {
+     "1697954": 1,
+     "4933906": 2,
+     "1322362": 3,
+     "422906": 4,
+     "592236": 5,
+     "467107": 6,
+     "3686348": 6,
+     "8560172": 8,
+     "1920699": 9,
+     "4323427": 10,
+     "3692278": 11,
+     "1218410": 12,
+     "2283156": 13,
+     "1934269": 14,
+     "7066228": 15,
+     "308209": 16,
+     "3138956": 17,
+     "3904109": 18,
+     "4015596": 19,
+     "8678175": 19,
+     "6848931": 21,
+     "3853476": 22
+    },
+    "totals": {
+     "1697954": 907,
+     "4933906": 896,
+     "1322362": 878,
+     "422906": 875,
+     "592236": 846,
+     "467107": 842,
+     "3686348": 842,
+     "8560172": 823,
+     "1920699": 799,
+     "4323427": 795,
+     "3692278": 792,
+     "1218410": 783,
+     "2283156": 772,
+     "1934269": 757,
+     "7066228": 733,
+     "308209": 731,
+     "3138956": 722,
+     "3904109": 706,
+     "4015596": 698,
+     "8678175": 698,
+     "6848931": 694,
+     "3853476": 687
+    },
+    "ga": {
+     "95": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-12T17:30:00Z",
+     "match": "MCI v CHE"
+    }
+   },
    {
     "headline": "Fraser holds top spot as Haaland looms for Tom Preston",
     "text": "Fraser holds top spot, with Barnes already on **2 points** on the armband, but Tom Preston is closing with **Haaland**, still to play when MCI v CHE kicks off. 5 players only Fraser owns are still to come, against 4 only Tom Preston has, so the top spot could swing.",
@@ -14815,7 +14947,7 @@
     "3853476": 22
    }
   },
-  "desk_last_ok": "2026-12-12T15:05:44Z",
+  "desk_last_ok": "2026-12-12T15:15:21Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -16618,7 +16750,7 @@
     }
    },
    "15": {
-    "checked": 46,
+    "checked": 59,
     "failed": 9,
     "why": [
      "you:422906: true: 4th to 3rd isn't a real move (it was 3rd to 4th) || If Thomas and McGinn both haul, you could climb from 4th to 3rd. Thomas is yours alone.",
@@ -16742,9 +16874,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 4,
-      "in": 68335,
-      "out": 8762,
+      "n": 5,
+      "in": 85356,
+      "out": 9444,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16772,9 +16904,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 2,
-      "in": 32600,
-      "out": 1285,
+      "n": 3,
+      "in": 48709,
+      "out": 2082,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16782,9 +16914,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 1,
-      "in": 11481,
-      "out": 4921,
+      "n": 2,
+      "in": 19459,
+      "out": 7368,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16792,9 +16924,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 1,
-      "in": 10094,
-      "out": 1487,
+      "n": 2,
+      "in": 16262,
+      "out": 2302,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -16803,10 +16935,10 @@
      }
     },
     "runs": {
-     "refresh": 4,
-     "desk": 2
+     "refresh": 5,
+     "desk": 3
     },
-    "checks": 4
+    "checks": 5
    }
   }
  },
@@ -17016,7 +17148,13 @@
  },
  "moment_imgs": {
   "gw": 15,
-  "files": {}
+  "files": {
+   "p95": {
+    "key": "d15:sold:95:0:1",
+    "sig": "b3a5147dd7",
+    "file": "share/live/gw15-p95-b3a5147dd7.png"
+   }
+  }
  },
  "pwatch": {
   "seen": {
@@ -18349,7 +18487,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-12T15:05:44Z",
+  "ts": "2026-12-12T15:15:21Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -18360,9 +18498,9 @@
    "wording (1 points): ...Neither Dan nor Henry has these ·  1 pts       Bar...",
    "wording (1 points): ...her Alex Whichelo nor Arsh has these ·  1 pts       Wir...",
    "wording (1 points): ...Neither Ryan nor Scott has these ·  1 pts       Bar...",
+   "wording (1 points): ...Neither Scott nor Ade has these ·  1 pts       Cal...",
    "wording (1 points): ...Neither Ade nor Cameron has these ·  1 pts       Isa...",
-   "wording (1 points): ...unts double for you.      Barnes NEWC   1 pts so far...",
-   "wording (1 points): ...r   9 still to play      Barnaby  6th · 1 pts so far..."
+   "wording (1 points): ...unts double for you.      Barnes NEWC   1 pts so far..."
   ]
  },
  "phase": "live",
@@ -18580,8 +18718,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 4",
+      "pts": 4,
       "player": "O.Dango"
      },
      {
