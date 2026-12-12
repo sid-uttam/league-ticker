@@ -79595,7 +79595,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T14:25:16Z",
+ "updated": "2026-12-12T14:35:13Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -79624,7 +79624,7 @@
    "1902223": "You are 15th on 881 after a 62, with B.Fernandes on the armband for 32. Your Free Hit is still available, so think about how to use it."
   },
   "key": "15:live",
-  "ts": "2026-12-12T14:06:34Z",
+  "ts": "2026-12-12T14:35:13Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -87957,7 +87957,7 @@
     }
    },
    "15": {
-    "checked": 106,
+    "checked": 110,
     "failed": 98,
     "why": [
      "you:18991: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If B.Fernandes and Szoboszlai both haul, you could climb from 2nd to 1st.",
@@ -88122,9 +88122,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 1,
-      "in": 17020,
-      "out": 499,
+      "n": 2,
+      "in": 34634,
+      "out": 1566,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88132,9 +88132,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 1,
-      "in": 15959,
-      "out": 460,
+      "n": 2,
+      "in": 32658,
+      "out": 964,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -88163,10 +88163,10 @@
      }
     },
     "runs": {
-     "refresh": 1,
+     "refresh": 2,
      "desk": 1
     },
-    "checks": 1
+    "checks": 2
    }
   }
  },
@@ -88185,7 +88185,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-12T14:25:16Z",
+  "ts": "2026-12-12T14:35:13Z",
   "issues": [],
   "page": []
  },
@@ -88572,7 +88572,7 @@
    "497": "a|None|",
    "165": "i|0|Thigh injury - Unknown return date",
    "593": "s|0|Suspended until 19 Dec",
-   "87": "a|None|",
+   "87": "d|75|Illness - 75% chance of playing",
    "496": "a|None|",
    "259": "a|None|",
    "286": "a|100|",
@@ -88759,7 +88759,8 @@
    "268": "2026-12-11T10:35:53Z",
    "356": "2026-12-11T11:36:17Z",
    "643": "2026-12-10T19:00:04Z",
-   "200": "2026-12-11T14:37:37Z"
+   "200": "2026-12-11T14:37:37Z",
+   "87": "2026-12-12T14:35:13Z"
   },
   "price": {
    "1": 6.2,
@@ -90438,6 +90439,14 @@
     "kind": "price",
     "change": -0.1,
     "price": 5.6
+   },
+   {
+    "ts": "2026-12-12T14:35:13Z",
+    "el": 87,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Illness - 75% chance of playing"
    }
   ]
  },

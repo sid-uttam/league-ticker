@@ -4080,7 +4080,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-12T14:24:35Z",
+ "updated": "2026-12-12T14:34:35Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7622,7 +7622,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-12T14:04:37Z",
+  "ts": "2026-12-12T14:34:35Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -10311,7 +10311,7 @@
     }
    },
    "15": {
-    "checked": 32,
+    "checked": 34,
     "failed": 21,
     "why": [
      "you:7471754: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If B.Fernandes and Tavernier both haul, you could climb from 2nd to 1st. B.Fernandes is your captain.",
@@ -10446,9 +10446,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 1,
-      "in": 18903,
-      "out": 1033,
+      "n": 2,
+      "in": 38477,
+      "out": 1821,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10456,9 +10456,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 1,
-      "in": 17851,
-      "out": 567,
+      "n": 2,
+      "in": 36351,
+      "out": 929,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10487,10 +10487,10 @@
      }
     },
     "runs": {
-     "refresh": 1,
+     "refresh": 2,
      "desk": 1
     },
-    "checks": 1
+    "checks": 2
    }
   }
  },
@@ -20682,7 +20682,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-12T14:24:35Z",
+  "ts": "2026-12-12T14:34:35Z",
   "issues": [],
   "page": []
  },
@@ -20773,7 +20773,7 @@
    "412": "a|None|",
    "10": "a|100|",
    "533": "a|100|",
-   "87": "a|None|",
+   "87": "d|75|Illness - 75% chance of playing",
    "58": "a|None|",
    "384": "a|None|",
    "101": "a|100|",
@@ -20829,7 +20829,8 @@
    "282": "2026-12-05T14:33:45Z",
    "586": "2026-12-05T14:33:45Z",
    "336": "2026-12-11T13:36:57Z",
-   "356": "2026-12-11T11:35:16Z"
+   "356": "2026-12-11T11:35:16Z",
+   "87": "2026-12-12T14:34:35Z"
   },
   "price": {
    "1": 6.2,
@@ -22162,6 +22163,14 @@
     "el": 67,
     "kind": "surge",
     "net": -25464
+   },
+   {
+    "ts": "2026-12-12T14:34:35Z",
+    "el": 87,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Illness - 75% chance of playing"
    }
   ]
  },

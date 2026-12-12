@@ -14525,7 +14525,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-12T14:24:52Z",
+ "updated": "2026-12-12T14:34:59Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -16922,7 +16922,7 @@
    "60": "a|None|",
    "627": "s|0|Suspended until 19 Dec",
    "250": "a|None|",
-   "87": "a|None|",
+   "87": "d|75|Illness - 75% chance of playing",
    "330": "a|100|",
    "4": "a|None|",
    "236": "a|None|",
@@ -17013,7 +17013,8 @@
    "627": "2026-12-05T14:04:39Z",
    "336": "2026-12-11T13:37:18Z",
    "229": "2026-12-06T16:30:37Z",
-   "356": "2026-12-11T11:36:00Z"
+   "356": "2026-12-11T11:36:00Z",
+   "87": "2026-12-12T14:34:59Z"
   },
   "price": {
    "496": 4.5,
@@ -18203,11 +18204,19 @@
     "kind": "price",
     "change": -0.1,
     "price": 5.6
+   },
+   {
+    "ts": "2026-12-12T14:34:59Z",
+    "el": 87,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Illness - 75% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-12T14:24:52Z",
+  "ts": "2026-12-12T14:34:59Z",
   "issues": [],
   "page": []
  },

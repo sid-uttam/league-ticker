@@ -15623,7 +15623,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-12T14:25:21Z",
+ "updated": "2026-12-12T14:35:24Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -18086,7 +18086,7 @@
    "529": "a|None|",
    "388": "a|100|",
    "499": "a|100|",
-   "335": "d|75|Hip injury - 75% chance of playing",
+   "335": "a|100|",
    "368": "a|100|",
    "172": "a|None|",
    "419": "d|25|Unspecified injury - 25% chance of playing",
@@ -18099,7 +18099,7 @@
    "556": "i|0|Ankle injury - Unknown return date",
    "445": "a|None|",
    "88": "a|None|",
-   "87": "a|None|",
+   "87": "d|75|Illness - 75% chance of playing",
    "127": "a|None|",
    "412": "a|None|",
    "480": "a|100|",
@@ -18126,8 +18126,9 @@
    "268": "2026-12-11T10:36:02Z",
    "419": "2026-12-11T14:37:47Z",
    "356": "2026-12-11T11:36:45Z",
-   "335": "2026-12-11T13:37:46Z",
-   "605": "2026-12-11T18:39:51Z"
+   "335": "2026-12-12T14:35:24Z",
+   "605": "2026-12-11T18:39:51Z",
+   "87": "2026-12-12T14:35:24Z"
   },
   "price": {
    "496": 4.5,
@@ -19476,11 +19477,27 @@
     "el": 464,
     "kind": "surge",
     "net": -25066
+   },
+   {
+    "ts": "2026-12-12T14:35:24Z",
+    "el": 87,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Illness - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-12T14:35:24Z",
+    "el": 335,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-12T14:25:21Z",
+  "ts": "2026-12-12T14:35:24Z",
   "issues": [],
   "page": []
  },
