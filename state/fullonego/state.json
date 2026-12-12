@@ -11854,6 +11854,22 @@
  ],
  "stories": [
   {
+   "key": "d15:capflop:379",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Arya and Sahil Gore's armband flops: Isak gets 2",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "2 captained him",
+   "score": 66,
+   "who": [
+    5703947,
+    9004622
+   ],
+   "ts": "2026-12-12T17:09:15Z",
+   "gw": 15,
+   "img": "share/live/gw15-p379-f4a86f6971.png"
+  },
+  {
    "key": "d15:capflop:453",
    "kind": "live",
    "tag": "Captains",
@@ -14193,21 +14209,6 @@
    ],
    "ts": "2026-11-29T14:33:00Z",
    "gw": 12
-  },
-  {
-   "key": "d12:bought:68:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Arya and Sahil Gore's new signing Tavernier scores",
-   "body": "Straight into the team, straight into the points.",
-   "stat": "Bought by 2 managers",
-   "score": 58,
-   "who": [
-    5703947,
-    9004622
-   ],
-   "ts": "2026-11-29T14:33:00Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -14411,7 +14412,8 @@
   "d15:onpitch:334",
   "d15:onpitch:259",
   "d15:capflop:453",
-  "d15:capflop:366"
+  "d15:capflop:366",
+  "d15:capflop:379"
  ],
  "done": [
   "deadline:11",
@@ -15632,7 +15634,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-12T16:59:34Z",
+ "updated": "2026-12-12T17:09:15Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -18363,6 +18365,11 @@
     "key": "d15:capflop:366",
     "sig": "008291915b",
     "file": "share/live/gw15-p366-008291915b.png"
+   },
+   "p379": {
+    "key": "d15:capflop:379",
+    "sig": "f4a86f6971",
+    "file": "share/live/gw15-p379-f4a86f6971.png"
    }
   }
  },
@@ -18394,7 +18401,7 @@
    "79": "a|None|",
    "109": "a|None|",
    "290": "a|None|",
-   "593": "s|0|Suspended until 19 Dec",
+   "593": "a|100|",
    "1": "a|100|",
    "366": "a|100|",
    "28": "a|100|",
@@ -18479,7 +18486,7 @@
    "127": "a|None|",
    "412": "a|None|",
    "480": "a|100|",
-   "627": "s|0|Suspended until 19 Dec",
+   "627": "a|100|",
    "271": "a|None|",
    "183": "a|100|",
    "305": "a|100|",
@@ -18497,8 +18504,8 @@
    "295": "2026-12-05T17:03:21Z",
    "106": "2026-12-02T22:32:48Z",
    "586": "2026-12-05T14:36:37Z",
-   "627": "2026-12-05T14:05:05Z",
-   "593": "2026-12-06T15:02:42Z",
+   "627": "2026-12-12T17:09:15Z",
+   "593": "2026-12-12T17:09:15Z",
    "268": "2026-12-11T10:36:02Z",
    "419": "2026-12-11T14:37:47Z",
    "356": "2026-12-11T11:36:45Z",
@@ -19869,11 +19876,27 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-12T17:09:15Z",
+    "el": 593,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
+   },
+   {
+    "ts": "2026-12-12T17:09:15Z",
+    "el": 627,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-12T16:59:34Z",
+  "ts": "2026-12-12T17:09:15Z",
   "issues": [],
   "page": []
  },

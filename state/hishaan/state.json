@@ -11126,6 +11126,21 @@
  },
  "stories": [
   {
+   "key": "d15:capflop:366",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Sunny's armband flops: Wirtz gets 3",
+   "body": "Double points, it turns out, can be very small.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    1655993
+   ],
+   "ts": "2026-12-12T17:09:32Z",
+   "gw": 15,
+   "img": "share/live/gw15-p366-6273d695de.png"
+  },
+  {
    "key": "d15:capflop:453",
    "kind": "live",
    "tag": "Captains",
@@ -13483,20 +13498,6 @@
    ],
    "ts": "2026-11-29T17:14:14Z",
    "gw": 12
-  },
-  {
-   "key": "d12:regret:391:0:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Sunil benched Gvardiol. Gvardiol sets one up",
-   "body": "Right player, wrong side of the line.",
-   "stat": "Benched by 1 manager",
-   "score": 68,
-   "who": [
-    3072827
-   ],
-   "ts": "2026-11-29T17:14:14Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -13831,7 +13832,8 @@
   "z15:2687116:gold",
   "z15:735721:gold",
   "d15:capflop:453",
-  "d15:capflop:379"
+  "d15:capflop:379",
+  "d15:capflop:366"
  ],
  "done": [
   "deadline:10",
@@ -14956,7 +14958,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-12T17:00:28Z",
+ "updated": "2026-12-12T17:09:32Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -19501,7 +19503,7 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-12T17:00:28Z",
+  "ts": "2026-12-12T17:09:32Z",
   "issues": [],
   "page": []
  },
@@ -20891,6 +20893,11 @@
     "key": "d15:capflop:379",
     "sig": "743751d97b",
     "file": "share/live/gw15-p379-743751d97b.png"
+   },
+   "p366": {
+    "key": "d15:capflop:366",
+    "sig": "6273d695de",
+    "file": "share/live/gw15-p366-6273d695de.png"
    }
   }
  },
