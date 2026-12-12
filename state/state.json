@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "d15:regret:481:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Sasha benched Anderson. Anderson sets one up",
+   "body": "The team sheet will be studied very carefully tonight.",
+   "stat": "Benched by 1 manager",
+   "score": 30,
+   "who": [
+    5706920
+   ],
+   "ts": "2026-12-12T19:06:09Z",
+   "gw": 15,
+   "img": "share/live/gw15-p481-4ba075091f.png"
+  },
+  {
    "key": "l15:ret:400:0:1",
    "kind": "live",
    "tag": "Live",
@@ -2405,21 +2420,6 @@
    ],
    "ts": "2026-12-01T19:32:01Z",
    "gw": 13
-  },
-  {
-   "key": "d13:rivals:3219276:573491",
-   "kind": "deadline",
-   "tag": "Rivalry",
-   "head": "Cherag vs Nihal: 2 points apart",
-   "body": "2nd and 3rd going into the weekend. Same captain, Haaland, so that cancels out. It's down to the players only one of them has.",
-   "stat": "Gap: 2 pts",
-   "score": 58,
-   "who": [
-    573491,
-    3219276
-   ],
-   "ts": "2026-12-01T19:32:01Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -2823,7 +2823,8 @@
   "l15:ret:411:1:0",
   "z15:7471754:gold",
   "l15:shuffle:2026-12-12T18",
-  "l15:ret:400:0:1"
+  "l15:ret:400:0:1",
+  "d15:regret:481:0:1"
  ],
  "done": [
   "deadline:10",
@@ -3069,7 +3070,7 @@
     2,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3440,10 +3441,10 @@
    "101": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    5,
     0,
     0,
     0
@@ -3586,7 +3587,7 @@
     2,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3630,7 +3631,7 @@
     2,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3641,7 +3642,7 @@
     2,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3707,7 +3708,7 @@
     7,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3718,7 +3719,7 @@
     2,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3729,7 +3730,7 @@
     9,
     0,
     0,
-    61,
+    71,
     0,
     0,
     0
@@ -3923,11 +3924,11 @@
    ],
    "481": [
     0,
+    1,
+    6,
     0,
-    2,
     0,
-    0,
-    61,
+    71,
     0,
     0,
     0
@@ -4088,7 +4089,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-12T18:56:08Z",
+ "updated": "2026-12-12T19:06:09Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7777,6 +7778,124 @@
   },
   "desks": [
    {
+    "headline": "Doku's assist worth 7 points for Sasha's starters",
+    "text": "**Doku** assisted and is on **7 points** for Sasha, who started him, while Anderson's assist (6 points) went unrewarded on Sasha's bench. The bigger fight is at the top, where Nanik leads Cherag as **Haaland** plays on for MCI v CHE.",
+    "you": {
+     "1541394": "Ayodele and Tonna are both behind you on the day so far, with Konsa still to come for you alone.",
+     "3219276": "Ayodele, Sid and Tonna are all behind you on the day so far.",
+     "1092588": "Nanik and Cherag have both gone past you today, with Gomez still to come for you alone.",
+     "3323262": "You have passed Tonna today, but Cherag has gone past you.",
+     "7471754": "Nanik, Cherag and Sid have all gone past you today.",
+     "573491": "The 4-point hit you took is weighing on your gameweek so far.",
+     "4125292": "Only you have Cunha on your armband, and he is still to play.",
+     "3506595": "Suzuki is still to come, and only you own him.",
+     "7273369": "Maanav is behind you on the day so far.",
+     "4841175": "Will has gone past you on the day so far.",
+     "962024": "Ravi, Tomisin and Lavesh are all behind you on the day so far.",
+     "4922092": "You passed Tomisin today, though Simon has gone past you.",
+     "6341709": "Simon and Ravi have both gone past you today.",
+     "363548": "You have overtaken Lavesh today.",
+     "1457736": "Lavesh is behind you on the day so far.",
+     "5873092": "Lavesh has dropped below you on the day so far.",
+     "6619523": "Simon, Ahmad and Naishadh have all gone past you today.",
+     "5028423": "Lavesh is the closest rival above you right now.",
+     "75187": "Isaiah is the nearest rival above you on the day.",
+     "3375627": "Only you own O.Dango, whose assist has just brought him 6 points.",
+     "1474501": "You passed Raushan today, but IB has gone past you.",
+     "3359227": "IB and Dinesh have both gone past you today.",
+     "383423": "You have passed Saurabh today.",
+     "3591460": "Elvin is the closest rival below you right now."
+    },
+    "ts": "2026-12-12T19:06:09Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:i:2-1|150:n:0-0",
+    "ranks": {
+     "1541394": 1,
+     "3219276": 2,
+     "1092588": 3,
+     "3323262": 4,
+     "7471754": 5,
+     "573491": 6,
+     "4125292": 7,
+     "3506595": 8,
+     "1378937": 9,
+     "5489583": 9,
+     "7273369": 11,
+     "4841175": 12,
+     "962024": 13,
+     "4922092": 14,
+     "6341709": 15,
+     "363548": 16,
+     "1457736": 17,
+     "5873092": 18,
+     "6619523": 19,
+     "5028423": 20,
+     "75187": 21,
+     "3375627": 22,
+     "1474501": 23,
+     "3359227": 24,
+     "383423": 25,
+     "3552160": 26,
+     "3591460": 27,
+     "8316989": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1541394": 911,
+     "3219276": 901,
+     "1092588": 897,
+     "3323262": 892,
+     "7471754": 891,
+     "573491": 885,
+     "4125292": 873,
+     "3506595": 866,
+     "1378937": 842,
+     "5489583": 842,
+     "7273369": 841,
+     "4841175": 840,
+     "962024": 833,
+     "4922092": 826,
+     "6341709": 824,
+     "363548": 817,
+     "1457736": 811,
+     "5873092": 809,
+     "6619523": 808,
+     "5028423": 805,
+     "75187": 799,
+     "3375627": 789,
+     "1474501": 780,
+     "3359227": 778,
+     "383423": 767,
+     "3552160": 764,
+     "3591460": 703,
+     "8316989": 700,
+     "5706920": 636
+    },
+    "ga": {
+     "95": [
+      0,
+      1
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T14:00:00Z",
+     "match": "ARS v BOU"
+    }
+   },
+   {
     "headline": "Haaland's goal keeps top spot in Nanik and Cherag's hands",
     "text": "Haaland scored 8, so 16 on each of his 16 armbands as MCI v CHE went 1-1. **Nanik leads, with Cherag closing**, and Konsa is still to come for Nanik alone, while **Tavernier and N.Jackson** are Cherag's chances to strike back.",
     "you": {
@@ -8201,115 +8320,6 @@
      "ko": "2026-12-13T14:00:00Z",
      "match": "ARS v BOU"
     }
-   },
-   {
-    "headline": "Haaland holds the top spot's fate at MCI v CHE",
-    "text": "Nanik leads, with Cherag right behind and both still waiting on **Haaland**, who plays when MCI v CHE kicks off. **Konsa and Rogers** are the only ones still to come for Nanik alone, while Cherag has **Tavernier and N.Jackson** to strike back.",
-    "you": {
-     "1541394": "You have passed Tonna and Ayodele today, and **Haaland** is still to play as your captain for the top spot.",
-     "3219276": "You have passed Tonna and Ayodele today, with Tavernier still to come for you alone.",
-     "3323262": "**Isak blanks**, so your armband gives just 4 points after he scored 2.",
-     "7471754": "**Nanik and Cherag** have both passed you today.",
-     "1092588": "Nanik, Cherag and Sid have all passed you today, and Gomez is still to come for you alone.",
-     "573491": "Your **4-point hit** is costing you so far.",
-     "4125292": "Nihal sits right above you, with your armband on Cunha still to come.",
-     "3506595": "Only you have Suzuki still to play, a rare chance to gain.",
-     "4841175": "**Wirtz** scored 3, so 6 on your armband under your Free Hit.",
-     "1378937": "Ajer didn't play, so autosubs come in for your team.",
-     "5489583": "Konsa and Van Hecke are still to come for you alone.",
-     "7273369": "Ajer didn't play, so an autosub is coming in for your side.",
-     "4922092": "**Isak blanks**, so your armband gives 4 points, and Kudus is still to come for you alone.",
-     "962024": "You have passed Lavesh and Tomisin today.",
-     "6619523": "You have passed Tomisin today.",
-     "6341709": "Ravi, Simon and Lavesh have all passed you today.",
-     "1457736": "**Calvert-Lewin** scored 2, so 4 on your armband, a flop for your captaincy.",
-     "363548": "You were higher earlier today before slipping back.",
-     "5873092": "Pedro Porro is still to come for you alone.",
-     "5028423": "Haaland is your captain, still to play when MCI v CHE kicks off.",
-     "75187": "Raushan is right behind you, with 9 players still to come.",
-     "3359227": "Pau and Palmer are still to come for you alone.",
-     "3375627": "Only you own O.Dango, who has just set one up for your assist alone.",
-     "1474501": "**McBurnie** is still to come for you alone.",
-     "383423": "Bogle has played after 2 of you benched him, which could sting if he hauls.",
-     "3591460": "**Isak blanks**, so your armband gives 4 points."
-    },
-    "ts": "2026-12-12T17:06:10Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:n:0-0|150:n:0-0",
-    "ranks": {
-     "1541394": 1,
-     "3323262": 2,
-     "3219276": 2,
-     "7471754": 4,
-     "1092588": 5,
-     "573491": 6,
-     "4125292": 7,
-     "3506595": 8,
-     "4841175": 9,
-     "1378937": 10,
-     "5489583": 10,
-     "7273369": 12,
-     "4922092": 13,
-     "962024": 14,
-     "6619523": 15,
-     "6341709": 16,
-     "1457736": 17,
-     "363548": 18,
-     "5873092": 19,
-     "5028423": 20,
-     "75187": 21,
-     "3359227": 22,
-     "3375627": 23,
-     "3552160": 24,
-     "1474501": 24,
-     "383423": 26,
-     "3591460": 27,
-     "8316989": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1541394": 891,
-     "3323262": 883,
-     "3219276": 883,
-     "7471754": 882,
-     "1092588": 879,
-     "573491": 865,
-     "4125292": 862,
-     "3506595": 846,
-     "4841175": 831,
-     "1378937": 824,
-     "5489583": 824,
-     "7273369": 823,
-     "4922092": 817,
-     "962024": 815,
-     "6619523": 808,
-     "6341709": 804,
-     "1457736": 800,
-     "363548": 799,
-     "5873092": 798,
-     "5028423": 785,
-     "75187": 779,
-     "3359227": 776,
-     "3375627": 767,
-     "3552160": 762,
-     "1474501": 762,
-     "383423": 747,
-     "3591460": 701,
-     "8316989": 688,
-     "5706920": 625
-    },
-    "ga": {
-     "95": [
-      0,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-12T17:30:00Z",
-     "match": "MCI v CHE"
-    },
-    "buildup_for": 149
    }
   ],
   "desk_day": {
@@ -8346,7 +8356,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-12T18:46:08Z",
+  "desk_last_ok": "2026-12-12T19:06:09Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -10752,7 +10762,7 @@
     }
    },
    "15": {
-    "checked": 306,
+    "checked": 336,
     "failed": 22,
     "why": [
      "you:1541394: true: Ayodele has 8 players still to play, not one || You have passed Tonna and Ayodele today, with Konsa the only one still to come for you alone.",
@@ -10777,8 +10787,8 @@
      "you:3375627: true: 25th to 22nd isn't a real move (it was 25th to 25th) || If O.Dango and Kayode both haul, you could climb from 25th to 22nd. Both are yours alone to start."
     ],
     "kinds": {
-     "true": 21,
-     "only-left": 1
+     "only-left": 1,
+     "true": 21
     }
    }
   },
@@ -10928,9 +10938,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 11,
-      "in": 136543,
-      "out": 47040,
+      "n": 12,
+      "in": 152384,
+      "out": 52851,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10938,9 +10948,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 11,
-      "in": 121548,
-      "out": 24388,
+      "n": 12,
+      "in": 136126,
+      "out": 26448,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10950,9 +10960,9 @@
     },
     "runs": {
      "refresh": 11,
-     "desk": 12
+     "desk": 13
     },
-    "checks": 17
+    "checks": 18
    }
   }
  },
@@ -21173,10 +21183,8 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-12T18:56:08Z",
-  "issues": [
-   "desk written from older totals (28 managers changed since)"
-  ],
+  "ts": "2026-12-12T19:06:09Z",
+  "issues": [],
   "page": []
  },
  "pwatch": {
@@ -22696,6 +22704,11 @@
     "key": "d15:capflop:366",
     "sig": "013fe7682a",
     "file": "share/live/gw15-p366-013fe7682a.png"
+   },
+   "p481": {
+    "key": "d15:regret:481:0:1",
+    "sig": "4ba075091f",
+    "file": "share/live/gw15-p481-4ba075091f.png"
    }
   }
  },

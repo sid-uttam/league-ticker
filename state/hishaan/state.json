@@ -3241,22 +3241,22 @@
     "event_total": 39
    },
    {
-    "entry": 735721,
-    "player_name": "Deepak Gidwani",
-    "entry_name": "2-Hype Toffees",
-    "rank": 3,
-    "last_rank": 2,
-    "total": 923,
-    "event_total": 33
-   },
-   {
     "entry": 1036311,
     "player_name": "Amit Mahtani",
     "entry_name": "AMFC 11",
-    "rank": 4,
+    "rank": 3,
     "last_rank": 3,
     "total": 922,
     "event_total": 33
+   },
+   {
+    "entry": 735721,
+    "player_name": "Deepak Gidwani",
+    "entry_name": "2-Hype Toffees",
+    "rank": 4,
+    "last_rank": 2,
+    "total": 921,
+    "event_total": 31
    },
    {
     "entry": 2687116,
@@ -14055,7 +14055,7 @@
     2,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14517,7 +14517,7 @@
     2,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14525,10 +14525,10 @@
    "390": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14539,7 +14539,7 @@
     2,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14572,7 +14572,7 @@
     2,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14594,7 +14594,7 @@
     9,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14616,7 +14616,7 @@
     2,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14778,10 +14778,10 @@
    "481": [
     0,
     1,
-    7,
+    6,
     0,
     0,
-    66,
+    73,
     0,
     0,
     0
@@ -14844,10 +14844,10 @@
    "237": [
     1,
     0,
-    7,
+    6,
     0,
     0,
-    21,
+    28,
     0,
     0,
     0
@@ -14926,8 +14926,8 @@
   "ranks": {
    "3029346": 1,
    "3344797": 2,
-   "735721": 3,
    "1036311": 3,
+   "735721": 4,
    "2687116": 5,
    "1921902": 6,
    "5474293": 7,
@@ -14954,8 +14954,8 @@
   "zones": {
    "3029346": "gold",
    "3344797": "gold",
-   "735721": "gold",
    "1036311": "gold",
+   "735721": "gold",
    "2687116": "silver",
    "1921902": "silver",
    "5474293": "silver",
@@ -14980,7 +14980,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-12T18:59:18Z",
+ "updated": "2026-12-12T19:08:02Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15010,7 +15010,7 @@
    "2321301": "You are 7th on 862 after a weak 30-point week, with Wirtz's armband only worth 4. Ravin is 4 behind, so your Free Hit could be the key to climbing back."
   },
   "key": "15:live",
-  "ts": "2026-12-12T18:50:42Z",
+  "ts": "2026-12-12T19:08:02Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -18008,7 +18008,7 @@
     }
    },
    "15": {
-    "checked": 300,
+    "checked": 302,
     "failed": 19,
     "why": [
      "s:1: true: Rohan has 6 players still to play, not one || Matt has more players still to come, including Gabriel, Manzambi and B.Fernandes, while Rohan's only player left that nobody else starts is Gibbs-White.",
@@ -18144,9 +18144,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 10,
-      "in": 183375,
-      "out": 18826,
+      "n": 11,
+      "in": 201741,
+      "out": 21479,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18154,9 +18154,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 9,
-      "in": 156693,
-      "out": 7530,
+      "n": 10,
+      "in": 174001,
+      "out": 8770,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18225,11 +18225,11 @@
      }
     },
     "runs": {
-     "refresh": 10,
+     "refresh": 11,
      "desk": 12,
      "plots": 2
     },
-    "checks": 14
+    "checks": 15
    }
   }
  },
@@ -19593,8 +19593,10 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-12T18:59:18Z",
-  "issues": [],
+  "ts": "2026-12-12T19:08:02Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {

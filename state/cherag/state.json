@@ -14722,22 +14722,22 @@
     "event_total": 15
    },
    {
-    "entry": 1737924,
-    "player_name": "Rajat Bhalla",
-    "entry_name": "Break all hell ⚽️",
-    "rank": 90,
-    "last_rank": 88,
-    "total": 810,
-    "event_total": 17
-   },
-   {
     "entry": 4616626,
     "player_name": "Sanket Khandekar",
     "entry_name": "KFA Xtreme",
-    "rank": 91,
+    "rank": 90,
     "last_rank": 91,
-    "total": 809,
-    "event_total": 20
+    "total": 811,
+    "event_total": 22
+   },
+   {
+    "entry": 1737924,
+    "player_name": "Rajat Bhalla",
+    "entry_name": "Break all hell ⚽️",
+    "rank": 91,
+    "last_rank": 88,
+    "total": 810,
+    "event_total": 17
    },
    {
     "entry": 2680660,
@@ -14763,8 +14763,8 @@
     "entry_name": "Top FC",
     "rank": 94,
     "last_rank": 95,
-    "total": 798,
-    "event_total": 29
+    "total": 796,
+    "event_total": 27
    },
    {
     "entry": 5734029,
@@ -14862,8 +14862,8 @@
     "entry_name": "Janak's Trass",
     "rank": 105,
     "last_rank": 105,
-    "total": 768,
-    "event_total": 32
+    "total": 772,
+    "event_total": 36
    },
    {
     "entry": 6571548,
@@ -74268,6 +74268,20 @@
  },
  "stories": [
   {
+   "key": "l15:ret:481:0:1",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Anderson sets one up. Only Janak owns him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "1 of 113 own him",
+   "score": 30,
+   "who": [
+    7613031
+   ],
+   "ts": "2026-12-12T19:07:41Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:237:1:0",
    "kind": "live",
    "tag": "Live",
@@ -77047,20 +77061,6 @@
    ],
    "ts": "2026-12-05T15:25:33Z",
    "gw": 14
-  },
-  {
-   "key": "l14:climb:3219276:838",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Cherag climbs 5 places to 14th",
-   "body": "Up from 19th.",
-   "stat": "14th (live)",
-   "score": 40,
-   "who": [
-    3219276
-   ],
-   "ts": "2026-12-05T15:25:33Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -77663,7 +77663,8 @@
   "z15:393940:gold",
   "l15:shuffle:2026-12-12T18",
   "l15:ret:237:1:0",
-  "d15:bought:237:1:0"
+  "d15:bought:237:1:0",
+  "l15:ret:481:0:1"
  ],
  "done": [
   "deadline:10",
@@ -77827,10 +77828,10 @@
    "28": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -77885,7 +77886,7 @@
     2,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -78201,10 +78202,10 @@
    "101": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    7,
     0,
     0,
     0
@@ -78391,7 +78392,7 @@
     2,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -78402,7 +78403,7 @@
     5,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -78410,10 +78411,10 @@
    "159": [
     0,
     0,
-    1,
+    3,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -78597,10 +78598,10 @@
    "237": [
     1,
     0,
-    8,
+    6,
     0,
     0,
-    17,
+    28,
     0,
     0,
     0
@@ -78985,7 +78986,7 @@
     2,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -79007,7 +79008,7 @@
     2,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -79018,7 +79019,7 @@
     2,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -79040,7 +79041,7 @@
     7,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -79062,7 +79063,7 @@
     9,
     0,
     0,
-    62,
+    73,
     0,
     0,
     0
@@ -79256,11 +79257,11 @@
    ],
    "481": [
     0,
+    1,
+    6,
     0,
-    2,
     0,
-    0,
-    62,
+    73,
     0,
     0,
     0
@@ -79467,8 +79468,8 @@
    "2922453": 87,
    "4372346": 88,
    "4632544": 88,
-   "1737924": 90,
-   "4616626": 91,
+   "4616626": 90,
+   "1737924": 91,
    "2680660": 92,
    "3298199": 93,
    "8779992": 94,
@@ -79582,8 +79583,8 @@
    "2922453": null,
    "4372346": null,
    "4632544": null,
-   "1737924": null,
    "4616626": null,
+   "1737924": null,
    "2680660": null,
    "3298199": null,
    "8779992": null,
@@ -79608,7 +79609,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-12T18:57:04Z",
+ "updated": "2026-12-12T19:07:41Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -89654,8 +89655,10 @@
   }
  },
  "checks": {
-  "ts": "2026-12-12T18:57:04Z",
-  "issues": [],
+  "ts": "2026-12-12T19:07:41Z",
+  "issues": [
+   "desk written from older totals (3 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -94463,8 +94466,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 3",
+      "pts": 3,
       "player": "Caicedo"
      },
      {
@@ -96312,8 +96315,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 3",
+      "pts": 3,
       "player": "Caicedo"
      },
      {
