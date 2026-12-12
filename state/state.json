@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "key": "l15:top3:3323262:883",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Sid moves into 2nd",
+   "body": "Up from 4th.",
+   "stat": "2nd (live)",
+   "score": 63,
+   "who": [
+    3323262
+   ],
+   "ts": "2026-12-12T16:46:09Z",
+   "gw": 15
+  },
+  {
    "key": "l15:lead:1541394:888",
    "kind": "live",
    "tag": "Live",
@@ -2419,24 +2433,6 @@
    ],
    "ts": "2026-11-29T17:10:18Z",
    "gw": 12
-  },
-  {
-   "key": "d12:onpitch:8",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Calafiori is on the pitch. 5 of you benched him",
-   "body": "5 managers will be watching through their fingers.",
-   "stat": "14 started him",
-   "score": 56,
-   "who": [
-    363548,
-    1474501,
-    3219276,
-    4841175,
-    4922092
-   ],
-   "ts": "2026-11-29T16:40:18Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -2828,7 +2824,8 @@
   "l15:lead:1541394:888",
   "l15:top3:3219276:882",
   "z15:1092588:gold",
-  "l15:shuffle:2026-12-12T16"
+  "l15:shuffle:2026-12-12T16",
+  "l15:top3:3323262:883"
  ],
  "done": [
   "deadline:10",
@@ -3107,7 +3104,7 @@
     -1,
     0,
     0,
-    77,
+    87,
     0,
     1,
     0
@@ -3118,7 +3115,7 @@
     1,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -3129,7 +3126,7 @@
     1,
     0,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -3236,10 +3233,10 @@
    "579": [
     0,
     0,
-    6,
+    8,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3305,7 +3302,7 @@
     6,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3316,7 +3313,7 @@
     6,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3327,7 +3324,7 @@
     8,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3382,7 +3379,7 @@
     6,
     1,
     0,
-    72,
+    83,
     0,
     0,
     0
@@ -3404,7 +3401,7 @@
     2,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3415,7 +3412,7 @@
     0,
     0,
     0,
-    11,
+    22,
     0,
     0,
     0
@@ -3459,7 +3456,7 @@
     2,
     1,
     0,
-    72,
+    83,
     0,
     0,
     0
@@ -3470,7 +3467,7 @@
     8,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3492,7 +3489,7 @@
     3,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3525,7 +3522,7 @@
     3,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3536,7 +3533,7 @@
     1,
     0,
     0,
-    13,
+    23,
     0,
     0,
     0
@@ -3558,7 +3555,7 @@
     2,
     1,
     0,
-    76,
+    79,
     0,
     0,
     0
@@ -3613,7 +3610,7 @@
     10,
     1,
     0,
-    76,
+    86,
     0,
     0,
     0
@@ -3841,10 +3838,10 @@
    "449": [
     0,
     0,
-    7,
+    9,
     1,
     0,
-    77,
+    87,
     0,
     0,
     0
@@ -4020,7 +4017,7 @@
     1,
     0,
     0,
-    72,
+    83,
     0,
     0,
     0
@@ -4032,9 +4029,9 @@
   },
   "ranks": {
    "1541394": 1,
+   "3323262": 2,
    "3219276": 2,
-   "7471754": 3,
-   "3323262": 4,
+   "7471754": 4,
    "1092588": 5,
    "573491": 6,
    "4125292": 7,
@@ -4063,9 +4060,9 @@
   },
   "zones": {
    "1541394": "gold",
+   "3323262": "gold",
    "3219276": "gold",
    "7471754": "gold",
-   "3323262": "gold",
    "1092588": "silver",
    "573491": "silver",
    "4125292": "silver",
@@ -4093,7 +4090,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-12T16:36:09Z",
+ "updated": "2026-12-12T16:46:09Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7782,6 +7779,112 @@
   },
   "desks": [
    {
+    "headline": "Nanik takes top spot as Cherag closes in",
+    "text": "Nanik has taken top spot with Cherag right behind, and Haaland is still to play for both as MCI v CHE kicks off. Only Nanik owns **Konsa and Rogers** still to come, while only Cherag has **Tavernier and N.Jackson**.",
+    "you": {
+     "1541394": "Live: you have taken top spot, with 7 players still to come and Haaland to play.",
+     "3219276": "Right behind Nanik, you have **Tavernier** still to come for you alone, a rare chance to protect your spot.",
+     "3323262": "Isak scored 2 so far, so 4 on your armband, with Raya and De Cuyper still to come for you alone.",
+     "7471754": "You have passed Ayodele today, but Nanik and Cherag have both passed you.",
+     "1092588": "You have slipped out of the Gold spots, but Gomez is still to come for you alone.",
+     "573491": "Your 4-point hit has cost you so far, with Haaland still to play.",
+     "4125292": "Nihal is right above you, with Cunha still to play as your captain.",
+     "3506595": "Suzuki is still to play for you alone, a rare chance to gain.",
+     "4841175": "Wirtz scored 3, so 6 on your armband, after you passed Edd and Omar today.",
+     "1378937": "Maanav has passed you today, with your Free Hit in a showdown with theirs.",
+     "5489583": "Maanav has passed you today, leaving Konsa and Van Hecke still to come for you alone.",
+     "7273369": "Omar is right above you, with Haaland still to play.",
+     "4922092": "You have passed Tomisin today, with Kudus still to play for you alone.",
+     "962024": "Lavesh and Tomisin have both fallen behind you today, with Haaland still to play.",
+     "6619523": "You have slipped down the table, but Giles is still to come for you alone.",
+     "6341709": "Lavesh, Ravi and Simon have all passed you today, with Ajayi and Rice still to come for you alone.",
+     "5873092": "Ahmad is right above you, with Pedro Porro still to come for you alone.",
+     "5028423": "Justin is well above you, with Tavernier and Alysson still to come.",
+     "75187": "Raushan is right behind you, with Haaland still to play for you.",
+     "3359227": "Dominic is right above you, with Pau and Palmer still to come for you alone.",
+     "3375627": "O.Dango set one up, and only you own him, so his assist is yours alone.",
+     "1474501": "IB passed you today, with McBurnie still to come for you alone.",
+     "383423": "Bogle is on the pitch after 2 of you benched him, which could sting if he hauls.",
+     "3591460": "Ayari is still to come for you alone, a chance to gain."
+    },
+    "ts": "2026-12-12T16:46:09Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:i:0-2|146:n:0-0|147:i:0-3|148:i:0-0|149:n:0-0|150:n:0-0",
+    "ranks": {
+     "1541394": 1,
+     "3323262": 2,
+     "3219276": 2,
+     "7471754": 4,
+     "1092588": 5,
+     "573491": 6,
+     "4125292": 7,
+     "3506595": 8,
+     "4841175": 9,
+     "1378937": 10,
+     "5489583": 10,
+     "7273369": 12,
+     "4922092": 13,
+     "962024": 14,
+     "6619523": 15,
+     "6341709": 16,
+     "1457736": 17,
+     "363548": 18,
+     "5873092": 19,
+     "5028423": 20,
+     "75187": 21,
+     "3359227": 22,
+     "3375627": 23,
+     "3552160": 24,
+     "1474501": 24,
+     "383423": 26,
+     "3591460": 27,
+     "8316989": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1541394": 891,
+     "3323262": 883,
+     "3219276": 883,
+     "7471754": 882,
+     "1092588": 879,
+     "573491": 865,
+     "4125292": 862,
+     "3506595": 846,
+     "4841175": 831,
+     "1378937": 824,
+     "5489583": 824,
+     "7273369": 823,
+     "4922092": 817,
+     "962024": 815,
+     "6619523": 808,
+     "6341709": 804,
+     "1457736": 800,
+     "363548": 799,
+     "5873092": 798,
+     "5028423": 785,
+     "75187": 779,
+     "3359227": 776,
+     "3375627": 767,
+     "3552160": 762,
+     "1474501": 762,
+     "383423": 747,
+     "3591460": 700,
+     "8316989": 688,
+     "5706920": 625
+    },
+    "ga": {
+     "95": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-12T17:30:00Z",
+     "match": "MCI v CHE"
+    }
+   },
+   {
     "headline": "Ayodele and Nanik swap top spot as Haaland waits",
     "text": "Ayodele and Nanik have been trading the top spot in live action, and Haaland, captain for 16 managers including both of them, is still to play when MCI v CHE kicks off. **Ayodele still has Gabriel, Gomez and Mbeumo to come, owned by no one else in the top 2**, while Nanik's **Konsa, Rogers and Groß** could strike back.",
     "you": {
@@ -8231,7 +8334,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-12T16:16:09Z",
+  "desk_last_ok": "2026-12-12T16:46:09Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -10637,7 +10740,7 @@
     }
    },
    "15": {
-    "checked": 135,
+    "checked": 165,
     "failed": 21,
     "why": [
      "you:7471754: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If B.Fernandes and Tavernier both haul, you could climb from 2nd to 1st. B.Fernandes is your captain.",
@@ -10812,9 +10915,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 4,
-      "in": 46883,
-      "out": 17493,
+      "n": 5,
+      "in": 62284,
+      "out": 23122,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10822,9 +10925,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 4,
-      "in": 41492,
-      "out": 10984,
+      "n": 5,
+      "in": 55810,
+      "out": 13625,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10834,12 +10937,11 @@
     },
     "runs": {
      "refresh": 7,
-     "desk": 5
+     "desk": 6
     },
-    "checks": 9
+    "checks": 10
    }
-  },
-  "_replaced_ts": "2026-12-12T15:44:36Z"
+  }
  },
  "league": {
   "gw": 15,
@@ -10855,10 +10957,19 @@
     "event_total": 22
    },
    {
+    "entry": 3323262,
+    "player_name": "Sid Uttam",
+    "entry_name": "Choke City",
+    "rank": 2,
+    "last_rank": 5,
+    "total": 883,
+    "event_total": 19
+   },
+   {
     "entry": 3219276,
     "player_name": "Cherag Ramnathan",
     "entry_name": "Pav Bhaji+Jodi Extra",
-    "rank": 2,
+    "rank": 3,
     "last_rank": 4,
     "total": 883,
     "event_total": 16
@@ -10867,19 +10978,10 @@
     "entry": 7471754,
     "player_name": "Tonna Egbuchunam",
     "entry_name": "Tonnatus",
-    "rank": 3,
+    "rank": 4,
     "last_rank": 2,
     "total": 882,
     "event_total": 10
-   },
-   {
-    "entry": 3323262,
-    "player_name": "Sid Uttam",
-    "entry_name": "Choke City",
-    "rank": 4,
-    "last_rank": 5,
-    "total": 881,
-    "event_total": 17
    },
    {
     "entry": 1092588,
@@ -10959,8 +11061,8 @@
     "entry_name": "Ravi's Team",
     "rank": 13,
     "last_rank": 14,
-    "total": 815,
-    "event_total": 14
+    "total": 817,
+    "event_total": 16
    },
    {
     "entry": 962024,
@@ -10968,8 +11070,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 14,
     "last_rank": 16,
-    "total": 813,
-    "event_total": 15
+    "total": 815,
+    "event_total": 17
    },
    {
     "entry": 6619523,
@@ -20242,8 +20344,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "Hall"
      }
     ]
@@ -20488,8 +20590,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "Hall"
      },
      {
@@ -21052,14 +21154,9 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-12T16:36:09Z",
-  "issues": [
-   "desk written from older totals (27 managers changed since)"
-  ],
-  "page": [],
-  "wording": [
-   "wording (1 points): ...Neither Cherag nor Sid has these ·  -1 pts       Jac..."
-  ]
+  "ts": "2026-12-12T16:46:09Z",
+  "issues": [],
+  "page": []
  },
  "pwatch": {
   "seen": {
