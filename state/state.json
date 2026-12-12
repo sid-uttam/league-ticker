@@ -3107,7 +3107,7 @@
     -1,
     0,
     0,
-    67,
+    77,
     0,
     1,
     0
@@ -3118,7 +3118,7 @@
     1,
     0,
     0,
-    67,
+    77,
     0,
     0,
     0
@@ -3129,7 +3129,7 @@
     1,
     0,
     0,
-    67,
+    77,
     0,
     0,
     0
@@ -3239,7 +3239,7 @@
     6,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3305,7 +3305,7 @@
     6,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3316,7 +3316,7 @@
     6,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3324,10 +3324,10 @@
    "334": [
     0,
     0,
-    6,
+    8,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3382,7 +3382,7 @@
     6,
     1,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -3404,7 +3404,7 @@
     2,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3412,10 +3412,10 @@
    "94": [
     0,
     0,
-    1,
     0,
     0,
-    1,
+    0,
+    11,
     0,
     0,
     0
@@ -3459,7 +3459,7 @@
     2,
     1,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -3467,10 +3467,10 @@
    "362": [
     0,
     0,
-    7,
+    8,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3492,7 +3492,7 @@
     3,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3525,7 +3525,7 @@
     3,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3536,7 +3536,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -3558,7 +3558,7 @@
     2,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3613,7 +3613,7 @@
     10,
     1,
     0,
-    66,
+    76,
     0,
     0,
     0
@@ -3844,7 +3844,7 @@
     7,
     1,
     0,
-    67,
+    77,
     0,
     0,
     0
@@ -3866,7 +3866,7 @@
     3,
     1,
     0,
-    67,
+    75,
     0,
     0,
     0
@@ -4020,7 +4020,7 @@
     1,
     0,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -4033,8 +4033,8 @@
   "ranks": {
    "1541394": 1,
    "3219276": 2,
-   "3323262": 3,
    "7471754": 3,
+   "3323262": 4,
    "1092588": 5,
    "573491": 6,
    "4125292": 7,
@@ -4064,8 +4064,8 @@
   "zones": {
    "1541394": "gold",
    "3219276": "gold",
-   "3323262": "gold",
    "7471754": "gold",
+   "3323262": "gold",
    "1092588": "silver",
    "573491": "silver",
    "4125292": "silver",
@@ -4093,7 +4093,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-12T16:26:09Z",
+ "updated": "2026-12-12T16:36:09Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -10851,8 +10851,8 @@
     "entry_name": "Red Devils",
     "rank": 1,
     "last_rank": 3,
-    "total": 888,
-    "event_total": 19
+    "total": 891,
+    "event_total": 22
    },
    {
     "entry": 3219276,
@@ -10860,26 +10860,26 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 2,
     "last_rank": 4,
-    "total": 882,
-    "event_total": 15
-   },
-   {
-    "entry": 3323262,
-    "player_name": "Sid Uttam",
-    "entry_name": "Choke City",
-    "rank": 3,
-    "last_rank": 5,
-    "total": 881,
-    "event_total": 17
+    "total": 883,
+    "event_total": 16
    },
    {
     "entry": 7471754,
     "player_name": "Tonna Egbuchunam",
     "entry_name": "Tonnatus",
-    "rank": 4,
+    "rank": 3,
     "last_rank": 2,
+    "total": 882,
+    "event_total": 10
+   },
+   {
+    "entry": 3323262,
+    "player_name": "Sid Uttam",
+    "entry_name": "Choke City",
+    "rank": 4,
+    "last_rank": 5,
     "total": 881,
-    "event_total": 9
+    "event_total": 17
    },
    {
     "entry": 1092588,
@@ -10905,8 +10905,8 @@
     "entry_name": "Shawshank Relegation",
     "rank": 7,
     "last_rank": 7,
-    "total": 861,
-    "event_total": 13
+    "total": 862,
+    "event_total": 14
    },
    {
     "entry": 3506595,
@@ -10914,8 +10914,8 @@
     "entry_name": "Jacquet Potato",
     "rank": 8,
     "last_rank": 8,
-    "total": 845,
-    "event_total": 15
+    "total": 846,
+    "event_total": 16
    },
    {
     "entry": 4841175,
@@ -10923,8 +10923,8 @@
     "entry_name": "Brewmore",
     "rank": 9,
     "last_rank": 11,
-    "total": 830,
-    "event_total": 16
+    "total": 831,
+    "event_total": 17
    },
    {
     "entry": 1378937,
@@ -11049,8 +11049,8 @@
     "entry_name": "Maximus",
     "rank": 23,
     "last_rank": 25,
-    "total": 768,
-    "event_total": 18
+    "total": 767,
+    "event_total": 17
    },
    {
     "entry": 3552160,
@@ -20187,14 +20187,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Jacquet"
      },
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Muharemović"
      }
     ]
@@ -20380,8 +20380,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Jacquet"
      }
     ]
@@ -21052,11 +21052,14 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-12T16:26:09Z",
+  "ts": "2026-12-12T16:36:09Z",
   "issues": [
    "desk written from older totals (27 managers changed since)"
   ],
-  "page": []
+  "page": [],
+  "wording": [
+   "wording (1 points): ...Neither Cherag nor Sid has these ·  -1 pts       Jac..."
+  ]
  },
  "pwatch": {
   "seen": {
