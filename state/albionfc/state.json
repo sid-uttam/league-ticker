@@ -14118,7 +14118,7 @@
    "3853476": "tinpot"
   }
  },
- "updated": "2026-12-12T08:42:34Z",
+ "updated": "2026-12-12T09:12:53Z",
  "ai": {
   "briefings": {
    "4933906": "You are 11 behind Fraser in second, after a 41-point week and a Haaland armband returning 12. Keep an eye on Andrew, who is only 15 behind you.",
@@ -16811,9 +16811,9 @@
      "plots": 5,
      "refresh": 9,
      "gaffer-draft": 1,
-     "gaffer-backfill": 254
+     "gaffer-backfill": 255
     },
-    "checks": 256
+    "checks": 257
    }
   }
  },
@@ -17321,7 +17321,7 @@
    "368": "14:up",
    "60": "12:up",
    "87": "14:up",
-   "330": "13:up",
+   "330": "14:down",
    "427": "14:down",
    "229": "14:down",
    "399": "14:down",
@@ -17358,7 +17358,8 @@
    "183": "14:up",
    "170": "14:up",
    "391": "14:down",
-   "236": "14:up"
+   "236": "14:up",
+   "502": "14:up"
   },
   "log": [
    {
@@ -18360,11 +18361,23 @@
     "el": 362,
     "kind": "surge",
     "net": 25326
+   },
+   {
+    "ts": "2026-12-12T09:12:53Z",
+    "el": 330,
+    "kind": "surge",
+    "net": -25212
+   },
+   {
+    "ts": "2026-12-12T09:12:53Z",
+    "el": 502,
+    "kind": "surge",
+    "net": 25048
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-12T08:42:34Z",
+  "ts": "2026-12-12T09:12:53Z",
   "issues": [],
   "page": []
  },
