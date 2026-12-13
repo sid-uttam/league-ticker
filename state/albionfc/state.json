@@ -14795,7 +14795,7 @@
    "6848931": "tinpot"
   }
  },
- "updated": "2026-12-13T11:01:59Z",
+ "updated": "2026-12-13T11:11:16Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14869,28 +14869,29 @@
   "desks": [
    {
     "headline": "Fraser and Tom Preston dead level at the top",
-    "text": "Fraser and Tom Preston are **dead level at the top** with Fraser holding 7 players still to play against Tom Preston's 6. Verbruggen, Gabriel and Van Hecke are among the players only Fraser owns still to come, so **the next goal could settle it**.",
+    "text": "Fraser and Tom Preston are **level at the top**, with 7 players still to come for Fraser against 6 for Tom Preston. Verbruggen, Gabriel and Van Hecke are still to come only for Fraser, while Raya and Saliba belong only to Tom Preston. The next goal at ARS v BOU could settle it.",
     "you": {
-     "1697954": "**Level on 920** with Tom Preston at the top, with 7 players still to come for you.",
-     "4933906": "**Level with Fraser on 920** at the top, with Saliba the one differential still to come.",
-     "422906": "You have passed Jack today, moving into 3rd place. Thomas is still to come, the one player nobody else starts.",
-     "592236": "**Barnaby and James passed you today**, dropping you from 5th to 7th.",
-     "1920699": "**Palmer scored 10 points** after you benched him, though you and Joe alone own him.",
-     "2283156": "**Alex Whichelo is 3 points above you**. Ndiaye has scored after you benched him.",
-     "308209": "**Bogle scored 6 points** after you benched him, a call that costs you.",
-     "8678175": "You have climbed out of the Tin Pot today, passing Scott. Cunha and McBurnie are still to come, nobody else starts them.",
-     "3138956": "**Ade passed you today**. Your **Triple Captain** on B.Fernandes is still to play, a big swing if he scores.",
-     "3904109": "**Ade passed you today**. 3 of your 6 players still to come are yours alone.",
-     "4015596": "**Level with Tom Jeffries** on 708 points. Isak scored 2 for you, so 4 on your armband.",
-     "3853476": "**You have passed Cameron today**. Barnes scored 3, so 6 on your armband.",
-     "6848931": "**Tom Jeffries passed you today**. Selling Rogers this week stings, as he has since scored 9 points.",
-     "1322362": "**Manzambi** is still to play and only you start him, a chance to close on Andrew, who is 7 ahead of you.",
-     "3686348": "**James is 3 behind you**, with 4 players still to play to your 5, so that gap could move.",
-     "467107": "**Barnaby is 3 above you**, and your O.Dango assist is a pick only you own, which could help you close the gap."
+     "1697954": "Level with Tom Preston at the top, and Verbruggen, Gabriel and Van Hecke are still to come for you alone.",
+     "4933906": "Level with Fraser at the top, and Saliba is the only differential still to come for you.",
+     "422906": "Thomas is the one player nobody else starts, and he is still to come for you.",
+     "1322362": "Manzambi is still to come, and only you start him, a chance to push on Andrew.",
+     "3686348": "James is close behind you, with 4 players still to come for him against your 5.",
+     "467107": "O.Dango set up a goal, and only you own him, a pick that could help you close on Barnaby.",
+     "592236": "Yeremy is the one player still to come that only you start.",
+     "3692278": "Joe is close above you, and Egan is the one differential still to come for you.",
+     "1218410": "Henry is close behind you, with 7 players still to come for you.",
+     "2283156": "Alex Whichelo is close ahead of you. Ndiaye scored after you benched him.",
+     "308209": "Bogle scored 6 points after you benched him, a call that costs you.",
+     "8678175": "Cunha and McBurnie are still to come, and only you start them.",
+     "3138956": "Ben is close behind you, and your Triple Captain on B.Fernandes is still to come.",
+     "3904109": "Scott is close above you, and Muñoz, Kamada and Havertz are still to come only for you.",
+     "4015596": "Level with Tom Jeffries, with Isak's 2 points worth 4 on your armband.",
+     "3853476": "Level with Stewart, and Barnes scored 3, so 6 on your armband.",
+     "6848931": "Tom Jeffries is close above you, and Rogers has scored since you sold him."
     },
-    "ts": "2026-12-13T00:08:18Z",
+    "ts": "2026-12-13T11:11:16Z",
     "gw": 15,
-    "moment": "day_over",
+    "moment": "matches_on",
     "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:n:0-0",
     "ranks": {
      "1697954": 1,
@@ -14969,7 +14970,8 @@
     "next": {
      "ko": "2026-12-13T14:00:00Z",
      "match": "ARS v BOU"
-    }
+    },
+    "buildup_for": 141
    },
    {
     "headline": "Fraser and Tom Preston level on top as day closes",
@@ -15401,7 +15403,7 @@
     "6848931": 22
    }
   },
-  "desk_last_ok": "2026-12-13T00:08:18Z",
+  "desk_last_ok": "2026-12-13T11:11:16Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -17204,9 +17206,10 @@
     }
    },
    "15": {
-    "checked": 368,
-    "failed": 13,
+    "checked": 391,
+    "failed": 14,
     "why": [
+     "you:1920699: true: Joe has 6 players still to play, not one || Joe is close behind you, and Silva is the only player still to come that nobody else starts.",
      "you:3692278: true: 10th to 11th isn't a real move (it was 11th to 11th) || Your Bench Boost is counting every player you own, though you slipped from 10th to 11th today.",
      "you:4933906: true: Tom Preston has 6 players still to play, not one || You have passed Fraser today. Saliba is the only player still to come that you alone own.",
      "story:column: true: Free Hit named but nobody here played it this week || Preston takes the lead as Haaland's armband keeps paying. Tom Preston moves to the top with 924, 2 clear of Fraser, on a week where Haaland has returned 16 on each of the 10 armbands. Andrew climbs in",
@@ -17222,10 +17225,10 @@
      "you:3853476: true: 22nd to 21st isn't a real move (it was 22nd to 22nd) || If Barry and Hall both haul, you could climb from 22nd to 21st."
     ],
     "kinds": {
-     "only-left": 1,
-     "true": 10,
      "chip": 1,
-     "level": 1
+     "true": 10,
+     "level": 1,
+     "only-left": 2
     }
    }
   },
@@ -17375,9 +17378,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 18,
-      "in": 200775,
-      "out": 69650,
+      "n": 19,
+      "in": 213310,
+      "out": 74688,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17385,9 +17388,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 18,
-      "in": 173209,
-      "out": 27047,
+      "n": 19,
+      "in": 184257,
+      "out": 29307,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17417,18 +17420,13 @@
     },
     "runs": {
      "refresh": 14,
-     "desk": 19,
+     "desk": 20,
      "plots": 1
     },
-    "checks": 23
+    "checks": 24
    }
   },
-  "desk_try": {
-   "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:n:0-0",
-   "ts": "2026-12-13T11:01:59Z",
-   "draft": "Fraser and Tom Preston dead level at the top | Fraser and Tom Preston are **dead level at the top**, with Fraser holding 7 players still to come against Tom Preston's 6. **Verbruggen, Gabriel and Van Hecke** are 5 players only Fraser owns, so **the next goal could settle it**.",
-   "why": "fact-check: ['headline']"
-  }
+  "_replaced_ts": "2026-12-13T00:08:18Z"
  },
  "plot_log": {
   "title": [
@@ -18911,7 +18909,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-13T11:01:59Z",
+  "ts": "2026-12-13T11:11:16Z",
   "issues": [],
   "page": []
  },
