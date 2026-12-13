@@ -3367,22 +3367,22 @@
     "event_total": 68
    },
    {
-    "entry": 865376,
-    "player_name": "Lakshay Vachani",
-    "entry_name": "Net Six and Chill",
-    "rank": 17,
-    "last_rank": 19,
-    "total": 861,
-    "event_total": 55
-   },
-   {
     "entry": 4487775,
     "player_name": "Prem Balani",
     "entry_name": "Leaf Green",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 18,
-    "total": 860,
-    "event_total": 48
+    "total": 865,
+    "event_total": 53
+   },
+   {
+    "entry": 865376,
+    "player_name": "Lakshay Vachani",
+    "entry_name": "Net Six and Chill",
+    "rank": 18,
+    "last_rank": 19,
+    "total": 861,
+    "event_total": 55
    },
    {
     "entry": 3072827,
@@ -3390,8 +3390,8 @@
     "entry_name": "Red Devils United",
     "rank": 19,
     "last_rank": 16,
-    "total": 848,
-    "event_total": 30
+    "total": 853,
+    "event_total": 35
    },
    {
     "entry": 4922092,
@@ -11126,6 +11126,38 @@
  },
  "stories": [
   {
+   "key": "d15:sold:427:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Lakshay, Lakshay, Bella and Alia sold Mbeumo this week. Mbeumo scores",
+   "body": "Timing is everything in this game.",
+   "stat": "Sold by 4 managers",
+   "score": 80,
+   "who": [
+    865376,
+    6051923,
+    6476662
+   ],
+   "ts": "2026-12-13T20:47:12Z",
+   "gw": 15,
+   "img": "share/live/gw15-p427-2d47c9bbd7.png"
+  },
+  {
+   "key": "l15:ret:427:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Mbeumo scores. Only Prem and Sunil own him",
+   "body": "A private payday: the rest of you get nothing from it.",
+   "stat": "2 of 26 own him",
+   "score": 75,
+   "who": [
+    3072827,
+    4487775
+   ],
+   "ts": "2026-12-13T20:47:12Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:166:3:1",
    "kind": "live",
    "tag": "Transfers",
@@ -11925,8 +11957,7 @@
     6279027
    ],
    "ts": "2026-12-12T17:00:28Z",
-   "gw": 15,
-   "img": "share/live/gw15-p379-743751d97b.png"
+   "gw": 15
   },
   {
    "key": "l15:shuffle:2026-12-12T16",
@@ -13520,36 +13551,6 @@
    ],
    "ts": "2026-12-02T22:03:21Z",
    "gw": 13
-  },
-  {
-   "key": "l13:ret:627:1:0",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Barcola scores. Only Nikhil owns him",
-   "body": "A differential return: nobody else gets these points.",
-   "stat": "1 of 26 own him",
-   "score": 83,
-   "who": [
-    2321301
-   ],
-   "ts": "2026-12-02T21:35:39Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:capflop:379",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Isak blanks. 3 armbands wasted",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "3 captained him",
-   "score": 75,
-   "who": [
-    2321301,
-    2465483,
-    4922092
-   ],
-   "ts": "2026-12-02T21:35:39Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13931,7 +13932,9 @@
   "d15:bought:166:2:1",
   "d15:sold:166:3:1",
   "d15:regret:166:3:1",
-  "d15:bought:166:3:1"
+  "d15:bought:166:3:1",
+  "d15:sold:427:1:0",
+  "l15:ret:427:1:0"
  ],
  "done": [
   "deadline:10",
@@ -14681,7 +14684,7 @@
     1,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -14714,18 +14717,18 @@
     2,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
    ],
    "427": [
-    0,
-    0,
     1,
     0,
+    6,
     0,
-    76,
+    0,
+    87,
     0,
     0,
     0
@@ -15016,8 +15019,8 @@
    "2321301": 14,
    "2465483": 14,
    "6892917": 16,
-   "865376": 17,
-   "4487775": 18,
+   "4487775": 17,
+   "865376": 18,
    "3072827": 19,
    "4922092": 20,
    "3314780": 21,
@@ -15044,8 +15047,8 @@
    "2321301": null,
    "2465483": null,
    "6892917": null,
-   "865376": null,
    "4487775": null,
+   "865376": null,
    "3072827": null,
    "4922092": null,
    "3314780": null,
@@ -15056,7 +15059,7 @@
    "7043406": "tinpot"
   }
  },
- "updated": "2026-12-13T20:35:00Z",
+ "updated": "2026-12-13T20:47:12Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15086,7 +15089,7 @@
    "2321301": "You are 7th on 862 after a weak 30-point week, with Wirtz's armband only worth 4. Ravin is 4 behind, so your Free Hit could be the key to climbing back."
   },
   "key": "15:live",
-  "ts": "2026-12-13T18:26:46Z",
+  "ts": "2026-12-13T20:47:12Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -15140,6 +15143,171 @@
    }
   },
   "desks": [
+   {
+    "headline": "Mbeumo's goal pays only Prem and Sunil in Palace clash",
+    "text": "Mbeumo scored for Manchester United at Crystal Palace, a goal worth **6 points** that only **Prem and Sunil** own, while Lakshay, Bella and Alia sold him this week. **Matt** still leads the table, with **Van Hecke** the one player still to come that only Matt owns, so the title race is open.",
+    "you": {
+     "735721": "You passed Amit today, but Chandru has gone past you.",
+     "1036311": "Chandru and Deepak have passed you today, with Rohan close behind.",
+     "3344797": "Chandru has passed you today, with one player still to come for your week.",
+     "3350483": "Vanessa has passed you today, but Palmer's goal is shared only with Chandru.",
+     "1655993": "Your lone captain Wirtz scored 3, so 6 on your armband.",
+     "3506595": "You have passed Marcel and Nikhil today.",
+     "75778": "Vanessa and Hishaan have passed you today.",
+     "2934546": "You have passed Nikhil today.",
+     "6051923": "You have passed Rajiv today, but Pishu has gone past you.",
+     "7043406": "Bella, Pishu and Vinesh have passed you today, leaving your week under pressure.",
+     "3029346": "Justin is on the pitch, after 2 of you benched him. Van Hecke is the one player still to come that only you own.",
+     "2687116": "You have passed Deepak, Amit and Rohan today, with no players left to come for you.",
+     "5474293": "Lewis-Potter scored, and only you and Ravin own him.",
+     "5682768": "You have passed Ravin, Aashiv and Sunny today, with **B.Fernandes** still playing as your solo captain.",
+     "1921902": "Vanessa has passed you today, with no players left to come for you.",
+     "2321301": "Vanessa, Hishaan and Naresh passed you today, during your Free Hit week.",
+     "3314780": "Your differential captain Barnes scored 3, so 6 on your armband.",
+     "6476662": "You have passed Rajiv today, with Kinsky your differential still to come.",
+     "6279027": "You have passed Vinesh, Alia and Rajiv today.",
+     "6159011": "Pishu has passed you today, with no players left to come for you.",
+     "6892917": "You have passed Prem today. 2 of your players are still to come.",
+     "4487775": "**Mbeumo** has scored 6 points for you. Only Sunil shares that payday.",
+     "865376": "You sold **Mbeumo** this week. He has since scored 6 points for other managers.",
+     "3072827": "Your Mbeumo starter has scored 6 points, a payday only Prem shares.",
+     "4922092": "Benching N.Jackson looks costly, as he has scored 3 goals for 20 points."
+    },
+    "ts": "2026-12-13T20:47:12Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:2-1|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "3029346": 1,
+     "2687116": 2,
+     "735721": 3,
+     "1036311": 4,
+     "3344797": 5,
+     "5474293": 6,
+     "5682768": 7,
+     "1921902": 8,
+     "3350483": 9,
+     "1655993": 10,
+     "3506595": 11,
+     "75778": 12,
+     "2934546": 13,
+     "2321301": 14,
+     "2465483": 14,
+     "6892917": 16,
+     "4487775": 17,
+     "865376": 18,
+     "3072827": 19,
+     "4922092": 20,
+     "3314780": 21,
+     "6476662": 22,
+     "6279027": 22,
+     "6159011": 24,
+     "6051923": 25,
+     "7043406": 26
+    },
+    "totals": {
+     "3029346": 989,
+     "2687116": 963,
+     "735721": 962,
+     "1036311": 960,
+     "3344797": 957,
+     "5474293": 942,
+     "5682768": 914,
+     "1921902": 910,
+     "3350483": 909,
+     "1655993": 904,
+     "3506595": 899,
+     "75778": 897,
+     "2934546": 895,
+     "2321301": 891,
+     "2465483": 891,
+     "6892917": 883,
+     "4487775": 865,
+     "865376": 861,
+     "3072827": 853,
+     "4922092": 839,
+     "3314780": 834,
+     "6476662": 829,
+     "6279027": 829,
+     "6159011": 820,
+     "6051923": 811,
+     "7043406": 807
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "534": [
+      0,
+      1
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "45": [
+      0,
+      1
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "86": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ],
+     "237": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-14T20:00:00Z",
+     "match": "HUL v TOT"
+    }
+   },
    {
     "headline": "Matt holds top spot as Van Hecke awaits",
     "text": "Matt still leads the top spot, with **Van Hecke** the one player still to come that only **Matt** owns. Chandru is chasing on the same **Haaland** captaincy, which scored 6 and so 12 on each armband. Vanessa's Free Hit captain B.Fernandes is still in play.",
@@ -15783,167 +15951,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "N.Jackson's 20 points sting the managers who sold him",
-    "text": "**N.Jackson's 3 goals and an assist** have brought him **20 points** in COV v AVL, a sting for the 5 managers who sold him: Chandru, Nikhil, Prem, Vinesh and Rajiv. **Matt still leads**, with Van Hecke and B.Fernandes to come as CRY v MUN plays on.",
-    "you": {
-     "3029346": "Justin is on the pitch, with 2 of you having benched him.",
-     "2687116": "You have passed Deepak, Amit and Rohan today, with Matt still ahead.",
-     "735721": "You passed Amit today, but Chandru has gone past you.",
-     "1036311": "Chandru and Deepak have passed you today, with Rohan close behind.",
-     "3344797": "Chandru has passed you today, with one player still to come for your week.",
-     "5474293": "Lewis-Potter has scored, owned only by you and Ravin.",
-     "5682768": "You have passed Ravin, Aashiv and Sunny today, with B.Fernandes, your solo captain, still playing.",
-     "1921902": "Vanessa has passed you today, though you have no players left to come.",
-     "3350483": "Vanessa has passed you today, but Palmer's goal is shared only with Chandru.",
-     "1655993": "Your lone captain Wirtz scored 3, so 6 on your armband.",
-     "3506595": "You have passed Marcel and Nikhil today.",
-     "75778": "Vanessa and Hishaan have passed you today.",
-     "2934546": "You have passed Nikhil today.",
-     "2465483": "You have passed Nikhil today, with Thomas your only differential still to come.",
-     "2321301": "Vanessa, Hishaan and Naresh have passed you today.",
-     "6892917": "You have passed Prem today, with 2 players still to come.",
-     "865376": "You have passed Sunil today, while your Free Hit week is still live.",
-     "3072827": "Lakshay has passed you today, with 2 players still to come.",
-     "4922092": "Your bench call on N.Jackson looks costly, with 3 goals and an assist since.",
-     "3314780": "Your differential captain Barnes has played, scoring 3 for 6 on your armband.",
-     "6476662": "You have passed Rajiv today, with Kinsky your differential still to come.",
-     "6279027": "You have passed Vinesh, Alia and Rajiv today.",
-     "6159011": "You passed Rajiv today, while Pishu has passed you.",
-     "6051923": "You have passed Rajiv today, but Pishu has gone past you.",
-     "7043406": "Bella, Pishu and Vinesh have passed you today, leaving your week under pressure."
-    },
-    "ts": "2026-12-13T19:06:05Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "3029346": 1,
-     "2687116": 2,
-     "735721": 3,
-     "1036311": 4,
-     "3344797": 5,
-     "5474293": 6,
-     "5682768": 7,
-     "1921902": 8,
-     "3350483": 9,
-     "1655993": 10,
-     "3506595": 11,
-     "75778": 12,
-     "2934546": 13,
-     "2465483": 14,
-     "2321301": 15,
-     "6892917": 16,
-     "865376": 17,
-     "4487775": 17,
-     "3072827": 19,
-     "4922092": 20,
-     "3314780": 21,
-     "6476662": 22,
-     "6279027": 22,
-     "6159011": 24,
-     "6051923": 25,
-     "7043406": 26
-    },
-    "totals": {
-     "3029346": 988,
-     "2687116": 963,
-     "735721": 962,
-     "1036311": 960,
-     "3344797": 957,
-     "5474293": 942,
-     "5682768": 912,
-     "1921902": 910,
-     "3350483": 909,
-     "1655993": 904,
-     "3506595": 899,
-     "75778": 897,
-     "2934546": 895,
-     "2465483": 891,
-     "2321301": 890,
-     "6892917": 883,
-     "865376": 860,
-     "4487775": 860,
-     "3072827": 848,
-     "4922092": 839,
-     "3314780": 834,
-     "6476662": 828,
-     "6279027": 828,
-     "6159011": 820,
-     "6051923": 811,
-     "7043406": 807
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "534": [
-      0,
-      1
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "45": [
-      0,
-      1
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "86": [
-      1,
-      0
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "481": [
-      0,
-      1
-     ],
-     "237": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-14T20:00:00Z",
-     "match": "HUL v TOT"
-    }
    }
   ],
   "desk_day": {
@@ -15977,7 +15984,7 @@
     "6279027": 26
    }
   },
-  "desk_last_ok": "2026-12-13T20:27:28Z",
+  "desk_last_ok": "2026-12-13T20:47:12Z",
   "plots": [
    {
     "id": "title",
@@ -18366,7 +18373,7 @@
     }
    },
    "15": {
-    "checked": 864,
+    "checked": 875,
     "failed": 21,
     "why": [
      "you:1036311: true: Deepak has 6 players still to play, not one || Deepak sits just behind you, and Gibbs-White is your only player still to come that nobody else starts.",
@@ -18503,9 +18510,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 24,
-      "in": 443199,
-      "out": 45182,
+      "n": 25,
+      "in": 461719,
+      "out": 45601,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18513,9 +18520,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 22,
-      "in": 385218,
-      "out": 16349,
+      "n": 23,
+      "in": 402712,
+      "out": 16886,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18563,9 +18570,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 35,
-      "in": 454211,
-      "out": 161103,
+      "n": 36,
+      "in": 462727,
+      "out": 163180,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18573,9 +18580,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 35,
-      "in": 407182,
-      "out": 73246,
+      "n": 36,
+      "in": 413890,
+      "out": 74067,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18584,11 +18591,11 @@
      }
     },
     "runs": {
-     "refresh": 24,
-     "desk": 36,
+     "refresh": 25,
+     "desk": 37,
      "plots": 3
     },
-    "checks": 43
+    "checks": 44
    }
   }
  },
@@ -19978,7 +19985,7 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-13T20:35:00Z",
+  "ts": "2026-12-13T20:47:12Z",
   "issues": [],
   "page": []
  },
@@ -20249,7 +20256,7 @@
    "112": "14:up",
    "4": "14:up",
    "68": "14:down",
-   "366": "14:up",
+   "366": "15:up",
    "379": "15:down",
    "109": "14:up",
    "53": "14:down",
@@ -21210,6 +21217,12 @@
     "status": "d",
     "chance": 75,
     "news": "Unspecified injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-13T20:47:12Z",
+    "el": 366,
+    "kind": "surge",
+    "net": 25031
    }
   ]
  },
@@ -21235,11 +21248,6 @@
     "key": "d15:capflop:453",
     "sig": "88126593d7",
     "file": "share/live/gw15-p453-88126593d7.png"
-   },
-   "p379": {
-    "key": "d15:capflop:379",
-    "sig": "743751d97b",
-    "file": "share/live/gw15-p379-743751d97b.png"
    },
    "p481": {
     "key": "d15:sold:481:0:1",
@@ -21280,6 +21288,11 @@
     "key": "d15:sold:53:1:1",
     "sig": "1b82fac918",
     "file": "share/live/gw15-p53-1b82fac918.png"
+   },
+   "p427": {
+    "key": "d15:sold:427:1:0",
+    "sig": "2d47c9bbd7",
+    "file": "share/live/gw15-p427-2d47c9bbd7.png"
    }
   }
  },

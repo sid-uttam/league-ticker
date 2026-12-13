@@ -2862,22 +2862,22 @@
     "event_total": 79
    },
    {
-    "entry": 224457,
-    "player_name": "Kalash Kotasthane",
-    "entry_name": "kitchingsimms",
-    "rank": 4,
-    "last_rank": 6,
-    "total": 870,
-    "event_total": 69
-   },
-   {
     "entry": 2994764,
     "player_name": "Anuj Bhave",
     "entry_name": "Kroos Control",
     "rank": 4,
     "last_rank": 5,
+    "total": 875,
+    "event_total": 57
+   },
+   {
+    "entry": 224457,
+    "player_name": "Kalash Kotasthane",
+    "entry_name": "kitchingsimms",
+    "rank": 5,
+    "last_rank": 6,
     "total": 870,
-    "event_total": 52
+    "event_total": 69
    },
    {
     "entry": 2784861,
@@ -2898,22 +2898,22 @@
     "event_total": 42
    },
    {
-    "entry": 1310155,
-    "player_name": "Aryan Kabadi",
-    "entry_name": "Champion Arteta-tude",
-    "rank": 8,
-    "last_rank": 7,
-    "total": 854,
-    "event_total": 54
-   },
-   {
     "entry": 8893621,
     "player_name": "Pruthviraj Dhankude",
     "entry_name": "Dedsec",
-    "rank": 9,
+    "rank": 8,
     "last_rank": 9,
-    "total": 853,
-    "event_total": 68
+    "total": 858,
+    "event_total": 73
+   },
+   {
+    "entry": 1310155,
+    "player_name": "Aryan Kabadi",
+    "entry_name": "Champion Arteta-tude",
+    "rank": 9,
+    "last_rank": 7,
+    "total": 854,
+    "event_total": 54
    },
    {
     "entry": 5772383,
@@ -2943,22 +2943,22 @@
     "event_total": 66
    },
    {
-    "entry": 6519111,
-    "player_name": "Parth Gune",
-    "entry_name": "Ashvatthama",
-    "rank": 13,
-    "last_rank": 10,
-    "total": 825,
-    "event_total": 41
-   },
-   {
     "entry": 1979363,
     "player_name": "Sujal Borkar",
     "entry_name": "Shriman Society",
-    "rank": 14,
+    "rank": 13,
     "last_rank": 15,
+    "total": 830,
+    "event_total": 73
+   },
+   {
+    "entry": 6519111,
+    "player_name": "Parth Gune",
+    "entry_name": "Ashvatthama",
+    "rank": 14,
+    "last_rank": 10,
     "total": 825,
-    "event_total": 68
+    "event_total": 41
    },
    {
     "entry": 4979869,
@@ -2993,8 +2993,8 @@
     "entry_name": "Konsatistic",
     "rank": 18,
     "last_rank": 17,
-    "total": 783,
-    "event_total": 41
+    "total": 788,
+    "event_total": 46
    },
    {
     "entry": 4875847,
@@ -11854,6 +11854,20 @@
  ],
  "stories": [
   {
+   "key": "d15:regret:427:1:0",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Parth benched Mbeumo. Mbeumo scores",
+   "body": "Somewhere, a bench is getting very expensive.",
+   "stat": "Benched by 1 manager",
+   "score": 30,
+   "who": [
+    6519111
+   ],
+   "ts": "2026-12-13T20:46:23Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:166:3:1",
    "kind": "live",
    "tag": "Transfers",
@@ -14472,7 +14486,8 @@
   "d15:sold:166:3:1",
   "d15:regret:166:3:1",
   "l15:ret:166:3:1",
-  "z15:224457:gold"
+  "z15:224457:gold",
+  "d15:regret:427:1:0"
  ],
  "done": [
   "deadline:11",
@@ -15308,7 +15323,7 @@
     1,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -15363,7 +15378,7 @@
     1,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
@@ -15385,18 +15400,18 @@
     2,
     0,
     0,
-    76,
+    87,
     0,
     0,
     0
    ],
    "427": [
-    0,
-    0,
     1,
     0,
+    6,
     0,
-    76,
+    0,
+    87,
     0,
     0,
     0
@@ -15644,17 +15659,17 @@
    "3991082": 1,
    "6543415": 2,
    "8849458": 3,
-   "224457": 4,
    "2994764": 4,
+   "224457": 5,
    "2784861": 6,
    "3504829": 7,
-   "1310155": 8,
-   "8893621": 9,
+   "8893621": 8,
+   "1310155": 9,
    "5772383": 10,
    "5703947": 11,
    "748886": 12,
-   "6519111": 13,
    "1979363": 13,
+   "6519111": 14,
    "4979869": 15,
    "7244060": 16,
    "3234443": 17,
@@ -15670,17 +15685,17 @@
    "3991082": "gold",
    "6543415": "gold",
    "8849458": "gold",
-   "224457": "gold",
    "2994764": "gold",
+   "224457": "silver",
    "2784861": "silver",
    "3504829": "silver",
-   "1310155": "silver",
-   "8893621": null,
+   "8893621": "silver",
+   "1310155": null,
    "5772383": null,
    "5703947": null,
    "748886": null,
-   "6519111": null,
    "1979363": null,
+   "6519111": null,
    "4979869": null,
    "7244060": null,
    "3234443": null,
@@ -15693,7 +15708,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-13T20:34:43Z",
+ "updated": "2026-12-13T20:46:23Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -15753,7 +15768,7 @@
    "6519111": "You're level on 784 with Atharva Singh after a 62, climbing from 14th. Palmer's armband returned 10, so consider your captain choice for next week."
   },
   "key": "15:live",
-  "ts": "2026-12-13T18:25:56Z",
+  "ts": "2026-12-13T20:46:23Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -17415,6 +17430,150 @@
   },
   "desks": [
    {
+    "headline": "Mbeumo's goal boosts Anuj and Pruthviraj in CRY v MUN",
+    "text": "**Mbeumo** scored in CRY v MUN, worth **6 points** to the managers who started him, including Anuj and Pruthviraj. The goal lands in the last Gold spots fight, where Anuj leads Kalash and **Robertson** is still to come for Anuj.",
+    "you": {
+     "3991082": "2 managers benched Muharemović, who is now on the pitch, a call that could still sting you.",
+     "5703947": "Ødegaard scored, and only you and Anuj own him. You have passed Parth today.",
+     "748886": "You have passed Parth today. Haaland's 6 points are worth 12 on your armband.",
+     "4979869": "You have passed Sahil Phadnis, Aditya Dharap and Nihar today. N.Jackson's 20 points are worth 40 on your armband.",
+     "3188980": "You have passed Rushikesh today. N.Jackson's 20 points are worth 40 on your armband.",
+     "10320954": "Aary has passed you today. Haaland's 6 points are worth 12 on your armband.",
+     "9004622": "You dropped back today. Calafiori set one up after you and Aryamann benched him.",
+     "3234443": "Sudev and Sahil Phadnis have both passed you today, after you sold N.Jackson this week.",
+     "4875847": "Sudev has passed you today, and your Tzolakis and Mendy picks are still to come for you.",
+     "6543415": "Sukrut is directly ahead of you. Your 2 players still to come decide whether you can close in.",
+     "2994764": "You have passed Aryamann today. Mbeumo's goal brought you 6 points. Robertson is still to come, and nobody else here starts him.",
+     "224457": "You have passed Aryamann today. Ajayi is still to come, a pick nobody else here starts.",
+     "3504829": "Anuj, Kalash and Atharva Kshirsagar have all passed you today. Barnes scored 3, so 6 on your armband.",
+     "8893621": "Mbeumo's goal is worth 6 points to you. You have passed Aryan and Parth today.",
+     "1310155": "Pruthviraj passed you today. Your Bench Boost still has Egan, a pick nobody else here starts, to come.",
+     "5772383": "You have passed Parth in the table. Haaland scored 6, so 12 on your armband."
+    },
+    "ts": "2026-12-13T20:46:23Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:2-1|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "2994764": 4,
+     "224457": 5,
+     "2784861": 6,
+     "3504829": 7,
+     "8893621": 8,
+     "1310155": 9,
+     "5772383": 10,
+     "5703947": 11,
+     "748886": 12,
+     "1979363": 13,
+     "6519111": 14,
+     "4979869": 15,
+     "7244060": 16,
+     "3234443": 17,
+     "5781412": 18,
+     "4875847": 19,
+     "5733897": 20,
+     "8824397": 21,
+     "3188980": 22,
+     "10320954": 23,
+     "9004622": 24
+    },
+    "totals": {
+     "3991082": 956,
+     "6543415": 945,
+     "8849458": 930,
+     "2994764": 875,
+     "224457": 870,
+     "2784861": 867,
+     "3504829": 866,
+     "8893621": 858,
+     "1310155": 854,
+     "5772383": 840,
+     "5703947": 838,
+     "748886": 836,
+     "1979363": 830,
+     "6519111": 825,
+     "4979869": 797,
+     "7244060": 794,
+     "3234443": 792,
+     "5781412": 788,
+     "4875847": 779,
+     "5733897": 729,
+     "8824397": 717,
+     "3188980": 710,
+     "10320954": 704,
+     "9004622": 697
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "539": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "45": [
+      0,
+      1
+     ],
+     "557": [
+      0,
+      2
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-14T20:00:00Z",
+     "match": "HUL v TOT"
+    }
+   },
+   {
     "headline": "N.Jackson's 3 goals haunt Sudev, Aary and the sellers",
     "text": "N.Jackson scored 3 goals and set one up in COV v AVL, finishing on **20 points**, making **40 on each of Sudev's and Aary's armbands**. Sahil Phadnis benched him, Aditya Dharap and Rushikesh sold him, while the top spot is still open with 2 players each to come.",
     "you": {
@@ -17976,150 +18135,9 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "Sukrut leads, but Aditya Dalal is still close behind",
-    "text": "**Sukrut** leads the top spot, with Barnes's 3 points worth 6 on the armband, but **Aditya Dalal** has Haaland's 6 points worth 12 on theirs and both still have 2 players to come. Nothing still to play belongs to only one of them, so the top spot is **wide open**.",
-    "you": {
-     "3991082": "2 of you benched Muharemović, a call that could still sting. Barnes's 3 points were worth 6 on your armband.",
-     "6543415": "Sukrut is directly ahead of you, so your 2 players still to come decide whether you can close in.",
-     "224457": "You have passed Anuj and Aryamann today, with Ajayi still to come, a pick nobody else here starts.",
-     "2994764": "Kalash has passed you today, though you have passed Aryamann.",
-     "3504829": "Kalash, Anuj and Atharva Kshirsagar have all passed you today.",
-     "1310155": "Level with Pruthviraj, your Bench Boost is running, and Egan is still to come, a pick nobody else here starts.",
-     "8893621": "Gomez's assist belongs only to you, a rare lift in a tight fight with Aryan.",
-     "5772383": "Parth is behind you today, with Haaland's 6 points worth 12 on your armband.",
-     "5703947": "You have passed Parth today.",
-     "748886": "You have passed Parth today.",
-     "4979869": "N.Jackson's 20 points are worth 40 on your armband, one of 2 captains of him.",
-     "7244060": "N.Jackson scored 3 goals after you benched him, a call that now looks costly.",
-     "3234443": "N.Jackson scored 3 goals after you sold him this week, a sting you will feel.",
-     "4875847": "Sudev has passed you today, with Tzolakis and Mendy the picks nobody else here starts.",
-     "3188980": "N.Jackson's 20 points are worth 40 on your armband, one of 2 captains of him.",
-     "10320954": "Aary has passed you today."
-    },
-    "ts": "2026-12-13T18:35:24Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "224457": 4,
-     "2994764": 5,
-     "2784861": 6,
-     "3504829": 7,
-     "8893621": 8,
-     "1310155": 8,
-     "5772383": 10,
-     "5703947": 11,
-     "748886": 12,
-     "1979363": 13,
-     "6519111": 14,
-     "4979869": 15,
-     "7244060": 16,
-     "3234443": 17,
-     "5781412": 18,
-     "4875847": 19,
-     "5733897": 20,
-     "8824397": 21,
-     "3188980": 22,
-     "10320954": 23,
-     "9004622": 24
-    },
-    "totals": {
-     "3991082": 956,
-     "6543415": 945,
-     "8849458": 930,
-     "224457": 870,
-     "2994764": 869,
-     "2784861": 867,
-     "3504829": 866,
-     "8893621": 852,
-     "1310155": 852,
-     "5772383": 840,
-     "5703947": 838,
-     "748886": 836,
-     "1979363": 824,
-     "6519111": 823,
-     "4979869": 797,
-     "7244060": 794,
-     "3234443": 790,
-     "5781412": 782,
-     "4875847": 779,
-     "5733897": 727,
-     "8824397": 715,
-     "3188980": 709,
-     "10320954": 704,
-     "9004622": 697
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "539": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "45": [
-      0,
-      1
-     ],
-     "557": [
-      0,
-      2
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T19:00:00Z",
-     "match": "CRY v MUN"
-    },
-    "buildup_for": 144
    }
   ],
-  "desk_last_ok": "2026-12-13T20:26:49Z",
+  "desk_last_ok": "2026-12-13T20:46:23Z",
   "desk_day": {
    "date": "2026-12-13",
    "ranks": {
@@ -18279,7 +18297,7 @@
     }
    },
    "15": {
-    "checked": 643,
+    "checked": 655,
     "failed": 16,
     "why": [
      "you:3504829: true: Atharva Kshirsagar has 0 players still to play, not one || Kalash, Anuj and Atharva Kshirsagar have all passed you today, with Van Hecke your only player still to come.",
@@ -18411,9 +18429,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 18,
-      "in": 319010,
-      "out": 22403,
+      "n": 19,
+      "in": 336628,
+      "out": 23101,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18421,9 +18439,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 18,
-      "in": 302477,
-      "out": 15442,
+      "n": 19,
+      "in": 319176,
+      "out": 16883,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18451,9 +18469,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 37,
-      "in": 384573,
-      "out": 142539,
+      "n": 38,
+      "in": 393810,
+      "out": 146138,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18461,9 +18479,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 37,
-      "in": 326115,
-      "out": 51415,
+      "n": 38,
+      "in": 333681,
+      "out": 52877,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18492,14 +18510,13 @@
      }
     },
     "runs": {
-     "refresh": 18,
-     "desk": 38,
+     "refresh": 19,
+     "desk": 39,
      "plots": 2
     },
-    "checks": 39
+    "checks": 40
    }
-  },
-  "_replaced_ts": "2026-12-13T20:15:12Z"
+  }
  },
  "plot_log": {
   "hot:6543415": [
@@ -19100,7 +19117,7 @@
    "79": "15:up",
    "109": "14:up",
    "1": "11:down",
-   "366": "14:up",
+   "366": "15:up",
    "449": "14:up",
    "94": "15:down",
    "391": "14:down",
@@ -20202,11 +20219,17 @@
     "el": 15,
     "kind": "surge",
     "net": 27136
+   },
+   {
+    "ts": "2026-12-13T20:46:23Z",
+    "el": 366,
+    "kind": "surge",
+    "net": 25031
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-13T20:34:43Z",
+  "ts": "2026-12-13T20:46:23Z",
   "issues": [],
   "page": []
  },

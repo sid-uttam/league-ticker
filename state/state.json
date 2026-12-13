@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "d15:sold:427:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Tobi sold Mbeumo this week. Mbeumo scores",
+   "body": "Timing is everything in this game.",
+   "stat": "Sold by 1 manager",
+   "score": 80,
+   "who": [
+    383423
+   ],
+   "ts": "2026-12-13T20:44:01Z",
+   "gw": 15,
+   "img": "share/live/gw15-p427-cc62d6a616.png"
+  },
+  {
    "key": "l15:ret:223:2:0",
    "kind": "live",
    "tag": "Live",
@@ -603,8 +618,7 @@
     5489583
    ],
    "ts": "2026-12-13T15:12:24Z",
-   "gw": 15,
-   "img": "share/live/gw15-p8-420ca0a291.png"
+   "gw": 15
   },
   {
    "key": "z15:383423:tin",
@@ -2343,21 +2357,6 @@
    ],
    "ts": "2026-12-05T14:23:46Z",
    "gw": 14
-  },
-  {
-   "key": "l14:shuffle:2026-12-05T13",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Simon climbs 2 places to 13th",
-   "body": "Up: Simon 13th. Down: Ravi 15th.",
-   "stat": "2 on the move",
-   "score": 30,
-   "who": [
-    962024,
-    4922092
-   ],
-   "ts": "2026-12-05T13:53:45Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2821,7 +2820,8 @@
   "l15:ret:223:1:0",
   "d15:bought:223:1:0",
   "l15:ret:223:2:0",
-  "d15:bought:223:2:0"
+  "d15:bought:223:2:0",
+  "d15:sold:427:1:0"
  ],
  "done": [
   "deadline:10",
@@ -3738,7 +3738,7 @@
     1,
     0,
     0,
-    75,
+    82,
     0,
     0,
     0
@@ -3771,18 +3771,18 @@
     2,
     0,
     0,
-    75,
+    82,
     0,
     0,
     0
    ],
    "427": [
-    0,
-    0,
     1,
     0,
+    6,
     0,
-    75,
+    0,
+    82,
     0,
     0,
     0
@@ -3901,9 +3901,9 @@
     2,
     0,
     13,
-    1,
     0,
-    75,
+    0,
+    82,
     0,
     0,
     0
@@ -4040,8 +4040,8 @@
    "6341709": 14,
    "5028423": 15,
    "363548": 16,
-   "962024": 17,
-   "7273369": 17,
+   "962024": 16,
+   "7273369": 18,
    "75187": 19,
    "6619523": 20,
    "4922092": 21,
@@ -4086,7 +4086,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T20:34:01Z",
+ "updated": "2026-12-13T20:44:01Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7628,7 +7628,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-13T20:24:01Z",
+  "ts": "2026-12-13T20:44:01Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7766,6 +7766,193 @@
    }
   },
   "desks": [
+   {
+    "headline": "Tobi sold Mbeumo, and he's scoring for everyone else",
+    "text": "Tobi sold Mbeumo this week, and he has just scored **6 points** for Ayodele, Simon, Raushan and Saurabh, who all started him. Watching a sold player haul is painful, and CRY v MUN is still live, with Mateta's 2 goals already a big story for Edd's Free Hit side.",
+    "you": {
+     "573491": "Selling **N.Jackson** stings, as he has just scored 3 goals for others.",
+     "3506595": "Nihal is the rival directly above you, so the gap is one you can target.",
+     "5028423": "You have passed Ahmad, Will and Simon today, with no players left to play.",
+     "1474501": "Selling **N.Jackson** stings, as he has just scored for someone else.",
+     "3375627": "Tobi and Raushan have passed you today, and you have no players left to play.",
+     "3591460": "Elvin has passed you today, with one player still to come for you.",
+     "1541394": "2 managers have passed you today, with one player still to come for you.",
+     "3323262": "Hill scoring on your bench stings, and Isak's 2 points still count for 4 with your armband.",
+     "7471754": "Your armband B.Fernandes is playing now, worth 4 points to you, with the rival below you still to come.",
+     "4125292": "Passing Nihal today is your work, though Cunha, your armband, has 0 points so far.",
+     "5873092": "N.Jackson's 3 goals are worth 40 points to you, as your only captain.",
+     "1378937": "**Mateta's 13 points** are yours alone, and your Free Hit is backing him.",
+     "4841175": "The N.Jackson signing is paying off, with 3 goals so far.",
+     "5489583": "Calafiori, whom you benched, has set up a goal, so that bench spot stings.",
+     "1457736": "Only you own Manzambi's goal, and you have passed Tomisin and Simon today.",
+     "6619523": "You passed Ravi today, but Justin and Isaiah passed you, with Giles still to come for you.",
+     "1092588": "You have passed Cherag and Nanik today, a strong day at the top for **Haaland's** armband.",
+     "3219276": "You passed Nanik today, but Ayodele has passed you, so the chase continues.",
+     "363548": "You passed Will and Ravi today, but Justin and Isaiah have passed you.",
+     "962024": "You passed Will today, but Justin and Naishadh have passed you.",
+     "7273369": "Hill scoring on your bench stings, with Justin, Naishadh and Tomisin passing you today.",
+     "75187": "All your players have played, and you have passed Lavesh and Ravi today.",
+     "4922092": "Benching **N.Jackson** stings, as the striker has scored 3 goals in COV v AVL.",
+     "3359227": "You have passed IB today, though your armband De Cuyper has only 2 points so far.",
+     "383423": "Selling **Mbeumo** this week has backfired, as he has just scored 6 points for other managers."
+    },
+    "ts": "2026-12-13T20:44:01Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:2-1|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "1092588": 1,
+     "3219276": 2,
+     "1541394": 3,
+     "3323262": 4,
+     "7471754": 5,
+     "4125292": 6,
+     "573491": 7,
+     "3506595": 8,
+     "5873092": 9,
+     "1378937": 10,
+     "4841175": 11,
+     "5489583": 12,
+     "1457736": 13,
+     "6341709": 14,
+     "5028423": 15,
+     "363548": 16,
+     "962024": 16,
+     "7273369": 18,
+     "75187": 19,
+     "6619523": 20,
+     "4922092": 21,
+     "3359227": 22,
+     "383423": 23,
+     "1474501": 24,
+     "3375627": 24,
+     "3552160": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 937,
+     "3219276": 931,
+     "1541394": 927,
+     "3323262": 925,
+     "7471754": 920,
+     "4125292": 915,
+     "573491": 907,
+     "3506595": 899,
+     "5873092": 881,
+     "1378937": 878,
+     "4841175": 875,
+     "5489583": 874,
+     "1457736": 866,
+     "6341709": 858,
+     "5028423": 856,
+     "363548": 854,
+     "962024": 854,
+     "7273369": 849,
+     "75187": 841,
+     "6619523": 840,
+     "4922092": 839,
+     "3359227": 831,
+     "383423": 819,
+     "1474501": 798,
+     "3375627": 798,
+     "3552160": 796,
+     "8316989": 735,
+     "3591460": 731,
+     "5706920": 648
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "533": [
+      0,
+      1
+     ],
+     "539": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      2
+     ],
+     "52": [
+      2,
+      0
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "138": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ],
+     "223": [
+      2,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-14T20:00:00Z",
+     "match": "HUL v TOT"
+    }
+   },
    {
     "headline": "Mateta scores, and only Edd owns him",
     "text": "**Mateta** scored 2 goals in CRY v MUN, and only Edd started him, so his **13 points** belong to Edd's Free Hit side alone. Cunha and B.Fernandes are still in play for Bhavik and Tonna, but the gap between Edd and the managers chasing him is now the story to watch.",
@@ -8494,184 +8681,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "N.Jackson's 3 goals haunt the sellers and benchers",
-    "text": "N.Jackson scored 3 goals for **20 points**, which is **40 on Justin's armband** as their only captain, after Nihal and Dinesh sold him and Ravi benched him. Those sellers and benchers are the regret story, and CRY v MUN, with Ayodele and Cherag still waiting on players, could decide the title.",
-    "you": {
-     "1092588": "You have passed Nanik today, and Gomez's assist is one only you own.",
-     "3219276": "Passing Nanik today is your work, with one player still to come for you.",
-     "1541394": "Ayodele and Cherag have both passed you today, though one player is still to come for you.",
-     "3323262": "Nanik is the rival directly above you, with your one player still to come.",
-     "7471754": "You dipped out of the Gold spots today, with **B.Fernandes**, your armband, still to play.",
-     "4125292": "Passing Nihal today is good work, but Cunha, your armband, is still to play.",
-     "573491": "Selling **N.Jackson** stings, as he has just scored 3 goals for others.",
-     "3506595": "Nihal is the rival directly above you, so the gap is one you can target.",
-     "5873092": "**N.Jackson**, your only captain, has scored 3 goals, worth 40 points to you.",
-     "4841175": "Your new signing **N.Jackson** has scored 3 goals, and the buy is paying off.",
-     "5489583": "Benching **Calafiori** stings, as he has just set up a goal.",
-     "1457736": "Passing Edd and Tomisin today is good work, though Justin has passed you.",
-     "6341709": "Passing Will and Simon today is your win, though Justin and Naishadh have passed you.",
-     "5028423": "You have passed Ahmad, Will and Simon today, with no players left to play.",
-     "363548": "Passing Will and Simon today is your success, though Isaiah has passed you.",
-     "7273369": "**Hill** scored on your bench, and that's the sting in your week.",
-     "75187": "You have passed Ravi and Lavesh today, a useful day's work.",
-     "4922092": "Benching **N.Jackson** hurts, as he has just scored 3 goals for others.",
-     "6619523": "**B.Fernandes**, your armband, is still to play when CRY v MUN kicks off.",
-     "3359227": "Your armband **De Cuyper** managed just 2 points, worth 4 to you.",
-     "383423": "Passing Dinesh, IB and Saurabh today is strong work for you.",
-     "1474501": "Selling **N.Jackson** stings, as he has just scored for someone else.",
-     "3375627": "Tobi and Raushan have passed you today, and you have no players left to play.",
-     "3591460": "Elvin has passed you today, with one player still to come for you."
-    },
-    "ts": "2026-12-13T19:02:27Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "1092588": 1,
-     "3219276": 1,
-     "1541394": 3,
-     "3323262": 4,
-     "7471754": 5,
-     "4125292": 6,
-     "573491": 7,
-     "3506595": 8,
-     "5873092": 9,
-     "4841175": 10,
-     "5489583": 11,
-     "1457736": 12,
-     "1378937": 13,
-     "6341709": 14,
-     "5028423": 15,
-     "363548": 16,
-     "7273369": 17,
-     "962024": 18,
-     "75187": 19,
-     "4922092": 20,
-     "6619523": 21,
-     "3359227": 22,
-     "383423": 23,
-     "1474501": 24,
-     "3375627": 24,
-     "3552160": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 931,
-     "3219276": 931,
-     "1541394": 927,
-     "3323262": 925,
-     "7471754": 916,
-     "4125292": 915,
-     "573491": 907,
-     "3506595": 899,
-     "5873092": 881,
-     "4841175": 875,
-     "5489583": 874,
-     "1457736": 864,
-     "1378937": 863,
-     "6341709": 858,
-     "5028423": 856,
-     "363548": 854,
-     "7273369": 849,
-     "962024": 848,
-     "75187": 841,
-     "4922092": 839,
-     "6619523": 836,
-     "3359227": 825,
-     "383423": 819,
-     "1474501": 798,
-     "3375627": 798,
-     "3552160": 790,
-     "8316989": 735,
-     "3591460": 731,
-     "5706920": 648
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "533": [
-      0,
-      1
-     ],
-     "539": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "557": [
-      0,
-      2
-     ],
-     "52": [
-      2,
-      0
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "138": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "481": [
-      0,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-14T20:00:00Z",
-     "match": "HUL v TOT"
-    }
    }
   ],
   "desk_day": {
@@ -8708,7 +8717,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-13T20:24:01Z",
+  "desk_last_ok": "2026-12-13T20:44:01Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -11149,7 +11158,7 @@
     }
    },
    "15": {
-    "checked": 1083,
+    "checked": 1098,
     "failed": 29,
     "why": [
      "you:6619523: true: Ravi has 2 players still to play, not one || Passing Ravi today is your win, and Giles, your last player to come, is nobody else's.",
@@ -11175,8 +11184,8 @@
     ],
     "kinds": {
      "true": 25,
-     "only-left": 3,
-     "chip": 1
+     "chip": 1,
+     "only-left": 3
     }
    }
   },
@@ -11286,9 +11295,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 27,
-      "in": 532126,
-      "out": 44216,
+      "n": 28,
+      "in": 551562,
+      "out": 44657,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11296,9 +11305,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 25,
-      "in": 469309,
-      "out": 18898,
+      "n": 26,
+      "in": 487839,
+      "out": 20095,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11326,9 +11335,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 41,
-      "in": 554365,
-      "out": 197100,
+      "n": 42,
+      "in": 564335,
+      "out": 199753,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11336,9 +11345,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 41,
-      "in": 499849,
-      "out": 86002,
+      "n": 42,
+      "in": 508167,
+      "out": 86930,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11367,11 +11376,11 @@
      }
     },
     "runs": {
-     "refresh": 27,
-     "desk": 42,
+     "refresh": 28,
+     "desk": 43,
      "plots": 1
     },
-    "checks": 47
+    "checks": 48
    }
   }
  },
@@ -11385,8 +11394,8 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 932,
-    "event_total": 59
+    "total": 937,
+    "event_total": 64
    },
    {
     "entry": 3219276,
@@ -11529,8 +11538,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 17,
     "last_rank": 16,
-    "total": 849,
-    "event_total": 51
+    "total": 854,
+    "event_total": 56
    },
    {
     "entry": 7273369,
@@ -11574,8 +11583,8 @@
     "entry_name": "Raus' XV",
     "rank": 22,
     "last_rank": 22,
-    "total": 826,
-    "event_total": 55
+    "total": 831,
+    "event_total": 60
    },
    {
     "entry": 383423,
@@ -11610,8 +11619,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 26,
     "last_rank": 24,
-    "total": 791,
-    "event_total": 36
+    "total": 796,
+    "event_total": 41
    },
    {
     "entry": 8316989,
@@ -21092,8 +21101,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 6",
+      "pts": 6,
       "player": "Mbeumo"
      }
     ]
@@ -21676,7 +21685,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T20:34:01Z",
+  "ts": "2026-12-13T20:44:01Z",
   "issues": [],
   "page": []
  },
@@ -21981,7 +21990,7 @@
    "165": "14:down",
    "10": "11:down",
    "388": "11:down",
-   "366": "14:up",
+   "366": "15:up",
    "106": "14:up",
    "173": "10:down",
    "334": "15:up",
@@ -23012,6 +23021,12 @@
     "status": "d",
     "chance": 75,
     "news": "Unspecified injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-13T20:44:01Z",
+    "el": 366,
+    "kind": "surge",
+    "net": 25031
    }
   ]
  },
@@ -23063,11 +23078,6 @@
     "sig": "4838fad195",
     "file": "share/live/gw15-p15-4838fad195.png"
    },
-   "p8": {
-    "key": "d15:regret:8:0:1",
-    "sig": "420ca0a291",
-    "file": "share/live/gw15-p8-420ca0a291.png"
-   },
    "p115": {
     "key": "d15:capflop:115",
     "sig": "701914c3cf",
@@ -23082,6 +23092,11 @@
     "key": "d15:regret:166:3:1",
     "sig": "386cb229ed",
     "file": "share/live/gw15-p166-386cb229ed.png"
+   },
+   "p427": {
+    "key": "d15:sold:427:1:0",
+    "sig": "cc62d6a616",
+    "file": "share/live/gw15-p427-cc62d6a616.png"
    }
   }
  },
