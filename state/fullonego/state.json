@@ -2948,8 +2948,8 @@
     "entry_name": "PepePig",
     "rank": 13,
     "last_rank": 13,
-    "total": 803,
-    "event_total": 33
+    "total": 810,
+    "event_total": 40
    },
    {
     "entry": 1979363,
@@ -11854,6 +11854,22 @@
  ],
  "stories": [
   {
+   "key": "l15:ret:60:1:0:bench",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Bench agony: Hill scores on the benches of Atharva Kshirsagar, Sudev and Shantanu",
+   "body": "Points left on the bench, for now.",
+   "stat": "3 managers benched him",
+   "score": 58,
+   "who": [
+    2784861,
+    4979869,
+    8824397
+   ],
+   "ts": "2026-12-13T14:35:57Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:127:0:1",
    "kind": "live",
    "tag": "Live",
@@ -14245,22 +14261,6 @@
    ],
    "ts": "2026-11-29T16:41:14Z",
    "gw": 12
-  },
-  {
-   "key": "d12:onpitch:31",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Konsa is on the pitch. 3 of you benched him",
-   "body": "Sukrut, Prerana and Pradnyesh will be watching through their fingers.",
-   "stat": "9 started him",
-   "score": 56,
-   "who": [
-    3991082,
-    4875847,
-    8849458
-   ],
-   "ts": "2026-11-29T16:41:14Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -14476,7 +14476,8 @@
   "d15:regret:557:0:1",
   "l15:ret:127:0:1",
   "d15:regret:124:1:0",
-  "l15:ret:124:1:0"
+  "l15:ret:124:1:0",
+  "l15:ret:60:1:0:bench"
  ],
  "done": [
   "deadline:11",
@@ -14498,7 +14499,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14520,7 +14521,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14531,7 +14532,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14542,7 +14543,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14564,7 +14565,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14586,7 +14587,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14608,7 +14609,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14652,7 +14653,7 @@
     2,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14759,10 +14760,10 @@
    "557": [
     0,
     1,
-    6,
+    4,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14817,7 +14818,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14839,7 +14840,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14867,12 +14868,12 @@
     0
    ],
    "60": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    22,
+    0,
+    35,
     0,
     0,
     0
@@ -14905,7 +14906,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -14949,7 +14950,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -15103,7 +15104,7 @@
     1,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15169,7 +15170,7 @@
     2,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15202,7 +15203,7 @@
     9,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15213,7 +15214,7 @@
     6,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15532,7 +15533,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -15543,7 +15544,7 @@
     1,
     0,
     0,
-    22,
+    35,
     0,
     0,
     0
@@ -15554,7 +15555,7 @@
     1,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15620,7 +15621,7 @@
     1,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15631,7 +15632,7 @@
     1,
     0,
     0,
-    21,
+    32,
     0,
     0,
     0
@@ -15697,7 +15698,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-13T14:24:32Z",
+ "updated": "2026-12-13T14:35:57Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -17419,6 +17420,123 @@
   },
   "desks": [
    {
+    "headline": "Hill's 8 points reward Aarin's start as 3 managers benched him",
+    "text": "**Hill has scored 8 points**, and Aarin is the only manager who started him, while Sudev is one of 3 who benched him. Aarin's call now looks shrewd, and more goals could still shake up the top spot.",
+    "you": {
+     "3991082": "Muharemović is on the pitch after 2 of you benched him, so that bench call is under scrutiny.",
+     "6543415": "Sukrut is ahead of you at the top. Haaland scored 6 points, worth 12 on your armband.",
+     "3504829": "Calafiori is on the pitch after 2 managers benched him, a call that looks shaky now.",
+     "2994764": "Only you start Robertson, who is still to play, so every point he gets is yours.",
+     "224457": "Nobody else here starts Ajayi, one of your players still to come that only you own.",
+     "1310155": "Your Bench Boost is live, with 3 of your 4 players still to come that nobody else here starts.",
+     "5772383": "Passing Pruthviraj and Parth today means your day has been a climb back.",
+     "8893621": "Gomez's assist, worth 6 points, is yours alone, since nobody else here owns him.",
+     "7244060": "Your lone captain Tavernier has scored 1 point, so 2 on your armband.",
+     "4875847": "Nobody else here starts Tzolakis, still to play, so any points from him are yours.",
+     "4979869": "Hill is on the pitch after 3 managers benched him, a call now under scrutiny.",
+     "10320954": "Rogers scored after you benched him, so that call is looking shaky now.",
+     "9004622": "Passing Aary today is a small boost, though Calafiori is on the pitch after your bench call.",
+     "3188980": "Groß scored 9 points after you benched him, a costly call.",
+     "5703947": "**You have passed Parth today.** Your captain Isak has 2 points, worth 4 on your armband.",
+     "748886": "**Your Haaland has scored 6 points**, worth 12 on your armband.",
+     "3234443": "**Sahil Phadnis is closing in**, with Van Hecke and B.Fernandes still to come for you."
+    },
+    "ts": "2026-12-13T14:35:57Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:i:1-1|142:i:1-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:1-0",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "224457": 6,
+     "2784861": 7,
+     "1310155": 8,
+     "5772383": 9,
+     "8893621": 10,
+     "5703947": 11,
+     "6519111": 12,
+     "748886": 13,
+     "1979363": 14,
+     "3234443": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4875847": 18,
+     "4979869": 19,
+     "5733897": 20,
+     "8824397": 21,
+     "10320954": 22,
+     "9004622": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "3991082": 931,
+     "6543415": 923,
+     "8849458": 893,
+     "3504829": 862,
+     "2994764": 849,
+     "224457": 844,
+     "2784861": 840,
+     "1310155": 830,
+     "5772383": 825,
+     "8893621": 821,
+     "5703947": 819,
+     "6519111": 817,
+     "748886": 810,
+     "1979363": 802,
+     "3234443": 788,
+     "7244060": 785,
+     "5781412": 775,
+     "4875847": 757,
+     "4979869": 741,
+     "5733897": 726,
+     "8824397": 710,
+     "10320954": 700,
+     "9004622": 675,
+     "3188980": 668
+    },
+    "ga": {
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      1
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T16:30:00Z",
+     "match": "COV v AVL"
+    }
+   },
+   {
     "headline": "Groß scores 9 as Aary's bench call backfires",
     "text": "**Groß has scored 9 points** for BHA v EVE, and Aary is the lone manager who benched him. Pruthviraj is the only one with Gomez, whose assist is worth 6 points, while Sukrut still leads with Vuskovic and Barry to come.",
     "you": {
@@ -17836,109 +17954,9 @@
      "match": "ARS v BOU"
     },
     "buildup_for": 141
-   },
-   {
-    "headline": "Barnes flops, but Sukrut still leads top spot by 9",
-    "text": "Barnes scored 3, so 6 on each of his 4 armbands, but **Sukrut still leads Aditya Dalal by 9 points**. 7 players each are still to play, and **Vuskovic and Barry** could stretch the gap for Sukrut, while De Cuyper and Gibbs-White could close it for Aditya Dalal.",
-    "you": {
-     "3991082": "**Muharemović is on 8 points** after 2 of you benched him, a costly call for your top spot.",
-     "6543415": "Sukrut sits 9 points ahead of you, with Haaland's 12 on your armband already banked.",
-     "3504829": "Anuj is 15 points behind you, with 4 players still to come that only you own.",
-     "8893621": "Parth passed you today. Benching Rogers has backfired, as he scored 10 points.",
-     "5772383": "You dropped as low as 12th today, now back up to 11th.",
-     "5703947": "You were as high as 10th today, but now sit 12th.",
-     "748886": "Only you in the league start Hill, who is still to play.",
-     "7244060": "Nihar passed you today. Tavernier is still to play as your only captain, backed by nobody else here.",
-     "4875847": "You dropped as low as 19th today, now back up to 18th.",
-     "4979869": "You were as high as 18th today, now 19th. N.Jackson is still to play as your captain, so your armband is not yet paid.",
-     "2994764": "Only you in the league start Robertson, who is still to play, so his points are yours alone.",
-     "224457": "You have passed Aryan today, a good sign with 2 of your 8 players still to come that nobody else starts.",
-     "1310155": "Kalash and Atharva Kshirsagar have passed you today, so your Bench Boost has to pay off.",
-     "10320954": "Benching Rogers backfired: **he scored 10 points** after you left him out.",
-     "3188980": "**You passed Sahil Gore this gameweek.** Your captain N.Jackson is still to play, with 4 of your players left to come.",
-     "9004622": "**Aary passed you this gameweek**, leaving you 1 place behind them. Your Isak armband got 4 points from his 2."
-    },
-    "ts": "2026-12-12T22:58:42Z",
-    "gw": 15,
-    "moment": "day_over",
-    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:n:0-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "224457": 6,
-     "2784861": 7,
-     "1310155": 8,
-     "6519111": 9,
-     "8893621": 10,
-     "5772383": 11,
-     "5703947": 12,
-     "748886": 13,
-     "1979363": 14,
-     "3234443": 15,
-     "5781412": 16,
-     "7244060": 17,
-     "4875847": 18,
-     "4979869": 19,
-     "5733897": 20,
-     "8824397": 21,
-     "10320954": 22,
-     "3188980": 23,
-     "9004622": 24
-    },
-    "totals": {
-     "3991082": 920,
-     "6543415": 911,
-     "8849458": 880,
-     "3504829": 850,
-     "2994764": 835,
-     "224457": 830,
-     "2784861": 826,
-     "1310155": 824,
-     "6519111": 815,
-     "8893621": 813,
-     "5772383": 811,
-     "5703947": 805,
-     "748886": 797,
-     "1979363": 792,
-     "3234443": 776,
-     "5781412": 772,
-     "7244060": 769,
-     "4875847": 745,
-     "4979869": 737,
-     "5733897": 725,
-     "8824397": 707,
-     "10320954": 686,
-     "3188980": 666,
-     "9004622": 665
-    },
-    "ga": {
-     "40": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T14:00:00Z",
-     "match": "ARS v BOU"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-13T14:24:32Z",
+  "desk_last_ok": "2026-12-13T14:35:57Z",
   "desk_day": {
    "date": "2026-12-13",
    "ranks": {
@@ -18098,7 +18116,7 @@
     }
    },
    "15": {
-    "checked": 348,
+    "checked": 355,
     "failed": 11,
     "why": [
      "you:748886: true: Sujal has 2 players still to play, not one || Sujal is right behind you, with Mbeumo the only player still to come they alone own.",
@@ -18265,9 +18283,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 19,
-      "in": 191821,
-      "out": 71788,
+      "n": 20,
+      "in": 198900,
+      "out": 74287,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18275,9 +18293,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 19,
-      "in": 161911,
-      "out": 25779,
+      "n": 20,
+      "in": 167090,
+      "out": 26492,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18307,10 +18325,10 @@
     },
     "runs": {
      "refresh": 9,
-     "desk": 20,
+     "desk": 21,
      "plots": 2
     },
-    "checks": 21
+    "checks": 22
    }
   }
  },
@@ -18958,12 +18976,6 @@
    "159": "14:up"
   },
   "log": [
-   {
-    "ts": "2026-12-03T14:26:06Z",
-    "el": 155,
-    "kind": "surge",
-    "net": 25021
-   },
    {
     "ts": "2026-12-03T19:37:40Z",
     "el": 427,
@@ -19969,7 +19981,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-13T14:24:32Z",
+  "ts": "2026-12-13T14:35:57Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -20336,8 +20348,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Hill"
      },
      {

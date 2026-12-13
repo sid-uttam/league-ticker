@@ -3453,8 +3453,8 @@
     "entry_name": "AI 11",
     "rank": 26,
     "last_rank": 25,
-    "total": 791,
-    "event_total": 21
+    "total": 793,
+    "event_total": 23
    }
   ]
  },
@@ -11126,6 +11126,37 @@
  },
  "stories": [
   {
+   "key": "d15:sold:60:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Bella sold Hill this week. Hill scores",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 1 manager",
+   "score": 72,
+   "who": [
+    6476662
+   ],
+   "ts": "2026-12-13T14:36:28Z",
+   "gw": 15,
+   "img": "share/live/gw15-p60-645e12e487.png"
+  },
+  {
+   "key": "l15:ret:60:1:0:bench",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Bench agony: Hill scores on the benches of Ravi Bhojwani, Vinesh and Rajiv",
+   "body": "Points left on the bench, for now.",
+   "stat": "3 managers benched him",
+   "score": 58,
+   "who": [
+    3314780,
+    6159011,
+    7043406
+   ],
+   "ts": "2026-12-13T14:36:28Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:124:1:0",
    "kind": "live",
    "tag": "Transfers",
@@ -13514,36 +13545,6 @@
    ],
    "ts": "2026-12-02T19:34:14Z",
    "gw": 13
-  },
-  {
-   "key": "l13:ret:183:0:1",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Rudoni sets one up. Only Hishaan and Ravi Mahtani own him",
-   "body": "A differential return: nobody else gets these points.",
-   "stat": "2 of 26 own him",
-   "score": 75,
-   "who": [
-    3506595,
-    4922092
-   ],
-   "ts": "2026-12-01T21:56:40Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:onpitch:173",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Thomas is on the pitch. 2 of you benched him",
-   "body": "Deepak and Inesh will be watching through their fingers.",
-   "stat": "2 started him",
-   "score": 56,
-   "who": [
-    735721,
-    2465483
-   ],
-   "ts": "2026-12-01T20:03:19Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13898,7 +13899,9 @@
   "d15:sold:124:1:0",
   "d15:bought:124:1:0",
   "l15:ret:124:1:0",
-  "l15:shuffle:2026-12-13T14"
+  "l15:shuffle:2026-12-13T14",
+  "d15:sold:60:1:0",
+  "l15:ret:60:1:0:bench"
  ],
  "done": [
   "deadline:10",
@@ -13933,7 +13936,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -13955,7 +13958,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -13977,7 +13980,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -13988,7 +13991,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14010,7 +14013,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14043,7 +14046,7 @@
     6,
     0,
     0,
-    23,
+    35,
     0,
     0,
     0
@@ -14087,7 +14090,7 @@
     1,
     0,
     0,
-    23,
+    35,
     0,
     0,
     0
@@ -14175,7 +14178,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14186,7 +14189,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14203,12 +14206,12 @@
     0
    ],
    "60": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    24,
+    0,
+    35,
     0,
     0,
     0
@@ -14241,7 +14244,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14252,7 +14255,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14263,7 +14266,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14307,7 +14310,7 @@
     1,
     0,
     0,
-    24,
+    35,
     0,
     0,
     0
@@ -14428,7 +14431,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14494,7 +14497,7 @@
     2,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14527,7 +14530,7 @@
     9,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14538,7 +14541,7 @@
     6,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14769,7 +14772,7 @@
     1,
     0,
     0,
-    23,
+    35,
     0,
     0,
     0
@@ -14791,7 +14794,7 @@
     1,
     0,
     0,
-    23,
+    35,
     0,
     0,
     0
@@ -14802,7 +14805,7 @@
     1,
     0,
     0,
-    23,
+    35,
     0,
     0,
     0
@@ -14813,7 +14816,7 @@
     1,
     0,
     0,
-    23,
+    35,
     0,
     0,
     0
@@ -14835,7 +14838,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14843,10 +14846,10 @@
    "229": [
     0,
     0,
-    1,
+    3,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14857,7 +14860,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14868,7 +14871,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14879,7 +14882,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14934,7 +14937,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -14945,7 +14948,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -15023,7 +15026,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-13T14:25:23Z",
+ "updated": "2026-12-13T14:36:28Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15053,7 +15056,7 @@
    "2321301": "You are 7th on 862 after a weak 30-point week, with Wirtz's armband only worth 4. Ravin is 4 behind, so your Free Hit could be the key to climbing back."
   },
   "key": "15:live",
-  "ts": "2026-12-13T14:25:23Z",
+  "ts": "2026-12-13T14:36:28Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -18164,7 +18167,7 @@
     }
    },
    "15": {
-    "checked": 462,
+    "checked": 472,
     "failed": 21,
     "why": [
      "you:1036311: true: Deepak has 6 players still to play, not one || Deepak sits just behind you, and Gibbs-White is your only player still to come that nobody else starts.",
@@ -18190,8 +18193,8 @@
     ],
     "kinds": {
      "level": 1,
-     "only-left": 2,
-     "true": 18
+     "true": 18,
+     "only-left": 2
     }
    }
   },
@@ -18301,9 +18304,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 14,
-      "in": 257491,
-      "out": 28157,
+      "n": 15,
+      "in": 275961,
+      "out": 30778,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18311,9 +18314,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 13,
-      "in": 226743,
-      "out": 10664,
+      "n": 14,
+      "in": 244266,
+      "out": 11265,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18361,9 +18364,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 17,
-      "in": 226021,
-      "out": 83922,
+      "n": 18,
+      "in": 233075,
+      "out": 85277,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18371,9 +18374,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 17,
-      "in": 204316,
-      "out": 36773,
+      "n": 18,
+      "in": 209462,
+      "out": 37420,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18382,12 +18385,18 @@
      }
     },
     "runs": {
-     "refresh": 14,
-     "desk": 18,
+     "refresh": 15,
+     "desk": 19,
      "plots": 3
     },
-    "checks": 21
+    "checks": 22
    }
+  },
+  "desk_try": {
+   "sig": "141:i:1-1|142:i:1-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:1-0",
+   "ts": "2026-12-13T14:36:28Z",
+   "draft": "Bella sold Hill, who scores 8 while 3 managers benched him | Hill has scored **8 points** for the managers who kept him, and Bella sold him this week, while Ravi Bhojwani, Vinesh and Rajiv all benched him. That sting lands hardest on Bella, but it also shows how one sold player can change the Tin Pot fight. Still to come are the matches for Manzambi and B.Fernandes, which could decide the top spot.",
+   "why": "fact-check: ['headline']"
   }
  },
  "plot_log": {
@@ -19761,8 +19770,10 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-13T14:25:23Z",
-  "issues": [],
+  "ts": "2026-12-13T14:36:28Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...r Ravi Bhojwani nor Vinesh has these ·  1 pts       Gro...",
@@ -21012,6 +21023,11 @@
     "key": "d15:sold:124:1:0",
     "sig": "04395a6fea",
     "file": "share/live/gw15-p124-04395a6fea.png"
+   },
+   "p60": {
+    "key": "d15:sold:60:1:0",
+    "sig": "645e12e487",
+    "file": "share/live/gw15-p60-645e12e487.png"
    }
   }
  },
