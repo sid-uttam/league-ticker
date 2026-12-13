@@ -14795,7 +14795,7 @@
    "6848931": "tinpot"
   }
  },
- "updated": "2026-12-13T10:51:17Z",
+ "updated": "2026-12-13T11:01:59Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -17204,7 +17204,7 @@
     }
    },
    "15": {
-    "checked": 347,
+    "checked": 368,
     "failed": 13,
     "why": [
      "you:3692278: true: 10th to 11th isn't a real move (it was 11th to 11th) || Your Bench Boost is counting every player you own, though you slipped from 10th to 11th today.",
@@ -17222,10 +17222,10 @@
      "you:3853476: true: 22nd to 21st isn't a real move (it was 22nd to 22nd) || If Barry and Hall both haul, you could climb from 22nd to 21st."
     ],
     "kinds": {
-     "level": 1,
+     "only-left": 1,
      "true": 10,
      "chip": 1,
-     "only-left": 1
+     "level": 1
     }
    }
   },
@@ -17375,9 +17375,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 17,
-      "in": 188240,
-      "out": 65377,
+      "n": 18,
+      "in": 200775,
+      "out": 69650,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17385,9 +17385,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 17,
-      "in": 162243,
-      "out": 25571,
+      "n": 18,
+      "in": 173209,
+      "out": 27047,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17417,11 +17417,17 @@
     },
     "runs": {
      "refresh": 14,
-     "desk": 18,
+     "desk": 19,
      "plots": 1
     },
-    "checks": 22
+    "checks": 23
    }
+  },
+  "desk_try": {
+   "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:n:0-0",
+   "ts": "2026-12-13T11:01:59Z",
+   "draft": "Fraser and Tom Preston dead level at the top | Fraser and Tom Preston are **dead level at the top**, with Fraser holding 7 players still to come against Tom Preston's 6. **Verbruggen, Gabriel and Van Hecke** are 5 players only Fraser owns, so **the next goal could settle it**.",
+   "why": "fact-check: ['headline']"
   }
  },
  "plot_log": {
@@ -18905,7 +18911,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-13T10:51:17Z",
+  "ts": "2026-12-13T11:01:59Z",
   "issues": [],
   "page": []
  },
