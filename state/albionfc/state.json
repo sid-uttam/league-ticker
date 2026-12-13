@@ -14831,7 +14831,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-13T21:14:39Z",
+ "updated": "2026-12-13T21:24:22Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14856,7 +14856,7 @@
    "8678175": "Ade, you're 19th on 695 after 37 points. Your Wirtz armband returned only 4, and Stewart is level with you on points."
   },
   "key": "15:live",
-  "ts": "2026-12-13T20:54:22Z",
+  "ts": "2026-12-13T21:24:22Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -17493,7 +17493,7 @@
     }
    },
    "15": {
-    "checked": 832,
+    "checked": 833,
     "failed": 21,
     "why": [
      "you:3138956: true: Triple Captain named but Ade didn't play it this week || You have passed Ryan and Ade today, and B.Fernandes's Triple Captain is live at CRY v MUN.",
@@ -17518,10 +17518,10 @@
      "you:6848931: true: 21st to 19th isn't a real move (it was 21st to 21st) || If Ajer and Kinsky both haul, you could climb from 21st to 19th."
     ],
     "kinds": {
-     "level": 1,
-     "only-left": 8,
+     "chip": 2,
      "true": 10,
-     "chip": 2
+     "level": 1,
+     "only-left": 8
     }
    }
   },
@@ -17631,9 +17631,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 29,
-      "in": 495464,
-      "out": 45875,
+      "n": 30,
+      "in": 512320,
+      "out": 46221,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17661,9 +17661,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 25,
-      "in": 403651,
-      "out": 18019,
+      "n": 26,
+      "in": 419440,
+      "out": 18769,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17712,11 +17712,11 @@
      }
     },
     "runs": {
-     "refresh": 29,
+     "refresh": 30,
      "desk": 44,
      "plots": 2
     },
-    "checks": 52
+    "checks": 53
    }
   }
  },
@@ -18308,7 +18308,7 @@
    "480": "14:up",
    "356": "15:down",
    "138": "12:down",
-   "124": "14:down",
+   "124": "15:up",
    "449": "14:up",
    "115": "14:up",
    "496": "13:down",
@@ -19266,11 +19266,17 @@
     "el": 504,
     "kind": "surge",
     "net": 25015
+   },
+   {
+    "ts": "2026-12-13T21:24:22Z",
+    "el": 124,
+    "kind": "surge",
+    "net": 25034
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-13T21:14:39Z",
+  "ts": "2026-12-13T21:24:22Z",
   "issues": [],
   "page": []
  },
