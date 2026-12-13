@@ -2704,8 +2704,8 @@
     "entry_name": "Valley of the Eagle",
     "rank": 3,
     "last_rank": 4,
-    "total": 916,
-    "event_total": 42
+    "total": 918,
+    "event_total": 44
    },
    {
     "entry": 422906,
@@ -2713,8 +2713,8 @@
     "entry_name": "Bobby Thomas Head",
     "rank": 4,
     "last_rank": 3,
-    "total": 914,
-    "event_total": 41
+    "total": 917,
+    "event_total": 44
    },
    {
     "entry": 3686348,
@@ -2726,22 +2726,22 @@
     "event_total": 46
    },
    {
-    "entry": 467107,
-    "player_name": "James Tippett",
-    "entry_name": "Charli xGx",
-    "rank": 6,
-    "last_rank": 7,
-    "total": 877,
-    "event_total": 42
-   },
-   {
     "entry": 592236,
     "player_name": "Hector Day",
     "entry_name": "Rak-Sakyiwillbegood",
     "rank": 6,
     "last_rank": 5,
+    "total": 878,
+    "event_total": 35
+   },
+   {
+    "entry": 467107,
+    "player_name": "James Tippett",
+    "entry_name": "Charli xGx",
+    "rank": 7,
+    "last_rank": 7,
     "total": 877,
-    "event_total": 34
+    "event_total": 42
    },
    {
     "entry": 8560172,
@@ -2776,8 +2776,8 @@
     "entry_name": "Tinker Winker",
     "rank": 11,
     "last_rank": 10,
-    "total": 831,
-    "event_total": 37
+    "total": 832,
+    "event_total": 38
    },
    {
     "entry": 1218410,
@@ -2794,8 +2794,8 @@
     "entry_name": "Hato Trick",
     "rank": 13,
     "last_rank": 13,
-    "total": 818,
-    "event_total": 48
+    "total": 819,
+    "event_total": 49
    },
    {
     "entry": 1934269,
@@ -2821,8 +2821,8 @@
     "entry_name": "moyesiah",
     "rank": 16,
     "last_rank": 15,
-    "total": 764,
-    "event_total": 33
+    "total": 765,
+    "event_total": 34
    },
    {
     "entry": 308209,
@@ -2830,8 +2830,8 @@
     "entry_name": "Funny name",
     "rank": 17,
     "last_rank": 16,
-    "total": 763,
-    "event_total": 34
+    "total": 764,
+    "event_total": 35
    },
    {
     "entry": 8678175,
@@ -2839,8 +2839,8 @@
     "entry_name": "21incoming XI",
     "rank": 18,
     "last_rank": 19,
-    "total": 751,
-    "event_total": 56
+    "total": 752,
+    "event_total": 57
    },
    {
     "entry": 3904109,
@@ -2857,8 +2857,8 @@
     "entry_name": "Can't get any Wirtz",
     "rank": 20,
     "last_rank": 22,
-    "total": 729,
-    "event_total": 47
+    "total": 731,
+    "event_total": 49
    },
    {
     "entry": 4015596,
@@ -2866,8 +2866,8 @@
     "entry_name": "Unique Team Name IV",
     "rank": 21,
     "last_rank": 20,
-    "total": 725,
-    "event_total": 30
+    "total": 727,
+    "event_total": 32
    },
    {
     "entry": 6848931,
@@ -2875,8 +2875,8 @@
     "entry_name": "On the GreLash",
     "rank": 22,
     "last_rank": 21,
-    "total": 710,
-    "event_total": 19
+    "total": 712,
+    "event_total": 21
    }
   ]
  },
@@ -11069,6 +11069,21 @@
  ],
  "stories": [
   {
+   "key": "d15:onpitch:173",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Thomas is on the pitch. 2 of you benched him",
+   "body": "Jack and Stewart will be watching through their fingers.",
+   "stat": "1 started him",
+   "score": 56,
+   "who": [
+    1322362,
+    4015596
+   ],
+   "ts": "2026-12-13T16:42:46Z",
+   "gw": 15
+  },
+  {
    "key": "d15:dnp:31",
    "kind": "live",
    "tag": "Bench",
@@ -13378,22 +13393,6 @@
    ],
    "ts": "2026-12-01T21:24:52Z",
    "gw": 13
-  },
-  {
-   "key": "d13:onpitch:305",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Davis is on the pitch. 3 of you benched him",
-   "body": "Tom Preston, James and Henry will be watching through their fingers.",
-   "stat": "1 started him",
-   "score": 56,
-   "who": [
-    467107,
-    2283156,
-    4933906
-   ],
-   "ts": "2026-12-01T20:13:04Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13583,7 +13582,8 @@
   "l15:cs-lost:Brighton",
   "l15:top3:1322362:916",
   "d15:regret:15:2:0",
-  "d15:dnp:31"
+  "d15:dnp:31",
+  "d15:onpitch:173"
  ],
  "done": [
   "deadline:12",
@@ -13831,10 +13831,10 @@
    "45": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -13886,10 +13886,10 @@
    "53": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14084,10 +14084,10 @@
    "597": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14216,10 +14216,10 @@
    "110": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14447,10 +14447,10 @@
    "166": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14502,10 +14502,10 @@
    "173": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14524,10 +14524,10 @@
    "175": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14535,10 +14535,10 @@
    "176": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14546,10 +14546,10 @@
    "183": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -14776,7 +14776,7 @@
    ],
    "_hits": {
     "422906": -1,
-    "3138956": 4
+    "3138956": 3
    },
    "_bench": {
     "3692278": 0
@@ -14788,8 +14788,8 @@
    "1322362": 3,
    "422906": 4,
    "3686348": 5,
-   "467107": 6,
    "592236": 6,
+   "467107": 7,
    "8560172": 8,
    "3692278": 9,
    "4323427": 10,
@@ -14812,8 +14812,8 @@
    "1322362": "gold",
    "422906": "gold",
    "3686348": "silver",
-   "467107": "silver",
    "592236": "silver",
+   "467107": "silver",
    "8560172": "silver",
    "3692278": null,
    "4323427": null,
@@ -14831,7 +14831,7 @@
    "6848931": "tinpot"
   }
  },
- "updated": "2026-12-13T16:33:19Z",
+ "updated": "2026-12-13T16:42:46Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -17580,9 +17580,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 22,
-      "in": 375829,
-      "out": 31316,
+      "n": 23,
+      "in": 392718,
+      "out": 33357,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17661,11 +17661,11 @@
      }
     },
     "runs": {
-     "refresh": 22,
+     "refresh": 23,
      "desk": 31,
      "plots": 1
     },
-    "checks": 36
+    "checks": 37
    }
   }
  },
@@ -19179,8 +19179,10 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-13T16:33:19Z",
-  "issues": [],
+  "ts": "2026-12-13T16:42:46Z",
+  "issues": [
+   "desk written from older totals (11 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -19372,14 +19374,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Thomas"
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "McGinn"
      }
     ]
@@ -19721,8 +19723,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Rudoni"
      },
      {
