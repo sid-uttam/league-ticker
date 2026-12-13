@@ -14137,22 +14137,22 @@
     "event_total": 25
    },
    {
-    "entry": 2557772,
-    "player_name": "Quseem Chaudhary",
-    "entry_name": "QCH 11",
-    "rank": 25,
-    "last_rank": 30,
-    "total": 889,
-    "event_total": 30
-   },
-   {
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
-    "rank": 26,
+    "rank": 25,
     "last_rank": 27,
     "total": 889,
     "event_total": 25
+   },
+   {
+    "entry": 2557772,
+    "player_name": "Quseem Chaudhary",
+    "entry_name": "QCH 11",
+    "rank": 26,
+    "last_rank": 30,
+    "total": 888,
+    "event_total": 29
    },
    {
     "entry": 480904,
@@ -78140,7 +78140,7 @@
    "86": [
     1,
     0,
-    10,
+    9,
     1,
     0,
     75,
@@ -79429,9 +79429,9 @@
    "3219276": 21,
    "263779": 23,
    "2429776": 24,
-   "2557772": 25,
    "3323262": 25,
-   "480904": 27,
+   "2557772": 26,
+   "480904": 26,
    "119217": 28,
    "573491": 28,
    "3479732": 30,
@@ -79544,8 +79544,8 @@
    "3219276": "silver",
    "263779": "silver",
    "2429776": "silver",
-   "2557772": "silver",
    "3323262": "silver",
+   "2557772": "silver",
    "480904": "silver",
    "119217": "silver",
    "573491": "silver",
@@ -79635,7 +79635,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-13T11:21:30Z",
+ "updated": "2026-12-13T11:31:30Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -89779,8 +89779,10 @@
   }
  },
  "checks": {
-  "ts": "2026-12-13T11:21:30Z",
-  "issues": [],
+  "ts": "2026-12-13T11:31:30Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -92949,9 +92951,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "haul",
-      "pts": 10,
-      "label": "Hauled · 10",
+      "state": "neither",
+      "pts": 9,
+      "label": "Returned · 9",
       "player": "Lewis-Potter"
      },
      {
