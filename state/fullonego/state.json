@@ -11854,6 +11854,21 @@
  ],
  "stories": [
   {
+   "key": "d15:regret:557:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Sahil Gore benched Tzolis. Tzolis sets one up",
+   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    9004622
+   ],
+   "ts": "2026-12-13T14:15:46Z",
+   "gw": 15,
+   "img": "share/live/gw15-p557-5a0ea6a90c.png"
+  },
+  {
    "key": "d15:onpitch:8",
    "kind": "live",
    "tag": "Bench",
@@ -14234,20 +14249,6 @@
    ],
    "ts": "2026-11-29T15:52:10Z",
    "gw": 12
-  },
-  {
-   "key": "d12:regret:295:1:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Atharva Kshirsagar benched McBurnie. McBurnie sets one up",
-   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
-   "stat": "Benched by 1 manager",
-   "score": 68,
-   "who": [
-    2784861
-   ],
-   "ts": "2026-11-29T15:52:10Z",
-   "gw": 12
   }
  ],
  "seen": [
@@ -14459,7 +14460,8 @@
   "d15:regret:391:0:1",
   "l15:ret:40:1:0",
   "d15:onpitch:8",
-  "d15:onpitch:60"
+  "d15:onpitch:60",
+  "d15:regret:557:0:1"
  ],
  "done": [
   "deadline:11",
@@ -14481,7 +14483,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14503,7 +14505,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14514,7 +14516,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14525,7 +14527,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14547,7 +14549,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14569,7 +14571,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14591,7 +14593,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14635,7 +14637,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14741,11 +14743,11 @@
    ],
    "557": [
     0,
-    0,
     1,
+    4,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14800,7 +14802,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14822,7 +14824,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14855,7 +14857,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14888,7 +14890,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -14932,7 +14934,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -15086,7 +15088,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15152,7 +15154,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15185,7 +15187,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15196,7 +15198,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15515,7 +15517,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -15526,7 +15528,7 @@
     1,
     0,
     0,
-    3,
+    13,
     0,
     0,
     0
@@ -15537,7 +15539,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15603,7 +15605,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15614,7 +15616,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15680,7 +15682,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-13T14:05:42Z",
+ "updated": "2026-12-13T14:15:46Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -17402,6 +17404,111 @@
   },
   "desks": [
    {
+    "headline": "Tzolis assist leaves Sahil Gore watching from the bench",
+    "text": "Tzolis has assisted and is on **4 points**, but Sahil Gore had him on the bench, a call that now looks shaky. At the top, **Sukrut still leads**, with Vuskovic and Barry to come for them, while Aditya Dalal closes in with De Cuyper and Gibbs-White still to play.",
+    "you": {
+     "3991082": "**Muharemović is on the pitch** after 2 of you benched him, so that bench call is under scrutiny.",
+     "6543415": "Sukrut is ahead of you at the summit, and Haaland's 6 points have already banked 12 on your armband.",
+     "3504829": "Calafiori is on the pitch after 2 of you benched him, a call that looks shaky now.",
+     "2994764": "Robertson is still to play and you alone start him, so every point he gets is yours.",
+     "224457": "Ajayi and Rudoni are still to play, and nobody else here starts either one.",
+     "1310155": "Your **Bench Boost** is live, with 3 of your 4 players still to come that nobody else here starts.",
+     "5772383": "Your day has been a climb back, after you slipped down the table earlier today.",
+     "8893621": "Gvardiol set up one after you benched him, adding a second call to live with.",
+     "5703947": "Your captain Isak has scored 2 points, which is 4 on your armband.",
+     "748886": "Arya is ahead of you, and Hill is one of the few players you alone still have to come.",
+     "3234443": "Your 12 points (-8 hit) this week were a costly call.",
+     "7244060": "You have passed Nihar today, and your lone captain Tavernier is playing now.",
+     "4875847": "Tzolakis and Mendy are still to play, and nobody else here starts either one.",
+     "4979869": "Hill is on the pitch after 3 managers benched him, a call now under scrutiny.",
+     "10320954": "Rogers is on the pitch after you and Pruthviraj left him out, so it's a shaky call.",
+     "3188980": "Shaw is still to come, and you're the only one here who starts him.",
+     "9004622": "Calafiori is on the pitch after you benched him, a call that could cost you."
+    },
+    "ts": "2026-12-13T14:15:46Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:i:1-0|142:i:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:1-0",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "3504829": 4,
+     "2994764": 5,
+     "224457": 6,
+     "2784861": 7,
+     "1310155": 8,
+     "6519111": 9,
+     "8893621": 10,
+     "5772383": 10,
+     "5703947": 12,
+     "748886": 13,
+     "1979363": 14,
+     "3234443": 15,
+     "7244060": 16,
+     "5781412": 17,
+     "4875847": 18,
+     "4979869": 19,
+     "5733897": 20,
+     "8824397": 21,
+     "10320954": 22,
+     "3188980": 23,
+     "9004622": 24
+    },
+    "totals": {
+     "3991082": 923,
+     "6543415": 914,
+     "8849458": 884,
+     "3504829": 854,
+     "2994764": 840,
+     "224457": 835,
+     "2784861": 831,
+     "1310155": 829,
+     "6519111": 817,
+     "8893621": 816,
+     "5772383": 816,
+     "5703947": 810,
+     "748886": 802,
+     "1979363": 794,
+     "3234443": 779,
+     "7244060": 776,
+     "5781412": 775,
+     "4875847": 748,
+     "4979869": 740,
+     "5733897": 726,
+     "8824397": 710,
+     "10320954": 691,
+     "3188980": 668,
+     "9004622": 667
+    },
+    "ga": {
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      1
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T16:30:00Z",
+     "match": "COV v AVL"
+    }
+   },
+   {
     "headline": "Aditya Dalal's Haaland hopes keep top spot tense",
     "text": "**Sukrut still leads the summit**, with Vuskovic and Barry to come for them. Aditya Dalal is closing on Haaland, who scored 6 points, with De Cuyper and Gibbs-White still to play. Plenty is still to happen at the top before the final whistle.",
     "you": {
@@ -17802,108 +17909,9 @@
      "ko": "2026-12-13T14:00:00Z",
      "match": "ARS v BOU"
     }
-   },
-   {
-    "headline": "Barnes flops as Sukrut's top spot lead holds at 9",
-    "text": "**Barnes flopped as captain for 4 managers**, while Sukrut still leads Aditya Dalal by **9 points** at the top. Vuskovic and Barry are still to come for Sukrut alone, and De Cuyper and Gibbs-White for Aditya Dalal alone. The summit could turn on those players.",
-    "you": {
-     "3991082": "**Muharemović is on 8 points** after 2 of you benched him, a costly call for your top spot.",
-     "6543415": "Sukrut sits 9 points ahead of you, with Haaland's 12 on your armband already banked.",
-     "3504829": "Anuj is 15 points behind you, with 4 players still to come that only you own.",
-     "2994764": "Robertson is still to play, and only you in the league start him, a lone hope for your Silver spot.",
-     "224457": "Passing Aryan today is a good sign, with 2 of your 8 players still to come that nobody else starts.",
-     "8893621": "Parth passed you today. Benching Rogers has backfired, as he scored 10 points.",
-     "5772383": "You dropped as low as 12th today, now back up to 11th.",
-     "5703947": "You were as high as 10th today, but now sit 12th.",
-     "748886": "Only you in the league start Hill, who is still to play.",
-     "7244060": "Nihar passed you today. Tavernier is still to play as your only captain, backed by nobody else here.",
-     "4875847": "You dropped as low as 19th today, now back up to 18th.",
-     "4979869": "You were as high as 18th today, now 19th. N.Jackson is still to play as your captain, so your armband is not yet paid.",
-     "10320954": "Benching Rogers backfired, as he scored 10 points after you left him out.",
-     "9004622": "Aary sits 2 behind you, with 5 of your players still to play.",
-     "3188980": "Sahil Gore is 2 ahead of you, with 4 of your players still to play."
-    },
-    "ts": "2026-12-12T19:36:56Z",
-    "gw": 15,
-    "moment": "day_over",
-    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:n:0-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "224457": 6,
-     "2784861": 7,
-     "1310155": 8,
-     "6519111": 9,
-     "8893621": 10,
-     "5772383": 11,
-     "5703947": 12,
-     "748886": 13,
-     "1979363": 14,
-     "3234443": 15,
-     "5781412": 16,
-     "7244060": 17,
-     "4875847": 18,
-     "4979869": 19,
-     "5733897": 20,
-     "8824397": 21,
-     "10320954": 22,
-     "9004622": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "3991082": 920,
-     "6543415": 911,
-     "8849458": 881,
-     "3504829": 850,
-     "2994764": 835,
-     "224457": 831,
-     "2784861": 827,
-     "1310155": 824,
-     "6519111": 817,
-     "8893621": 813,
-     "5772383": 811,
-     "5703947": 805,
-     "748886": 797,
-     "1979363": 792,
-     "3234443": 776,
-     "5781412": 772,
-     "7244060": 769,
-     "4875847": 745,
-     "4979869": 737,
-     "5733897": 725,
-     "8824397": 707,
-     "10320954": 686,
-     "9004622": 666,
-     "3188980": 664
-    },
-    "ga": {
-     "40": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T14:00:00Z",
-     "match": "ARS v BOU"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-13T14:05:42Z",
+  "desk_last_ok": "2026-12-13T14:15:46Z",
   "desk_day": {
    "date": "2026-12-13",
    "ranks": {
@@ -18063,7 +18071,7 @@
     }
    },
    "15": {
-    "checked": 321,
+    "checked": 325,
     "failed": 10,
     "why": [
      "you:3234443: true: Sujal took no hits this week (one swap that didn't pay is not a hit) || Sujal passed you today, a tough day after your -8 hit.",
@@ -18228,9 +18236,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 17,
-      "in": 173438,
-      "out": 65594,
+      "n": 18,
+      "in": 179472,
+      "out": 67132,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18238,9 +18246,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 17,
-      "in": 146920,
-      "out": 22721,
+      "n": 18,
+      "in": 150968,
+      "out": 23980,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18270,10 +18278,10 @@
     },
     "runs": {
      "refresh": 8,
-     "desk": 18,
+     "desk": 19,
      "plots": 2
     },
-    "checks": 19
+    "checks": 20
    }
   }
  },
@@ -18575,6 +18583,11 @@
     "key": "d15:regret:391:0:1",
     "sig": "543e561ffd",
     "file": "share/live/gw15-p391-543e561ffd.png"
+   },
+   "p557": {
+    "key": "d15:regret:557:0:1",
+    "sig": "5a0ea6a90c",
+    "file": "share/live/gw15-p557-5a0ea6a90c.png"
    }
   }
  },
@@ -19916,7 +19929,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-13T14:05:42Z",
+  "ts": "2026-12-13T14:15:46Z",
   "issues": [],
   "page": [],
   "wording": [
