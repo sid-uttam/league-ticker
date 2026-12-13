@@ -1,6 +1,36 @@
 {
  "stories": [
   {
+   "key": "d15:capflop:426",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Tonna and Lavesh's armband flops: B.Fernandes gets 3",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "2 captained him",
+   "score": 74,
+   "who": [
+    6619523,
+    7471754
+   ],
+   "ts": "2026-12-13T21:04:02Z",
+   "gw": 15,
+   "img": "share/live/gw15-p426-b2a499891a.png"
+  },
+  {
+   "key": "d15:capdnp:428",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Cunha didn't play. The armband passes to the vice",
+   "body": "Bhavik now need their vice-captain to deliver.",
+   "stat": "1 captained him",
+   "score": 62,
+   "who": [
+    4125292
+   ],
+   "ts": "2026-12-13T21:04:02Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:427:1:0",
    "kind": "live",
    "tag": "Transfers",
@@ -98,8 +128,7 @@
     4922092
    ],
    "ts": "2026-12-13T18:32:28Z",
-   "gw": 15,
-   "img": "share/live/gw15-p166-386cb229ed.png"
+   "gw": 15
   },
   {
    "key": "d15:bought:166:3:1",
@@ -2325,38 +2354,6 @@
    ],
    "ts": "2026-12-05T14:33:45Z",
    "gw": 14
-  },
-  {
-   "key": "d14:sold:154:0:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Nihal, Cherag, Ahmad and Naishadh sold Palmer this week. Palmer sets one up",
-   "body": "That one is going to sting.",
-   "stat": "Sold by 4 managers",
-   "score": 80,
-   "who": [
-    363548,
-    573491,
-    1457736,
-    3219276
-   ],
-   "ts": "2026-12-05T14:23:46Z",
-   "gw": 14
-  },
-  {
-   "key": "l14:ret:154:0:1",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Palmer sets one up. Only Edd and Raushan own him",
-   "body": "That's the beauty of a differential.",
-   "stat": "2 of 29 own him",
-   "score": 75,
-   "who": [
-    1378937,
-    3359227
-   ],
-   "ts": "2026-12-05T14:23:46Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2821,7 +2818,9 @@
   "d15:bought:223:1:0",
   "l15:ret:223:2:0",
   "d15:bought:223:2:0",
-  "d15:sold:427:1:0"
+  "d15:sold:427:1:0",
+  "d15:capflop:426",
+  "d15:capdnp:428"
  ],
  "done": [
   "deadline:10",
@@ -3768,7 +3767,7 @@
    "426": [
     0,
     0,
-    2,
+    3,
     0,
     0,
     90,
@@ -4042,8 +4041,8 @@
    "363548": 16,
    "962024": 16,
    "7273369": 18,
-   "75187": 19,
-   "6619523": 20,
+   "6619523": 19,
+   "75187": 20,
    "4922092": 21,
    "3359227": 22,
    "383423": 23,
@@ -4073,8 +4072,8 @@
    "363548": null,
    "962024": null,
    "7273369": null,
-   "75187": null,
    "6619523": null,
+   "75187": null,
    "4922092": null,
    "3359227": null,
    "383423": null,
@@ -4086,7 +4085,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T20:54:01Z",
+ "updated": "2026-12-13T21:04:02Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7767,6 +7766,194 @@
   },
   "desks": [
    {
+    "headline": "Armband flop: B.Fernandes' 3 costs Tonna and Lavesh",
+    "text": "Tonna and Lavesh's armband flopped, as **B.Fernandes scored 3**, which is 6 on each of their 2 armbands. The most poised fight is at the top, where **Ayodele leads Cherag by 6** and both captain Haaland, with one player each still to play.",
+    "you": {
+     "1092588": "You have passed Cherag and Nanik today, and your lead over Cherag is 6 points.",
+     "3219276": "You passed Nanik today, but Ayodele's pass leaves you 6 points behind the top.",
+     "1541394": "Ayodele and Cherag have passed you today. Sid sits 2 points behind you.",
+     "3323262": "Nanik is 2 points above you. Hill scoring on your bench stings.",
+     "7471754": "Your armband B.Fernandes scored 3, which is 6 points to you.",
+     "4125292": "You passed Nihal today, but Cunha did not play, so Wirtz's 3 points count as 6 for you.",
+     "573491": "Bhavik passed you today. Selling N.Jackson stings, as he has scored 3 goals for others.",
+     "3506595": "Nihal is 8 points above you, the rival directly above.",
+     "5873092": "N.Jackson scored 20, so 40 points for you as your only captain.",
+     "1378937": "**Mateta's 13 points** are yours alone, and your Free Hit is backing him.",
+     "4841175": "Justin and Edd have passed you today.",
+     "5489583": "Justin passed you today. Calafiori, whom you benched, set up a goal.",
+     "1457736": "You passed Tomisin and Simon today, but Justin passed you.",
+     "6341709": "You passed Simon and Will today, but Justin and Naishadh passed you.",
+     "5028423": "You have passed Ahmad, Simon and Will today.",
+     "363548": "You passed Will and Ravi today, but Justin and Isaiah passed you.",
+     "962024": "You passed Will today, but Justin and Naishadh passed you.",
+     "7273369": "Justin, Naishadh and Tomisin passed you today, and Hill's bench goal stings.",
+     "6619523": "Your armband B.Fernandes scored 3, so 6 points for you.",
+     "75187": "You have passed Ravi today, and all your players have played.",
+     "4922092": "Justin, Naishadh and Isaiah passed you today, with 2 players still to play for you.",
+     "3359227": "You have passed IB today, and your armband De Cuyper scored 2, worth 4 to you.",
+     "383423": "You have passed Dinesh, IB and Saurabh today.",
+     "1474501": "Tobi passed you today. Selling N.Jackson stings, as he has scored for someone else.",
+     "3375627": "Raushan and Tobi passed you today, and you have no players left to play.",
+     "3591460": "Elvin passed you today, with one player still to come for you."
+    },
+    "ts": "2026-12-13T21:04:02Z",
+    "gw": 15,
+    "moment": "day_over",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "1092588": 1,
+     "3219276": 2,
+     "1541394": 3,
+     "3323262": 4,
+     "7471754": 5,
+     "4125292": 6,
+     "573491": 7,
+     "3506595": 8,
+     "5873092": 9,
+     "1378937": 10,
+     "4841175": 11,
+     "5489583": 12,
+     "1457736": 13,
+     "6341709": 14,
+     "5028423": 15,
+     "363548": 16,
+     "962024": 16,
+     "7273369": 18,
+     "6619523": 19,
+     "75187": 20,
+     "4922092": 21,
+     "3359227": 22,
+     "383423": 23,
+     "1474501": 24,
+     "3375627": 24,
+     "3552160": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 937,
+     "3219276": 931,
+     "1541394": 927,
+     "3323262": 925,
+     "7471754": 922,
+     "4125292": 918,
+     "573491": 907,
+     "3506595": 899,
+     "5873092": 881,
+     "1378937": 879,
+     "4841175": 875,
+     "5489583": 874,
+     "1457736": 867,
+     "6341709": 858,
+     "5028423": 856,
+     "363548": 854,
+     "962024": 854,
+     "7273369": 849,
+     "6619523": 842,
+     "75187": 841,
+     "4922092": 839,
+     "3359227": 831,
+     "383423": 819,
+     "1474501": 798,
+     "3375627": 798,
+     "3552160": 796,
+     "8316989": 735,
+     "3591460": 731,
+     "5706920": 648
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "533": [
+      0,
+      1
+     ],
+     "539": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      2
+     ],
+     "52": [
+      2,
+      0
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "138": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ],
+     "223": [
+      2,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-14T20:00:00Z",
+     "match": "HUL v TOT"
+    }
+   },
+   {
     "headline": "Tobi sold Mbeumo, and he's scoring for everyone else",
     "text": "Tobi sold Mbeumo this week, and he has just scored **6 points** for Ayodele, Simon, Raushan and Saurabh, who all started him. Watching a sold player haul is painful, and CRY v MUN is still live, with Mateta's 2 goals already a big story for Edd's Free Hit side.",
     "you": {
@@ -8501,186 +8688,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "Ayodele and Cherag, both on Haaland, fight for top spot",
-    "text": "**Ayodele leads the top spot**, with Haaland's 6 points worth **12 on each of his 16 armbands**, and both leaders share him. CRY v MUN is in play, and Cherag has one player still to come while Ayodele has one playing now, so the crown could still move.",
-    "you": {
-     "573491": "Selling **N.Jackson** stings, as he has just scored 3 goals for others.",
-     "3506595": "Nihal is the rival directly above you, so the gap is one you can target.",
-     "5873092": "**N.Jackson**, your only captain, has scored 3 goals, worth 40 points to you.",
-     "4841175": "Your new signing **N.Jackson** has scored 3 goals, and the buy is paying off.",
-     "5028423": "You have passed Ahmad, Will and Simon today, with no players left to play.",
-     "1474501": "Selling **N.Jackson** stings, as he has just scored for someone else.",
-     "3375627": "Tobi and Raushan have passed you today, and you have no players left to play.",
-     "3591460": "Elvin has passed you today, with one player still to come for you.",
-     "1092588": "Passing Cherag and Nanik today is solid work, with Haaland already worth 12 points on your armband.",
-     "3219276": "Passing Nanik today is your work, though Ayodele has passed you.",
-     "1541394": "2 managers have passed you today, with one player still to come for you.",
-     "3323262": "Nanik is the rival directly above you, and your last player is still to come.",
-     "7471754": "**B.Fernandes**, your armband, is playing now while CRY v MUN is in play.",
-     "4125292": "Passing Nihal today is good work, with Cunha, your armband, still in play.",
-     "5489583": "Justin has passed you today, and Calafiori, whom you benched, has set up a goal.",
-     "1378937": "Justin has passed you today, with your Free Hit still in play.",
-     "1457736": "You have passed Tomisin and Simon today, though Justin has passed you.",
-     "6341709": "Passing Simon and Will today is your win, though Justin and Naishadh have passed you.",
-     "363548": "Passing Simon and Will today is your success, though Justin and Isaiah have passed you.",
-     "962024": "3 managers have passed you today, Justin among them.",
-     "7273369": "3 managers have passed you today, so Hill scoring on your bench stings more.",
-     "75187": "Passing Lavesh and Ravi today is a useful day's work for you.",
-     "6619523": "Passing Ravi today is your win, though Justin and Isaiah have passed you.",
-     "4922092": "3 managers have passed you today, with Isaiah among them.",
-     "3359227": "Passing IB today is your work, though De Cuyper, your armband, managed just 2 points.",
-     "383423": "Passing Dinesh, IB and Saurabh today is strong work for you."
-    },
-    "ts": "2026-12-13T19:34:01Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "1092588": 1,
-     "3219276": 2,
-     "1541394": 3,
-     "3323262": 4,
-     "7471754": 5,
-     "4125292": 6,
-     "573491": 7,
-     "3506595": 8,
-     "5873092": 9,
-     "4841175": 10,
-     "5489583": 11,
-     "1457736": 12,
-     "1378937": 12,
-     "6341709": 14,
-     "5028423": 15,
-     "363548": 16,
-     "962024": 17,
-     "7273369": 17,
-     "75187": 19,
-     "6619523": 20,
-     "4922092": 21,
-     "3359227": 22,
-     "383423": 23,
-     "1474501": 24,
-     "3375627": 24,
-     "3552160": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 932,
-     "3219276": 931,
-     "1541394": 927,
-     "3323262": 925,
-     "7471754": 920,
-     "4125292": 915,
-     "573491": 907,
-     "3506595": 899,
-     "5873092": 881,
-     "4841175": 875,
-     "5489583": 874,
-     "1457736": 866,
-     "1378937": 866,
-     "6341709": 858,
-     "5028423": 856,
-     "363548": 854,
-     "962024": 849,
-     "7273369": 849,
-     "75187": 841,
-     "6619523": 840,
-     "4922092": 839,
-     "3359227": 826,
-     "383423": 819,
-     "1474501": 798,
-     "3375627": 798,
-     "3552160": 791,
-     "8316989": 735,
-     "3591460": 731,
-     "5706920": 648
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "533": [
-      0,
-      1
-     ],
-     "539": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "557": [
-      0,
-      2
-     ],
-     "52": [
-      2,
-      0
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "138": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "481": [
-      0,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-14T20:00:00Z",
-     "match": "HUL v TOT"
-    }
    }
   ],
   "desk_day": {
@@ -8717,14 +8724,14 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-13T20:44:01Z",
+  "desk_last_ok": "2026-12-13T21:04:02Z",
   "plots": [
    {
     "id": "underdog:7471754",
-    "title": "Tonna Slips Live",
+    "title": "Tonna Slips to 5th",
     "status": "Twist",
-    "text": "Tonna sat 2nd after GW14, but is 5th live in GW15, down 3 places with 7 players still to play. The climb from 23rd on GW1 is now at risk of stalling.",
-    "next": "Can Tonna win back places before the final whistle?",
+    "text": "Tonna sits 5th live with one player still to play, down 3 places from 2nd after GW14. The climb of 21 places from 23rd in GW1 is still the headline, but this week's slide is the new twist.",
+    "next": "",
     "low": [
      23,
      "GW1"
@@ -8735,7 +8742,7 @@
     "kind": "underdog",
     "episode": 2,
     "gw": 15,
-    "ts": "2026-12-12T19:46:10Z",
+    "ts": "2026-12-13T21:04:02Z",
     "question": "How high can Tonna go?",
     "line": [
      [
@@ -8767,56 +8774,20 @@
     "streak": null
    },
    {
-    "id": "chase:4125292",
-    "title": "Bhavik Cuts the Gap",
-    "status": "Heating up",
-    "text": "Bhavik has cut Nihal's lead from 62 at GW12 to 45, then 13, and it sits at 9 live in GW15. The gap is shrinking, but Nihal is still ahead.",
-    "next": "9 points. That is the gap left to erase.",
-    "who": [
-     4125292,
-     573491
-    ],
-    "kind": "chaser",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-12T19:46:10Z",
-    "question": "Can Bhavik catch Nihal?",
-    "line": [
-     [
-      "GW12",
-      "Nihal +62"
-     ],
-     [
-      "GW13",
-      "Nihal +45"
-     ],
-     [
-      "GW14",
-      "Nihal +13"
-     ],
-     [
-      "GW15",
-      "Nihal +9"
-     ]
-    ],
-    "since": 15,
-    "streak": null
-   },
-   {
     "id": "title",
-    "title": "Nanik Takes the Crown",
-    "status": "Twist",
-    "text": "Nanik has taken top spot on 913, and the live GW15 scores have pushed the lead to 18 over Cherag on 895. Ayodele, who led from GW10 to GW14, is 22 back in third.",
-    "next": "Can Cherag claw back 18 points before the season ends?",
+    "title": "Ayodele's 6-Week Reign",
+    "status": "Building",
+    "text": "Ayodele leads Cherag 937 to 931 live in GW15, with 6 weeks on top this run. Nanik sits 10 points further back in third, so the chasing pack is still in view.",
+    "next": "6 points between them. Watch that gap.",
     "who": [
-     1541394,
+     1092588,
      3219276
     ],
     "kind": "title race",
     "episode": 5,
     "gw": 15,
-    "ts": "2026-12-12T19:46:10Z",
-    "question": "Who can hold the crown?",
+    "ts": "2026-12-13T21:04:02Z",
+    "question": "Can anyone stop Ayodele?",
     "line": [
      [
       "GW12",
@@ -8832,18 +8803,54 @@
      ],
      [
       "GW15",
-      "Nanik"
+      "Ayodele"
      ]
     ],
     "since": 10,
     "streak": null
    },
    {
+    "id": "chase:4125292",
+    "title": "Bhavik Closes to 4",
+    "status": "Heating up",
+    "text": "Bhavik has cut Tonna's lead from 41 in GW12 to 39, then 24, and now 4 live in GW15. Matches are still being played, so the gap could tighten further.",
+    "next": "Will Bhavik finish the job?",
+    "who": [
+     4125292,
+     7471754
+    ],
+    "kind": "chaser",
+    "episode": 1,
+    "gw": 15,
+    "ts": "2026-12-13T21:04:02Z",
+    "question": "Can Bhavik catch Tonna?",
+    "line": [
+     [
+      "GW12",
+      "Tonna +41"
+     ],
+     [
+      "GW13",
+      "Tonna +39"
+     ],
+     [
+      "GW14",
+      "Tonna +24"
+     ],
+     [
+      "GW15",
+      "Tonna +4"
+     ]
+    ],
+    "since": 15,
+    "streak": null
+   },
+   {
     "id": "gold",
-    "title": "Sid Grabs the Last Gold",
+    "title": "Sid Holds Last Gold",
     "status": "Twist",
-    "text": "Sid has moved into the last Gold spot this week, pushing Tonna out, and spent 4 of the last 5 weeks in the zone. Tonna is first out, just 1 point behind.",
-    "next": "1 point. That is all that separates them.",
+    "text": "Sid holds the last Gold spot after Tonna dropped out this week, with Tonna first out 3 points behind. Sid has spent 4 of the last 5 weeks in the zone, Tonna 2.",
+    "next": "If Tonna climbs back, Sid's grip on the spot gets tested.",
     "who": [
      3323262,
      7471754
@@ -8851,7 +8858,7 @@
     "kind": "zone line",
     "episode": 4,
     "gw": 15,
-    "ts": "2026-12-12T19:46:10Z",
+    "ts": "2026-12-13T21:04:02Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
@@ -8868,7 +8875,7 @@
      ],
      [
       "GW15",
-      "Sid +1"
+      "Sid +3"
      ]
     ],
     "since": 10,
@@ -8876,9 +8883,9 @@
    },
    {
     "id": "award:spoon:3591460",
-    "title": "Iain's Doghouse Trademark",
+    "title": "One More Doghouse Trip",
     "status": "Building",
-    "text": "Iain has won The Doghouse 4 times this season, and the award is becoming their unwanted trademark. A 5th win would turn a pattern into a habit.",
+    "text": "Iain's Doghouse count sits at 4. A 5th win would make it a habit.",
     "next": "",
     "who": [
      3591460
@@ -8886,50 +8893,50 @@
     "kind": "repeat shame",
     "episode": 3,
     "gw": 15,
-    "ts": "2026-12-12T19:46:10Z",
+    "ts": "2026-12-13T21:04:02Z",
     "question": "Can Iain shake off the Doghouse habit?",
     "line": [],
     "since": 13,
     "streak": null
    },
    {
-    "id": "rivalry:363548-4922092",
-    "title": "Ravi Stretches Ahead",
-    "status": "Building",
-    "text": "Ravi has pulled the gap over Ahmad out to 12 live in GW15, up from 5 after GW14. The pair have swapped places 6 times this season, so the lead has never been safe.",
-    "next": "Does Ahmad have an answer, or does Ravi pull away?",
+    "id": "rivalry:75187-6619523",
+    "title": "Lavesh Edges Ahead",
+    "status": "Heating up",
+    "text": "Lavesh leads Dominic by just 1 live in GW15, after a 27-point gap in GW14. The pair have swapped places 6 times this season.",
+    "next": "Swapped 6 times so far. Who blinks next?",
     "who": [
-     4922092,
-     363548
+     6619523,
+     75187
     ],
     "kind": "rivalry",
-    "episode": 1,
+    "episode": 2,
     "gw": 15,
-    "ts": "2026-12-12T19:46:10Z",
-    "question": "Ravi v Ahmad: who blinks first?",
+    "ts": "2026-12-13T21:04:02Z",
+    "question": "Lavesh v Dominic: who blinks first?",
     "line": [
      [
       "GW12",
-      "Ravi +3"
+      "Lavesh +2"
      ],
      [
       "GW13",
-      "Ahmad +5"
+      "level"
      ],
      [
       "GW14",
-      "Ravi +5"
+      "Lavesh +27"
      ],
      [
       "GW15",
-      "Ravi +12"
+      "Lavesh +1"
      ]
     ],
-    "since": 15,
+    "since": 13,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-12T19:46:10Z",
+  "plots_ts": "2026-12-13T21:04:02Z",
   "plots_key": "15:live",
   "verdict_tries": {
    "10:2": 1,
@@ -8969,7 +8976,7 @@
    "11": 1
   },
   "plots_v": 11,
-  "plots_sig": "aca065a0b171",
+  "plots_sig": "8dcf41abc7c5",
   "preview": {
    "headline": "Ayodele's lead is one point and everyone smells blood",
    "points": [
@@ -11031,13 +11038,19 @@
    "7591ada8c5a4": 1
   },
   "plots_scores": {
-   "ts": "2026-12-12T19:46:10Z",
+   "ts": "2026-12-13T21:04:02Z",
    "gw": 15,
    "top": [
     [
      "underdog:7471754",
      "underdog",
      108.0,
+     true
+    ],
+    [
+     "title",
+     "title race",
+     104,
      true
     ],
     [
@@ -11049,13 +11062,7 @@
     [
      "chase:4125292",
      "chaser",
-     95,
-     true
-    ],
-    [
-     "title",
-     "title race",
-     90,
+     87,
      true
     ],
     [
@@ -11071,7 +11078,7 @@
      true
     ],
     [
-     "rivalry:363548-4922092",
+     "rivalry:75187-6619523",
      "rivalry",
      70,
      true
@@ -11158,7 +11165,7 @@
     }
    },
    "15": {
-    "checked": 1098,
+    "checked": 1128,
     "failed": 29,
     "why": [
      "you:6619523: true: Ravi has 2 players still to play, not one || Passing Ravi today is your win, and Giles, your last player to come, is nobody else's.",
@@ -11183,9 +11190,9 @@
      "you:6619523: true: 14th to 13th isn't a real move (it was 14th to 14th) || If B.Fernandes and Tavernier both haul, you could climb from 14th to 13th. B.Fernandes is your captain."
     ],
     "kinds": {
-     "true": 25,
+     "only-left": 3,
      "chip": 1,
-     "only-left": 3
+     "true": 25
     }
    }
   },
@@ -11295,9 +11302,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 28,
-      "in": 551562,
-      "out": 44657,
+      "n": 29,
+      "in": 571092,
+      "out": 47243,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11335,9 +11342,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 42,
-      "in": 564335,
-      "out": 199753,
+      "n": 43,
+      "in": 580642,
+      "out": 204700,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11345,9 +11352,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 42,
-      "in": 508167,
-      "out": 86930,
+      "n": 43,
+      "in": 523430,
+      "out": 89131,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11355,9 +11362,9 @@
       "big_out": 0
      },
      "plots|haiku": {
-      "n": 1,
-      "in": 3466,
-      "out": 2444,
+      "n": 2,
+      "in": 6911,
+      "out": 5659,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11365,9 +11372,9 @@
       "big_out": 0
      },
      "plots:check|haiku": {
-      "n": 1,
-      "in": 2891,
-      "out": 543,
+      "n": 2,
+      "in": 5708,
+      "out": 1133,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11376,11 +11383,11 @@
      }
     },
     "runs": {
-     "refresh": 28,
-     "desk": 43,
-     "plots": 1
+     "refresh": 29,
+     "desk": 44,
+     "plots": 2
     },
-    "checks": 48
+    "checks": 49
    }
   }
  },
@@ -11430,8 +11437,8 @@
     "entry_name": "Tonnatus",
     "rank": 5,
     "last_rank": 2,
-    "total": 920,
-    "event_total": 48
+    "total": 922,
+    "event_total": 50
    },
    {
     "entry": 4125292,
@@ -11475,8 +11482,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 10,
     "last_rank": 10,
-    "total": 878,
-    "event_total": 60
+    "total": 879,
+    "event_total": 61
    },
    {
     "entry": 4841175,
@@ -11502,8 +11509,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 13,
     "last_rank": 17,
-    "total": 866,
-    "event_total": 70
+    "total": 867,
+    "event_total": 71
    },
    {
     "entry": 6341709,
@@ -11551,22 +11558,22 @@
     "event_total": 36
    },
    {
-    "entry": 75187,
-    "player_name": "Dominic Hagerty",
-    "entry_name": "Enzo in the City",
-    "rank": 19,
-    "last_rank": 21,
-    "total": 841,
-    "event_total": 67
-   },
-   {
     "entry": 6619523,
     "player_name": "Lavesh Sakhrani",
     "entry_name": "Lav's Elite",
-    "rank": 20,
+    "rank": 19,
     "last_rank": 15,
-    "total": 840,
-    "event_total": 39
+    "total": 842,
+    "event_total": 41
+   },
+   {
+    "entry": 75187,
+    "player_name": "Dominic Hagerty",
+    "entry_name": "Enzo in the City",
+    "rank": 20,
+    "last_rank": 21,
+    "total": 841,
+    "event_total": 67
    },
    {
     "entry": 4922092,
@@ -20143,10 +20150,10 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Nanik Takes the Crown",
-    "text": "Nanik has taken top spot on 913, and the live GW15 scores have pushed the lead to 18 over Cherag on 895. Ayodele, who led from GW10 to GW14, is 22 back in third.",
-    "next": "Can Cherag claw back 18 points before the season ends?"
+    "day": "2026-12-13",
+    "title": "Ayodele's 6-Week Reign",
+    "text": "Ayodele leads Cherag 937 to 931 live in GW15, with 6 weeks on top this run. Nanik sits 10 points further back in third, so the chasing pack is still in view.",
+    "next": "6 points between them. Watch that gap."
    }
   ],
   "gamble:3506595:10": [
@@ -20194,10 +20201,10 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Sid Grabs the Last Gold",
-    "text": "Sid has moved into the last Gold spot this week, pushing Tonna out, and spent 4 of the last 5 weeks in the zone. Tonna is first out, just 1 point behind.",
-    "next": "1 point. That is all that separates them."
+    "day": "2026-12-13",
+    "title": "Sid Holds Last Gold",
+    "text": "Sid holds the last Gold spot after Tonna dropped out this week, with Tonna first out 3 points behind. Sid has spent 4 of the last 5 weeks in the zone, Tonna 2.",
+    "next": "If Tonna climbs back, Sid's grip on the spot gets tested."
    }
   ],
   "rivalry:3506595-7471754": [
@@ -20416,6 +20423,13 @@
     "title": "Lavesh and Dominic Level",
     "text": "Lavesh and Dominic are level this week, after Lavesh led by 2 in GW12. They have swapped places 5 times this season, so the lead keeps changing hands.",
     "next": ""
+   },
+   {
+    "gw": 15,
+    "day": "2026-12-13",
+    "title": "Lavesh Edges Ahead",
+    "text": "Lavesh leads Dominic by just 1 live in GW15, after a 27-point gap in GW14. The pair have swapped places 6 times this season.",
+    "next": "Swapped 6 times so far. Who blinks next?"
    }
   ],
   "chase:1474501": [
@@ -20444,9 +20458,9 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Iain's Doghouse Trademark",
-    "text": "Iain has won The Doghouse 4 times this season, and the award is becoming their unwanted trademark. A 5th win would turn a pattern into a habit.",
+    "day": "2026-12-13",
+    "title": "One More Doghouse Trip",
+    "text": "Iain's Doghouse count sits at 4. A 5th win would make it a habit.",
     "next": ""
    }
   ],
@@ -20487,19 +20501,19 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Tonna Slips Live",
-    "text": "Tonna sat 2nd after GW14, but is 5th live in GW15, down 3 places with 7 players still to play. The climb from 23rd on GW1 is now at risk of stalling.",
-    "next": "Can Tonna win back places before the final whistle?"
+    "day": "2026-12-13",
+    "title": "Tonna Slips to 5th",
+    "text": "Tonna sits 5th live with one player still to play, down 3 places from 2nd after GW14. The climb of 21 places from 23rd in GW1 is still the headline, but this week's slide is the new twist.",
+    "next": ""
    }
   ],
   "chase:4125292": [
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Bhavik Cuts the Gap",
-    "text": "Bhavik has cut Nihal's lead from 62 at GW12 to 45, then 13, and it sits at 9 live in GW15. The gap is shrinking, but Nihal is still ahead.",
-    "next": "9 points. That is the gap left to erase."
+    "day": "2026-12-13",
+    "title": "Bhavik Closes to 4",
+    "text": "Bhavik has cut Tonna's lead from 41 in GW12 to 39, then 24, and now 4 live in GW15. Matches are still being played, so the gap could tighten further.",
+    "next": "Will Bhavik finish the job?"
    }
   ],
   "rivalry:363548-4922092": [
@@ -20751,9 +20765,9 @@
     "you_captain": "B.Fernandes",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -20890,9 +20904,9 @@
     "you_captain": "Cunha",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Cunha"
      },
      {
@@ -20953,9 +20967,9 @@
       "player": "Ajer"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      }
     ]
@@ -20976,9 +20990,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Cunha"
      },
      {
@@ -21065,9 +21079,9 @@
     "you_captain": "B.Fernandes",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -21100,9 +21114,9 @@
       "player": "Hall"
      },
      {
-      "state": "playing",
-      "label": "Playing · 6",
+      "state": "neither",
       "pts": 6,
+      "label": "Returned · 6",
       "player": "Mbeumo"
      }
     ]
@@ -21153,9 +21167,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -21330,9 +21344,9 @@
     "text": "Tonna's dream week: if B.Fernandes hauls, Tonna could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      }
     ]
@@ -21386,9 +21400,9 @@
     "text": "Bhavik's dream week: if Cunha and Kinsky both haul, Bhavik could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Cunha"
      },
      {
@@ -21505,9 +21519,9 @@
     "text": "Lavesh's dream week: if B.Fernandes hauls, Lavesh could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      }
     ]
@@ -21685,7 +21699,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T20:54:01Z",
+  "ts": "2026-12-13T21:04:02Z",
   "issues": [],
   "page": []
  },
@@ -23094,15 +23108,15 @@
     "sig": "7a61ef4453",
     "file": "share/live/gw15-p53-7a61ef4453.png"
    },
-   "p166": {
-    "key": "d15:regret:166:3:1",
-    "sig": "386cb229ed",
-    "file": "share/live/gw15-p166-386cb229ed.png"
-   },
    "p427": {
     "key": "d15:sold:427:1:0",
     "sig": "cc62d6a616",
     "file": "share/live/gw15-p427-cc62d6a616.png"
+   },
+   "p426": {
+    "key": "d15:capflop:426",
+    "sig": "b2a499891a",
+    "file": "share/live/gw15-p426-b2a499891a.png"
    }
   }
  },

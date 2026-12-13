@@ -3228,8 +3228,8 @@
     "entry_name": "Lammo's Lads",
     "rank": 1,
     "last_rank": 1,
-    "total": 989,
-    "event_total": 67
+    "total": 990,
+    "event_total": 68
    },
    {
     "entry": 2687116,
@@ -3282,8 +3282,8 @@
     "entry_name": "super squad",
     "rank": 7,
     "last_rank": 10,
-    "total": 914,
-    "event_total": 56
+    "total": 916,
+    "event_total": 58
    },
    {
     "entry": 1921902,
@@ -3345,14 +3345,14 @@
     "entry_name": "Umm Suqeim FC",
     "rank": 14,
     "last_rank": 7,
-    "total": 891,
-    "event_total": 29
+    "total": 892,
+    "event_total": 30
    },
    {
     "entry": 2465483,
     "player_name": "Inesh Uttamchandani",
     "entry_name": "Inu10",
-    "rank": 14,
+    "rank": 15,
     "last_rank": 15,
     "total": 891,
     "event_total": 73
@@ -3381,8 +3381,8 @@
     "entry_name": "Net Six and Chill",
     "rank": 18,
     "last_rank": 19,
-    "total": 861,
-    "event_total": 55
+    "total": 862,
+    "event_total": 56
    },
    {
     "entry": 3072827,
@@ -3417,8 +3417,8 @@
     "entry_name": "Haalahfame",
     "rank": 22,
     "last_rank": 24,
-    "total": 829,
-    "event_total": 57
+    "total": 830,
+    "event_total": 58
    },
    {
     "entry": 6279027,
@@ -3426,8 +3426,8 @@
     "entry_name": "AI 11",
     "rank": 23,
     "last_rank": 25,
-    "total": 829,
-    "event_total": 59
+    "total": 830,
+    "event_total": 60
    },
    {
     "entry": 6159011,
@@ -11126,6 +11126,20 @@
  },
  "stories": [
   {
+   "key": "d15:capflop:426",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Vanessa's armband flops: B.Fernandes gets 3",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    5682768
+   ],
+   "ts": "2026-12-13T21:09:16Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:427:1:0",
    "kind": "live",
    "tag": "Transfers",
@@ -13537,20 +13551,6 @@
    ],
    "ts": "2026-12-02T22:03:21Z",
    "gw": 13
-  },
-  {
-   "key": "d13:bought:453:2:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Inesh's new signing Barnes scores",
-   "body": "Straight into the team, straight into the points.",
-   "stat": "Bought by 1 manager",
-   "score": 58,
-   "who": [
-    2465483
-   ],
-   "ts": "2026-12-02T22:03:21Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13934,7 +13934,8 @@
   "d15:regret:166:3:1",
   "d15:bought:166:3:1",
   "d15:sold:427:1:0",
-  "l15:ret:427:1:0"
+  "l15:ret:427:1:0",
+  "d15:capflop:426"
  ],
  "done": [
   "deadline:10",
@@ -14714,7 +14715,7 @@
    "426": [
     0,
     0,
-    2,
+    3,
     0,
     0,
     90,
@@ -15017,7 +15018,7 @@
    "75778": 12,
    "2934546": 13,
    "2321301": 14,
-   "2465483": 14,
+   "2465483": 15,
    "6892917": 16,
    "4487775": 17,
    "865376": 18,
@@ -15059,7 +15060,7 @@
    "7043406": "tinpot"
   }
  },
- "updated": "2026-12-13T20:55:20Z",
+ "updated": "2026-12-13T21:09:16Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15143,6 +15144,170 @@
    }
   },
   "desks": [
+   {
+    "headline": "N.Jackson's 3 goals sting 5 managers who sold him",
+    "text": "**N.Jackson** scored 3 goals and set one up for **20 points** as COV v AVL finished 0-6, a sting for the 5 managers who sold him. Ravi Mahtani benched him. **Matt** still leads, with **Van Hecke** the one player still to play that only Matt owns.",
+    "you": {
+     "3029346": "Van Hecke is the one player still to play that only you own, keeping top spot in your hands.",
+     "2687116": "You have passed Deepak, Amit and Rohan today, with no players left to come for you.",
+     "1036311": "Chandru and Deepak passed you today. Rohan is 3 places behind you.",
+     "1921902": "Vanessa passed you today, with no players left to come for you.",
+     "3350483": "Palmer's goal is one only you and Chandru share, after Vanessa passed you today.",
+     "1655993": "Your lone captain Wirtz scored 3, so 6 on your armband.",
+     "3506595": "You have passed Marcel and Nikhil today, with 1 player still to come.",
+     "75778": "Your bench call on Ødegaard cost you, as he scored 2 goals for 15 points.",
+     "2934546": "You have passed Nikhil today, with no players left to come.",
+     "2321301": "Your Free Hit week has seen Vanessa, Hishaan and Naresh pass you.",
+     "2465483": "You were as high as 14th today, now 15th.",
+     "6892917": "You have passed Prem today, with 2 of your players still to come.",
+     "4487775": "Mbeumo scored 6 points for you, a payday shared only with Sunil.",
+     "865376": "You sold Mbeumo this week, and he has since scored 6 points for other managers.",
+     "3072827": "Your Mbeumo starter scored 6 points, a payday only Prem shares.",
+     "4922092": "Benching N.Jackson looks costly, as he scored 3 goals for 20 points.",
+     "3314780": "Your differential captain Barnes scored 3, so 6 on your armband.",
+     "6476662": "You have passed Rajiv today, with Kinsky your differential still to come.",
+     "6279027": "You have passed Vinesh, Alia and Rajiv today.",
+     "6159011": "You passed Rajiv today, but Pishu passed you, with no players left to come.",
+     "6051923": "You passed Rajiv today, but Pishu has gone past you.",
+     "7043406": "Bella, Pishu and Vinesh passed you today, leaving your week under pressure.",
+     "5474293": "Lewis-Potter scored, a goal only you and Ravin own.",
+     "5682768": "Your solo captain B.Fernandes scored 3, so 6 on your armband in your Free Hit week."
+    },
+    "ts": "2026-12-13T21:09:16Z",
+    "gw": 15,
+    "moment": "day_over",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "3029346": 1,
+     "2687116": 2,
+     "735721": 3,
+     "1036311": 4,
+     "3344797": 5,
+     "5474293": 6,
+     "5682768": 7,
+     "1921902": 8,
+     "3350483": 9,
+     "1655993": 10,
+     "3506595": 11,
+     "75778": 12,
+     "2934546": 13,
+     "2321301": 14,
+     "2465483": 15,
+     "6892917": 16,
+     "4487775": 17,
+     "865376": 18,
+     "3072827": 19,
+     "4922092": 20,
+     "3314780": 21,
+     "6476662": 22,
+     "6279027": 22,
+     "6159011": 24,
+     "6051923": 25,
+     "7043406": 26
+    },
+    "totals": {
+     "3029346": 990,
+     "2687116": 963,
+     "735721": 962,
+     "1036311": 960,
+     "3344797": 957,
+     "5474293": 942,
+     "5682768": 916,
+     "1921902": 910,
+     "3350483": 909,
+     "1655993": 904,
+     "3506595": 899,
+     "75778": 897,
+     "2934546": 895,
+     "2321301": 892,
+     "2465483": 891,
+     "6892917": 883,
+     "4487775": 865,
+     "865376": 862,
+     "3072827": 853,
+     "4922092": 839,
+     "3314780": 834,
+     "6476662": 830,
+     "6279027": 830,
+     "6159011": 820,
+     "6051923": 811,
+     "7043406": 807
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "534": [
+      0,
+      1
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "45": [
+      0,
+      1
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "86": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ],
+     "237": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-14T20:00:00Z",
+     "match": "HUL v TOT"
+    }
+   },
    {
     "headline": "Mbeumo's goal pays only Prem and Sunil in Palace clash",
     "text": "Mbeumo scored for Manchester United at Crystal Palace, a goal worth **6 points** that only **Prem and Sunil** own, while Lakshay, Bella and Alia sold him this week. **Matt** still leads the table, with **Van Hecke** the one player still to come that only Matt owns, so the title race is open.",
@@ -15790,167 +15955,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "Matt still leads top spot as Van Hecke awaits",
-    "text": "**Matt leads the top spot**, with Chandru chasing on the same Haaland captaincy. **Van Hecke** is the one player still to come that only Matt owns. CRY v MUN is goalless at 34 minutes, with Vanessa's Free Hit captain **B.Fernandes** still in play.",
-    "you": {
-     "3029346": "Justin is on the pitch, with 2 of you having benched him.",
-     "2687116": "You have passed Deepak, Amit and Rohan today, with Matt still ahead.",
-     "735721": "You passed Amit today, but Chandru has gone past you.",
-     "1036311": "Chandru and Deepak have passed you today, with Rohan close behind.",
-     "3344797": "Chandru has passed you today, with one player still to come for your week.",
-     "5474293": "Lewis-Potter has scored, owned only by you and Ravin.",
-     "5682768": "You have passed Ravin, Aashiv and Sunny today, with B.Fernandes, your solo captain, still playing.",
-     "1921902": "Vanessa has passed you today, though you have no players left to come.",
-     "3350483": "Vanessa has passed you today, but Palmer's goal is shared only with Chandru.",
-     "1655993": "Your lone captain Wirtz scored 3, so 6 on your armband.",
-     "3506595": "You have passed Marcel and Nikhil today.",
-     "75778": "Vanessa and Hishaan have passed you today.",
-     "2934546": "You have passed Nikhil today.",
-     "2465483": "You have passed Nikhil today, with Thomas your only differential still to come.",
-     "2321301": "Vanessa, Hishaan and Naresh have passed you today.",
-     "6892917": "You have passed Prem today, with 2 players still to come.",
-     "865376": "You have passed Sunil today, while your Free Hit week is still live.",
-     "3072827": "Lakshay has passed you today, with 2 players still to come.",
-     "4922092": "Your bench call on N.Jackson looks costly, with 3 goals and an assist since.",
-     "3314780": "Your differential captain Barnes has played, scoring 3 for 6 on your armband.",
-     "6476662": "You have passed Rajiv today, with Kinsky your differential still to come.",
-     "6279027": "You have passed Vinesh, Alia and Rajiv today.",
-     "6159011": "You passed Rajiv today, while Pishu has passed you.",
-     "6051923": "You have passed Rajiv today, but Pishu has gone past you.",
-     "7043406": "Bella, Pishu and Vinesh have passed you today, leaving your week under pressure."
-    },
-    "ts": "2026-12-13T19:37:14Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "3029346": 1,
-     "2687116": 2,
-     "735721": 3,
-     "1036311": 4,
-     "3344797": 5,
-     "5474293": 6,
-     "5682768": 7,
-     "1921902": 8,
-     "3350483": 9,
-     "1655993": 10,
-     "3506595": 11,
-     "75778": 12,
-     "2934546": 13,
-     "2465483": 14,
-     "2321301": 15,
-     "6892917": 16,
-     "865376": 17,
-     "4487775": 17,
-     "3072827": 19,
-     "4922092": 20,
-     "3314780": 21,
-     "6476662": 22,
-     "6279027": 22,
-     "6159011": 24,
-     "6051923": 25,
-     "7043406": 26
-    },
-    "totals": {
-     "3029346": 988,
-     "2687116": 963,
-     "735721": 962,
-     "1036311": 960,
-     "3344797": 957,
-     "5474293": 942,
-     "5682768": 912,
-     "1921902": 910,
-     "3350483": 909,
-     "1655993": 904,
-     "3506595": 899,
-     "75778": 897,
-     "2934546": 895,
-     "2465483": 891,
-     "2321301": 890,
-     "6892917": 883,
-     "865376": 860,
-     "4487775": 860,
-     "3072827": 848,
-     "4922092": 839,
-     "3314780": 834,
-     "6476662": 828,
-     "6279027": 828,
-     "6159011": 820,
-     "6051923": 811,
-     "7043406": 807
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "534": [
-      0,
-      1
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "45": [
-      0,
-      1
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "86": [
-      1,
-      0
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "481": [
-      0,
-      1
-     ],
-     "237": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-14T20:00:00Z",
-     "match": "HUL v TOT"
-    }
    }
   ],
   "desk_day": {
@@ -15984,50 +15988,14 @@
     "6279027": 26
    }
   },
-  "desk_last_ok": "2026-12-13T20:47:12Z",
+  "desk_last_ok": "2026-12-13T21:09:16Z",
   "plots": [
    {
-    "id": "title",
-    "title": "Matt's Lead Shrinks Live",
-    "status": "Heating up",
-    "text": "Matt still leads live on 940 to Amit's 924, but the gap has fallen from 33 to 16 this week. Deepak sits third, 17 points off the top, with the lead having changed hands 6 times this season.",
-    "next": "Does Matt's lead survive the rest of the week?",
-    "who": [
-     3029346,
-     1036311
-    ],
-    "kind": "title race",
-    "episode": 6,
-    "gw": 15,
-    "ts": "2026-12-12T19:37:56Z",
-    "question": "Can anyone stop Matt?",
-    "line": [
-     [
-      "GW12",
-      "Matt"
-     ],
-     [
-      "GW13",
-      "Matt"
-     ],
-     [
-      "GW14",
-      "Matt"
-     ],
-     [
-      "GW15",
-      "Matt"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "underdog:1036311",
-    "title": "Amit Climbs Towards Second",
-    "status": "Building",
-    "text": "Amit is up to 2nd live with 6 players still to play, after climbing 12 places from a worst of 15th in GW1. The finished GW14 rank was 3rd of 26.",
-    "next": "Can Amit hold 2nd once the last 6 players finish?",
+    "title": "Amit Slips a Place",
+    "status": "Twist",
+    "text": "Amit has climbed 12 places from a worst of 15th in GW1, but sits 4th live with one player still to play. That is one place down from 3rd after GW14.",
+    "next": "One player still to play could settle it.",
     "low": [
      15,
      "GW1"
@@ -16038,7 +16006,7 @@
     "kind": "underdog",
     "episode": 2,
     "gw": 15,
-    "ts": "2026-12-12T19:37:56Z",
+    "ts": "2026-12-13T21:09:16Z",
     "question": "How high can Amit go?",
     "line": [
      [
@@ -16071,71 +16039,35 @@
    },
    {
     "id": "bench:7043406",
-    "title": "The Bench Bill Grows",
+    "title": "The Bench Keeps Bleeding",
     "status": "Building",
-    "text": "Rajiv has left 226 points on the bench this season, against a league average of 130. That is up from 202 last week, and the wrong 11 keeps going out.",
-    "next": "",
+    "text": "Rajiv has left 226 points on the bench this season, well above the league average of 130. That is up 24 on the 202 from GW13, so each wrong 11 adds to the gap.",
+    "next": "Another wrong 11 would push the gap wider still.",
     "who": [
      7043406
     ],
     "kind": "bench curse",
     "episode": 4,
     "gw": 15,
-    "ts": "2026-12-12T19:37:56Z",
+    "ts": "2026-12-13T21:09:16Z",
     "question": "Will Rajiv ever pick the right 11?",
     "line": [],
     "since": 12,
     "streak": null
    },
    {
-    "id": "chase:5474293",
-    "title": "Sahil Closes on Chandru",
-    "status": "Heating up",
-    "text": "Sahil is 14 points behind Chandru live, down from 27 after GW14 and 49 back in GW12. The chase is tightening.",
-    "next": "14 points. One big week could make it a real race.",
-    "who": [
-     5474293,
-     2687116
-    ],
-    "kind": "chaser",
-    "episode": 2,
-    "gw": 15,
-    "ts": "2026-12-12T19:37:56Z",
-    "question": "Can Sahil catch Chandru?",
-    "line": [
-     [
-      "GW12",
-      "Chandru +49"
-     ],
-     [
-      "GW13",
-      "Chandru +28"
-     ],
-     [
-      "GW14",
-      "Chandru +27"
-     ],
-     [
-      "GW15",
-      "Chandru +14"
-     ]
-    ],
-    "since": 14,
-    "streak": null
-   },
-   {
     "id": "award:captain:3344797",
-    "title": "Rohan's Record Stands",
+    "title": "Rohan's Captaincy Benchmark",
     "status": "Building",
-    "text": "Rohan's 5 Captain of the Week wins still set the season's record. Everyone else is still chasing that total.",
-    "next": "Would a 6th win be the one that ends the chase?",
+    "text": "Rohan has won Captain of the Week 5 times this season, and the rest of the league is still chasing that total. A 6th win would stretch the gap and raise the stakes for every captaincy pick.",
+    "next": "",
     "who": [
      3344797
     ],
     "kind": "repeat glory",
     "episode": 5,
     "gw": 15,
-    "ts": "2026-12-12T19:37:56Z",
+    "ts": "2026-12-13T21:09:16Z",
     "question": "Can anyone match Rohan?",
     "line": [],
     "since": 10,
@@ -16143,42 +16075,79 @@
    },
    {
     "id": "gold",
-    "title": "Rohan Takes the Gold Spot",
+    "title": "Amit Holds Gold",
     "status": "Twist",
-    "text": "Rohan now holds the last Gold spot, with Chandru first out and 5 points behind. Rohan has spent 2 of the last 5 weeks in the zone, while Chandru has spent 1.",
-    "next": "Can Chandru claw back into the zone?",
+    "text": "Amit holds the last Gold spot, 3 points ahead of Rohan. Chandru moved into the zone this week as Rohan dropped out, and Amit has spent 2 of the last 5 weeks there.",
+    "next": "Rohan has only 1 of the last 5 weeks in the zone. Can they stay?",
     "who": [
+     1036311,
      3344797,
      2687116
     ],
     "kind": "zone line",
     "episode": 5,
     "gw": 15,
-    "ts": "2026-12-12T19:37:56Z",
+    "ts": "2026-12-13T21:09:16Z",
     "question": "Who holds the last Gold spot?",
     "line": [
      [
       "GW12",
-      "Chandru +9"
+      "Rohan +10"
      ],
      [
       "GW13",
-      "Rohan +6"
+      "Rohan +4"
      ],
      [
       "GW14",
-      "Rohan +3"
+      "Amit +1"
      ],
      [
       "GW15",
-      "Rohan +5"
+      "Amit +3"
      ]
     ],
     "since": 10,
     "streak": null
+   },
+   {
+    "id": "rivalry:75778-3506595",
+    "title": "Hishaan Edges Ahead",
+    "status": "Heating up",
+    "text": "Hishaan leads Marcel by 2 live, after Marcel was 24 ahead following GW14. The pair have swapped places 7 times this season.",
+    "next": "A 2-point gap with matches still on.",
+    "who": [
+     3506595,
+     75778
+    ],
+    "kind": "rivalry",
+    "episode": 1,
+    "gw": 15,
+    "ts": "2026-12-13T21:09:16Z",
+    "question": "Hishaan v Marcel: who blinks first?",
+    "line": [
+     [
+      "GW12",
+      "Marcel +12"
+     ],
+     [
+      "GW13",
+      "Hishaan +8"
+     ],
+     [
+      "GW14",
+      "Marcel +24"
+     ],
+     [
+      "GW15",
+      "Hishaan +2"
+     ]
+    ],
+    "since": 15,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-12T19:37:56Z",
+  "plots_ts": "2026-12-13T21:09:16Z",
   "plots_key": "15:live",
   "verdict_tries": {
    "10:2": 1,
@@ -16215,7 +16184,7 @@
    "11": 1
   },
   "plots_v": 11,
-  "plots_sig": "9d0bca390386",
+  "plots_sig": "589216aa4e2c",
   "group": {
    "text": "*Matt holds on as the pack closes in*\nMatt leads on 922, 32 clear of Deepak, but Amit (68) and Rohan (63) are right behind.\nAashiv's Free Hit hauled 75 and took him up to 11th, and he has used all his chips.\nMatt still has a Free Hit left, so nobody is safe.",
    "ts": "2026-12-12T12:16:10Z",
@@ -18246,13 +18215,13 @@
    "GW14 between: Matt holds firm as Amit and Rohan close in. Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the chasing pack is getting hungry. Amit's 68 and Rohan's 63 have pushed them into the Gold spots, with Amit now 3rd on 889 and Rohan 4th on 888. Aashiv's Free Hit surge, 75 points, carried him 4 places up to 11th and he has used all his chips. Rajiv's -4 backfired, with his new signings scoring 3 against 6 for the players he sold. Matt still has a Free Hit left, so the lead is far from safe."
   ],
   "plots_scores": {
-   "ts": "2026-12-12T19:37:56Z",
+   "ts": "2026-12-13T21:09:16Z",
    "gw": 15,
    "top": [
     [
      "title",
      "title race",
-     113,
+     103,
      true
     ],
     [
@@ -18268,12 +18237,6 @@
      true
     ],
     [
-     "chase:5474293",
-     "chaser",
-     85,
-     true
-    ],
-    [
      "award:captain:3344797",
      "repeat glory",
      78,
@@ -18284,6 +18247,18 @@
      "zone line",
      77,
      true
+    ],
+    [
+     "rivalry:75778-3506595",
+     "rivalry",
+     75,
+     true
+    ],
+    [
+     "chase:5474293",
+     "chaser",
+     75,
+     false
     ],
     [
      "fall:4487775",
@@ -18304,8 +18279,8 @@
      false
     ],
     [
-     "rivalry:735721-2687116",
-     "rivalry",
+     "tinpot",
+     "zone line",
      65,
      false
     ],
@@ -18313,12 +18288,6 @@
      "slump:2321301",
      "slump",
      60,
-     false
-    ],
-    [
-     "rise:5682768",
-     "rise",
-     59.0,
      false
     ]
    ]
@@ -18373,7 +18342,7 @@
     }
    },
    "15": {
-    "checked": 875,
+    "checked": 904,
     "failed": 21,
     "why": [
      "you:1036311: true: Deepak has 6 players still to play, not one || Deepak sits just behind you, and Gibbs-White is your only player still to come that nobody else starts.",
@@ -18398,9 +18367,9 @@
      "you:6476662: true: 24th to 22nd isn't a real move (it was 24th to 24th) || If Rudoni and B.Fernandes both haul, you could climb from 24th to 22nd."
     ],
     "kinds": {
-     "level": 1,
      "only-left": 2,
-     "true": 18
+     "true": 18,
+     "level": 1
     }
    }
   },
@@ -18550,9 +18519,9 @@
       "big_out": 0
      },
      "plots|haiku": {
-      "n": 3,
-      "in": 11166,
-      "out": 8240,
+      "n": 4,
+      "in": 14829,
+      "out": 11002,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18560,9 +18529,9 @@
       "big_out": 0
      },
      "plots:check|haiku": {
-      "n": 3,
-      "in": 9255,
-      "out": 1824,
+      "n": 4,
+      "in": 12221,
+      "out": 2275,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18570,9 +18539,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 36,
-      "in": 462727,
-      "out": 163180,
+      "n": 37,
+      "in": 478911,
+      "out": 167903,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18580,9 +18549,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 36,
-      "in": 413890,
-      "out": 74067,
+      "n": 37,
+      "in": 428961,
+      "out": 75889,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18592,10 +18561,10 @@
     },
     "runs": {
      "refresh": 25,
-     "desk": 37,
-     "plots": 3
+     "desk": 38,
+     "plots": 4
     },
-    "checks": 44
+    "checks": 45
    }
   }
  },
@@ -18705,10 +18674,10 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Rohan Takes the Gold Spot",
-    "text": "Rohan now holds the last Gold spot, with Chandru first out and 5 points behind. Rohan has spent 2 of the last 5 weeks in the zone, while Chandru has spent 1.",
-    "next": "Can Chandru claw back into the zone?"
+    "day": "2026-12-13",
+    "title": "Amit Holds Gold",
+    "text": "Amit holds the last Gold spot, 3 points ahead of Rohan. Chandru moved into the zone this week as Rohan dropped out, and Amit has spent 2 of the last 5 weeks there.",
+    "next": "Rohan has only 1 of the last 5 weeks in the zone. Can they stay?"
    }
   ],
   "chase:4487775": [
@@ -18782,10 +18751,10 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Rohan's Record Stands",
-    "text": "Rohan's 5 Captain of the Week wins still set the season's record. Everyone else is still chasing that total.",
-    "next": "Would a 6th win be the one that ends the chase?"
+    "day": "2026-12-13",
+    "title": "Rohan's Captaincy Benchmark",
+    "text": "Rohan has won Captain of the Week 5 times this season, and the rest of the league is still chasing that total. A 6th win would stretch the gap and raise the stakes for every captaincy pick.",
+    "next": ""
    }
   ],
   "rise:2934546": [
@@ -18839,10 +18808,10 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "The Bench Bill Grows",
-    "text": "Rajiv has left 226 points on the bench this season, against a league average of 130. That is up from 202 last week, and the wrong 11 keeps going out.",
-    "next": ""
+    "day": "2026-12-13",
+    "title": "The Bench Keeps Bleeding",
+    "text": "Rajiv has left 226 points on the bench this season, well above the league average of 130. That is up 24 on the 202 from GW13, so each wrong 11 adds to the gap.",
+    "next": "Another wrong 11 would push the gap wider still."
    }
   ],
   "hot:3029346": [
@@ -18957,10 +18926,19 @@
    },
    {
     "gw": 15,
-    "day": "2026-12-12",
-    "title": "Amit Climbs Towards Second",
-    "text": "Amit is up to 2nd live with 6 players still to play, after climbing 12 places from a worst of 15th in GW1. The finished GW14 rank was 3rd of 26.",
-    "next": "Can Amit hold 2nd once the last 6 players finish?"
+    "day": "2026-12-13",
+    "title": "Amit Slips a Place",
+    "text": "Amit has climbed 12 places from a worst of 15th in GW1, but sits 4th live with one player still to play. That is one place down from 3rd after GW14.",
+    "next": "One player still to play could settle it."
+   }
+  ],
+  "rivalry:75778-3506595": [
+   {
+    "gw": 15,
+    "day": "2026-12-13",
+    "title": "Hishaan Edges Ahead",
+    "text": "Hishaan leads Marcel by 2 live, after Marcel was 24 ahead following GW14. The pair have swapped places 7 times this season.",
+    "next": "A 2-point gap with matches still on."
    }
   ]
  },
@@ -19161,9 +19139,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -19290,9 +19268,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -19348,9 +19326,9 @@
     "you_captain": "B.Fernandes",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -19496,9 +19474,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      },
      {
@@ -19621,9 +19599,9 @@
       "player": "Rudoni"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      }
     ]
@@ -19644,9 +19622,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Cunha"
      }
     ]
@@ -19788,9 +19766,9 @@
     "text": "Vanessa's dream week: if B.Fernandes hauls, Vanessa could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "state": "neither",
+      "pts": 3,
+      "label": "Quiet · 3",
       "player": "B.Fernandes"
      }
     ]
@@ -19973,9 +19951,9 @@
       "player": "Barnes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Cunha"
      }
     ]
@@ -19985,7 +19963,7 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-13T20:55:20Z",
+  "ts": "2026-12-13T21:09:16Z",
   "issues": [],
   "page": []
  },
@@ -20326,12 +20304,6 @@
    "356": "15:down"
   },
   "log": [
-   {
-    "ts": "2026-12-03T21:07:55Z",
-    "el": 385,
-    "kind": "surge",
-    "net": 25192
-   },
    {
     "ts": "2026-12-03T22:06:15Z",
     "el": 109,
