@@ -4099,7 +4099,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T13:52:24Z",
+ "updated": "2026-12-13T14:02:25Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -10881,9 +10881,10 @@
     }
    },
    "15": {
-    "checked": 454,
-    "failed": 23,
+    "checked": 484,
+    "failed": 24,
     "why": [
+     "you:573491: true: Tonna took no hits this week (one swap that didn't pay is not a hit) || Tonna is just above you, with your 26 points (-4 hit) keeping you close.",
      "you:573491: true: Tonna took no hits this week (one swap that didn't pay is not a hit) || Tonna is just above you, with your 4-point hit already taken this week.",
      "you:1541394: true: Ayodele has 8 players still to play, not one || You have passed Tonna and Ayodele today, with Konsa the only one still to come for you alone.",
      "you:7471754: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If B.Fernandes and Tavernier both haul, you could climb from 2nd to 1st. B.Fernandes is your captain.",
@@ -10902,11 +10903,10 @@
      "you:363548: true: 17th to 14th isn't a real move (it was 17th to 17th) || If Tavernier and Belloumi both haul, you could climb from 17th to 14th.",
      "you:1457736: true: 17th to 14th isn't a real move (it was 17th to 17th) || If B.Fernandes and Manzambi both haul, you could climb from 17th to 14th. Manzambi is yours alone to start.",
      "you:5028423: true: 20th to 19th isn't a real move (it was 20th to 20th) || If Tavernier and Alysson both haul, you could climb from 20th to 19th.",
-     "you:75187: true: 21st to 20th isn't a real move (it was 21st to 21st) || If Alysson and Vuskovic both haul, you could climb from 21st to 20th.",
-     "you:1474501: true: 23rd to 22nd isn't a real move (it was 23rd to 23rd) || If Tavernier and O'Nien both haul, you could climb from 23rd to 22nd."
+     "you:75187: true: 21st to 20th isn't a real move (it was 21st to 21st) || If Alysson and Vuskovic both haul, you could climb from 21st to 20th."
     ],
     "kinds": {
-     "true": 22,
+     "true": 23,
      "only-left": 1
     }
    }
@@ -11057,9 +11057,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 17,
-      "in": 220309,
-      "out": 79191,
+      "n": 18,
+      "in": 234939,
+      "out": 84961,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11067,9 +11067,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 17,
-      "in": 197177,
-      "out": 34766,
+      "n": 18,
+      "in": 210644,
+      "out": 37050,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11099,11 +11099,17 @@
     },
     "runs": {
      "refresh": 13,
-     "desk": 18,
+     "desk": 19,
      "plots": 1
     },
-    "checks": 23
+    "checks": 24
    }
+  },
+  "desk_try": {
+   "sig": "141:i:0-0|142:i:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:0-0",
+   "ts": "2026-12-13T14:02:25Z",
+   "draft": "Nanik leads the top spot with Konsa still to come | **Nanik** leads at the top, with Haaland's armband already banked and **Konsa** still to come for Nanik alone. Cherag is closing, with **Tavernier** and N.Jackson still to come for them alone, and ARS v BOU, where Konsa and Tavernier both play, decides this duel.",
+   "why": "fact-check: ['headline', 'you:1092588', 'you:1541394', 'you:3219276', 'you:363548', 'you:5028423']"
   }
  },
  "league": {
@@ -20268,8 +20274,9 @@
     "label": "Title race",
     "branch": "blank",
     "status": {
-     "state": "to_play",
-     "label": "Still to play"
+     "state": "playing",
+     "label": "Playing · 0",
+     "pts": 0
     }
    },
    {
@@ -20443,13 +20450,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gabriel"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gomez"
      }
     ]
@@ -20475,8 +20484,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      }
     ]
@@ -20534,8 +20544,9 @@
       "player": "Szoboszlai"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      }
     ]
@@ -20577,8 +20588,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Vuskovic"
      },
      {
@@ -20632,13 +20644,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Konsa"
      }
     ]
@@ -20778,8 +20792,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      }
     ]
@@ -20828,8 +20843,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      },
      {
@@ -20884,8 +20900,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      },
      {
@@ -20916,8 +20933,9 @@
       "player": "Alysson"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Vuskovic"
      }
     ]
@@ -20938,13 +20956,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "O'Nien"
      }
     ]
@@ -21000,13 +21020,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Petrović"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Madueke"
      }
     ]
@@ -21103,8 +21125,9 @@
     "text": "Edd's dream week: if Gibbs-White and Ajer both haul, Edd could pass you.",
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gibbs-White"
      },
      {
@@ -21128,13 +21151,15 @@
     "text": "Omar's dream week: if Tavernier and Evanilson both haul, Omar could pass you.",
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Evanilson"
      }
     ]
@@ -21158,8 +21183,9 @@
       "player": "Wirtz"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gibbs-White"
      }
     ]
@@ -21256,13 +21282,15 @@
     "text": "Ahmad's dream week: if Gibbs-White and Tavernier both haul, Ahmad could pass you.",
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gibbs-White"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Tavernier"
      }
     ]
@@ -21322,8 +21350,9 @@
       "player": "Barnes"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "De Cuyper"
      }
     ]
@@ -21369,7 +21398,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T13:52:24Z",
+  "ts": "2026-12-13T14:02:25Z",
   "issues": [],
   "page": []
  },

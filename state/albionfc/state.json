@@ -14795,7 +14795,7 @@
    "6848931": "tinpot"
   }
  },
- "updated": "2026-12-13T13:52:43Z",
+ "updated": "2026-12-13T14:03:15Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14868,31 +14868,27 @@
   },
   "desks": [
    {
-    "headline": "Fraser and Tom Preston dead level at the top",
-    "text": "Fraser and Tom Preston are **level at the top**, with 7 players still to come for Fraser against 6 for Tom Preston. Verbruggen, Gabriel and Van Hecke are still to come only for Fraser, while Raya and Saliba belong only to Tom Preston. The next goal at ARS v BOU could settle it.",
+    "headline": "Fraser and Tom Preston level at the top",
+    "text": "**Fraser and Tom Preston are level at the top** while ARS v BOU stays goalless. **Tom Preston has no players left to come**, but Fraser still has Van Hecke to play, a player only Fraser owns.",
     "you": {
-     "1697954": "Level with Tom Preston at the top, and Verbruggen, Gabriel and Van Hecke are still to come for you alone.",
-     "4933906": "Level with Fraser at the top, and Saliba is the only differential still to come for you.",
-     "422906": "Thomas is the one player nobody else starts, and he is still to come for you.",
-     "1322362": "Manzambi is still to come, and only you start him, a chance to push on Andrew.",
-     "3686348": "James is close behind you, with 4 players still to come for him against your 5.",
-     "467107": "O.Dango set up a goal, and only you own him, a pick that could help you close on Barnaby.",
+     "1322362": "Only you start Manzambi, who is still to come, which could help you push on Andrew.",
+     "3686348": "Your Rogers captaincy is worth 20 points, with James close behind you.",
+     "467107": "Only you own O.Dango, who set up a goal, a pick that could help you close on Barnaby.",
      "592236": "Yeremy is the one player still to come that only you start.",
-     "3692278": "Joe is close above you, and Egan is the one differential still to come for you.",
-     "1218410": "Henry is close behind you, with 7 players still to come for you.",
-     "2283156": "Alex Whichelo is close ahead of you. Ndiaye scored after you benched him.",
-     "308209": "Bogle scored 6 points after you benched him, a call that costs you.",
-     "8678175": "Cunha and McBurnie are still to come, and only you start them.",
-     "3138956": "Ben is close behind you, and your Triple Captain on B.Fernandes is still to come.",
-     "3904109": "Scott is close above you, and Muñoz, Kamada and Havertz are still to come only for you.",
-     "4015596": "Level with Tom Jeffries, with Isak's 2 points worth 4 on your armband.",
-     "3853476": "Level with Stewart, and Barnes scored 3, so 6 on your armband.",
-     "6848931": "Tom Jeffries is close above you, and Rogers has scored since you sold him."
+     "1920699": "Joe is close behind you, with your Wirtz captaincy worth 6 points.",
+     "3692278": "Joe is close above you, with Egan your one differential still to come.",
+     "2283156": "Alex Whichelo is close ahead of you, with Ndiaye scoring after your bench call.",
+     "8678175": "Only you start Cunha and McBurnie, both still to come.",
+     "3138956": "Ben is close behind you, with your Triple Captain on B.Fernandes still to come.",
+     "3904109": "Scott is close above you, with Kamada your one differential still to come.",
+     "4015596": "Level with Tom Jeffries, with your Isak captaincy worth 4 points.",
+     "3853476": "Level with Stewart, as Barnes scored 3, so 6 on your armband.",
+     "6848931": "Tom Jeffries is close above you, with Rogers scoring since you sold him."
     },
-    "ts": "2026-12-13T11:11:16Z",
+    "ts": "2026-12-13T14:03:15Z",
     "gw": 15,
     "moment": "matches_on",
-    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:n:0-0",
+    "sig": "141:i:0-0|142:i:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:0-0",
     "ranks": {
      "1697954": 1,
      "4933906": 1,
@@ -14968,10 +14964,9 @@
      ]
     },
     "next": {
-     "ko": "2026-12-13T14:00:00Z",
-     "match": "ARS v BOU"
-    },
-    "buildup_for": 141
+     "ko": "2026-12-13T16:30:00Z",
+     "match": "COV v AVL"
+    }
    },
    {
     "headline": "Fraser and Tom Preston level on top as day closes",
@@ -15403,7 +15398,7 @@
     "6848931": 22
    }
   },
-  "desk_last_ok": "2026-12-13T11:11:16Z",
+  "desk_last_ok": "2026-12-13T14:03:15Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -17206,9 +17201,11 @@
     }
    },
    "15": {
-    "checked": 391,
-    "failed": 14,
+    "checked": 413,
+    "failed": 16,
     "why": [
+     "you:1697954: true: Tom Preston has 0 players still to play, not one || Level with Tom Preston at the top, with Van Hecke the only player still to come that is yours alone.",
+     "you:422906: true: Andrew has 3 players still to play, not one || Thomas is the only player still to come that nobody else starts for you.",
      "you:1920699: true: Joe has 6 players still to play, not one || Joe is close behind you, and Silva is the only player still to come that nobody else starts.",
      "you:3692278: true: 10th to 11th isn't a real move (it was 11th to 11th) || Your Bench Boost is counting every player you own, though you slipped from 10th to 11th today.",
      "you:4933906: true: Tom Preston has 6 players still to play, not one || You have passed Fraser today. Saliba is the only player still to come that you alone own.",
@@ -17225,10 +17222,10 @@
      "you:3853476: true: 22nd to 21st isn't a real move (it was 22nd to 22nd) || If Barry and Hall both haul, you could climb from 22nd to 21st."
     ],
     "kinds": {
-     "chip": 1,
+     "only-left": 4,
      "true": 10,
-     "level": 1,
-     "only-left": 2
+     "chip": 1,
+     "level": 1
     }
    }
   },
@@ -17378,9 +17375,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 19,
-      "in": 213310,
-      "out": 74688,
+      "n": 20,
+      "in": 225495,
+      "out": 79499,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17388,9 +17385,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 19,
-      "in": 184257,
-      "out": 29307,
+      "n": 20,
+      "in": 194955,
+      "out": 30934,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17420,13 +17417,13 @@
     },
     "runs": {
      "refresh": 14,
-     "desk": 20,
+     "desk": 21,
      "plots": 1
     },
-    "checks": 24
+    "checks": 25
    }
   },
-  "_replaced_ts": "2026-12-13T00:08:18Z"
+  "_replaced_ts": "2026-12-13T11:11:16Z"
  },
  "plot_log": {
   "title": [
@@ -17832,7 +17829,7 @@
    "279": "a|100|",
    "6": "a|100|",
    "211": "a|100|",
-   "159": "a|100|",
+   "159": "d|75|Back injury - 75% chance of playing",
    "155": "a|None|",
    "95": "a|None|",
    "113": "a|100|",
@@ -17853,7 +17850,8 @@
    "336": "2026-12-11T13:37:18Z",
    "229": "2026-12-06T16:30:37Z",
    "356": "2026-12-11T11:36:00Z",
-   "87": "2026-12-12T14:34:59Z"
+   "87": "2026-12-12T14:34:59Z",
+   "159": "2026-12-13T14:03:15Z"
   },
   "price": {
    "496": 4.5,
@@ -18887,11 +18885,19 @@
     "status": "a",
     "chance": 100,
     "news": ""
+   },
+   {
+    "ts": "2026-12-13T14:03:15Z",
+    "el": 159,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Back injury - 75% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-13T13:52:43Z",
+  "ts": "2026-12-13T14:03:15Z",
   "issues": [],
   "page": []
  },
@@ -19058,8 +19064,9 @@
       "player": "Van Hecke"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Ødegaard"
      }
     ]
@@ -19140,8 +19147,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gibbs-White"
      },
      {
@@ -19168,13 +19176,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gibbs-White"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Vuskovic"
      }
     ]
@@ -19195,8 +19205,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Gibbs-White"
      },
      {
@@ -19308,8 +19319,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Barry"
      },
      {
