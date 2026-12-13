@@ -3181,10 +3181,10 @@
    "53": [
     1,
     0,
-    8,
+    10,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -3393,7 +3393,7 @@
     1,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -3800,7 +3800,7 @@
     8,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -3844,7 +3844,7 @@
     0,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -3855,7 +3855,7 @@
     -1,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -3866,7 +3866,7 @@
     1,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -3888,7 +3888,7 @@
     1,
     0,
     0,
-    45,
+    47,
     0,
     0,
     0
@@ -4076,8 +4076,8 @@
    "5489583": 10,
    "6341709": 11,
    "5873092": 12,
+   "1457736": 13,
    "1378937": 13,
-   "1457736": 14,
    "962024": 15,
    "7273369": 15,
    "363548": 17,
@@ -4107,8 +4107,8 @@
    "5489583": null,
    "6341709": null,
    "5873092": null,
-   "1378937": null,
    "1457736": null,
+   "1378937": null,
    "962024": null,
    "7273369": null,
    "363548": null,
@@ -4126,7 +4126,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T17:32:26Z",
+ "updated": "2026-12-13T17:42:27Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -11473,22 +11473,22 @@
     "event_total": 64
    },
    {
-    "entry": 1378937,
-    "player_name": "Edd Moore",
-    "entry_name": "Wirtz My Jacquet",
-    "rank": 13,
-    "last_rank": 10,
-    "total": 851,
-    "event_total": 33
-   },
-   {
     "entry": 1457736,
     "player_name": "Naishadh Bhonsle",
     "entry_name": "Sound of da Tzolis",
-    "rank": 14,
+    "rank": 13,
     "last_rank": 17,
-    "total": 849,
-    "event_total": 53
+    "total": 851,
+    "event_total": 55
+   },
+   {
+    "entry": 1378937,
+    "player_name": "Edd Moore",
+    "entry_name": "Wirtz My Jacquet",
+    "rank": 14,
+    "last_rank": 10,
+    "total": 851,
+    "event_total": 33
    },
    {
     "entry": 962024,
@@ -21128,9 +21128,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "state": "happening",
+      "label": "Hauling · 10",
+      "pts": 10,
       "player": "Manzambi"
      }
     ]
@@ -21651,8 +21651,10 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T17:32:26Z",
-  "issues": [],
+  "ts": "2026-12-13T17:42:27Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Nihal nor Bhavik has these ·  1 pts       N.J..."
@@ -21934,7 +21936,7 @@
    "391": "14:down",
    "31": "15:down",
    "115": "14:up",
-   "40": "14:down",
+   "40": "15:up",
    "68": "14:down",
    "79": "15:up",
    "166": "15:down",
@@ -22971,6 +22973,12 @@
     "el": 60,
     "kind": "surge",
     "net": 26208
+   },
+   {
+    "ts": "2026-12-13T17:42:27Z",
+    "el": 40,
+    "kind": "surge",
+    "net": 25319
    }
   ]
  },
