@@ -1,6 +1,64 @@
 {
  "stories": [
   {
+   "key": "d15:sold:166:3:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Nihal and Dinesh sold N.Jackson this week. N.Jackson scores",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 2 managers",
+   "score": 80,
+   "who": [
+    573491,
+    1474501
+   ],
+   "ts": "2026-12-13T18:32:28Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:regret:166:3:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Ravi benched N.Jackson. N.Jackson scores",
+   "body": "Right player, wrong side of the line.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    4922092
+   ],
+   "ts": "2026-12-13T18:32:28Z",
+   "gw": 15,
+   "img": "share/live/gw15-p166-386cb229ed.png"
+  },
+  {
+   "key": "d15:bought:166:3:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Maanav's new signing N.Jackson scores",
+   "body": "The transfer is already paying its way.",
+   "stat": "Bought by 1 manager",
+   "score": 58,
+   "who": [
+    4841175
+   ],
+   "ts": "2026-12-13T18:32:28Z",
+   "gw": 15
+  },
+  {
+   "key": "l15:ret:166:3:1",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "N.Jackson scores for Justin, his only captain",
+   "body": "Good news for Justin.",
+   "stat": "17 of 29 own him",
+   "score": 50,
+   "who": [
+    5873092
+   ],
+   "ts": "2026-12-13T18:32:28Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:166:2:1",
    "kind": "live",
    "tag": "Transfers",
@@ -27,8 +85,7 @@
     4922092
    ],
    "ts": "2026-12-13T18:22:27Z",
-   "gw": 15,
-   "img": "share/live/gw15-p166-0c657a21fb.png"
+   "gw": 15
   },
   {
    "key": "d15:bought:166:2:1",
@@ -2306,80 +2363,6 @@
    "who": [],
    "ts": "2026-12-05T11:43:46Z",
    "gw": 14
-  },
-  {
-   "key": "d14:lone-wolves",
-   "kind": "deadline",
-   "tag": "Captains",
-   "head": "3 rebels ignore the Haaland armband",
-   "body": "10 of 26 active went with Haaland. These 3 each picked a captain nobody else did:\nIain: Isak\nNihal: Silva\nSimon: Evanilson",
-   "stat": "3 solo captains",
-   "score": 78,
-   "who": [
-    573491,
-    962024,
-    3591460
-   ],
-   "ts": "2026-12-05T11:33:46Z",
-   "gw": 14
-  },
-  {
-   "key": "d14:chip:7273369",
-   "kind": "deadline",
-   "tag": "Chips",
-   "head": "Will tears it up with a Wildcard",
-   "body": "24 new faces this week.",
-   "stat": "Wildcard",
-   "score": 65,
-   "who": [
-    7273369
-   ],
-   "ts": "2026-12-05T11:33:46Z",
-   "gw": 14,
-   "plain": {
-    "head": "Will tears it up with a Wildcard",
-    "body": "A brand new squad this week."
-   },
-   "ai": true
-  },
-  {
-   "key": "d14:chip:6341709",
-   "kind": "deadline",
-   "tag": "Chips",
-   "head": "Tomisin unleashes the Bench Boost",
-   "body": "Big call. Full time will tell if it paid off.",
-   "stat": "Bench Boost",
-   "score": 65,
-   "who": [
-    6341709
-   ],
-   "ts": "2026-12-05T11:33:46Z",
-   "gw": 14,
-   "plain": {
-    "head": "Tomisin unleashes the Bench Boost",
-    "body": "Big call. Full time will tell if it paid off."
-   },
-   "ai": true
-  },
-  {
-   "key": "d14:rivals:3323262:573491",
-   "kind": "deadline",
-   "tag": "Rivalry",
-   "head": "Sid vs Nihal: 1 point apart",
-   "body": "2nd and 3rd going into the weekend. Haaland for Sid, Silva for Nihal: the armband could settle it.",
-   "stat": "Gap: 1 pt",
-   "score": 58,
-   "who": [
-    573491,
-    3323262
-   ],
-   "ts": "2026-12-05T11:33:46Z",
-   "gw": 14,
-   "plain": {
-    "head": "Sid vs Nihal: 1 point apart",
-    "body": "2nd and 3rd going into the weekend. Haaland for Sid, Silva for Nihal: the armband could settle it."
-   },
-   "ai": true
   }
  ],
  "seen": [
@@ -2835,7 +2818,11 @@
   "d15:regret:166:2:1",
   "d15:bought:166:2:1",
   "l15:ret:166:2:1",
-  "l15:shuffle:2026-12-13T18"
+  "l15:shuffle:2026-12-13T18",
+  "d15:sold:166:3:1",
+  "d15:regret:166:3:1",
+  "d15:bought:166:3:1",
+  "l15:ret:166:3:1"
  ],
  "done": [
   "deadline:10",
@@ -3059,7 +3046,7 @@
     1,
     0,
     0,
-    13,
+    15,
     0,
     0,
     0
@@ -3147,7 +3134,7 @@
     13,
     0,
     0,
-    13,
+    15,
     0,
     0,
     0
@@ -3367,7 +3354,7 @@
     6,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -3400,7 +3387,7 @@
     1,
     0,
     0,
-    15,
+    17,
     0,
     0,
     0
@@ -3769,12 +3756,12 @@
     0
    ],
    "166": [
-    2,
+    3,
     1,
-    16,
+    20,
     1,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -3815,10 +3802,10 @@
    "173": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -3826,10 +3813,10 @@
    "175": [
     0,
     0,
-    -1,
+    -2,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -3840,7 +3827,7 @@
     2,
     0,
     0,
-    88,
+    90,
     0,
     0,
     0
@@ -4033,14 +4020,14 @@
     0
    ],
    "_hits": {
-    "573491": -10
+    "573491": -14
    },
    "_bench": {}
   },
   "ranks": {
    "1092588": 1,
    "3219276": 1,
-   "1541394": 1,
+   "1541394": 3,
    "3323262": 4,
    "7471754": 5,
    "4125292": 6,
@@ -4056,8 +4043,8 @@
    "363548": 16,
    "7273369": 17,
    "962024": 18,
-   "75187": 20,
-   "4922092": 19,
+   "75187": 19,
+   "4922092": 20,
    "6619523": 21,
    "3359227": 22,
    "383423": 23,
@@ -4100,7 +4087,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T18:22:27Z",
+ "updated": "2026-12-13T18:32:28Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7642,7 +7629,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-13T18:22:27Z",
+  "ts": "2026-12-13T18:32:28Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7780,6 +7767,187 @@
    }
   },
   "desks": [
+   {
+    "headline": "N.Jackson hauls 20 points as Justin's armband pays",
+    "text": "N.Jackson scored 3 goals in COV v AVL, reaching **20 points**, worth **40 on Justin's armband** as Justin's only captain. Nihal and Dinesh sold him and Ravi benched him. Ayodele and Cherag are level at the top, and **Mbeumo**, only Ayodele's, is still to come when CRY v MUN kicks off.",
+    "you": {
+     "1092588": "You have passed Nanik today, with 2 players still to come for you.",
+     "3219276": "Passing Nanik today is your work, with one player still to come.",
+     "1541394": "Ayodele and Cherag have both passed you today, with one player still to come for you.",
+     "3323262": "Nanik is the rival directly above you, and one player is still to come.",
+     "7471754": "**B.Fernandes**, your armband, is still to play when CRY v MUN kicks off.",
+     "4125292": "Passing Nihal today is good work, but Cunha, your armband, is still to come.",
+     "573491": "Selling **N.Jackson** stings, as he has just scored 3 goals for others.",
+     "3506595": "Nihal is the rival directly above you, so the gap is one you can target.",
+     "5873092": "**N.Jackson**, your only captain, has scored 3 goals, worth 40 points to you.",
+     "4841175": "Your new signing **N.Jackson** has scored 3 goals, and the buy is paying off.",
+     "5489583": "Benching **Calafiori** stings, as he has just set up a goal.",
+     "1457736": "Passing Edd and Tomisin today is good work, though Justin has passed you.",
+     "1378937": "Mateta, a player only you start, is still to come when CRY v MUN kicks off.",
+     "6341709": "Passing Will and Simon today is your win, though Justin and Naishadh have passed you.",
+     "5028423": "You have passed Ahmad, Will and Simon today, with no players left to play.",
+     "363548": "Passing Will and Simon today is your success, though Isaiah has passed you.",
+     "7273369": "**Hill** scored on your bench, and that's the sting in your week.",
+     "962024": "Justin, Naishadh and Tomisin have passed you today, though one player is still to come.",
+     "75187": "You have passed Ravi and Lavesh today, a useful day's work.",
+     "4922092": "Benching **N.Jackson** hurts, as he has just scored 3 goals for others.",
+     "6619523": "**B.Fernandes**, your armband, is still to play when CRY v MUN kicks off.",
+     "3359227": "Your armband **De Cuyper** managed just 2 points, worth 4 to you.",
+     "383423": "Passing Dinesh, IB and Saurabh today is strong work for you.",
+     "1474501": "Selling **N.Jackson** stings, as he has just scored for someone else.",
+     "3375627": "Tobi and Raushan have passed you today, and you have no players left to play.",
+     "3591460": "Elvin has passed you today, with one player still to come for you."
+    },
+    "ts": "2026-12-13T18:32:28Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "1092588": 1,
+     "3219276": 1,
+     "1541394": 3,
+     "3323262": 4,
+     "7471754": 5,
+     "4125292": 6,
+     "573491": 7,
+     "3506595": 8,
+     "5873092": 9,
+     "4841175": 10,
+     "5489583": 11,
+     "1457736": 12,
+     "1378937": 13,
+     "6341709": 14,
+     "5028423": 15,
+     "363548": 16,
+     "7273369": 17,
+     "962024": 18,
+     "75187": 19,
+     "4922092": 20,
+     "6619523": 21,
+     "3359227": 22,
+     "383423": 23,
+     "1474501": 24,
+     "3375627": 24,
+     "3552160": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 931,
+     "3219276": 931,
+     "1541394": 927,
+     "3323262": 925,
+     "7471754": 916,
+     "4125292": 915,
+     "573491": 907,
+     "3506595": 899,
+     "5873092": 881,
+     "4841175": 875,
+     "5489583": 874,
+     "1457736": 864,
+     "1378937": 863,
+     "6341709": 858,
+     "5028423": 856,
+     "363548": 854,
+     "7273369": 849,
+     "962024": 848,
+     "75187": 841,
+     "4922092": 839,
+     "6619523": 836,
+     "3359227": 825,
+     "383423": 819,
+     "1474501": 798,
+     "3375627": 798,
+     "3552160": 790,
+     "8316989": 735,
+     "3591460": 731,
+     "5706920": 648
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "533": [
+      0,
+      1
+     ],
+     "539": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      2
+     ],
+     "52": [
+      2,
+      0
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "138": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "481": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T19:00:00Z",
+     "match": "CRY v MUN"
+    },
+    "buildup_for": 144
+   },
    {
     "headline": "Sold N.Jackson hauls 16 points as Ravi's bench regret grows",
     "text": "**N.Jackson** has set up a goal just as Nihal and Dinesh let him go, and his **16 points** are now worth **32 on Justin's armband**, the only captain on him. Ravi benched him, so the regret grows, while COV v AVL is 0-6 and Ayodele, Cherag and Nanik still wait on their own players.",
@@ -8487,182 +8655,6 @@
      "ko": "2026-12-13T19:00:00Z",
      "match": "CRY v MUN"
     }
-   },
-   {
-    "headline": "N.Jackson hauls after Nihal and Dinesh sold him",
-    "text": "**N.Jackson scored 8**, so 16 on Justin's armband, a painful moment for Nihal and Dinesh, who sold him this week. Nanik still leads, but **Mbeumo is the one player still to come that only Ayodele owns** when CRY v MUN kicks off.",
-    "you": {
-     "1541394": "Calafiori set up a goal after you sold him this week, earning 5 points for someone else.",
-     "1092588": "Back up after a dip today, and Gomez's assist is yours alone with Mbeumo still to come.",
-     "3219276": "Level with Ayodele on points, with one player still to come for you.",
-     "3323262": "Hill scored while on your bench, a costly call with one player still to come.",
-     "573491": "N.Jackson has scored 8 since you sold him this week, a costly move.",
-     "7471754": "B.Fernandes, your armband, is still to play after Nihal passed you today.",
-     "4125292": "Cunha, your armband, is still to play, and could decide your fight with Tonna.",
-     "3506595": "You alone start Suzuki in the league, and he is still to come.",
-     "4841175": "Hill scored after your sale this week, and your Free Hit team still has one player to come.",
-     "5489583": "Calafiori set up a goal since you benched him, and that stings.",
-     "6341709": "You have passed Edd, Simon and Will today, and Ajayi is still to come.",
-     "5873092": "N.Jackson scored 8, so 16 on your armband, and Pedro Porro is still to come for you.",
-     "1378937": "Manzambi scored after you sold him this week, and Mateta is still to come.",
-     "1457736": "Only you own Manzambi, who has scored 8 so far.",
-     "962024": "Ødegaard has scored 15 points since you sold him this week.",
-     "7273369": "Hill scored while he sat on your bench, a costly call.",
-     "363548": "You passed Ravi today, though Justin has passed you since.",
-     "4922092": "You benched N.Jackson, who has scored 8, a costly call.",
-     "6619523": "Justin has passed you today, with B.Fernandes, your armband, still to play.",
-     "5028423": "Lavesh is above you, while your 2 players on the pitch are still going.",
-     "75187": "Isaiah is above you, with no players left to play and 2 still on the pitch.",
-     "383423": "You have passed Dinesh, IB and Raushan today, and Bogle is on the pitch.",
-     "3359227": "You passed IB today, though Tobi has passed you since.",
-     "1474501": "N.Jackson has scored 8 since you sold him this week, and McBurnie is still to come.",
-     "3375627": "Tobi and Raushan have passed you today, with no players left to play.",
-     "3591460": "Elvin passed you today, with one player still to come for you."
-    },
-    "ts": "2026-12-13T16:52:26Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:i:0-2|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "1541394": 1,
-     "1092588": 2,
-     "3219276": 2,
-     "3323262": 4,
-     "573491": 5,
-     "7471754": 6,
-     "4125292": 7,
-     "3506595": 8,
-     "4841175": 9,
-     "5489583": 10,
-     "6341709": 11,
-     "5873092": 12,
-     "1378937": 13,
-     "962024": 15,
-     "7273369": 15,
-     "1457736": 14,
-     "363548": 17,
-     "4922092": 18,
-     "6619523": 19,
-     "5028423": 20,
-     "75187": 21,
-     "383423": 22,
-     "1474501": 24,
-     "3375627": 24,
-     "3359227": 23,
-     "3552160": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1541394": 927,
-     "1092588": 919,
-     "3219276": 919,
-     "3323262": 913,
-     "573491": 907,
-     "7471754": 904,
-     "4125292": 903,
-     "3506595": 881,
-     "4841175": 863,
-     "5489583": 862,
-     "6341709": 858,
-     "5873092": 857,
-     "1378937": 851,
-     "962024": 848,
-     "7273369": 848,
-     "1457736": 849,
-     "363548": 842,
-     "4922092": 838,
-     "6619523": 836,
-     "5028423": 831,
-     "75187": 816,
-     "383423": 807,
-     "1474501": 798,
-     "3375627": 798,
-     "3359227": 799,
-     "3552160": 790,
-     "8316989": 735,
-     "3591460": 731,
-     "5706920": 648
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "533": [
-      0,
-      1
-     ],
-     "539": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "557": [
-      0,
-      2
-     ],
-     "53": [
-      1,
-      0
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "138": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      1,
-      0
-     ],
-     "481": [
-      0,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T19:00:00Z",
-     "match": "CRY v MUN"
-    }
    }
   ],
   "desk_day": {
@@ -8699,7 +8691,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-13T18:22:27Z",
+  "desk_last_ok": "2026-12-13T18:32:28Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -11140,7 +11132,7 @@
     }
    },
    "15": {
-    "checked": 956,
+    "checked": 988,
     "failed": 28,
     "why": [
      "story:l15:top3:573491:916: true: 5th to 3rd isn't a real move || Live: Nihal moves into 3rd. Nihal climbs from 5th to 3rd as the matches tick on.",
@@ -11166,8 +11158,8 @@
     ],
     "kinds": {
      "only-left": 2,
-     "chip": 1,
-     "true": 25
+     "true": 25,
+     "chip": 1
     }
    }
   },
@@ -11277,9 +11269,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 24,
-      "in": 473263,
-      "out": 40865,
+      "n": 25,
+      "in": 493076,
+      "out": 41055,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11287,9 +11279,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 22,
-      "in": 413387,
-      "out": 16534,
+      "n": 23,
+      "in": 432114,
+      "out": 17164,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11317,9 +11309,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 35,
-      "in": 479765,
-      "out": 170799,
+      "n": 36,
+      "in": 496408,
+      "out": 178009,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11327,9 +11319,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 35,
-      "in": 433985,
-      "out": 76399,
+      "n": 36,
+      "in": 449433,
+      "out": 78872,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11358,11 +11350,11 @@
      }
     },
     "runs": {
-     "refresh": 24,
-     "desk": 36,
+     "refresh": 25,
+     "desk": 37,
      "plots": 1
     },
-    "checks": 41
+    "checks": 42
    }
   }
  },
@@ -20983,9 +20975,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Rudoni"
      },
      {
@@ -21014,9 +21006,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Rudoni"
      },
      {
@@ -21134,9 +21126,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 11",
+      "state": "haul",
       "pts": 11,
+      "label": "Hauled · 11",
       "player": "Manzambi"
      }
     ]
@@ -21163,9 +21155,9 @@
       "player": "Tavernier"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 13",
+      "state": "haul",
       "pts": 13,
+      "label": "Hauled · 13",
       "player": "Alysson"
      }
     ]
@@ -21186,9 +21178,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "happening",
-      "label": "Hauling · 13",
+      "state": "haul",
       "pts": 13,
+      "label": "Hauled · 13",
       "player": "Alysson"
      },
      {
@@ -21657,7 +21649,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T18:22:27Z",
+  "ts": "2026-12-13T18:32:28Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -23062,9 +23054,9 @@
     "file": "share/live/gw15-p53-7a61ef4453.png"
    },
    "p166": {
-    "key": "d15:regret:166:2:1",
-    "sig": "0c657a21fb",
-    "file": "share/live/gw15-p166-0c657a21fb.png"
+    "key": "d15:regret:166:3:1",
+    "sig": "386cb229ed",
+    "file": "share/live/gw15-p166-386cb229ed.png"
    }
   }
  },
