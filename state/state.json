@@ -1,6 +1,101 @@
 {
  "stories": [
   {
+   "key": "d15:sold:15:2:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Simon and IB sold Ødegaard this week. Ødegaard scores",
+   "body": "Timing is everything in this game.",
+   "stat": "Sold by 2 managers",
+   "score": 72,
+   "who": [
+    962024,
+    3375627
+   ],
+   "ts": "2026-12-13T15:42:25Z",
+   "gw": 15,
+   "img": "share/live/gw15-p15-4838fad195.png"
+  },
+  {
+   "key": "l15:cs-lost:Brighton",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Brighton concede. 23 of you lose a clean sheet",
+   "body": "Bad luck for Ahmad, Ayodele, Bhavik and 20 others.",
+   "stat": "23 affected",
+   "score": 63,
+   "who": [
+    75187,
+    363548,
+    383423,
+    573491,
+    962024,
+    1092588,
+    1378937,
+    1457736,
+    1474501,
+    1541394,
+    3219276,
+    3323262,
+    3359227,
+    3591460,
+    4125292,
+    4841175,
+    4922092,
+    5028423,
+    5489583,
+    5873092,
+    6619523,
+    7273369,
+    7471754
+   ],
+   "ts": "2026-12-13T15:42:25Z",
+   "gw": 15
+  },
+  {
+   "key": "l15:top3:1092588:910",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Ayodele moves into 3rd",
+   "body": "Up from 4th.",
+   "stat": "3rd (live)",
+   "score": 63,
+   "who": [
+    1092588
+   ],
+   "ts": "2026-12-13T15:42:25Z",
+   "gw": 15
+  },
+  {
+   "key": "z15:3375627:tin",
+   "kind": "live",
+   "tag": "Table",
+   "head": "IB climbs out of the Tin Pot",
+   "body": "Up to 22nd. Raushan goes down instead.",
+   "stat": "22nd (live)",
+   "score": 62,
+   "who": [
+    3359227,
+    3375627
+   ],
+   "ts": "2026-12-13T15:42:25Z",
+   "gw": 15
+  },
+  {
+   "key": "z15:3359227:tin",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Raushan drops into the Tin Pot",
+   "body": "Down to 25th.",
+   "stat": "25th (live)",
+   "score": 60,
+   "who": [
+    3359227
+   ],
+   "ts": "2026-12-13T15:42:25Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:127:0:2",
    "kind": "live",
    "tag": "Live",
@@ -112,8 +207,7 @@
     3375627
    ],
    "ts": "2026-12-13T15:12:24Z",
-   "gw": 15,
-   "img": "share/live/gw15-p15-fc22519a79.png"
+   "gw": 15
   },
   {
    "key": "d15:regret:8:0:1",
@@ -2346,79 +2440,6 @@
    ],
    "ts": "2026-12-02T21:30:39Z",
    "gw": 13
-  },
-  {
-   "key": "d13:sold:627:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Isaiah sold Barcola this week. Barcola scores",
-   "body": "Timing is everything in this game.",
-   "stat": "Sold by 1 manager",
-   "score": 72,
-   "who": [
-    5028423
-   ],
-   "ts": "2026-12-02T21:30:39Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:capflop:379",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Isak blanks. 3 armbands wasted",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "3 captained him",
-   "score": 67,
-   "who": [
-    3359227,
-    3591460,
-    4922092
-   ],
-   "ts": "2026-12-02T21:30:39Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:capflop:154",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Naishadh's armband flops: Palmer gets 3",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "1 captained him",
-   "score": 65,
-   "who": [
-    1457736
-   ],
-   "ts": "2026-12-02T21:30:39Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:hitpaid:3219276",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Cherag's -4 has paid for itself",
-   "body": "Jacquet and Szoboszlai have already outscored the players sold.",
-   "stat": "-4 hit",
-   "score": 63,
-   "who": [
-    3219276
-   ],
-   "ts": "2026-12-02T21:00:40Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:shuffle:2026-12-02T21",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Dominic climbs 2 places to 15th",
-   "body": "Up: Dominic 15th, Tomisin 17th.",
-   "stat": "2 on the move",
-   "score": 30,
-   "who": [
-    75187,
-    6341709
-   ],
-   "ts": "2026-12-02T21:00:40Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -2850,7 +2871,12 @@
   "l15:shuffle:2026-12-13T15",
   "l15:ret:127:0:2",
   "l15:ret:138:1:0",
-  "d15:regret:533:0:1"
+  "d15:regret:533:0:1",
+  "d15:sold:15:2:0",
+  "l15:cs-lost:Brighton",
+  "l15:top3:1092588:910",
+  "z15:3375627:tin",
+  "z15:3359227:tin"
  ],
  "done": [
   "deadline:10",
@@ -2887,7 +2913,7 @@
     2,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -2909,7 +2935,7 @@
     2,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -2931,7 +2957,7 @@
     2,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -2942,18 +2968,18 @@
     2,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
    ],
    "15": [
-    1,
+    2,
     0,
-    10,
+    15,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -2986,7 +3012,7 @@
     4,
     0,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3041,7 +3067,7 @@
     6,
     0,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3103,11 +3129,11 @@
    ],
    "557": [
     0,
-    1,
-    5,
+    2,
+    9,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -3181,10 +3207,10 @@
    "566": [
     0,
     0,
-    3,
+    2,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -3203,10 +3229,10 @@
    "57": [
     0,
     0,
-    1,
     0,
     0,
-    71,
+    0,
+    82,
     0,
     0,
     0
@@ -3225,10 +3251,10 @@
    "60": [
     1,
     0,
-    7,
+    6,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -3247,10 +3273,10 @@
    "61": [
     0,
     0,
-    1,
     0,
     0,
-    71,
+    0,
+    82,
     0,
     0,
     0
@@ -3280,10 +3306,10 @@
    "581": [
     0,
     0,
-    1,
     0,
     0,
-    70,
+    0,
+    79,
     0,
     0,
     0
@@ -3305,7 +3331,7 @@
     2,
     0,
     0,
-    71,
+    82,
     0,
     0,
     0
@@ -3500,10 +3526,10 @@
    "109": [
     0,
     0,
-    6,
-    1,
+    2,
     0,
-    69,
+    0,
+    80,
     0,
     0,
     0
@@ -3566,10 +3592,10 @@
    "115": [
     0,
     0,
-    6,
-    1,
+    2,
     0,
-    69,
+    0,
+    80,
     0,
     0,
     0
@@ -3588,10 +3614,10 @@
    "124": [
     1,
     0,
-    11,
-    1,
+    10,
     0,
-    69,
+    0,
+    80,
     0,
     0,
     0
@@ -3600,9 +3626,9 @@
     0,
     2,
     11,
-    1,
     0,
-    69,
+    0,
+    80,
     0,
     0,
     0
@@ -3621,10 +3647,10 @@
    "129": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    7,
     0,
     0,
     0
@@ -3687,10 +3713,10 @@
    "138": [
     1,
     0,
-    7,
-    1,
+    8,
     0,
-    69,
+    0,
+    72,
     0,
     0,
     0
@@ -3899,7 +3925,7 @@
     1,
     0,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3921,7 +3947,7 @@
     1,
     0,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3943,7 +3969,7 @@
     2,
     0,
     0,
-    70,
+    79,
     0,
     0,
     0
@@ -3965,7 +3991,7 @@
     2,
     0,
     0,
-    69,
+    80,
     0,
     0,
     0
@@ -3976,7 +4002,7 @@
     3,
     0,
     0,
-    69,
+    80,
     0,
     0,
     0
@@ -4028,10 +4054,10 @@
    "504": [
     0,
     0,
-    8,
-    1,
+    4,
     0,
-    69,
+    0,
+    80,
     0,
     0,
     0
@@ -4048,74 +4074,74 @@
     0
    ],
    "_hits": {
-    "573491": 10
+    "573491": 6
    },
    "_bench": {}
   },
   "ranks": {
    "1541394": 1,
    "3219276": 2,
-   "573491": 2,
-   "1092588": 4,
+   "1092588": 3,
+   "573491": 4,
    "3323262": 5,
-   "4125292": 6,
    "7471754": 6,
+   "4125292": 7,
    "3506595": 8,
-   "5489583": 9,
+   "6341709": 9,
    "4841175": 10,
-   "962024": 11,
-   "6341709": 12,
-   "1378937": 13,
-   "7273369": 14,
-   "4922092": 15,
-   "5873092": 16,
-   "363548": 17,
+   "5489583": 11,
+   "962024": 12,
+   "7273369": 13,
+   "1378937": 14,
+   "5873092": 15,
+   "4922092": 16,
    "6619523": 17,
+   "363548": 18,
    "1457736": 19,
    "5028423": 20,
    "75187": 21,
-   "1474501": 22,
-   "3359227": 23,
-   "383423": 23,
-   "3375627": 25,
+   "383423": 22,
+   "3375627": 22,
+   "1474501": 24,
+   "3359227": 25,
    "3552160": 26,
    "8316989": 27,
-   "3591460": 27,
+   "3591460": 28,
    "5706920": 29
   },
   "zones": {
    "1541394": "gold",
    "3219276": "gold",
-   "573491": "gold",
    "1092588": "gold",
+   "573491": "gold",
    "3323262": "silver",
-   "4125292": "silver",
    "7471754": "silver",
+   "4125292": "silver",
    "3506595": "silver",
-   "5489583": null,
-   "4841175": null,
-   "962024": null,
    "6341709": null,
-   "1378937": null,
+   "4841175": null,
+   "5489583": null,
+   "962024": null,
    "7273369": null,
-   "4922092": null,
+   "1378937": null,
    "5873092": null,
-   "363548": null,
+   "4922092": null,
    "6619523": null,
+   "363548": null,
    "1457736": null,
    "5028423": null,
    "75187": null,
-   "1474501": null,
-   "3359227": null,
    "383423": null,
-   "3375627": "tinpot",
+   "3375627": null,
+   "1474501": null,
+   "3359227": "tinpot",
    "3552160": "tinpot",
    "8316989": "tinpot",
    "3591460": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T15:32:24Z",
+ "updated": "2026-12-13T15:42:25Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7657,7 +7683,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-13T15:32:24Z",
+  "ts": "2026-12-13T15:42:25Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -11029,7 +11055,7 @@
     }
    },
    "15": {
-    "checked": 677,
+    "checked": 708,
     "failed": 28,
     "why": [
      "story:l15:top3:573491:916: true: 5th to 3rd isn't a real move || Live: Nihal moves into 3rd. Nihal climbs from 5th to 3rd as the matches tick on.",
@@ -11054,9 +11080,9 @@
      "you:962024: true: 16th to 13th isn't a real move (it was 16th to 16th) || If Hall and Mbeumo both haul, you could climb from 16th to 13th."
     ],
     "kinds": {
-     "chip": 1,
+     "true": 25,
      "only-left": 2,
-     "true": 25
+     "chip": 1
     }
    }
   },
@@ -11166,9 +11192,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 18,
-      "in": 354643,
-      "out": 29060,
+      "n": 19,
+      "in": 374481,
+      "out": 29281,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11176,9 +11202,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 17,
-      "in": 319400,
-      "out": 12090,
+      "n": 18,
+      "in": 338183,
+      "out": 12824,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11206,9 +11232,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 25,
-      "in": 329830,
-      "out": 117923,
+      "n": 26,
+      "in": 346119,
+      "out": 121980,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11216,9 +11242,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 25,
-      "in": 296348,
-      "out": 51708,
+      "n": 26,
+      "in": 311532,
+      "out": 54968,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11247,12 +11273,18 @@
      }
     },
     "runs": {
-     "refresh": 18,
-     "desk": 26,
+     "refresh": 19,
+     "desk": 27,
      "plots": 1
     },
-    "checks": 31
+    "checks": 32
    }
+  },
+  "desk_try": {
+   "sig": "141:i:4-1|142:i:2-1|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:2-2",
+   "ts": "2026-12-13T15:42:25Z",
+   "draft": "Ødegaard's 15 points punish Simon and IB's sale | Ødegaard has scored **15 points**, a painful bill for Simon and IB, who sold him this week. Justin, Lavesh and Tobi started him, and Tzolis's assist for Saurabh adds **9 points**. Nanik still leads, with Arsenal's remaining players to come.",
+   "why": "fact-check: ['headline', 'you:3359227', 'you:383423', 'you:573491', 'you:75187']"
   }
  },
  "league": {
@@ -11265,8 +11297,8 @@
     "entry_name": "Red Devils",
     "rank": 1,
     "last_rank": 3,
-    "total": 932,
-    "event_total": 63
+    "total": 927,
+    "event_total": 58
    },
    {
     "entry": 3219276,
@@ -11274,26 +11306,26 @@
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 2,
     "last_rank": 4,
-    "total": 916,
-    "event_total": 49
-   },
-   {
-    "entry": 573491,
-    "player_name": "nihal shetty",
-    "entry_name": "Saka Senapati XI",
-    "rank": 3,
-    "last_rank": 6,
-    "total": 916,
-    "event_total": 59
+    "total": 911,
+    "event_total": 44
    },
    {
     "entry": 1092588,
     "player_name": "Ayodele Moses",
     "entry_name": "Ay",
-    "rank": 4,
+    "rank": 3,
     "last_rank": 1,
-    "total": 914,
-    "event_total": 41
+    "total": 910,
+    "event_total": 37
+   },
+   {
+    "entry": 573491,
+    "player_name": "nihal shetty",
+    "entry_name": "Saka Senapati XI",
+    "rank": 4,
+    "last_rank": 6,
+    "total": 907,
+    "event_total": 50
    },
    {
     "entry": 3323262,
@@ -11301,17 +11333,8 @@
     "entry_name": "Choke City",
     "rank": 5,
     "last_rank": 5,
-    "total": 910,
-    "event_total": 46
-   },
-   {
-    "entry": 4125292,
-    "player_name": "Bhavik Desai",
-    "entry_name": "Shawshank Relegation",
-    "rank": 6,
-    "last_rank": 7,
-    "total": 900,
-    "event_total": 52
+    "total": 905,
+    "event_total": 41
    },
    {
     "entry": 7471754,
@@ -11319,8 +11342,17 @@
     "entry_name": "Tonnatus",
     "rank": 6,
     "last_rank": 2,
-    "total": 900,
-    "event_total": 28
+    "total": 896,
+    "event_total": 24
+   },
+   {
+    "entry": 4125292,
+    "player_name": "Bhavik Desai",
+    "entry_name": "Shawshank Relegation",
+    "rank": 7,
+    "last_rank": 7,
+    "total": 895,
+    "event_total": 47
    },
    {
     "entry": 3506595,
@@ -11328,17 +11360,17 @@
     "entry_name": "Jacquet Potato",
     "rank": 8,
     "last_rank": 8,
-    "total": 872,
-    "event_total": 42
+    "total": 871,
+    "event_total": 41
    },
    {
-    "entry": 5489583,
-    "player_name": "Omar Penagos",
-    "entry_name": "Boooooooca",
+    "entry": 6341709,
+    "player_name": "Tomisin Adeshiyan",
+    "entry_name": "Chalupa Batmen 3.0�",
     "rank": 9,
-    "last_rank": 9,
-    "total": 863,
-    "event_total": 45
+    "last_rank": 13,
+    "total": 856,
+    "event_total": 54
    },
    {
     "entry": 4841175,
@@ -11346,79 +11378,79 @@
     "entry_name": "Brewmore",
     "rank": 10,
     "last_rank": 11,
-    "total": 860,
-    "event_total": 46
+    "total": 855,
+    "event_total": 41
+   },
+   {
+    "entry": 5489583,
+    "player_name": "Omar Penagos",
+    "entry_name": "Boooooooca",
+    "rank": 11,
+    "last_rank": 9,
+    "total": 854,
+    "event_total": 36
    },
    {
     "entry": 962024,
     "player_name": "Simon Morrison",
     "entry_name": "Kobbie Wan Kenobi",
-    "rank": 11,
-    "last_rank": 16,
-    "total": 857,
-    "event_total": 59
-   },
-   {
-    "entry": 6341709,
-    "player_name": "Tomisin Adeshiyan",
-    "entry_name": "Chalupa Batmen 3.0�",
     "rank": 12,
-    "last_rank": 13,
-    "total": 856,
-    "event_total": 54
-   },
-   {
-    "entry": 1378937,
-    "player_name": "Edd Moore",
-    "entry_name": "Wirtz My Jacquet",
-    "rank": 13,
-    "last_rank": 10,
-    "total": 851,
-    "event_total": 33
+    "last_rank": 16,
+    "total": 848,
+    "event_total": 50
    },
    {
     "entry": 7273369,
     "player_name": "Will Zahn",
     "entry_name": "eyezil",
-    "rank": 14,
+    "rank": 13,
     "last_rank": 12,
-    "total": 849,
-    "event_total": 36
+    "total": 845,
+    "event_total": 32
    },
    {
-    "entry": 4922092,
-    "player_name": "Ravi Mahtani",
-    "entry_name": "Ravi's Team",
-    "rank": 15,
-    "last_rank": 14,
-    "total": 846,
-    "event_total": 45
+    "entry": 1378937,
+    "player_name": "Edd Moore",
+    "entry_name": "Wirtz My Jacquet",
+    "rank": 14,
+    "last_rank": 10,
+    "total": 843,
+    "event_total": 25
    },
    {
     "entry": 5873092,
     "player_name": "Justin Deniese",
     "entry_name": "The Bench",
-    "rank": 16,
+    "rank": 15,
     "last_rank": 19,
     "total": 841,
     "event_total": 48
    },
    {
-    "entry": 363548,
-    "player_name": "Ahmad Ali",
-    "entry_name": "Crème De La Prèm",
-    "rank": 17,
-    "last_rank": 17,
-    "total": 839,
-    "event_total": 43
+    "entry": 4922092,
+    "player_name": "Ravi Mahtani",
+    "entry_name": "Ravi's Team",
+    "rank": 16,
+    "last_rank": 14,
+    "total": 837,
+    "event_total": 36
    },
    {
     "entry": 6619523,
     "player_name": "Lavesh Sakhrani",
     "entry_name": "Lav's Elite",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 15,
-    "total": 839,
+    "total": 836,
+    "event_total": 35
+   },
+   {
+    "entry": 363548,
+    "player_name": "Ahmad Ali",
+    "entry_name": "Crème De La Prèm",
+    "rank": 18,
+    "last_rank": 17,
+    "total": 834,
     "event_total": 38
    },
    {
@@ -11427,8 +11459,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 19,
     "last_rank": 17,
-    "total": 838,
-    "event_total": 42
+    "total": 833,
+    "event_total": 37
    },
    {
     "entry": 5028423,
@@ -11436,8 +11468,8 @@
     "entry_name": "Kolo's sidepiece",
     "rank": 20,
     "last_rank": 20,
-    "total": 832,
-    "event_total": 50
+    "total": 823,
+    "event_total": 41
    },
    {
     "entry": 75187,
@@ -11445,44 +11477,44 @@
     "entry_name": "Enzo in the City",
     "rank": 21,
     "last_rank": 21,
-    "total": 816,
-    "event_total": 42
-   },
-   {
-    "entry": 1474501,
-    "player_name": "Dinesh Relwani",
-    "entry_name": "Lovdenya Bhojyam",
-    "rank": 22,
-    "last_rank": 23,
-    "total": 805,
-    "event_total": 48
-   },
-   {
-    "entry": 3359227,
-    "player_name": "Raushan Uttamchandani",
-    "entry_name": "Raus' XV",
-    "rank": 23,
-    "last_rank": 22,
-    "total": 799,
-    "event_total": 28
+    "total": 808,
+    "event_total": 34
    },
    {
     "entry": 383423,
     "player_name": "Tobi Abiodun",
     "entry_name": "Quantum of Tzolis",
-    "rank": 24,
+    "rank": 22,
     "last_rank": 26,
-    "total": 799,
-    "event_total": 54
+    "total": 798,
+    "event_total": 53
    },
    {
     "entry": 3375627,
     "player_name": "IB O",
     "entry_name": "Maximus",
-    "rank": 25,
+    "rank": 23,
     "last_rank": 25,
     "total": 798,
     "event_total": 48
+   },
+   {
+    "entry": 1474501,
+    "player_name": "Dinesh Relwani",
+    "entry_name": "Lovdenya Bhojyam",
+    "rank": 24,
+    "last_rank": 23,
+    "total": 796,
+    "event_total": 39
+   },
+   {
+    "entry": 3359227,
+    "player_name": "Raushan Uttamchandani",
+    "entry_name": "Raus' XV",
+    "rank": 25,
+    "last_rank": 22,
+    "total": 791,
+    "event_total": 20
    },
    {
     "entry": 3552160,
@@ -11490,8 +11522,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 26,
     "last_rank": 24,
-    "total": 786,
-    "event_total": 31
+    "total": 790,
+    "event_total": 35
    },
    {
     "entry": 8316989,
@@ -11508,8 +11540,8 @@
     "entry_name": "GoonerVision",
     "rank": 28,
     "last_rank": 27,
-    "total": 735,
-    "event_total": 51
+    "total": 731,
+    "event_total": 47
    },
    {
     "entry": 5706920,
@@ -20732,8 +20764,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "label": "Playing · 4",
+      "pts": 4,
       "player": "Vuskovic"
      },
      {
@@ -21077,8 +21109,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 8",
-      "pts": 8,
+      "label": "Playing · 4",
+      "pts": 4,
       "player": "Vuskovic"
      }
     ]
@@ -21164,8 +21196,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Petrović"
      },
      {
@@ -21494,8 +21526,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "De Cuyper"
      }
     ]
@@ -21541,9 +21573,14 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T15:32:24Z",
-  "issues": [],
-  "page": []
+  "ts": "2026-12-13T15:42:25Z",
+  "issues": [
+   "desk written from older totals (24 managers changed since)"
+  ],
+  "page": [],
+  "wording": [
+   "wording (1 points): ...Neither Sid nor Bhavik has these ·  1 pts       Ver..."
+  ]
  },
  "pwatch": {
   "seen": {
@@ -22915,9 +22952,9 @@
     "file": "share/live/gw15-p60-3b40c0daa5.png"
    },
    "p15": {
-    "key": "d15:sold:15:1:0",
-    "sig": "fc22519a79",
-    "file": "share/live/gw15-p15-fc22519a79.png"
+    "key": "d15:sold:15:2:0",
+    "sig": "4838fad195",
+    "file": "share/live/gw15-p15-4838fad195.png"
    },
    "p8": {
     "key": "d15:regret:8:0:1",
