@@ -2695,26 +2695,26 @@
     "entry_name": "Valley of the Eagle",
     "rank": 2,
     "last_rank": 4,
-    "total": 944,
-    "event_total": 70
-   },
-   {
-    "entry": 4933906,
-    "player_name": "Tom Preston",
-    "entry_name": "Preston South End",
-    "rank": 3,
-    "last_rank": 2,
-    "total": 940,
-    "event_total": 48
+    "total": 947,
+    "event_total": 73
    },
    {
     "entry": 422906,
     "player_name": "Andrew Newman",
     "entry_name": "Bobby Thomas Head",
-    "rank": 4,
+    "rank": 3,
     "last_rank": 3,
-    "total": 938,
-    "event_total": 65
+    "total": 941,
+    "event_total": 68
+   },
+   {
+    "entry": 4933906,
+    "player_name": "Tom Preston",
+    "entry_name": "Preston South End",
+    "rank": 4,
+    "last_rank": 2,
+    "total": 940,
+    "event_total": 48
    },
    {
     "entry": 592236,
@@ -2722,8 +2722,8 @@
     "entry_name": "Rak-Sakyiwillbegood",
     "rank": 5,
     "last_rank": 5,
-    "total": 893,
-    "event_total": 50
+    "total": 897,
+    "event_total": 54
    },
    {
     "entry": 3686348,
@@ -2758,8 +2758,8 @@
     "entry_name": "Tinker Winker",
     "rank": 9,
     "last_rank": 10,
-    "total": 847,
-    "event_total": 53
+    "total": 851,
+    "event_total": 57
    },
    {
     "entry": 3692278,
@@ -2785,8 +2785,8 @@
     "entry_name": "Hato Trick",
     "rank": 12,
     "last_rank": 13,
-    "total": 834,
-    "event_total": 64
+    "total": 838,
+    "event_total": 68
    },
    {
     "entry": 1218410,
@@ -2812,8 +2812,8 @@
     "entry_name": "Funny name",
     "rank": 15,
     "last_rank": 16,
-    "total": 779,
-    "event_total": 50
+    "total": 783,
+    "event_total": 54
    },
    {
     "entry": 3138956,
@@ -2834,10 +2834,19 @@
     "event_total": 39
    },
    {
+    "entry": 6848931,
+    "player_name": "Cameron Pallister",
+    "entry_name": "On the GreLash",
+    "rank": 18,
+    "last_rank": 21,
+    "total": 763,
+    "event_total": 72
+   },
+   {
     "entry": 8678175,
     "player_name": "Ade Olusanya",
     "entry_name": "21incoming XI",
-    "rank": 18,
+    "rank": 19,
     "last_rank": 19,
     "total": 757,
     "event_total": 62
@@ -2846,37 +2855,28 @@
     "entry": 3853476,
     "player_name": "Tom Jeffries",
     "entry_name": "Can't get any Wirtz",
-    "rank": 19,
-    "last_rank": 22,
-    "total": 751,
-    "event_total": 69
-   },
-   {
-    "entry": 6848931,
-    "player_name": "Cameron Pallister",
-    "entry_name": "On the GreLash",
     "rank": 20,
-    "last_rank": 21,
-    "total": 748,
-    "event_total": 57
-   },
-   {
-    "entry": 3904109,
-    "player_name": "Ben Keogh-Burnett",
-    "entry_name": "Red Djed Redemption",
-    "rank": 21,
-    "last_rank": 18,
-    "total": 744,
-    "event_total": 39
+    "last_rank": 22,
+    "total": 755,
+    "event_total": 73
    },
    {
     "entry": 4015596,
     "player_name": "Stewart Lauder",
     "entry_name": "Unique Team Name IV",
-    "rank": 22,
+    "rank": 21,
     "last_rank": 20,
-    "total": 743,
-    "event_total": 48
+    "total": 747,
+    "event_total": 52
+   },
+   {
+    "entry": 3904109,
+    "player_name": "Ben Keogh-Burnett",
+    "entry_name": "Red Djed Redemption",
+    "rank": 22,
+    "last_rank": 18,
+    "total": 744,
+    "event_total": 39
    }
   ]
  },
@@ -11069,6 +11069,79 @@
  ],
  "stories": [
   {
+   "key": "l15:ret:52:2:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Alysson scores. Only Cameron owns him",
+   "body": "A differential return: nobody else gets these points.",
+   "stat": "1 of 22 own him",
+   "score": 83,
+   "who": [
+    6848931
+   ],
+   "ts": "2026-12-13T18:23:38Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:sold:166:3:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "James, Scott and Ade sold N.Jackson this week. N.Jackson scores",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 3 managers",
+   "score": 80,
+   "who": [
+    467107,
+    3138956,
+    8678175
+   ],
+   "ts": "2026-12-13T18:23:38Z",
+   "gw": 15,
+   "img": "share/live/gw15-p166-7e653a8ee1.png"
+  },
+  {
+   "key": "d15:bought:52:2:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Cameron's new signing Alysson scores",
+   "body": "That's how you justify a transfer.",
+   "stat": "Bought by 1 manager",
+   "score": 66,
+   "who": [
+    6848931
+   ],
+   "ts": "2026-12-13T18:23:38Z",
+   "gw": 15
+  },
+  {
+   "key": "l15:top3:422906:941",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Andrew moves into 3rd",
+   "body": "Up from 4th.",
+   "stat": "3rd (live)",
+   "score": 63,
+   "who": [
+    422906
+   ],
+   "ts": "2026-12-13T18:23:38Z",
+   "gw": 15
+  },
+  {
+   "key": "l15:ret:166:3:1",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "N.Jackson scores for Cameron, his only captain",
+   "body": "Good news for Cameron.",
+   "stat": "9 of 22 own him",
+   "score": 58,
+   "who": [
+    6848931
+   ],
+   "ts": "2026-12-13T18:23:38Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:166:2:1",
    "kind": "live",
    "tag": "Transfers",
@@ -11082,8 +11155,7 @@
     8678175
    ],
    "ts": "2026-12-13T18:13:21Z",
-   "gw": 15,
-   "img": "share/live/gw15-p166-02b869173d.png"
+   "gw": 15
   },
   {
    "key": "l15:ret:52:1:0",
@@ -13304,76 +13376,6 @@
    ],
    "ts": "2026-12-02T20:51:35Z",
    "gw": 13
-  },
-  {
-   "key": "d13:regret:453:1:0",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Alex Green benched Barnes. Barnes scores",
-   "body": "Somewhere, a bench is getting very expensive.",
-   "stat": "Benched by 1 manager",
-   "score": 68,
-   "who": [
-    1920699
-   ],
-   "ts": "2026-12-02T20:51:35Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:bought:453:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Alex Whichelo's new signing Barnes scores",
-   "body": "Money well spent, so far.",
-   "stat": "Bought by 1 manager",
-   "score": 58,
-   "who": [
-    1218410
-   ],
-   "ts": "2026-12-02T20:51:35Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:lead:4933906:824",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Tom Preston takes top spot",
-   "body": "2 points clear of Fraser.",
-   "stat": "1st (live)",
-   "score": 93,
-   "who": [
-    4933906
-   ],
-   "ts": "2026-12-02T20:21:37Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:regret:237:0:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Henry benched Ndiaye. Ndiaye sets one up",
-   "body": "That's one for the receipts.",
-   "stat": "Benched by 1 manager",
-   "score": 68,
-   "who": [
-    2283156
-   ],
-   "ts": "2026-12-02T20:21:37Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:bought:480:0:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Alex Whichelo's new signing Gibbs-White sets one up",
-   "body": "The transfer is already paying its way.",
-   "stat": "Bought by 1 manager",
-   "score": 58,
-   "who": [
-    1218410
-   ],
-   "ts": "2026-12-02T20:21:37Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13575,7 +13577,12 @@
   "d15:sold:166:2:1",
   "l15:ret:52:1:0",
   "d15:bought:52:1:0",
-  "l15:ret:166:2:1"
+  "l15:ret:166:2:1",
+  "l15:ret:52:2:0",
+  "d15:sold:166:3:1",
+  "d15:bought:52:2:0",
+  "l15:top3:422906:941",
+  "l15:ret:166:3:1"
  ],
  "done": [
   "deadline:12",
@@ -13760,7 +13767,7 @@
     1,
     0,
     0,
-    22,
+    32,
     0,
     0,
     0
@@ -13826,7 +13833,7 @@
     6,
     1,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -13865,12 +13872,12 @@
     0
    ],
    "52": [
-    1,
+    2,
     0,
-    6,
+    13,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -13878,7 +13885,7 @@
    "53": [
     1,
     1,
-    12,
+    11,
     0,
     0,
     55,
@@ -14079,7 +14086,7 @@
     6,
     1,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -14208,10 +14215,10 @@
    "110": [
     0,
     0,
+    -1,
     0,
     0,
-    0,
-    79,
+    89,
     0,
     0,
     0
@@ -14437,12 +14444,12 @@
     0
    ],
    "166": [
-    2,
+    3,
     1,
-    16,
+    20,
     1,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -14494,10 +14501,10 @@
    "173": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -14516,10 +14523,10 @@
    "175": [
     0,
     0,
-    -1,
+    -2,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -14541,7 +14548,7 @@
     2,
     0,
     0,
-    79,
+    89,
     0,
     0,
     0
@@ -14768,7 +14775,7 @@
    ],
    "_hits": {
     "422906": -1,
-    "3138956": -12
+    "3138956": -16
    },
    "_bench": {
     "3692278": 0
@@ -14777,8 +14784,8 @@
   "ranks": {
    "1697954": 1,
    "1322362": 2,
-   "4933906": 3,
-   "422906": 4,
+   "422906": 3,
+   "4933906": 4,
    "592236": 5,
    "3686348": 6,
    "467107": 7,
@@ -14786,23 +14793,23 @@
    "1920699": 9,
    "3692278": 10,
    "4323427": 11,
-   "2283156": 12,
+   "2283156": 11,
    "1218410": 13,
    "1934269": 14,
    "308209": 15,
    "3138956": 16,
    "7066228": 17,
-   "8678175": 18,
-   "3853476": 19,
-   "6848931": 20,
-   "3904109": 21,
-   "4015596": 22
+   "6848931": 18,
+   "8678175": 19,
+   "3853476": 20,
+   "4015596": 21,
+   "3904109": 22
   },
   "zones": {
    "1697954": "gold",
    "1322362": "gold",
-   "4933906": "gold",
    "422906": "gold",
+   "4933906": "gold",
    "592236": "silver",
    "3686348": "silver",
    "467107": "silver",
@@ -14816,14 +14823,14 @@
    "308209": null,
    "3138956": null,
    "7066228": null,
+   "6848931": "tinpot",
    "8678175": "tinpot",
    "3853476": "tinpot",
-   "6848931": "tinpot",
-   "3904109": "tinpot",
-   "4015596": "tinpot"
+   "4015596": "tinpot",
+   "3904109": "tinpot"
   }
  },
- "updated": "2026-12-13T18:13:21Z",
+ "updated": "2026-12-13T18:23:38Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14848,7 +14855,7 @@
    "8678175": "Ade, you're 19th on 695 after 37 points. Your Wirtz armband returned only 4, and Stewart is level with you on points."
   },
   "key": "15:live",
-  "ts": "2026-12-13T18:13:21Z",
+  "ts": "2026-12-13T18:23:38Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -14895,6 +14902,164 @@
    "15:t:5fc2ea9efb7a": 1
   },
   "desks": [
+   {
+    "headline": "N.Jackson's haul stings James, Scott and Ade",
+    "text": "**N.Jackson** has 20 points after 3 goals and an assist at COV v AVL, worth 40 on Cameron's armband, while James, Scott and Ade sold him this week. Fraser still has Van Hecke to come at the top, and Fraser leads Jack in that fight with **Jack** having a strong day.",
+    "you": {
+     "1697954": "Barnes scored 3 points, so 6 on your armband, with Van Hecke still to come for you alone.",
+     "1322362": "You have passed Andrew and Tom Preston today, and Manzambi's 11 points are yours alone as the only manager who started him.",
+     "422906": "Benching Ødegaard has backfired, as he has now scored for someone else.",
+     "4933906": "Jack and Andrew have both passed you today, as Tavernier, benched by 3 of you, plays on.",
+     "592236": "You have passed Barnaby and James today, with Yeremy, started only by you, still to come.",
+     "3686348": "Rogers, your armband, scored 10 points for 20 on you, but Hector has passed you today.",
+     "467107": "Selling N.Jackson stings, as he has 20 points this gameweek.",
+     "1920699": "Palmer has scored, and only you and Joe own him.",
+     "3692278": "You have passed Joe today, with Egan, started only by you, still to come under your Bench Boost.",
+     "2283156": "You have passed Alex Whichelo today, though Ndiaye scored after you benched him.",
+     "1218410": "Henry has passed you today, and everyone you started has now played.",
+     "308209": "You have passed Ryan today, with Bogle, benched by 2 of you, on the pitch.",
+     "3138956": "Your Triple Captain on B.Fernandes is still to come, and Delap's 11 points are yours alone.",
+     "6848931": "Alysson has 13 points, and you are the only manager who owns him.",
+     "8678175": "Selling N.Jackson stings, as he has since set up a goal for someone else.",
+     "3853476": "Cameron has passed you today, but your Barnes armband has paid 6 points so far.",
+     "4015596": "Cameron has passed you today, while Thomas, benched by 2 of you, is on the pitch.",
+     "3904109": "Cameron, Tom Jeffries and Stewart have all passed you today, though Havertz, owned only by you, has scored."
+    },
+    "ts": "2026-12-13T18:23:38Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:i:0-6|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "1697954": 1,
+     "1322362": 2,
+     "422906": 3,
+     "4933906": 4,
+     "592236": 5,
+     "3686348": 6,
+     "467107": 7,
+     "8560172": 8,
+     "1920699": 9,
+     "3692278": 10,
+     "4323427": 11,
+     "2283156": 11,
+     "1218410": 13,
+     "1934269": 14,
+     "308209": 15,
+     "3138956": 16,
+     "7066228": 17,
+     "6848931": 18,
+     "8678175": 19,
+     "3853476": 20,
+     "4015596": 21,
+     "3904109": 22
+    },
+    "totals": {
+     "1697954": 953,
+     "1322362": 947,
+     "422906": 941,
+     "4933906": 940,
+     "592236": 897,
+     "3686348": 887,
+     "467107": 877,
+     "8560172": 859,
+     "1920699": 851,
+     "3692278": 839,
+     "4323427": 838,
+     "2283156": 838,
+     "1218410": 826,
+     "1934269": 794,
+     "308209": 783,
+     "3138956": 777,
+     "7066228": 770,
+     "6848931": 763,
+     "8678175": 757,
+     "3853476": 755,
+     "4015596": 747,
+     "3904109": 744
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "534": [
+      0,
+      1
+     ],
+     "26": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "553": [
+      1,
+      0
+     ],
+     "45": [
+      0,
+      1
+     ],
+     "52": [
+      2,
+      0
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "70": [
+      0,
+      1
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "167": [
+      1,
+      1
+     ],
+     "237": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T19:00:00Z",
+     "match": "CRY v MUN"
+    }
+   },
    {
     "headline": "N.Jackson scores and assists as the sellers regret it",
     "text": "**N.Jackson** has 16 points after a goal and an assist at COV v AVL, and Cameron's armband on him is worth **32** as his only captain. James, Scott and Ade sold him this week and will be wincing. Van Hecke, owned only by Fraser, is still to come at the top.",
@@ -15513,146 +15678,6 @@
      "ko": "2026-12-13T19:00:00Z",
      "match": "CRY v MUN"
     }
-   },
-   {
-    "headline": "Van Hecke could decide who sits on top",
-    "text": "Fraser and Tom Preston are level at the top, with **Van Hecke** the one player still to come that only Fraser owns. Tom Preston has no players left to play, so Fraser's Barnes, who scored 3 points for **6 on the armband**, is already banked.",
-    "you": {
-     "1697954": "**Van Hecke** is the one player still to come that only you own.",
-     "4933906": "You were level at the top earlier, and Fraser is now the one you need to chase.",
-     "1322362": "You have passed Andrew today. **Manzambi**, started only by you, is still to come at COV v AVL.",
-     "422906": "Jack has passed you today. Thomas, started only by you, is still to come at COV v AVL.",
-     "592236": "Your day has swung back and forth. Yeremy, started only by you, is still to come at COV v AVL.",
-     "467107": "Your Wildcard week hangs on Kinsky, owned only by you and still to come.",
-     "3692278": "You have passed Joe and Alex Green today. Your Bench Boost rides on Egan, started only by you.",
-     "1920699": "Dan and Joe passed you today. Your Wirtz armband has already banked 6 points.",
-     "1218410": "Everyone you started has played. Alex Green, directly ahead, is the one to chase.",
-     "2283156": "Ndiaye scored after you benched him, a call that has cost you.",
-     "3138956": "**Delap's 11 points** are yours alone. Your Triple Captain on B.Fernandes is still to come.",
-     "8678175": "Scott has passed you today. Cunha and McBurnie, both few here start, are still to come for you.",
-     "3904109": "Tavernier is on the pitch, with 3 managers having benched him.",
-     "3853476": "Your Barnes armband has paid **6 points**, with 2 of your players still to come.",
-     "4015596": "Calafiori is on the pitch, with 3 managers having benched him.",
-     "6848931": "Calafiori's assist came after you sold him. Your Wildcard still has N.Jackson's captaincy to come."
-    },
-    "ts": "2026-12-13T16:33:19Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:i:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "1697954": 1,
-     "4933906": 2,
-     "1322362": 3,
-     "422906": 4,
-     "3686348": 5,
-     "467107": 6,
-     "592236": 6,
-     "8560172": 8,
-     "3692278": 9,
-     "4323427": 10,
-     "1920699": 11,
-     "1218410": 12,
-     "2283156": 13,
-     "1934269": 14,
-     "3138956": 15,
-     "7066228": 16,
-     "308209": 17,
-     "8678175": 18,
-     "3904109": 19,
-     "3853476": 20,
-     "4015596": 21,
-     "6848931": 22
-    },
-    "totals": {
-     "1697954": 953,
-     "4933906": 940,
-     "1322362": 916,
-     "422906": 914,
-     "3686348": 887,
-     "467107": 877,
-     "592236": 877,
-     "8560172": 859,
-     "3692278": 839,
-     "4323427": 838,
-     "1920699": 831,
-     "1218410": 826,
-     "2283156": 818,
-     "1934269": 794,
-     "3138956": 777,
-     "7066228": 764,
-     "308209": 763,
-     "8678175": 751,
-     "3904109": 744,
-     "3853476": 729,
-     "4015596": 725,
-     "6848931": 710
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "534": [
-      0,
-      1
-     ],
-     "26": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "553": [
-      1,
-      0
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "70": [
-      0,
-      1
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "167": [
-      1,
-      1
-     ],
-     "237": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T19:00:00Z",
-     "match": "CRY v MUN"
-    }
    }
   ],
   "desk_day": {
@@ -15682,7 +15707,7 @@
     "6848931": 22
    }
   },
-  "desk_last_ok": "2026-12-13T18:13:21Z",
+  "desk_last_ok": "2026-12-13T18:23:38Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -17485,7 +17510,7 @@
     }
    },
    "15": {
-    "checked": 697,
+    "checked": 721,
     "failed": 20,
     "why": [
      "story:column: true: Tom Preston has 0 players still to play, not one || Fraser holds top as Haaland armbands pile up. Fraser sits top on 953 after a 50-point gameweek, 13 clear of Tom Preston, with Barnes banked on the armband for 6 and Van Hecke the lone player still to ",
@@ -17510,10 +17535,10 @@
      "you:3853476: true: 22nd to 21st isn't a real move (it was 22nd to 22nd) || If Barry and Hall both haul, you could climb from 22nd to 21st."
     ],
     "kinds": {
-     "true": 10,
      "level": 1,
-     "chip": 1,
-     "only-left": 8
+     "only-left": 8,
+     "true": 10,
+     "chip": 1
     }
    }
   },
@@ -17623,9 +17648,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 26,
-      "in": 444208,
-      "out": 38849,
+      "n": 27,
+      "in": 461454,
+      "out": 41113,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17653,9 +17678,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 23,
-      "in": 371265,
-      "out": 15695,
+      "n": 24,
+      "in": 387559,
+      "out": 16736,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17663,9 +17688,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 34,
-      "in": 386526,
-      "out": 139455,
+      "n": 35,
+      "in": 400070,
+      "out": 143615,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17673,9 +17698,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 34,
-      "in": 334841,
-      "out": 55561,
+      "n": 35,
+      "in": 347089,
+      "out": 57511,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17704,11 +17729,11 @@
      }
     },
     "runs": {
-     "refresh": 26,
-     "desk": 35,
+     "refresh": 27,
+     "desk": 36,
      "plots": 1
     },
-    "checks": 42
+    "checks": 43
    }
   }
  },
@@ -18007,9 +18032,9 @@
     "file": "share/live/gw15-p8-45856b5cae.png"
    },
    "p166": {
-    "key": "d15:sold:166:2:1",
-    "sig": "02b869173d",
-    "file": "share/live/gw15-p166-02b869173d.png"
+    "key": "d15:sold:166:3:1",
+    "sig": "7e653a8ee1",
+    "file": "share/live/gw15-p166-7e653a8ee1.png"
    }
   }
  },
@@ -18297,7 +18322,7 @@
    "53": "14:down",
    "542": "12:down",
    "15": "14:down",
-   "411": "14:up",
+   "411": "15:up",
    "4": "14:up",
    "45": "14:down",
    "249": "14:up",
@@ -19236,11 +19261,17 @@
     "el": 94,
     "kind": "surge",
     "net": -25677
+   },
+   {
+    "ts": "2026-12-13T18:23:38Z",
+    "el": 411,
+    "kind": "surge",
+    "net": 25090
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-13T18:13:21Z",
+  "ts": "2026-12-13T18:23:38Z",
   "issues": [],
   "page": []
  },
@@ -19433,8 +19464,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 2",
-      "pts": 2,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Thomas"
      },
      {
