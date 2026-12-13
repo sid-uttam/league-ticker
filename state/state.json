@@ -1,6 +1,66 @@
 {
  "stories": [
   {
+   "key": "d15:sold:60:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Maanav and Edd sold Hill this week. Hill scores",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 2 managers",
+   "score": 72,
+   "who": [
+    1378937,
+    4841175
+   ],
+   "ts": "2026-12-13T14:42:24Z",
+   "gw": 15,
+   "img": "share/live/gw15-p60-3b40c0daa5.png"
+  },
+  {
+   "key": "l15:top3:573491:902",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Nihal moves into 3rd",
+   "body": "Up from 5th.",
+   "stat": "3rd (live)",
+   "score": 63,
+   "who": [
+    573491
+   ],
+   "ts": "2026-12-13T14:42:24Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:hitpaid:573491",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Nihal's -4 has paid for itself",
+   "body": "Vuskovic and Thiago have already outscored the players sold.",
+   "stat": "-4 hit",
+   "score": 63,
+   "who": [
+    573491
+   ],
+   "ts": "2026-12-13T14:42:24Z",
+   "gw": 15
+  },
+  {
+   "key": "l15:ret:60:1:0:bench",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Bench agony: Hill scores on the benches of Sid, Will and IB",
+   "body": "Points left on the bench, for now.",
+   "stat": "3 managers benched him",
+   "score": 58,
+   "who": [
+    3323262,
+    3375627,
+    7273369
+   ],
+   "ts": "2026-12-13T14:42:24Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:127:0:1",
    "kind": "live",
    "tag": "Live",
@@ -2369,69 +2429,6 @@
    ],
    "ts": "2026-12-02T20:00:39Z",
    "gw": 13
-  },
-  {
-   "key": "l13:cap-haul:366",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Triple Captain pays: Wirtz is worth 27 to Maanav",
-   "body": "Wirtz is on 9 points, and the chip triples them.",
-   "stat": "27 pts from the armband",
-   "score": 60,
-   "who": [
-    4841175
-   ],
-   "ts": "2026-12-02T20:00:39Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:ret:400:0:1",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Doku sets one up. Only Sasha owns him",
-   "body": "A private payday: the rest of you get nothing from it.",
-   "stat": "1 of 29 own him",
-   "score": 30,
-   "who": [
-    5706920
-   ],
-   "ts": "2026-12-02T20:00:39Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:bought:366:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Wirtz, bought by 6 of you this week, scores",
-   "body": "A debut worth the transfer.",
-   "stat": "Bought by 6 managers",
-   "score": 66,
-   "who": [
-    363548,
-    1541394,
-    3323262,
-    3375627,
-    4125292,
-    5489583
-   ],
-   "ts": "2026-12-02T19:40:39Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:ret:366:1:0",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Wirtz scores for his 3 captains",
-   "body": "Good news for Edd, Maanav and Lavesh.",
-   "stat": "17 of 29 own him",
-   "score": 50,
-   "who": [
-    1378937,
-    4841175,
-    6619523
-   ],
-   "ts": "2026-12-02T19:40:39Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -2850,7 +2847,11 @@
   "l15:ret:127:0:1",
   "d15:regret:124:1:0",
   "l15:top3:3323262:902",
-  "l15:shuffle:2026-12-13T14"
+  "l15:shuffle:2026-12-13T14",
+  "d15:sold:60:1:0",
+  "l15:top3:573491:902",
+  "d15:hitpaid:573491",
+  "l15:ret:60:1:0:bench"
  ],
  "done": [
   "deadline:10",
@@ -2887,7 +2888,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2909,7 +2910,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2920,7 +2921,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2931,7 +2932,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2942,7 +2943,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2953,7 +2954,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2964,7 +2965,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -2986,7 +2987,7 @@
     1,
     0,
     0,
-    29,
+    40,
     0,
     0,
     0
@@ -3041,7 +3042,7 @@
     2,
     0,
     0,
-    29,
+    40,
     0,
     0,
     0
@@ -3104,10 +3105,10 @@
    "557": [
     0,
     1,
-    6,
+    4,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3184,7 +3185,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3206,7 +3207,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3223,12 +3224,12 @@
     0
    ],
    "60": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    30,
+    0,
+    41,
     0,
     0,
     0
@@ -3250,7 +3251,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3272,7 +3273,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3283,7 +3284,7 @@
     1,
     0,
     0,
-    29,
+    40,
     0,
     0,
     0
@@ -3305,7 +3306,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3360,7 +3361,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3503,7 +3504,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3569,7 +3570,7 @@
     2,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3591,7 +3592,7 @@
     9,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3602,7 +3603,7 @@
     6,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3690,7 +3691,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3899,7 +3900,7 @@
     1,
     0,
     0,
-    29,
+    40,
     0,
     0,
     0
@@ -3921,7 +3922,7 @@
     1,
     0,
     0,
-    29,
+    40,
     0,
     0,
     0
@@ -3943,7 +3944,7 @@
     1,
     0,
     0,
-    29,
+    40,
     0,
     0,
     0
@@ -3965,7 +3966,7 @@
     1,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -3976,7 +3977,7 @@
     3,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -4028,10 +4029,10 @@
    "504": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    30,
+    41,
     0,
     0,
     0
@@ -4048,7 +4049,7 @@
     0
    ],
    "_hits": {
-    "573491": 3
+    "573491": 4
    },
    "_bench": {}
   },
@@ -4057,7 +4058,7 @@
    "3219276": 2,
    "3323262": 3,
    "1092588": 3,
-   "573491": 5,
+   "573491": 3,
    "7471754": 6,
    "4125292": 7,
    "3506595": 8,
@@ -4088,7 +4089,7 @@
    "3219276": "gold",
    "3323262": "gold",
    "1092588": "gold",
-   "573491": "silver",
+   "573491": "gold",
    "7471754": "silver",
    "4125292": "silver",
    "3506595": "silver",
@@ -4115,7 +4116,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T14:32:24Z",
+ "updated": "2026-12-13T14:42:24Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7657,7 +7658,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-13T14:12:24Z",
+  "ts": "2026-12-13T14:42:24Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7803,6 +7804,153 @@
    }
   },
   "desks": [
+   {
+    "headline": "Hill scores 8 points after Maanav and Edd sold him",
+    "text": "**Hill has scored 8 points** after Maanav and Edd sold him, and Sid, Will and IB all left him on the bench. That stings in the Gold spots, where **Sid is level with Nihal** with players still to come.",
+    "you": {
+     "1541394": "Cherag is the rival directly behind you, and N.Jackson is still to come for them alone.",
+     "3219276": "Nanik is the rival directly ahead of you, and N.Jackson is still to come for you alone.",
+     "7471754": "Nihal is ahead of you, with B.Fernandes on your armband still to come.",
+     "4125292": "Cunha is on your armband alone, and he is still to come.",
+     "3506595": "Suzuki is still to come, and you are the only one in the league who starts him.",
+     "4841175": "Wirtz scored 3, so your armband gave 6 points, a flop for your Free Hit.",
+     "5489583": "Maanav is the rival directly above you, and Konsa is still to come for you in ARS v BOU.",
+     "1378937": "Groß scored after you benched him, and his **9 points** hurt your Free Hit week.",
+     "962024": "You have passed Will today, with Mbeumo still to come for you alone.",
+     "6341709": "You have passed Will today, and Ajayi is still to come for you alone.",
+     "7273369": "Simon and Tomisin have both passed you today, leaving your week in a fight to recover.",
+     "4922092": "Kudus is the only still-to-come pick that nobody else in the league starts.",
+     "1457736": "Ahmad is closing from behind you, after Calvert-Lewin's flopped armband left you short.",
+     "363548": "Naishadh is the rival directly above you, and Haaland's armband has given **12 points**.",
+     "5873092": "You have passed Lavesh today, with N.Jackson on your armband still to come.",
+     "5028423": "You have had a rollercoaster day, and Haaland's armband has given **12 points**.",
+     "1474501": "McBurnie is still to come for you alone, and you are in the Tin Pot spots.",
+     "3359227": "Pau is still to come, and only you start him in the league.",
+     "383423": "Bogle is on the pitch after 2 of you benched him, a call that is looking shaky.",
+     "3591460": "Elvin is the closest rival behind you, and Isak's blank left your armband short.",
+     "1092588": "Nihal is level with you at the moment. Gomez set up a goal, and only you own him.",
+     "3323262": "Hill scored 8 points on your bench, which stings in your Gold chase.",
+     "6619523": "Justin has passed you today. Your B.Fernandes armband still has to play.",
+     "75187": "Lavesh is the nearest rival above you, with IB pressing from behind.",
+     "3375627": "Hill scored 8 points while on your bench, a costly miss this week."
+    },
+    "ts": "2026-12-13T14:42:24Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:i:1-1|142:i:1-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:1-0",
+    "ranks": {
+     "1541394": 1,
+     "3219276": 2,
+     "3323262": 3,
+     "1092588": 3,
+     "573491": 3,
+     "7471754": 6,
+     "4125292": 7,
+     "3506595": 8,
+     "4841175": 9,
+     "5489583": 10,
+     "1378937": 11,
+     "6341709": 11,
+     "962024": 11,
+     "7273369": 14,
+     "4922092": 15,
+     "1457736": 16,
+     "363548": 17,
+     "5873092": 18,
+     "5028423": 19,
+     "6619523": 19,
+     "75187": 21,
+     "3375627": 22,
+     "3359227": 23,
+     "1474501": 23,
+     "3552160": 25,
+     "383423": 26,
+     "3591460": 27,
+     "8316989": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1541394": 925,
+     "3219276": 908,
+     "3323262": 902,
+     "1092588": 902,
+     "573491": 902,
+     "7471754": 892,
+     "4125292": 890,
+     "3506595": 870,
+     "4841175": 851,
+     "5489583": 850,
+     "1378937": 841,
+     "6341709": 841,
+     "962024": 841,
+     "7273369": 840,
+     "4922092": 835,
+     "1457736": 827,
+     "363548": 826,
+     "5873092": 821,
+     "5028423": 815,
+     "6619523": 815,
+     "75187": 800,
+     "3375627": 795,
+     "3359227": 789,
+     "1474501": 789,
+     "3552160": 782,
+     "383423": 778,
+     "3591460": 724,
+     "8316989": 722,
+     "5706920": 646
+    },
+    "ga": {
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      1
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T16:30:00Z",
+     "match": "COV v AVL"
+    }
+   },
    {
     "headline": "Edd benched Groß, and now he has scored 9 points",
     "text": "**Groß** has scored, and his **9 points** go to the 19 managers who started him, while Edd benched him in a Free Hit week. At the top, Nanik still leads Cherag, with Haaland on both armbands and N.Jackson, Cherag's own pick, still to come for Cherag alone.",
@@ -8324,136 +8472,6 @@
      "ko": "2026-12-13T14:00:00Z",
      "match": "ARS v BOU"
     }
-   },
-   {
-    "headline": "Palmer scores for Raushan alone, as Edd's sale backfires",
-    "text": "Palmer's goal has put **7 points** on Raushan's board, the only starter of him in the league, while Edd, who sold him this week, watches on. Nanik still leads with Haaland's armband, and **Konsa** is still to come for Nanik alone, so the top spot is far from settled.",
-    "you": {
-     "1541394": "You have passed Ayodele on the day so far. **Konsa** is still to come, owned by you alone.",
-     "3219276": "Sid, Ayodele and Tonna are behind you on the day so far. Tavernier and N.Jackson are still to come, owned by you but not Nanik.",
-     "1092588": "Nanik and Cherag have both gone past you on the day so far. **Gomez** is still to come, owned by you alone.",
-     "3323262": "Cherag has gone past you on the day so far, after you passed Tonna. Isak's 2 points only give 4 on your armband.",
-     "573491": "You dropped lower today before climbing back, with a 4-point hit still weighing on your gameweek.",
-     "7471754": "Nanik, Cherag and Sid have all gone past you on the day so far. Your captain B.Fernandes is still to play.",
-     "4125292": "Only you have **Cunha** on your armband, and he is still to play.",
-     "3506595": "**Suzuki** is still to come, and only you own him.",
-     "1378937": "Palmer has scored since you sold him this week, a painful moment with your Free Hit in play.",
-     "4841175": "You dipped lower today before climbing back up. Wirtz scored 3, so 6 on your armband, with your Free Hit in play.",
-     "7273369": "You were higher earlier today, before Ajer's no-show brought in autosubs for your team.",
-     "962024": "You have passed Tomisin, Ravi and Lavesh on the day so far. Haaland's 7 points give you 14 on your armband.",
-     "6341709": "Simon has gone past you on the day so far. Ajayi and Rice are still to come, and nobody else here starts them.",
-     "4922092": "Gvardiol set one up for 3 points while you had him on your bench.",
-     "1457736": "You have passed Lavesh on the day so far. Calvert-Lewin scored 2, so 4 on your armband, a flop.",
-     "363548": "You have passed Lavesh on the day so far. Haaland is still playing for your armband.",
-     "5873092": "You dipped lower on the day so far before climbing back. Your captain N.Jackson is still to play.",
-     "6619523": "Simon, Naishadh and Ahmad have all gone past you on the day so far. Your captain B.Fernandes is still to play.",
-     "5028423": "Lavesh is the nearest rival above you, with Dominic just below.",
-     "75187": "IB is the closest fight behind you, and 3 of your players are on the pitch now.",
-     "3375627": "You have passed Raushan, Dinesh and Saurabh on the day so far. O.Dango's assist, owned only by you, has brought 6 points.",
-     "3359227": "Only you own Palmer, who has scored 7 points this gameweek.",
-     "1474501": "IB has gone past you on the day so far. **McBurnie** is still to come, owned by you alone.",
-     "3591460": "Elvin is the closest fight behind you, while Ajer's no-show will bring in an autosub."
-    },
-    "ts": "2026-12-12T19:26:09Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:n:0-0|142:n:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:i:3-3|150:n:0-0",
-    "ranks": {
-     "1541394": 1,
-     "3219276": 2,
-     "1092588": 3,
-     "3323262": 4,
-     "7471754": 5,
-     "573491": 5,
-     "4125292": 7,
-     "3506595": 8,
-     "1378937": 9,
-     "4841175": 9,
-     "5489583": 9,
-     "7273369": 12,
-     "962024": 13,
-     "6341709": 14,
-     "4922092": 15,
-     "1457736": 16,
-     "363548": 17,
-     "5873092": 18,
-     "6619523": 18,
-     "5028423": 20,
-     "75187": 21,
-     "3375627": 22,
-     "3359227": 23,
-     "1474501": 24,
-     "3552160": 25,
-     "383423": 26,
-     "3591460": 27,
-     "8316989": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1541394": 915,
-     "3219276": 897,
-     "1092588": 893,
-     "3323262": 890,
-     "7471754": 889,
-     "573491": 889,
-     "4125292": 879,
-     "3506595": 863,
-     "1378937": 838,
-     "4841175": 838,
-     "5489583": 838,
-     "7273369": 837,
-     "962024": 829,
-     "6341709": 828,
-     "4922092": 824,
-     "1457736": 817,
-     "363548": 813,
-     "5873092": 808,
-     "6619523": 808,
-     "5028423": 802,
-     "75187": 797,
-     "3375627": 794,
-     "3359227": 783,
-     "1474501": 776,
-     "3552160": 772,
-     "383423": 764,
-     "3591460": 711,
-     "8316989": 708,
-     "5706920": 641
-    },
-    "ga": {
-     "40": [
-      1,
-      0
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "481": [
-      0,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T14:00:00Z",
-     "match": "ARS v BOU"
-    }
    }
   ],
   "desk_day": {
@@ -8490,7 +8508,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-13T14:32:24Z",
+  "desk_last_ok": "2026-12-13T14:42:24Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -10931,7 +10949,7 @@
     }
    },
    "15": {
-    "checked": 545,
+    "checked": 557,
     "failed": 25,
     "why": [
      "you:3506595: true: Hishaan has 4 players still to play, not one || Suzuki is the only one of your 4 players still to come that nobody else starts.",
@@ -10956,8 +10974,8 @@
      "you:5028423: true: 20th to 19th isn't a real move (it was 20th to 20th) || If Tavernier and Alysson both haul, you could climb from 20th to 19th."
     ],
     "kinds": {
-     "only-left": 2,
-     "true": 23
+     "true": 23,
+     "only-left": 2
     }
    }
   },
@@ -11067,9 +11085,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 15,
-      "in": 294699,
-      "out": 22058,
+      "n": 16,
+      "in": 314842,
+      "out": 24855,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11077,9 +11095,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 14,
-      "in": 261374,
-      "out": 8080,
+      "n": 15,
+      "in": 280551,
+      "out": 8789,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11107,9 +11125,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 20,
-      "in": 264719,
-      "out": 96718,
+      "n": 21,
+      "in": 273085,
+      "out": 99552,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11117,9 +11135,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 20,
-      "in": 238188,
-      "out": 42696,
+      "n": 21,
+      "in": 244740,
+      "out": 43712,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11148,11 +11166,11 @@
      }
     },
     "runs": {
-     "refresh": 15,
-     "desk": 21,
+     "refresh": 16,
+     "desk": 22,
      "plots": 1
     },
-    "checks": 26
+    "checks": 27
    }
   }
  },
@@ -11202,8 +11220,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 5,
     "last_rank": 6,
-    "total": 901,
-    "event_total": 44
+    "total": 902,
+    "event_total": 45
    },
    {
     "entry": 7471754,
@@ -11346,8 +11364,8 @@
     "entry_name": "Enzo in the City",
     "rank": 21,
     "last_rank": 21,
-    "total": 799,
-    "event_total": 25
+    "total": 800,
+    "event_total": 26
    },
    {
     "entry": 3375627,
@@ -11382,8 +11400,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 25,
     "last_rank": 24,
-    "total": 784,
-    "event_total": 29
+    "total": 782,
+    "event_total": 27
    },
    {
     "entry": 383423,
@@ -20633,8 +20651,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Vuskovic"
      },
      {
@@ -20978,8 +20996,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "Vuskovic"
      }
     ]
@@ -21442,7 +21460,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T14:32:24Z",
+  "ts": "2026-12-13T14:42:24Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -22805,6 +22823,11 @@
     "key": "d15:regret:124:1:0",
     "sig": "4f80d81e46",
     "file": "share/live/gw15-p124-4f80d81e46.png"
+   },
+   "p60": {
+    "key": "d15:sold:60:1:0",
+    "sig": "3b40c0daa5",
+    "file": "share/live/gw15-p60-3b40c0daa5.png"
    }
   }
  },
