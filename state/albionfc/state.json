@@ -14472,7 +14472,7 @@
     2,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -14483,7 +14483,7 @@
     6,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -14626,7 +14626,7 @@
     4,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -14831,7 +14831,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-13T20:44:46Z",
+ "updated": "2026-12-13T20:54:22Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14856,7 +14856,7 @@
    "8678175": "Ade, you're 19th on 695 after 37 points. Your Wirtz armband returned only 4, and Stewart is level with you on points."
   },
   "key": "15:live",
-  "ts": "2026-12-13T18:23:38Z",
+  "ts": "2026-12-13T20:54:22Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -17524,7 +17524,7 @@
     }
    },
    "15": {
-    "checked": 808,
+    "checked": 811,
     "failed": 21,
     "why": [
      "you:3138956: true: Triple Captain named but Ade didn't play it this week || You have passed Ryan and Ade today, and B.Fernandes's Triple Captain is live at CRY v MUN.",
@@ -17549,9 +17549,9 @@
      "you:6848931: true: 21st to 19th isn't a real move (it was 21st to 21st) || If Ajer and Kinsky both haul, you could climb from 21st to 19th."
     ],
     "kinds": {
-     "level": 1,
      "only-left": 8,
      "chip": 2,
+     "level": 1,
      "true": 10
     }
    }
@@ -17662,9 +17662,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 28,
-      "in": 478460,
-      "out": 43545,
+      "n": 29,
+      "in": 495464,
+      "out": 45875,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17692,9 +17692,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 24,
-      "in": 387559,
-      "out": 16736,
+      "n": 25,
+      "in": 403651,
+      "out": 18019,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17743,11 +17743,11 @@
      }
     },
     "runs": {
-     "refresh": 28,
+     "refresh": 29,
      "desk": 43,
      "plots": 1
     },
-    "checks": 50
+    "checks": 51
    }
   }
  },
@@ -18303,7 +18303,7 @@
    "397": 8.1
   },
   "surge": {
-   "504": "14:up",
+   "504": "15:up",
    "334": "15:up",
    "68": "14:down",
    "40": "15:up",
@@ -19288,11 +19288,17 @@
     "el": 366,
     "kind": "surge",
     "net": 25031
+   },
+   {
+    "ts": "2026-12-13T20:54:22Z",
+    "el": 504,
+    "kind": "surge",
+    "net": 25015
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-13T20:44:46Z",
+  "ts": "2026-12-13T20:54:22Z",
   "issues": [],
   "page": []
  },

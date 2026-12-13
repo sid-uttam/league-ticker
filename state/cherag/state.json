@@ -78378,7 +78378,7 @@
     2,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -78576,7 +78576,7 @@
     13,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -79093,7 +79093,7 @@
     1,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -79104,7 +79104,7 @@
     1,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -79126,7 +79126,7 @@
     1,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -79137,7 +79137,7 @@
     2,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -79148,7 +79148,7 @@
     6,
     0,
     0,
-    85,
+    90,
     0,
     0,
     0
@@ -79628,7 +79628,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-13T20:45:30Z",
+ "updated": "2026-12-13T20:54:53Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -79657,7 +79657,7 @@
    "1902223": "You are 15th on 881 after a 62, with B.Fernandes on the armband for 32. Your Free Hit is still available, so think about how to use it."
   },
   "key": "15:live",
-  "ts": "2026-12-13T20:25:31Z",
+  "ts": "2026-12-13T20:54:53Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -89940,7 +89940,7 @@
     }
    },
    "15": {
-    "checked": 1370,
+    "checked": 1371,
     "failed": 130,
     "why": [
      "you:263779: true: Kshiteesh took no hits this week (one swap that didn't pay is not a hit) || Sahilk, Sid and Kshiteesh passed you today, and you took a -4 hit this week.",
@@ -89965,9 +89965,9 @@
      "you:710718: true: Nanik is 3 ahead of Zishan, not 3 behind || Nanik passed you today, leaving you 3 points behind Zishan."
     ],
     "kinds": {
+     "level": 4,
      "true": 123,
-     "only-left": 3,
-     "level": 4
+     "only-left": 3
     }
    }
   },
@@ -90107,9 +90107,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 32,
-      "in": 562543,
-      "out": 38586,
+      "n": 33,
+      "in": 579974,
+      "out": 38782,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -90117,9 +90117,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 30,
-      "in": 498315,
-      "out": 17775,
+      "n": 31,
+      "in": 514666,
+      "out": 18157,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -90208,11 +90208,11 @@
      }
     },
     "runs": {
-     "refresh": 32,
+     "refresh": 33,
      "desk": 41,
      "plots": 2
     },
-    "checks": 53
+    "checks": 54
    }
   }
  },
@@ -90231,7 +90231,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-13T20:45:30Z",
+  "ts": "2026-12-13T20:54:53Z",
   "issues": [],
   "page": []
  },
@@ -91085,7 +91085,7 @@
    "4": "14:up",
    "453": "14:up",
    "94": "15:down",
-   "504": "14:up",
+   "504": "15:up",
    "236": "14:up",
    "138": "14:down",
    "426": "14:up",
@@ -92504,6 +92504,12 @@
     "el": 366,
     "kind": "surge",
     "net": 25031
+   },
+   {
+    "ts": "2026-12-13T20:54:53Z",
+    "el": 504,
+    "kind": "surge",
+    "net": 25015
    }
   ]
  },
