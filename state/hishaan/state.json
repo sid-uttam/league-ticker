@@ -15031,7 +15031,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-13T16:06:58Z",
+ "updated": "2026-12-13T16:14:14Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15061,7 +15061,7 @@
    "2321301": "You are 7th on 862 after a weak 30-point week, with Wirtz's armband only worth 4. Ravin is 4 behind, so your Free Hit could be the key to climbing back."
   },
   "key": "15:live",
-  "ts": "2026-12-13T15:45:26Z",
+  "ts": "2026-12-13T16:14:14Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -18261,7 +18261,7 @@
     }
    },
    "15": {
-    "checked": 604,
+    "checked": 607,
     "failed": 21,
     "why": [
      "you:1036311: true: Deepak has 6 players still to play, not one || Deepak sits just behind you, and Gibbs-White is your only player still to come that nobody else starts.",
@@ -18286,9 +18286,9 @@
      "you:6476662: true: 24th to 22nd isn't a real move (it was 24th to 24th) || If Rudoni and B.Fernandes both haul, you could climb from 24th to 22nd."
     ],
     "kinds": {
-     "true": 18,
+     "only-left": 2,
      "level": 1,
-     "only-left": 2
+     "true": 18
     }
    }
   },
@@ -18398,9 +18398,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 17,
-      "in": 313477,
-      "out": 35842,
+      "n": 18,
+      "in": 331872,
+      "out": 36385,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18408,9 +18408,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 16,
-      "in": 279844,
-      "out": 12624,
+      "n": 17,
+      "in": 297290,
+      "out": 13555,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18479,11 +18479,11 @@
      }
     },
     "runs": {
-     "refresh": 17,
+     "refresh": 18,
      "desk": 24,
      "plots": 3
     },
-    "checks": 28
+    "checks": 29
    }
   }
  },
@@ -19858,7 +19858,7 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-13T16:06:58Z",
+  "ts": "2026-12-13T16:14:14Z",
   "issues": [],
   "page": []
  },
