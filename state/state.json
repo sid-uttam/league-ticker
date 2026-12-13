@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "key": "l15:ret:223:2:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Mateta scores. Only Edd owns him",
+   "body": "No one else in the league is cashing in on this.",
+   "stat": "1 of 29 own him",
+   "score": 75,
+   "who": [
+    1378937
+   ],
+   "ts": "2026-12-13T20:24:01Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:bought:223:2:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Edd's new signing Mateta scores",
+   "body": "Straight into the team, straight into the points.",
+   "stat": "Bought by 1 manager",
+   "score": 58,
+   "who": [
+    1378937
+   ],
+   "ts": "2026-12-13T20:24:01Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:223:1:0",
    "kind": "live",
    "tag": "Live",
@@ -1292,7 +1320,7 @@
    "key": "d15:chip-clash:freehit",
    "kind": "deadline",
    "tag": "Chips",
-   "head": "Free Hit showdown: Maanav and Edd",
+   "head": "Free Hit showdown: Edd and Maanav",
    "body": "2 managers pressed the same button this week.",
    "stat": "2 × Free Hit",
    "score": 65,
@@ -2330,41 +2358,6 @@
    ],
    "ts": "2026-12-05T13:53:45Z",
    "gw": 14
-  },
-  {
-   "key": "d14:onpitch:40",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Rogers is on the pitch. 7 of you benched him",
-   "body": "7 managers will be watching through their fingers.",
-   "stat": "12 started him",
-   "score": 56,
-   "who": [
-    573491,
-    1092588,
-    1541394,
-    3219276,
-    3359227,
-    5489583,
-    6619523
-   ],
-   "ts": "2026-12-05T12:33:46Z",
-   "gw": 14
-  },
-  {
-   "key": "d14:onpitch:362",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Jacquet is on the pitch. 2 of you benched him",
-   "body": "Cherag and Bhavik will be watching through their fingers.",
-   "stat": "3 started him",
-   "score": 56,
-   "who": [
-    3219276,
-    4125292
-   ],
-   "ts": "2026-12-05T12:33:46Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2826,7 +2819,9 @@
   "d15:bought:166:3:1",
   "l15:ret:166:3:1",
   "l15:ret:223:1:0",
-  "d15:bought:223:1:0"
+  "d15:bought:223:1:0",
+  "l15:ret:223:2:0",
+  "d15:bought:223:2:0"
  ],
  "done": [
   "deadline:10",
@@ -3743,7 +3738,7 @@
     1,
     0,
     0,
-    56,
+    65,
     0,
     0,
     0
@@ -3773,10 +3768,10 @@
    "426": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    56,
+    65,
     0,
     0,
     0
@@ -3787,7 +3782,7 @@
     1,
     0,
     0,
-    56,
+    65,
     0,
     0,
     0
@@ -3903,12 +3898,12 @@
     0
    ],
    "223": [
+    2,
+    0,
+    13,
     1,
     0,
-    8,
-    0,
-    0,
-    56,
+    65,
     0,
     0,
     0
@@ -4038,9 +4033,9 @@
    "573491": 7,
    "3506595": 8,
    "5873092": 9,
-   "4841175": 10,
-   "5489583": 11,
-   "1378937": 12,
+   "1378937": 10,
+   "4841175": 11,
+   "5489583": 12,
    "1457736": 13,
    "6341709": 14,
    "5028423": 15,
@@ -4048,8 +4043,8 @@
    "962024": 17,
    "7273369": 17,
    "75187": 19,
-   "4922092": 20,
-   "6619523": 21,
+   "6619523": 20,
+   "4922092": 21,
    "3359227": 22,
    "383423": 23,
    "1474501": 24,
@@ -4069,9 +4064,9 @@
    "573491": "silver",
    "3506595": "silver",
    "5873092": null,
+   "1378937": null,
    "4841175": null,
    "5489583": null,
-   "1378937": null,
    "1457736": null,
    "6341709": null,
    "5028423": null,
@@ -4079,8 +4074,8 @@
    "962024": null,
    "7273369": null,
    "75187": null,
-   "4922092": null,
    "6619523": null,
+   "4922092": null,
    "3359227": null,
    "383423": null,
    "1474501": null,
@@ -4091,7 +4086,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T20:14:02Z",
+ "updated": "2026-12-13T20:24:01Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7633,7 +7628,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-13T19:44:01Z",
+  "ts": "2026-12-13T20:24:01Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7771,6 +7766,189 @@
    }
   },
   "desks": [
+   {
+    "headline": "Mateta scores, and only Edd owns him",
+    "text": "**Mateta** scored 2 goals in CRY v MUN, and only Edd started him, so his **13 points** belong to Edd's Free Hit side alone. Cunha and B.Fernandes are still in play for Bhavik and Tonna, but the gap between Edd and the managers chasing him is now the story to watch.",
+    "you": {
+     "573491": "Selling **N.Jackson** stings, as he has just scored 3 goals for others.",
+     "3506595": "Nihal is the rival directly above you, so the gap is one you can target.",
+     "5028423": "You have passed Ahmad, Will and Simon today, with no players left to play.",
+     "1474501": "Selling **N.Jackson** stings, as he has just scored for someone else.",
+     "3375627": "Tobi and Raushan have passed you today, and you have no players left to play.",
+     "3591460": "Elvin has passed you today, with one player still to come for you.",
+     "1092588": "Passing Cherag and Nanik today is solid work, with Haaland already worth 12 points on your armband.",
+     "3219276": "Passing Nanik today is your work, though Ayodele has passed you.",
+     "1541394": "2 managers have passed you today, with one player still to come for you.",
+     "363548": "Passing Simon and Will today is your success, though Justin and Isaiah have passed you.",
+     "962024": "3 managers have passed you today, Justin among them.",
+     "7273369": "3 managers have passed you today, so Hill scoring on your bench stings more.",
+     "383423": "Passing Dinesh, IB and Saurabh today is strong work for you.",
+     "3323262": "Hill scoring on your bench stings, and Isak's 2 points still count for 4 with your armband.",
+     "7471754": "Your armband B.Fernandes is playing now, worth 4 points to you, with the rival below you still to come.",
+     "4125292": "Passing Nihal today is your work, though Cunha, your armband, has 0 points so far.",
+     "5873092": "N.Jackson's 3 goals are worth 40 points to you, as your only captain.",
+     "1378937": "**Mateta's 13 points** are yours alone, and your Free Hit is backing him.",
+     "4841175": "The N.Jackson signing is paying off, with 3 goals so far.",
+     "5489583": "Calafiori, whom you benched, has set up a goal, so that bench spot stings.",
+     "1457736": "Only you own Manzambi's goal, and you have passed Tomisin and Simon today.",
+     "75187": "All your players have played, and Ravi and Lavesh are behind you today.",
+     "6619523": "You passed Ravi today, but Justin and Isaiah passed you, with Giles still to come for you.",
+     "4922092": "The bench call on N.Jackson hurts, with Justin, Naishadh and Isaiah all passing you today.",
+     "3359227": "Passing IB today is your work, though De Cuyper, your armband, has 2 points so far."
+    },
+    "ts": "2026-12-13T20:24:01Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:2-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "1092588": 1,
+     "3219276": 2,
+     "1541394": 3,
+     "3323262": 4,
+     "7471754": 5,
+     "4125292": 6,
+     "573491": 7,
+     "3506595": 8,
+     "5873092": 9,
+     "1378937": 10,
+     "4841175": 11,
+     "5489583": 12,
+     "1457736": 13,
+     "6341709": 14,
+     "5028423": 15,
+     "363548": 16,
+     "962024": 17,
+     "7273369": 17,
+     "75187": 19,
+     "6619523": 20,
+     "4922092": 21,
+     "3359227": 22,
+     "383423": 23,
+     "1474501": 24,
+     "3375627": 24,
+     "3552160": 26,
+     "8316989": 27,
+     "3591460": 28,
+     "5706920": 29
+    },
+    "totals": {
+     "1092588": 932,
+     "3219276": 931,
+     "1541394": 927,
+     "3323262": 925,
+     "7471754": 920,
+     "4125292": 915,
+     "573491": 907,
+     "3506595": 899,
+     "5873092": 881,
+     "1378937": 878,
+     "4841175": 875,
+     "5489583": 874,
+     "1457736": 866,
+     "6341709": 858,
+     "5028423": 856,
+     "363548": 854,
+     "962024": 849,
+     "7273369": 849,
+     "75187": 841,
+     "6619523": 840,
+     "4922092": 839,
+     "3359227": 826,
+     "383423": 819,
+     "1474501": 798,
+     "3375627": 798,
+     "3552160": 791,
+     "8316989": 735,
+     "3591460": 731,
+     "5706920": 648
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "533": [
+      0,
+      1
+     ],
+     "539": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      2
+     ],
+     "52": [
+      2,
+      0
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "138": [
+      1,
+      0
+     ],
+     "400": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "223": [
+      2,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ]
+    },
+    "next": {
+     "ko": "2026-12-14T20:00:00Z",
+     "match": "HUL v TOT"
+    }
+   },
    {
     "headline": "Ayodele and Cherag both back Haaland in a tight top-spot fight",
     "text": "Ayodele and Cherag both captain Haaland, so the top spot comes down to their last players, with **Ayodele** holding the lead while Cherag has one player still to play. CRY v MUN is in play at 1-0, and **Mateta's 8 points** for Edd's Free Hit side could be the swing that decides who ends the day on top.",
@@ -8494,187 +8672,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "N.Jackson hauls 20 points as Justin's armband pays",
-    "text": "N.Jackson scored 3 goals in COV v AVL, reaching **20 points**, worth **40 on Justin's armband** as Justin's only captain. Nihal and Dinesh sold him and Ravi benched him. Ayodele and Cherag are level at the top, and **Mbeumo**, only Ayodele's, is still to come when CRY v MUN kicks off.",
-    "you": {
-     "1092588": "You have passed Nanik today, with 2 players still to come for you.",
-     "3219276": "Passing Nanik today is your work, with one player still to come.",
-     "1541394": "Ayodele and Cherag have both passed you today, with one player still to come for you.",
-     "3323262": "Nanik is the rival directly above you, and one player is still to come.",
-     "7471754": "**B.Fernandes**, your armband, is still to play when CRY v MUN kicks off.",
-     "4125292": "Passing Nihal today is good work, but Cunha, your armband, is still to come.",
-     "573491": "Selling **N.Jackson** stings, as he has just scored 3 goals for others.",
-     "3506595": "Nihal is the rival directly above you, so the gap is one you can target.",
-     "5873092": "**N.Jackson**, your only captain, has scored 3 goals, worth 40 points to you.",
-     "4841175": "Your new signing **N.Jackson** has scored 3 goals, and the buy is paying off.",
-     "5489583": "Benching **Calafiori** stings, as he has just set up a goal.",
-     "1457736": "Passing Edd and Tomisin today is good work, though Justin has passed you.",
-     "1378937": "Mateta, a player only you start, is still to come when CRY v MUN kicks off.",
-     "6341709": "Passing Will and Simon today is your win, though Justin and Naishadh have passed you.",
-     "5028423": "You have passed Ahmad, Will and Simon today, with no players left to play.",
-     "363548": "Passing Will and Simon today is your success, though Isaiah has passed you.",
-     "7273369": "**Hill** scored on your bench, and that's the sting in your week.",
-     "962024": "Justin, Naishadh and Tomisin have passed you today, though one player is still to come.",
-     "75187": "You have passed Ravi and Lavesh today, a useful day's work.",
-     "4922092": "Benching **N.Jackson** hurts, as he has just scored 3 goals for others.",
-     "6619523": "**B.Fernandes**, your armband, is still to play when CRY v MUN kicks off.",
-     "3359227": "Your armband **De Cuyper** managed just 2 points, worth 4 to you.",
-     "383423": "Passing Dinesh, IB and Saurabh today is strong work for you.",
-     "1474501": "Selling **N.Jackson** stings, as he has just scored for someone else.",
-     "3375627": "Tobi and Raushan have passed you today, and you have no players left to play.",
-     "3591460": "Elvin has passed you today, with one player still to come for you."
-    },
-    "ts": "2026-12-13T18:32:28Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "1092588": 1,
-     "3219276": 1,
-     "1541394": 3,
-     "3323262": 4,
-     "7471754": 5,
-     "4125292": 6,
-     "573491": 7,
-     "3506595": 8,
-     "5873092": 9,
-     "4841175": 10,
-     "5489583": 11,
-     "1457736": 12,
-     "1378937": 13,
-     "6341709": 14,
-     "5028423": 15,
-     "363548": 16,
-     "7273369": 17,
-     "962024": 18,
-     "75187": 19,
-     "4922092": 20,
-     "6619523": 21,
-     "3359227": 22,
-     "383423": 23,
-     "1474501": 24,
-     "3375627": 24,
-     "3552160": 26,
-     "8316989": 27,
-     "3591460": 28,
-     "5706920": 29
-    },
-    "totals": {
-     "1092588": 931,
-     "3219276": 931,
-     "1541394": 927,
-     "3323262": 925,
-     "7471754": 916,
-     "4125292": 915,
-     "573491": 907,
-     "3506595": 899,
-     "5873092": 881,
-     "4841175": 875,
-     "5489583": 874,
-     "1457736": 864,
-     "1378937": 863,
-     "6341709": 858,
-     "5028423": 856,
-     "363548": 854,
-     "7273369": 849,
-     "962024": 848,
-     "75187": 841,
-     "4922092": 839,
-     "6619523": 836,
-     "3359227": 825,
-     "383423": 819,
-     "1474501": 798,
-     "3375627": 798,
-     "3552160": 790,
-     "8316989": 735,
-     "3591460": 731,
-     "5706920": 648
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "533": [
-      0,
-      1
-     ],
-     "539": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "557": [
-      0,
-      2
-     ],
-     "52": [
-      2,
-      0
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "138": [
-      1,
-      0
-     ],
-     "400": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "481": [
-      0,
-      1
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T19:00:00Z",
-     "match": "CRY v MUN"
-    },
-    "buildup_for": 144
    }
   ],
   "desk_day": {
@@ -8711,7 +8708,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-13T20:14:02Z",
+  "desk_last_ok": "2026-12-13T20:24:01Z",
   "plots": [
    {
     "id": "underdog:7471754",
@@ -11152,7 +11149,7 @@
     }
    },
    "15": {
-    "checked": 1063,
+    "checked": 1083,
     "failed": 29,
     "why": [
      "you:6619523: true: Ravi has 2 players still to play, not one || Passing Ravi today is your win, and Giles, your last player to come, is nobody else's.",
@@ -11289,9 +11286,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 26,
-      "in": 512622,
-      "out": 41758,
+      "n": 27,
+      "in": 532126,
+      "out": 44216,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11299,9 +11296,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 24,
-      "in": 450749,
-      "out": 18351,
+      "n": 25,
+      "in": 469309,
+      "out": 18898,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11329,9 +11326,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 40,
-      "in": 542920,
-      "out": 194350,
+      "n": 41,
+      "in": 554365,
+      "out": 197100,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11339,9 +11336,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 40,
-      "in": 489889,
-      "out": 84726,
+      "n": 41,
+      "in": 499849,
+      "out": 86002,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11370,11 +11367,11 @@
      }
     },
     "runs": {
-     "refresh": 26,
-     "desk": 41,
+     "refresh": 27,
+     "desk": 42,
      "plots": 1
     },
-    "checks": 46
+    "checks": 47
    }
   }
  },
@@ -11424,8 +11421,8 @@
     "entry_name": "Tonnatus",
     "rank": 5,
     "last_rank": 2,
-    "total": 918,
-    "event_total": 46
+    "total": 920,
+    "event_total": 48
    },
    {
     "entry": 4125292,
@@ -11464,10 +11461,19 @@
     "event_total": 88
    },
    {
+    "entry": 1378937,
+    "player_name": "Edd Moore",
+    "entry_name": "Wirtz My Jacquet",
+    "rank": 10,
+    "last_rank": 10,
+    "total": 878,
+    "event_total": 60
+   },
+   {
     "entry": 4841175,
     "player_name": "Maanav Sagar",
     "entry_name": "Brewmore",
-    "rank": 10,
+    "rank": 11,
     "last_rank": 11,
     "total": 875,
     "event_total": 61
@@ -11476,19 +11482,10 @@
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
-    "rank": 11,
+    "rank": 12,
     "last_rank": 9,
     "total": 874,
     "event_total": 56
-   },
-   {
-    "entry": 1378937,
-    "player_name": "Edd Moore",
-    "entry_name": "Wirtz My Jacquet",
-    "rank": 12,
-    "last_rank": 10,
-    "total": 872,
-    "event_total": 54
    },
    {
     "entry": 1457736,
@@ -11496,8 +11493,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 13,
     "last_rank": 17,
-    "total": 865,
-    "event_total": 69
+    "total": 866,
+    "event_total": 70
    },
    {
     "entry": 6341709,
@@ -11554,22 +11551,22 @@
     "event_total": 67
    },
    {
-    "entry": 4922092,
-    "player_name": "Ravi Mahtani",
-    "entry_name": "Ravi's Team",
-    "rank": 20,
-    "last_rank": 14,
-    "total": 839,
-    "event_total": 38
-   },
-   {
     "entry": 6619523,
     "player_name": "Lavesh Sakhrani",
     "entry_name": "Lav's Elite",
-    "rank": 21,
+    "rank": 20,
     "last_rank": 15,
-    "total": 838,
-    "event_total": 37
+    "total": 840,
+    "event_total": 39
+   },
+   {
+    "entry": 4922092,
+    "player_name": "Ravi Mahtani",
+    "entry_name": "Ravi's Team",
+    "rank": 21,
+    "last_rank": 14,
+    "total": 839,
+    "event_total": 38
    },
    {
     "entry": 3359227,
@@ -20746,8 +20743,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "B.Fernandes"
      },
      {
@@ -20948,8 +20945,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "B.Fernandes"
      }
     ]
@@ -21060,8 +21057,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "B.Fernandes"
      },
      {
@@ -21148,8 +21145,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "B.Fernandes"
      },
      {
@@ -21325,8 +21322,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "B.Fernandes"
      }
     ]
@@ -21500,8 +21497,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 2",
+      "pts": 2,
       "player": "B.Fernandes"
      }
     ]
@@ -21679,7 +21676,7 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T20:14:02Z",
+  "ts": "2026-12-13T20:24:01Z",
   "issues": [],
   "page": []
  },
