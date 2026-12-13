@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "key": "d15:capflop:115",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Raushan's armband flops: De Cuyper gets 2",
+   "body": "That captaincy call will be discussed in the group chat.",
+   "stat": "1 captained him",
+   "score": 73,
+   "who": [
+    3359227
+   ],
+   "ts": "2026-12-13T16:02:27Z",
+   "gw": 15,
+   "img": "share/live/gw15-p115-701914c3cf.png"
+  },
+  {
+   "key": "d15:dnp:31",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Konsa didn't play. Autosubs incoming for 5 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "5 started him",
+   "score": 48,
+   "who": [
+    1457736,
+    1474501,
+    1541394,
+    3359227,
+    5489583
+   ],
+   "ts": "2026-12-13T16:02:27Z",
+   "gw": 15
+  },
+  {
    "key": "d15:sold:15:2:0",
    "kind": "live",
    "tag": "Transfers",
@@ -627,8 +660,7 @@
     4841175
    ],
    "ts": "2026-12-12T17:06:10Z",
-   "gw": 15,
-   "img": "share/live/gw15-p366-013fe7682a.png"
+   "gw": 15
   },
   {
    "key": "d15:dnp:87",
@@ -2412,34 +2444,6 @@
    ],
    "ts": "2026-12-02T22:10:39Z",
    "gw": 13
-  },
-  {
-   "key": "l13:lead:1092588:829",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Ayodele takes top spot",
-   "body": "6 points clear of Nihal.",
-   "stat": "1st (live)",
-   "score": 93,
-   "who": [
-    1092588
-   ],
-   "ts": "2026-12-02T21:40:40Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:lead:573491:817",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Nihal takes top spot",
-   "body": "1 point clear of Ayodele.",
-   "stat": "1st (live)",
-   "score": 93,
-   "who": [
-    573491
-   ],
-   "ts": "2026-12-02T21:30:39Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -2876,7 +2880,9 @@
   "l15:cs-lost:Brighton",
   "l15:top3:1092588:910",
   "z15:3375627:tin",
-  "z15:3359227:tin"
+  "z15:3359227:tin",
+  "d15:capflop:115",
+  "d15:dnp:31"
  ],
  "done": [
   "deadline:10",
@@ -3625,7 +3631,7 @@
    "127": [
     0,
     2,
-    11,
+    12,
     0,
     0,
     90,
@@ -4080,8 +4086,8 @@
   },
   "ranks": {
    "1541394": 1,
+   "1092588": 2,
    "3219276": 2,
-   "1092588": 3,
    "573491": 4,
    "3323262": 5,
    "7471754": 6,
@@ -4111,8 +4117,8 @@
   },
   "zones": {
    "1541394": "gold",
-   "3219276": "gold",
    "1092588": "gold",
+   "3219276": "gold",
    "573491": "gold",
    "3323262": "silver",
    "7471754": "silver",
@@ -4141,7 +4147,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T15:52:25Z",
+ "updated": "2026-12-13T16:02:27Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -11075,7 +11081,7 @@
     }
    },
    "15": {
-    "checked": 739,
+    "checked": 769,
     "failed": 28,
     "why": [
      "story:l15:top3:573491:916: true: 5th to 3rd isn't a real move || Live: Nihal moves into 3rd. Nihal climbs from 5th to 3rd as the matches tick on.",
@@ -11100,9 +11106,9 @@
      "you:962024: true: 16th to 13th isn't a real move (it was 16th to 16th) || If Hall and Mbeumo both haul, you could climb from 16th to 13th."
     ],
     "kinds": {
-     "true": 25,
      "only-left": 2,
-     "chip": 1
+     "chip": 1,
+     "true": 25
     }
    }
   },
@@ -11212,9 +11218,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 19,
-      "in": 374481,
-      "out": 29281,
+      "n": 20,
+      "in": 394051,
+      "out": 29978,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11252,9 +11258,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 27,
-      "in": 362392,
-      "out": 126821,
+      "n": 28,
+      "in": 378396,
+      "out": 135614,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11262,9 +11268,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 27,
-      "in": 326753,
-      "out": 57581,
+      "n": 28,
+      "in": 341544,
+      "out": 59595,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11293,12 +11299,18 @@
      }
     },
     "runs": {
-     "refresh": 19,
-     "desk": 28,
+     "refresh": 20,
+     "desk": 29,
      "plots": 1
     },
-    "checks": 33
+    "checks": 34
    }
+  },
+  "desk_try": {
+   "sig": "141:f:4-1|142:f:2-1|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+   "ts": "2026-12-13T16:02:27Z",
+   "draft": "Raushan's De Cuyper armband flops in the Tin Pot fight | **De Cuyper scored 2**, so Raushan's armband gave just 4, and that captaincy call will be discussed in the group chat. Raushan is in the Tin Pot spots with **4 players still to come**, including Pau and Alysson, and only Raushan starts all 4.",
+   "why": "fact-check: ['headline']"
   }
  },
  "league": {
@@ -11315,22 +11327,22 @@
     "event_total": 58
    },
    {
-    "entry": 3219276,
-    "player_name": "Cherag Ramnathan",
-    "entry_name": "Pav Bhaji+Jodi Extra",
-    "rank": 2,
-    "last_rank": 4,
-    "total": 911,
-    "event_total": 44
-   },
-   {
     "entry": 1092588,
     "player_name": "Ayodele Moses",
     "entry_name": "Ay",
-    "rank": 3,
+    "rank": 2,
     "last_rank": 1,
-    "total": 910,
-    "event_total": 37
+    "total": 911,
+    "event_total": 38
+   },
+   {
+    "entry": 3219276,
+    "player_name": "Cherag Ramnathan",
+    "entry_name": "Pav Bhaji+Jodi Extra",
+    "rank": 3,
+    "last_rank": 4,
+    "total": 911,
+    "event_total": 44
    },
    {
     "entry": 573491,
@@ -20463,9 +20475,9 @@
     "label": "Title race",
     "branch": "blank",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    },
    {
@@ -20639,15 +20651,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gabriel"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 11",
-      "pts": 11,
+      "state": "haul",
+      "pts": 12,
+      "label": "Hauled · 12",
       "player": "Gomez"
      }
     ]
@@ -20673,9 +20685,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      }
     ]
@@ -20733,9 +20745,9 @@
       "player": "Szoboszlai"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      }
     ]
@@ -20777,9 +20789,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Vuskovic"
      },
      {
@@ -20833,15 +20845,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Konsa"
      }
     ]
@@ -20981,9 +20993,9 @@
       "player": "B.Fernandes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      }
     ]
@@ -21032,9 +21044,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      },
      {
@@ -21089,9 +21101,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      },
      {
@@ -21122,9 +21134,9 @@
       "player": "Alysson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 4",
+      "state": "neither",
       "pts": 4,
+      "label": "Quiet · 4",
       "player": "Vuskovic"
      }
     ]
@@ -21145,15 +21157,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      },
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "O'Nien"
      }
     ]
@@ -21209,15 +21221,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Petrović"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Madueke"
      }
     ]
@@ -21314,9 +21326,9 @@
     "text": "Edd's dream week: if Gibbs-White and Ajer both haul, Edd could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gibbs-White"
      },
      {
@@ -21340,15 +21352,15 @@
     "text": "Omar's dream week: if Tavernier and Evanilson both haul, Omar could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      }
     ]
@@ -21372,9 +21384,9 @@
       "player": "Wirtz"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gibbs-White"
      }
     ]
@@ -21471,15 +21483,15 @@
     "text": "Ahmad's dream week: if Gibbs-White and Tavernier both haul, Ahmad could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gibbs-White"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      }
     ]
@@ -21539,9 +21551,9 @@
       "player": "Barnes"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "De Cuyper"
      }
     ]
@@ -21587,11 +21599,13 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T15:52:25Z",
-  "issues": [],
+  "ts": "2026-12-13T16:02:27Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)"
+  ],
   "page": [],
   "wording": [
-   "wording (1 points): ...Neither Sid nor Bhavik has these ·  1 pts       Ver..."
+   "wording (1 points): ...Neither Sid nor Bhavik has these ·  1 pts       Jac..."
   ]
  },
  "pwatch": {
@@ -21723,7 +21737,6 @@
    "95": "a|None|"
   },
   "changed": {
-   "1": "2026-11-29T16:00:17Z",
    "229": "2026-12-06T16:39:51Z",
    "397": "2026-12-02T18:30:39Z",
    "330": "2026-12-02T22:00:40Z",
@@ -22933,11 +22946,6 @@
     "sig": "3030e77111",
     "file": "share/live/gw15-p379-3030e77111.png"
    },
-   "p366": {
-    "key": "d15:capflop:366",
-    "sig": "013fe7682a",
-    "file": "share/live/gw15-p366-013fe7682a.png"
-   },
    "p40": {
     "key": "d15:sold:40:1:0",
     "sig": "03fd077e80",
@@ -22972,6 +22980,11 @@
     "key": "d15:regret:8:0:1",
     "sig": "420ca0a291",
     "file": "share/live/gw15-p8-420ca0a291.png"
+   },
+   "p115": {
+    "key": "d15:capflop:115",
+    "sig": "701914c3cf",
+    "file": "share/live/gw15-p115-701914c3cf.png"
    }
   }
  },

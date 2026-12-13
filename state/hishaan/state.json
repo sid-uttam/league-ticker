@@ -11126,6 +11126,23 @@
  },
  "stories": [
   {
+   "key": "d15:dnp:31",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Konsa didn't play. Autosubs incoming for 4 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "4 started him",
+   "score": 48,
+   "who": [
+    735721,
+    1655993,
+    3072827,
+    6159011
+   ],
+   "ts": "2026-12-13T16:06:58Z",
+   "gw": 15
+  },
+  {
    "key": "d15:regret:15:2:0",
    "kind": "live",
    "tag": "Bench",
@@ -13521,20 +13538,6 @@
    ],
    "ts": "2026-12-02T20:25:17Z",
    "gw": 13
-  },
-  {
-   "key": "d13:regret:249:0:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Nikhil benched Barry. Barry sets one up",
-   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
-   "stat": "Benched by 1 manager",
-   "score": 76,
-   "who": [
-    2321301
-   ],
-   "ts": "2026-12-02T20:25:17Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13902,7 +13905,8 @@
   "d15:bought:127:0:2",
   "d15:regret:15:2:0",
   "l15:cs-lost:Brighton",
-  "l15:top3:735721:942"
+  "l15:top3:735721:942",
+  "d15:dnp:31"
  ],
  "done": [
   "deadline:10",
@@ -14539,7 +14543,7 @@
    "127": [
     0,
     2,
-    11,
+    12,
     0,
     0,
     90,
@@ -15027,7 +15031,7 @@
    "6279027": "tinpot"
   }
  },
- "updated": "2026-12-13T15:53:49Z",
+ "updated": "2026-12-13T16:06:58Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15111,6 +15115,156 @@
    }
   },
   "desks": [
+   {
+    "headline": "Matt still leads, with Chandru closing on the top spot",
+    "text": "**Matt leads**, but Chandru is closing with just 1 player left to come, while Matt has 4 to play. 3 of those, Van Hecke, B.Fernandes and N.Jackson, are only in Matt's team among the top 2, so when COV v AVL kicks off they could decide the top spot.",
+    "you": {
+     "3029346": "Justin is on the pitch after 2 of you benched him, so your earlier call is being tested.",
+     "2687116": "You have passed Deepak, Amit and Rohan today, with 1 player still to come for your week.",
+     "735721": "Chandru has passed you today, but you have passed Amit, with 1 player still to come.",
+     "1036311": "Chandru and Deepak have both passed you today, with Van Hecke still to come for you.",
+     "3344797": "Chandru has passed you today, with Van Hecke and N.Jackson still to come as your differences from him.",
+     "5474293": "Lewis-Potter has scored for you and Ravin alone, a rare shared find.",
+     "1921902": "Justin is on the pitch after your bench call, with nothing left to come for you this gameweek.",
+     "3350483": "Palmer has scored, and only you and Chandru own him, while Van Hecke is the one still to come that only you own against Ravin.",
+     "1655993": "Wirtz scored 3, so 6 on your armband, as your lone captain pick.",
+     "75778": "Ødegaard has scored 15 points since you benched him, a costly call.",
+     "2321301": "You sold Calafiori this week, and he has just set up a goal for someone else.",
+     "2934546": "You have passed Hishaan today, with one player still to come for your week.",
+     "3506595": "Naresh passed you today, but Suzuki still to come is your only differential.",
+     "2465483": "Hishaan is just ahead, with Thomas still to come as your only differential.",
+     "6892917": "You have passed Prem today, with 3 players still to come for your week.",
+     "4487775": "Poonam has passed you today, with Van Ewijk still to come as your lone differential.",
+     "3072827": "Gvardiol set up a goal after you benched him, a costly call.",
+     "865376": "Diop, whom you benched, is now on the pitch, making your bench call a test.",
+     "4922092": "Gvardiol set up a goal after you and Sunil benched him, a costly call.",
+     "3314780": "Lammens is still to come for you, and only you own him in the league.",
+     "6051923": "You have passed Rajiv and Bella today, with Cunha still to come as your differential.",
+     "6159011": "Hill scored on your bench today, though you have passed Rajiv and Bella.",
+     "7043406": "Alia and Vinesh have passed you today, with Calafiori, whom you benched, now setting up a goal.",
+     "6476662": "Alia and Vinesh passed you today, with Kinsky, your differential, still to come.",
+     "6279027": "Rogers has scored after you sold him this week, and the call now looks costly."
+    },
+    "ts": "2026-12-13T16:06:58Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "3029346": 1,
+     "2687116": 2,
+     "735721": 3,
+     "1036311": 4,
+     "3344797": 5,
+     "5474293": 6,
+     "1921902": 7,
+     "3350483": 8,
+     "1655993": 9,
+     "75778": 10,
+     "2321301": 11,
+     "5682768": 12,
+     "2934546": 13,
+     "3506595": 14,
+     "2465483": 15,
+     "6892917": 16,
+     "4487775": 17,
+     "3072827": 18,
+     "865376": 19,
+     "4922092": 20,
+     "3314780": 21,
+     "6051923": 22,
+     "6159011": 23,
+     "7043406": 24,
+     "6476662": 25,
+     "6279027": 26
+    },
+    "totals": {
+     "3029346": 956,
+     "2687116": 952,
+     "735721": 942,
+     "1036311": 940,
+     "3344797": 937,
+     "5474293": 922,
+     "1921902": 910,
+     "3350483": 909,
+     "1655993": 904,
+     "75778": 897,
+     "2321301": 889,
+     "5682768": 888,
+     "2934546": 875,
+     "3506595": 871,
+     "2465483": 870,
+     "6892917": 863,
+     "4487775": 861,
+     "3072827": 847,
+     "865376": 839,
+     "4922092": 837,
+     "3314780": 833,
+     "6051923": 811,
+     "6159011": 809,
+     "7043406": 807,
+     "6476662": 805,
+     "6279027": 796
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "534": [
+      0,
+      1
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "86": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ],
+     "237": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T16:30:00Z",
+     "match": "COV v AVL"
+    },
+    "buildup_for": 143
+   },
    {
     "headline": "Marcel's bench call on Ødegaard backfires as he scores 2 goals",
     "text": "Ødegaard has scored 2 goals and **15 points** for ARS v BOU, and Marcel, who benched him, is watching it sting. Chandru and Ravi Bhojwani, who started him, are the big winners, while Gomez's assist adds 9 points for Chandru, Vanessa and Inesh.",
@@ -15685,134 +15839,6 @@
      "ko": "2026-12-13T16:30:00Z",
      "match": "COV v AVL"
     }
-   },
-   {
-    "headline": "Bella benched Hume, who has assisted in SUN v NFO",
-    "text": "Hume has assisted in SUN v NFO, currently 1-0, and his **4 points** are sitting on Bella's bench, the only manager who benched him. Nobody here started Hume, so this one stings just Bella, while the bigger battles at the top still have players to come.",
-    "you": {
-     "3029346": "Justin is on the pitch after 2 of you benched him, while Manzambi and B.Fernandes are still to come.",
-     "1036311": "Deepak is just behind you, with Van Hecke still to come and only you owning him in that pair.",
-     "735721": "Only you own Ndiaye, who has just scored, a rare pick paying off for your week.",
-     "2687116": "Palmer has scored for you and Aashiv alone, a boost to your Silver spot chase.",
-     "5474293": "Only you and Ravin own Lewis-Potter, who has just scored.",
-     "1921902": "Justin is on the pitch after 2 of you benched him, and that call is now under test.",
-     "3350483": "Sunny is just behind you, and only you and Chandru have Palmer, who has scored.",
-     "1655993": "Your lone captain Wirtz has scored 3 points, so your armband shows 6.",
-     "75778": "Haaland's 6 points are worth 12 on your armband, with Belloumi still to come for you alone.",
-     "2321301": "Rogers has scored after you sold him this week, a costly deadline move.",
-     "5682768": "Your lone armband on B.Fernandes is still to play, a bold call with the Free Hit behind it.",
-     "3506595": "Suzuki is your only differential among the players still to come, and Naresh is just behind.",
-     "2934546": "Hishaan is just ahead of you, with one player still to come for your week.",
-     "2465483": "Thomas is your only differential, and Naresh is just ahead of you.",
-     "4487775": "Your van Ewijk is the only differential among 2 players still to come.",
-     "3072827": "Gvardiol has set up a goal after you benched him, a costly call.",
-     "865376": "Sunil is just ahead of you, and Diop, benched by you, is on the pitch.",
-     "4922092": "Gvardiol, benched by you, has set up a goal, costing you.",
-     "3314780": "Lammens is your only differential among the players still to come.",
-     "7043406": "Your 4-point hit is still a cost, with Dewsbury-Hall your only differential still to come.",
-     "6476662": "Kinsky is your only differential among 4 players still to come on your Free Hit.",
-     "6051923": "Cunha is your only differential among 2 players still to come on your Free Hit.",
-     "6159011": "Konsa and Manzambi are still to come, both yours alone against Alia.",
-     "6279027": "Rogers scored after Nikhil, Ravi Bhojwani and you sold him this week."
-    },
-    "ts": "2026-12-13T14:16:16Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:i:1-0|142:i:0-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:1-0",
-    "ranks": {
-     "3029346": 1,
-     "1036311": 2,
-     "735721": 3,
-     "3344797": 4,
-     "2687116": 5,
-     "5474293": 6,
-     "1921902": 7,
-     "3350483": 8,
-     "1655993": 9,
-     "75778": 10,
-     "2321301": 10,
-     "5682768": 12,
-     "3506595": 13,
-     "2934546": 14,
-     "2465483": 15,
-     "6892917": 16,
-     "4487775": 16,
-     "3072827": 18,
-     "865376": 19,
-     "4922092": 20,
-     "3314780": 21,
-     "7043406": 22,
-     "6476662": 23,
-     "6051923": 24,
-     "6159011": 25,
-     "6279027": 26
-    },
-    "totals": {
-     "3029346": 944,
-     "1036311": 928,
-     "735721": 927,
-     "3344797": 925,
-     "2687116": 921,
-     "5474293": 906,
-     "1921902": 905,
-     "3350483": 894,
-     "1655993": 891,
-     "75778": 885,
-     "2321301": 885,
-     "5682768": 874,
-     "3506595": 862,
-     "2934546": 860,
-     "2465483": 857,
-     "6892917": 848,
-     "4487775": 848,
-     "3072827": 835,
-     "865376": 832,
-     "4922092": 826,
-     "3314780": 808,
-     "7043406": 801,
-     "6476662": 800,
-     "6051923": 795,
-     "6159011": 794,
-     "6279027": 782
-    },
-    "ga": {
-     "534": [
-      0,
-      1
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "86": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "481": [
-      0,
-      1
-     ],
-     "237": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T16:30:00Z",
-     "match": "COV v AVL"
-    }
    }
   ],
   "desk_day": {
@@ -15846,7 +15872,7 @@
     "6279027": 26
    }
   },
-  "desk_last_ok": "2026-12-13T15:36:39Z",
+  "desk_last_ok": "2026-12-13T16:06:58Z",
   "plots": [
    {
     "id": "title",
@@ -18235,7 +18261,7 @@
     }
    },
    "15": {
-    "checked": 574,
+    "checked": 604,
     "failed": 21,
     "why": [
      "you:1036311: true: Deepak has 6 players still to play, not one || Deepak sits just behind you, and Gibbs-White is your only player still to come that nobody else starts.",
@@ -18260,9 +18286,9 @@
      "you:6476662: true: 24th to 22nd isn't a real move (it was 24th to 24th) || If Rudoni and B.Fernandes both haul, you could climb from 24th to 22nd."
     ],
     "kinds": {
-     "only-left": 2,
+     "true": 18,
      "level": 1,
-     "true": 18
+     "only-left": 2
     }
    }
   },
@@ -18432,9 +18458,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 22,
-      "in": 288754,
-      "out": 102961,
+      "n": 23,
+      "in": 304740,
+      "out": 107871,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18442,9 +18468,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 22,
-      "in": 260135,
-      "out": 47330,
+      "n": 23,
+      "in": 274975,
+      "out": 50431,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18454,10 +18480,10 @@
     },
     "runs": {
      "refresh": 17,
-     "desk": 23,
+     "desk": 24,
      "plots": 3
     },
-    "checks": 27
+    "checks": 28
    }
   }
  },
@@ -18947,9 +18973,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "playing",
-     "label": "Playing · 2",
-     "pts": 2
+     "state": "blank",
+     "pts": 2,
+     "label": "Blanked · 2"
     }
    },
    {
@@ -19097,9 +19123,9 @@
       "player": "Manzambi"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 11",
-      "pts": 11,
+      "state": "haul",
+      "pts": 12,
+      "label": "Hauled · 12",
       "player": "Gomez"
      }
     ]
@@ -19120,15 +19146,15 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      },
      {
-      "state": "playing",
-      "label": "Playing · 0",
+      "state": "blank",
       "pts": 0,
+      "label": "Blanked · 0",
       "player": "Konsa"
      }
     ]
@@ -19183,9 +19209,9 @@
       "player": "Lewis-Potter"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      }
     ]
@@ -19239,9 +19265,9 @@
       "player": "Szoboszlai"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Barry"
      }
     ]
@@ -19417,9 +19443,9 @@
       "player": "Tzolakis"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Dewsbury-Hall"
      }
     ]
@@ -19440,9 +19466,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Barry"
      },
      {
@@ -19621,9 +19647,9 @@
       "player": "Hall"
      },
      {
-      "state": "happening",
-      "label": "Hauling · 10",
+      "state": "haul",
       "pts": 10,
+      "label": "Hauled · 10",
       "player": "Groß"
      }
     ]
@@ -19699,9 +19725,9 @@
       "player": "Belloumi"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Evanilson"
      }
     ]
@@ -19717,9 +19743,9 @@
     "text": "Poonam's dream week: if Gibbs-White hauls, Poonam could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gibbs-White"
      }
     ]
@@ -19832,10 +19858,8 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-13T15:53:49Z",
-  "issues": [
-   "desk written from older totals (3 managers changed since)"
-  ],
+  "ts": "2026-12-13T16:06:58Z",
+  "issues": [],
   "page": []
  },
  "pwatch": {
@@ -19960,7 +19984,6 @@
    "428": "a|None|"
   },
   "changed": {
-   "1": "2026-11-29T16:02:58Z",
    "367": "2026-12-01T14:37:28Z",
    "229": "2026-12-06T16:33:41Z",
    "330": "2026-12-02T22:03:21Z",

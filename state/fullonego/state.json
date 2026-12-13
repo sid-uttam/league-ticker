@@ -2921,8 +2921,8 @@
     "entry_name": "Dedsec",
     "rank": 10,
     "last_rank": 9,
-    "total": 831,
-    "event_total": 46
+    "total": 832,
+    "event_total": 47
    },
    {
     "entry": 5772383,
@@ -11854,6 +11854,44 @@
  ],
  "stories": [
   {
+   "key": "d15:capflop:68",
+   "kind": "live",
+   "tag": "Captains",
+   "head": "Sahil Phadnis's armband flops: Tavernier gets 2",
+   "body": "The armband giveth, the armband taketh away.",
+   "stat": "1 captained him",
+   "score": 65,
+   "who": [
+    7244060
+   ],
+   "ts": "2026-12-13T16:05:53Z",
+   "gw": 15,
+   "img": "share/live/gw15-p68-c0d483562a.png"
+  },
+  {
+   "key": "d15:dnp:31",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Konsa didn't play. Autosubs incoming for 10 of you",
+   "body": "Your bench is about to matter.",
+   "stat": "10 started him",
+   "score": 48,
+   "who": [
+    748886,
+    1979363,
+    2784861,
+    3234443,
+    3504829,
+    3991082,
+    6543415,
+    7244060,
+    8893621,
+    9004622
+   ],
+   "ts": "2026-12-13T16:05:53Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:15:2:0",
    "kind": "live",
    "tag": "Live",
@@ -14209,44 +14247,6 @@
    "who": [],
    "ts": "2026-12-01T19:05:30Z",
    "gw": 13
-  },
-  {
-   "key": "w12",
-   "kind": "wrap",
-   "tag": "Wrap",
-   "head": "GW12 wrap: Aditya Dalal and Prerana share the week with 57",
-   "body": "Aditya Dalal and Prerana both banked 57 to top the week. Prerana's Haaland captaincy made 18 points, while Atharva Kshirsagar's bench wasted 28.",
-   "stat": "Top: 1 Sukrut · 2 Aditya Dalal · 3 Prerana",
-   "score": 95,
-   "who": [
-    6543415
-   ],
-   "ts": "2026-11-30T15:12:43Z",
-   "gw": 12,
-   "plain": {
-    "head": "GW12 wrap: Aditya Dalal and Prerana share the week with 57",
-    "body": "Manager of the week: Aditya Dalal and Prerana · 57 pts\nCaptain call: Prerana's Haaland · 18\nTransfer of the week: Pruthviraj's Ajer · 14\nThe one that got away: Pradnyesh sold Hall · 10\nBench Disaster: Atharva Kshirsagar · 28 pts on the bench\nClimber of the week: Arya · up 1 to 7th\nThe Doghouse: Nihar · 35 pts"
-   },
-   "ai": true
-  },
-  {
-   "key": "w12:hit:7244060",
-   "kind": "wrap",
-   "tag": "Transfers",
-   "head": "The -8 backfires on Sahil Phadnis",
-   "body": "His new signings scored 12 but the players he sold scored 7, so the 8-point hit wasn't covered.",
-   "stat": "12 for -8",
-   "score": 40,
-   "who": [
-    7244060
-   ],
-   "ts": "2026-11-30T15:12:43Z",
-   "gw": 12,
-   "plain": {
-    "head": "The -8 backfires on Sahil Phadnis",
-    "body": "New signings scored 12, the players sold 7: 5 up, not enough to cover the -8."
-   },
-   "ai": true
   }
  ],
  "seen": [
@@ -14474,7 +14474,9 @@
   "z15:3504829:gold",
   "l15:ret:15:2:0",
   "d15:regret:557:0:2",
-  "l15:cs-lost:Brighton"
+  "l15:cs-lost:Brighton",
+  "d15:capflop:68",
+  "d15:dnp:31"
  ],
  "done": [
   "deadline:11",
@@ -15208,7 +15210,7 @@
    "127": [
     0,
     2,
-    11,
+    12,
     0,
     0,
     90,
@@ -15695,7 +15697,7 @@
    "3188980": "tinpot"
   }
  },
- "updated": "2026-12-13T15:53:33Z",
+ "updated": "2026-12-13T16:05:53Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -15755,7 +15757,7 @@
    "6519111": "You're level on 784 with Atharva Singh after a 62, climbing from 14th. Palmer's armband returned 10, so consider your captain choice for next week."
   },
   "key": "15:live",
-  "ts": "2026-12-13T15:35:40Z",
+  "ts": "2026-12-13T16:05:53Z",
   "usage": {
    "11": {
     "in": 196244,
@@ -17417,6 +17419,134 @@
   },
   "desks": [
    {
+    "headline": "Sukrut still leads as Aditya Dalal's 3 players remain",
+    "text": "**Sukrut still leads** the top spot, with 3 players still to come for Sukrut and for Aditya Dalal. Barnes and Haaland have already banked their armband points, so the next swing depends on what's left. Next to kick off is COV v AVL, where **N.Jackson** could matter to Sudev and Aary.",
+    "you": {
+     "3991082": "You were among the 2 managers who benched Muharemović, who is now on the pitch and looking costly.",
+     "6543415": "Sukrut is ahead of you, with 3 players still to come for both of you.",
+     "2994764": "You have passed Aryamann today, with Robertson, a pick only you start, still to come.",
+     "224457": "Atharva Kshirsagar is behind you, and Ajayi is still to come, a pick only you start.",
+     "1310155": "Atharva Kshirsagar is ahead of you, with McGinn still to come, a pick only you start.",
+     "5703947": "You have passed Pruthviraj, Atharva Singh and Parth today, with no players left to come.",
+     "8893621": "You passed Parth today, but Arya passed you, and Gomez's assist now belongs only to you.",
+     "5772383": "You have passed Parth today, but Arya has passed you, with Van Hecke and Manzambi still to come.",
+     "7244060": "Your lone Tavernier captaincy flopped, scoring just 2 points.",
+     "3234443": "Sahil Phadnis has passed you today, a move that stings after you sold Calafiori.",
+     "4875847": "2 of your 4 players still to come are picks nobody else here starts.",
+     "4979869": "Hill is on the pitch after you benched him with 2 others, so that call is under scrutiny.",
+     "10320954": "Rogers scored after you and Pruthviraj benched him.",
+     "9004622": "You have passed Aary today, a bright spot in your Tin Pot fight.",
+     "3188980": "Sahil Gore has passed you today, though Shaw is still to come for you alone."
+    },
+    "ts": "2026-12-13T16:05:53Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "3991082": 1,
+     "6543415": 2,
+     "8849458": 3,
+     "2994764": 4,
+     "3504829": 5,
+     "224457": 6,
+     "2784861": 7,
+     "1310155": 8,
+     "5703947": 9,
+     "8893621": 10,
+     "5772383": 11,
+     "6519111": 12,
+     "748886": 13,
+     "1979363": 14,
+     "7244060": 15,
+     "3234443": 16,
+     "5781412": 17,
+     "4875847": 18,
+     "4979869": 19,
+     "5733897": 20,
+     "8824397": 21,
+     "10320954": 22,
+     "9004622": 23,
+     "3188980": 24
+    },
+    "totals": {
+     "3991082": 936,
+     "6543415": 925,
+     "8849458": 899,
+     "2994764": 869,
+     "3504829": 866,
+     "224457": 848,
+     "2784861": 847,
+     "1310155": 844,
+     "5703947": 838,
+     "8893621": 832,
+     "5772383": 829,
+     "6519111": 822,
+     "748886": 816,
+     "1979363": 804,
+     "7244060": 794,
+     "3234443": 790,
+     "5781412": 782,
+     "4875847": 759,
+     "4979869": 746,
+     "5733897": 727,
+     "8824397": 715,
+     "10320954": 704,
+     "9004622": 677,
+     "3188980": 669
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "539": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "557": [
+      0,
+      2
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ]
+    },
+    "next": {
+     "ko": "2026-12-13T16:30:00Z",
+     "match": "COV v AVL"
+    },
+    "buildup_for": 143
+   },
+   {
     "headline": "Ødegaard's 15 points belong only to Anuj and Arya",
     "text": "**Ødegaard has scored 15 points** for only Anuj and Arya, so the rest of the league can only watch. Tzolis's assist, worth 9 points, sits on the bench for Sahil Gore, who could regret that if the Arsenal goals keep coming. **Sukrut still leads**, with Aditya Dalal close behind.",
     "you": {
@@ -17910,121 +18040,9 @@
      "ko": "2026-12-13T16:30:00Z",
      "match": "COV v AVL"
     }
-   },
-   {
-    "headline": "Groß scores 9 as Aary's bench call backfires",
-    "text": "**Groß has scored 9 points** for BHA v EVE, and Aary is the lone manager who benched him. Pruthviraj is the only one with Gomez, whose assist is worth 6 points, while Sukrut still leads with Vuskovic and Barry to come.",
-    "you": {
-     "3991082": "Muharemović is on the pitch after 2 of you benched him, so that bench call is under scrutiny.",
-     "6543415": "Sukrut is ahead of you at the top. Haaland scored 6 points, worth 12 on your armband.",
-     "3504829": "Calafiori is on the pitch after 2 managers benched him, a call that looks shaky now.",
-     "2994764": "Only you start Robertson, who is still to play, so every point he gets is yours.",
-     "224457": "Nobody else here starts Ajayi, one of your players still to come that only you own.",
-     "1310155": "Your Bench Boost is live, with 3 of your 4 players still to come that nobody else here starts.",
-     "5772383": "Passing Pruthviraj and Parth today means your day has been a climb back.",
-     "8893621": "Gomez's assist, worth 6 points, is yours alone, since nobody else here owns him.",
-     "5703947": "Parth is behind you today. Isak scored 2 points, worth 4 on your armband.",
-     "3234443": "Your 21 points (-8 hit) this week came at a cost after the transfer hit.",
-     "7244060": "Your lone captain Tavernier has scored 1 point, so 2 on your armband.",
-     "4875847": "Nobody else here starts Tzolakis, still to play, so any points from him are yours.",
-     "4979869": "Hill is on the pitch after 3 managers benched him, a call now under scrutiny.",
-     "10320954": "Rogers scored after you benched him, so that call is looking shaky now.",
-     "9004622": "Passing Aary today is a small boost, though Calafiori is on the pitch after your bench call.",
-     "3188980": "Groß scored 9 points after you benched him, a costly call."
-    },
-    "ts": "2026-12-13T14:24:32Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:i:1-0|142:i:1-0|143:n:0-0|144:n:0-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:i:1-0",
-    "ranks": {
-     "3991082": 1,
-     "6543415": 2,
-     "8849458": 3,
-     "3504829": 4,
-     "2994764": 5,
-     "224457": 6,
-     "2784861": 7,
-     "1310155": 8,
-     "5772383": 9,
-     "8893621": 10,
-     "5703947": 11,
-     "6519111": 12,
-     "748886": 13,
-     "1979363": 14,
-     "3234443": 15,
-     "7244060": 16,
-     "5781412": 17,
-     "4875847": 18,
-     "4979869": 19,
-     "5733897": 20,
-     "8824397": 21,
-     "10320954": 22,
-     "9004622": 23,
-     "3188980": 24
-    },
-    "totals": {
-     "3991082": 931,
-     "6543415": 923,
-     "8849458": 893,
-     "3504829": 862,
-     "2994764": 849,
-     "224457": 844,
-     "2784861": 840,
-     "1310155": 830,
-     "5772383": 825,
-     "8893621": 821,
-     "5703947": 819,
-     "6519111": 817,
-     "748886": 803,
-     "1979363": 802,
-     "3234443": 788,
-     "7244060": 785,
-     "5781412": 775,
-     "4875847": 757,
-     "4979869": 741,
-     "5733897": 726,
-     "8824397": 710,
-     "10320954": 700,
-     "9004622": 675,
-     "3188980": 668
-    },
-    "ga": {
-     "40": [
-      1,
-      0
-     ],
-     "557": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      1
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-13T16:30:00Z",
-     "match": "COV v AVL"
-    }
    }
   ],
-  "desk_last_ok": "2026-12-13T15:35:40Z",
+  "desk_last_ok": "2026-12-13T16:05:53Z",
   "desk_day": {
    "date": "2026-12-13",
    "ranks": {
@@ -18184,9 +18202,11 @@
     }
    },
    "15": {
-    "checked": 439,
-    "failed": 13,
+    "checked": 464,
+    "failed": 15,
     "why": [
+     "you:3504829: true: Anuj has 2 players still to play, not one || Anuj passed you today, leaving Van Hecke as your last player to come.",
+     "you:748886: true: Parth has 3 players still to play, not one || Parth is ahead of you, with your last player still to come.",
      "you:748886: true: Parth has 3 players still to play, not one || Parth is ahead of you, with only 1 player still to come for your side.",
      "you:3234443: true: Sahil Phadnis took no hits this week (one swap that didn't pay is not a hit) || Sahil Phadnis has passed you today, and your -8 hit still stings.",
      "you:748886: true: Sujal has 2 players still to play, not one || Sujal is right behind you, with Mbeumo the only player still to come they alone own.",
@@ -18203,7 +18223,7 @@
     ],
     "kinds": {
      "true": 11,
-     "only-left": 2
+     "only-left": 4
     }
    }
   },
@@ -18313,9 +18333,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 13,
-      "in": 229631,
-      "out": 18405,
+      "n": 14,
+      "in": 247376,
+      "out": 20333,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18323,9 +18343,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 13,
-      "in": 217674,
-      "out": 11133,
+      "n": 14,
+      "in": 234527,
+      "out": 11915,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18353,9 +18373,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 24,
-      "in": 244896,
-      "out": 91269,
+      "n": 25,
+      "in": 257821,
+      "out": 97554,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18363,9 +18383,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 24,
-      "in": 207052,
-      "out": 32859,
+      "n": 25,
+      "in": 218453,
+      "out": 34769,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18394,11 +18414,11 @@
      }
     },
     "runs": {
-     "refresh": 13,
-     "desk": 25,
+     "refresh": 14,
+     "desk": 26,
      "plots": 2
     },
-    "checks": 26
+    "checks": 27
    }
   }
  },
@@ -18715,6 +18735,11 @@
     "key": "d15:sold:8:0:1",
     "sig": "d996d5bbae",
     "file": "share/live/gw15-p8-d996d5bbae.png"
+   },
+   "p68": {
+    "key": "d15:capflop:68",
+    "sig": "c0d483562a",
+    "file": "share/live/gw15-p68-c0d483562a.png"
    }
   }
  },
@@ -18839,7 +18864,6 @@
   },
   "changed": {
    "423": "2026-12-08T19:14:29Z",
-   "1": "2026-11-29T16:02:12Z",
    "330": "2026-12-02T22:02:40Z",
    "504": "2026-12-02T20:03:42Z",
    "13": "2026-12-02T19:33:31Z",
@@ -20074,10 +20098,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-13T15:53:33Z",
-  "issues": [
-   "desk written from older totals (3 managers changed since)"
-  ],
+  "ts": "2026-12-13T16:05:53Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",
@@ -20246,9 +20268,9 @@
     "label": "Swing player",
     "branch": "blank",
     "status": {
-     "state": "playing",
-     "label": "Playing · 0",
-     "pts": 0
+     "state": "blank",
+     "pts": 0,
+     "label": "Blanked · 0"
     }
    },
    {
@@ -20321,9 +20343,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gibbs-White"
      },
      {
@@ -20378,9 +20400,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Gabriel"
      },
      {
@@ -20439,9 +20461,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 8",
+      "state": "neither",
       "pts": 8,
+      "label": "Returned · 8",
       "player": "Hill"
      },
      {
@@ -20503,9 +20525,9 @@
       "player": "Szoboszlai"
      },
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Verbruggen"
      }
     ]
@@ -20558,9 +20580,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 1",
+      "state": "blank",
       "pts": 1,
+      "label": "Blanked · 1",
       "player": "Roefs"
      },
      {
@@ -20715,9 +20737,9 @@
     "text": "Sahil Phadnis's dream week: if Tavernier hauls, Sahil Phadnis could pass you.",
     "status": [
      {
-      "state": "playing",
-      "label": "Playing · 2",
+      "state": "blank",
       "pts": 2,
+      "label": "Blanked · 2",
       "player": "Tavernier"
      }
     ]
