@@ -3736,10 +3736,10 @@
    "412": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -3769,10 +3769,10 @@
    "426": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -3780,10 +3780,10 @@
    "427": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -3901,10 +3901,10 @@
    "223": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    10,
     0,
     0,
     0
@@ -4026,7 +4026,7 @@
   },
   "ranks": {
    "1092588": 1,
-   "3219276": 1,
+   "3219276": 2,
    "1541394": 3,
    "3323262": 4,
    "7471754": 5,
@@ -4037,12 +4037,12 @@
    "4841175": 10,
    "5489583": 11,
    "1457736": 12,
-   "1378937": 13,
+   "1378937": 12,
    "6341709": 14,
    "5028423": 15,
    "363548": 16,
+   "962024": 17,
    "7273369": 17,
-   "962024": 18,
    "75187": 19,
    "4922092": 20,
    "6619523": 21,
@@ -4072,8 +4072,8 @@
    "6341709": null,
    "5028423": null,
    "363548": null,
-   "7273369": null,
    "962024": null,
+   "7273369": null,
    "75187": null,
    "4922092": null,
    "6619523": null,
@@ -4087,7 +4087,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-13T19:02:27Z",
+ "updated": "2026-12-13T19:12:27Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -11370,8 +11370,8 @@
     "entry_name": "Ay",
     "rank": 1,
     "last_rank": 1,
-    "total": 931,
-    "event_total": 58
+    "total": 932,
+    "event_total": 59
    },
    {
     "entry": 3219276,
@@ -11406,8 +11406,8 @@
     "entry_name": "Tonnatus",
     "rank": 5,
     "last_rank": 2,
-    "total": 916,
-    "event_total": 44
+    "total": 918,
+    "event_total": 46
    },
    {
     "entry": 4125292,
@@ -11469,8 +11469,8 @@
     "entry_name": "Sound of da Tzolis",
     "rank": 12,
     "last_rank": 17,
-    "total": 864,
-    "event_total": 68
+    "total": 865,
+    "event_total": 69
    },
    {
     "entry": 1378937,
@@ -11478,8 +11478,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 13,
     "last_rank": 10,
-    "total": 863,
-    "event_total": 45
+    "total": 865,
+    "event_total": 47
    },
    {
     "entry": 6341709,
@@ -11509,22 +11509,22 @@
     "event_total": 58
    },
    {
-    "entry": 7273369,
-    "player_name": "Will Zahn",
-    "entry_name": "eyezil",
-    "rank": 17,
-    "last_rank": 12,
-    "total": 849,
-    "event_total": 36
-   },
-   {
     "entry": 962024,
     "player_name": "Simon Morrison",
     "entry_name": "Kobbie Wan Kenobi",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 16,
-    "total": 848,
-    "event_total": 50
+    "total": 849,
+    "event_total": 51
+   },
+   {
+    "entry": 7273369,
+    "player_name": "Will Zahn",
+    "entry_name": "eyezil",
+    "rank": 18,
+    "last_rank": 12,
+    "total": 849,
+    "event_total": 36
    },
    {
     "entry": 75187,
@@ -11550,8 +11550,8 @@
     "entry_name": "Lav's Elite",
     "rank": 21,
     "last_rank": 15,
-    "total": 836,
-    "event_total": 35
+    "total": 838,
+    "event_total": 37
    },
    {
     "entry": 3359227,
@@ -11559,8 +11559,8 @@
     "entry_name": "Raus' XV",
     "rank": 22,
     "last_rank": 22,
-    "total": 825,
-    "event_total": 54
+    "total": 826,
+    "event_total": 55
    },
    {
     "entry": 383423,
@@ -11595,8 +11595,8 @@
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 26,
     "last_rank": 24,
-    "total": 790,
-    "event_total": 35
+    "total": 791,
+    "event_total": 36
    },
    {
     "entry": 8316989,
@@ -20728,8 +20728,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      },
      {
@@ -20930,8 +20930,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      }
     ]
@@ -21042,8 +21042,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      },
      {
@@ -21077,8 +21077,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Mbeumo"
      }
     ]
@@ -21130,8 +21130,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      },
      {
@@ -21307,8 +21307,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      }
     ]
@@ -21482,8 +21482,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "B.Fernandes"
      }
     ]
@@ -21661,12 +21661,11 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-13T19:02:27Z",
-  "issues": [],
-  "page": [],
-  "wording": [
-   "wording (1 points): ...Neither Sid nor Bhavik has these ·  1 pts       B.F..."
-  ]
+  "ts": "2026-12-13T19:12:27Z",
+  "issues": [
+   "desk written from older totals (8 managers changed since)"
+  ],
+  "page": []
  },
  "pwatch": {
   "seen": {
