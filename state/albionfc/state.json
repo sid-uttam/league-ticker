@@ -2740,8 +2740,8 @@
     "entry_name": "Charli xGx",
     "rank": 7,
     "last_rank": 7,
-    "total": 878,
-    "event_total": 43
+    "total": 876,
+    "event_total": 41
    },
    {
     "entry": 8560172,
@@ -2803,8 +2803,8 @@
     "entry_name": "Sesko Meal Deal",
     "rank": 14,
     "last_rank": 14,
-    "total": 801,
-    "event_total": 47
+    "total": 799,
+    "event_total": 45
    },
    {
     "entry": 3138956,
@@ -2839,8 +2839,8 @@
     "entry_name": "On the GreLash",
     "rank": 18,
     "last_rank": 21,
-    "total": 766,
-    "event_total": 75
+    "total": 764,
+    "event_total": 73
    },
    {
     "entry": 8678175,
@@ -11069,6 +11069,22 @@
  ],
  "stories": [
   {
+   "key": "d15:og:496:1",
+   "kind": "live",
+   "tag": "Drama",
+   "head": "Own goal: Kinsky puts one in his own net",
+   "body": "Not ideal for the 3 who start him.",
+   "stat": "3 of 22 start him",
+   "score": 60,
+   "who": [
+    467107,
+    1934269,
+    6848931
+   ],
+   "ts": "2026-12-14T20:15:39Z",
+   "gw": 15
+  },
+  {
    "key": "d15:onpitch:277",
    "kind": "live",
    "tag": "Bench",
@@ -13358,21 +13374,6 @@
    ],
    "ts": "2026-12-02T21:31:50Z",
    "gw": 13
-  },
-  {
-   "key": "d13:capflop:154",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Henry and Scott's armband flops: Palmer gets 3",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "2 captained him",
-   "score": 66,
-   "who": [
-    2283156,
-    3138956
-   ],
-   "ts": "2026-12-02T21:31:50Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13583,7 +13584,8 @@
   "l15:ret:427:1:0",
   "d15:regret:427:1:0",
   "d15:capflop:426",
-  "d15:onpitch:277"
+  "d15:onpitch:277",
+  "d15:og:496:1"
  ],
  "done": [
   "deadline:12",
@@ -13614,7 +13616,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -13702,7 +13704,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -13735,7 +13737,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -13779,7 +13781,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -13790,7 +13792,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -13944,7 +13946,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -14120,7 +14122,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -14711,12 +14713,12 @@
    "496": [
     0,
     0,
+    -1,
+    0,
+    0,
+    12,
+    0,
     1,
-    0,
-    0,
-    3,
-    0,
-    0,
     0
    ],
    "497": [
@@ -14736,7 +14738,7 @@
     1,
     0,
     0,
-    3,
+    12,
     0,
     0,
     0
@@ -14831,7 +14833,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-14T20:05:33Z",
+ "updated": "2026-12-14T20:15:39Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -17500,7 +17502,7 @@
     }
    },
    "15": {
-    "checked": 888,
+    "checked": 898,
     "failed": 21,
     "why": [
      "you:3138956: true: Triple Captain named but Ade didn't play it this week || You have passed Ryan and Ade today, and B.Fernandes's Triple Captain is live at CRY v MUN.",
@@ -17525,10 +17527,10 @@
      "you:6848931: true: 21st to 19th isn't a real move (it was 21st to 21st) || If Ajer and Kinsky both haul, you could climb from 21st to 19th."
     ],
     "kinds": {
-     "chip": 2,
-     "level": 1,
      "true": 10,
-     "only-left": 8
+     "only-left": 8,
+     "level": 1,
+     "chip": 2
     }
    }
   },
@@ -17678,9 +17680,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 46,
-      "in": 508651,
-      "out": 188863,
+      "n": 47,
+      "in": 515385,
+      "out": 191864,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17688,9 +17690,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 46,
-      "in": 437981,
-      "out": 72659,
+      "n": 47,
+      "in": 442943,
+      "out": 73792,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17720,11 +17722,17 @@
     },
     "runs": {
      "refresh": 31,
-     "desk": 47,
+     "desk": 48,
      "plots": 2
     },
-    "checks": 56
+    "checks": 57
    }
+  },
+  "desk_try": {
+   "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:1-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+   "ts": "2026-12-14T20:15:39Z",
+   "draft": "Van Hecke's minutes could still shake up the top spot | **HUL v TOT** is 1-0 after 12 minutes, and Fraser's top spot is still in play. **Van Hecke**, started by 5 managers, is on the pitch with 0 points, though Scott benched him. Barnes has scored 3 for Fraser's **6 points on the armband**, so a Van Hecke goal could change the picture at the top.",
+   "why": "fact-check: ['headline']"
   }
  },
  "plot_log": {
@@ -19294,8 +19302,10 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-14T20:05:33Z",
-  "issues": [],
+  "ts": "2026-12-14T20:15:39Z",
+  "issues": [
+   "desk written from older totals (3 managers changed since)"
+  ],
   "page": []
  },
  "phase": "live",
@@ -19701,8 +19711,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · -1",
+      "pts": -1,
       "player": "Kinsky"
      }
     ]

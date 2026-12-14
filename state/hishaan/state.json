@@ -3412,22 +3412,22 @@
     "event_total": 61
    },
    {
-    "entry": 6476662,
-    "player_name": "Bella Castaneda",
-    "entry_name": "Haalahfame",
-    "rank": 22,
-    "last_rank": 24,
-    "total": 831,
-    "event_total": 59
-   },
-   {
     "entry": 6279027,
     "player_name": "Pishu Chainani",
     "entry_name": "AI 11",
-    "rank": 23,
+    "rank": 22,
     "last_rank": 25,
     "total": 830,
     "event_total": 60
+   },
+   {
+    "entry": 6476662,
+    "player_name": "Bella Castaneda",
+    "entry_name": "Haalahfame",
+    "rank": 23,
+    "last_rank": 24,
+    "total": 829,
+    "event_total": 57
    },
    {
     "entry": 6159011,
@@ -11126,6 +11126,20 @@
  },
  "stories": [
   {
+   "key": "d15:og:496:1",
+   "kind": "live",
+   "tag": "Drama",
+   "head": "Own goal: Kinsky puts one in his own net",
+   "body": "Not ideal for Bella, the only one who starts him.",
+   "stat": "1 of 26 start him",
+   "score": 52,
+   "who": [
+    6476662
+   ],
+   "ts": "2026-12-14T20:18:04Z",
+   "gw": 15
+  },
+  {
    "key": "d15:capflop:426",
    "kind": "live",
    "tag": "Captains",
@@ -13535,22 +13549,6 @@
    ],
    "ts": "2026-12-02T22:03:21Z",
    "gw": 13
-  },
-  {
-   "key": "l13:cs-lost:Newcastle",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Newcastle concede. 3 of you lose a clean sheet",
-   "body": "Bad luck for Inesh, Lakshay and Sahil.",
-   "stat": "3 affected",
-   "score": 63,
-   "who": [
-    865376,
-    2465483,
-    5474293
-   ],
-   "ts": "2026-12-02T22:03:21Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13935,7 +13933,8 @@
   "d15:bought:166:3:1",
   "d15:sold:427:1:0",
   "l15:ret:427:1:0",
-  "d15:capflop:426"
+  "d15:capflop:426",
+  "d15:og:496:1"
  ],
  "done": [
   "deadline:10",
@@ -13959,7 +13958,7 @@
     1,
     0,
     0,
-    4,
+    16,
     0,
     0,
     0
@@ -14003,7 +14002,7 @@
     1,
     0,
     0,
-    4,
+    16,
     0,
     0,
     0
@@ -14069,7 +14068,7 @@
     1,
     0,
     0,
-    4,
+    16,
     0,
     0,
     0
@@ -14091,7 +14090,7 @@
     1,
     0,
     0,
-    4,
+    16,
     0,
     0,
     0
@@ -14234,7 +14233,7 @@
     1,
     0,
     0,
-    4,
+    16,
     0,
     0,
     0
@@ -14935,12 +14934,12 @@
    "496": [
     0,
     0,
+    -1,
+    0,
+    0,
+    16,
+    0,
     1,
-    0,
-    0,
-    4,
-    0,
-    0,
     0
    ],
    "497": [
@@ -14960,7 +14959,7 @@
     1,
     0,
     0,
-    4,
+    16,
     0,
     0,
     0
@@ -15025,8 +15024,8 @@
    "3072827": 19,
    "4922092": 20,
    "3314780": 21,
-   "6476662": 22,
-   "6279027": 23,
+   "6279027": 22,
+   "6476662": 23,
    "6159011": 24,
    "6051923": 25,
    "7043406": 26
@@ -15053,14 +15052,14 @@
    "3072827": null,
    "4922092": null,
    "3314780": null,
-   "6476662": "tinpot",
    "6279027": "tinpot",
+   "6476662": "tinpot",
    "6159011": "tinpot",
    "6051923": "tinpot",
    "7043406": "tinpot"
   }
  },
- "updated": "2026-12-14T20:09:13Z",
+ "updated": "2026-12-14T20:18:04Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -15090,7 +15089,7 @@
    "2321301": "You are 7th on 862 after a weak 30-point week, with Wirtz's armband only worth 4. Ravin is 4 behind, so your Free Hit could be the key to climbing back."
   },
   "key": "15:live",
-  "ts": "2026-12-13T21:15:18Z",
+  "ts": "2026-12-14T20:18:04Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -15144,6 +15143,165 @@
    }
   },
   "desks": [
+   {
+    "headline": "Matt holds top spot as HUL v TOT goes on",
+    "text": "**Matt** still leads, with Chandru right behind on the same captain, Haaland, and Chandru has nobody left to play. Only HUL v TOT is live, where **Van Hecke** is still on 0 points despite 15 managers starting him, so one goal could shake up the top.",
+    "you": {
+     "3029346": "Justin is on the pitch, and 2 of you benched him, so that call is live.",
+     "2687116": "Deepak is level with you, with nobody left to play for either of you.",
+     "735721": "Chandru is level with you, and you have nobody left to come.",
+     "1036311": "Deepak is just ahead of you, and your one player playing now could decide the last Gold spot.",
+     "3344797": "Amit is just ahead of you, and you still have one player playing for the last Gold spot.",
+     "5682768": "Your lone captain **B.Fernandes** scored 3, so 6 on your armband in your Free Hit week.",
+     "1921902": "Aashiv is just behind you, and you have nobody left to play.",
+     "3350483": "Ravin is just ahead of you, and your one player playing now still has a say.",
+     "1655993": "Your lone captain Wirtz scored 3, so 6 on your armband.",
+     "3506595": "Marcel is just behind you, and you still have one player to come.",
+     "75778": "Hishaan is just ahead of you, but benching Ødegaard hurt, as he scored 2 goals for 15 points.",
+     "2934546": "Marcel is just ahead of you, and nobody is left to play for you.",
+     "2321301": "Naresh is just ahead of you, and your Free Hit week still has 2 players playing.",
+     "2465483": "Nikhil is just ahead of you, and your one player playing now could decide it.",
+     "6892917": "Benching Rogers was a call 3 of you shared, and you still have 2 players playing.",
+     "4487775": "Mbeumo's 6 points for others were shared only with Sunil, and nobody is left to come for you.",
+     "865376": "Prem is just ahead of you, and nobody is left to play for you.",
+     "3072827": "Gvardiol set one up after you and Ravi Mahtani benched him, with 2 players still playing.",
+     "4922092": "Benching N.Jackson cost you, as he scored 3 goals for 20 points.",
+     "6279027": "Bella is just behind you, and your one player playing now is Van Hecke.",
+     "6476662": "Kinsky put one in his own net during your Free Hit, and he's your only differential still to come.",
+     "6051923": "Rajiv is just behind you, and your one player still to come could hold them off.",
+     "7043406": "Alia is just ahead of you, and Barnes's armband has given you 6 points so far."
+    },
+    "ts": "2026-12-14T20:18:04Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:1-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "3029346": 1,
+     "2687116": 2,
+     "735721": 2,
+     "1036311": 4,
+     "3344797": 5,
+     "5474293": 6,
+     "5682768": 7,
+     "1921902": 8,
+     "3350483": 9,
+     "1655993": 10,
+     "3506595": 11,
+     "75778": 12,
+     "2934546": 13,
+     "2321301": 14,
+     "2465483": 15,
+     "6892917": 16,
+     "4487775": 17,
+     "865376": 18,
+     "3072827": 19,
+     "4922092": 20,
+     "3314780": 21,
+     "6279027": 22,
+     "6476662": 23,
+     "6159011": 24,
+     "6051923": 25,
+     "7043406": 26
+    },
+    "totals": {
+     "3029346": 990,
+     "2687116": 962,
+     "735721": 962,
+     "1036311": 960,
+     "3344797": 957,
+     "5474293": 942,
+     "5682768": 915,
+     "1921902": 910,
+     "3350483": 909,
+     "1655993": 904,
+     "3506595": 899,
+     "75778": 897,
+     "2934546": 895,
+     "2321301": 893,
+     "2465483": 891,
+     "6892917": 884,
+     "4487775": 865,
+     "865376": 862,
+     "3072827": 853,
+     "4922092": 840,
+     "3314780": 834,
+     "6279027": 830,
+     "6476662": 829,
+     "6159011": 820,
+     "6051923": 811,
+     "7043406": 808
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "534": [
+      0,
+      1
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "45": [
+      0,
+      1
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "86": [
+      1,
+      0
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "127": [
+      0,
+      2
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ],
+     "481": [
+      0,
+      1
+     ],
+     "237": [
+      1,
+      0
+     ]
+    }
+   },
    {
     "headline": "Matt's top spot rests on Van Hecke in HUL v TOT",
     "text": "**Matt** leads, and **Van Hecke** is the one player still to come that only Matt owns, so top spot could rest on him in HUL v TOT. Chandru has nobody left to play, so Van Hecke, started by 15 managers, is the last open question at the top.",
@@ -15803,167 +15961,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "Matt holds top spot as Van Hecke awaits",
-    "text": "Matt still leads the top spot, with **Van Hecke** the one player still to come that only **Matt** owns. Chandru is chasing on the same **Haaland** captaincy, which scored 6 and so 12 on each armband. Vanessa's Free Hit captain B.Fernandes is still in play.",
-    "you": {
-     "735721": "You passed Amit today, but Chandru has gone past you.",
-     "1036311": "Chandru and Deepak have passed you today, with Rohan close behind.",
-     "3344797": "Chandru has passed you today, with one player still to come for your week.",
-     "3350483": "Vanessa has passed you today, but Palmer's goal is shared only with Chandru.",
-     "1655993": "Your lone captain Wirtz scored 3, so 6 on your armband.",
-     "3506595": "You have passed Marcel and Nikhil today.",
-     "75778": "Vanessa and Hishaan have passed you today.",
-     "2934546": "You have passed Nikhil today.",
-     "4922092": "Your bench call on N.Jackson looks costly, with 3 goals and an assist since.",
-     "6051923": "You have passed Rajiv today, but Pishu has gone past you.",
-     "7043406": "Bella, Pishu and Vinesh have passed you today, leaving your week under pressure.",
-     "3029346": "Justin is on the pitch, after 2 of you benched him. Van Hecke is the one player still to come that only you own.",
-     "2687116": "You have passed Deepak, Amit and Rohan today, with no players left to come for you.",
-     "5474293": "Lewis-Potter scored, and only you and Ravin own him.",
-     "5682768": "You have passed Ravin, Aashiv and Sunny today, with **B.Fernandes** still playing as your solo captain.",
-     "1921902": "Vanessa has passed you today, with no players left to come for you.",
-     "2321301": "Vanessa, Hishaan and Naresh passed you today, during your Free Hit week.",
-     "6892917": "You have passed Prem today, with 2 players still to come.",
-     "865376": "You have passed Prem and Sunil today, while your Free Hit week is still live.",
-     "4487775": "Poonam and Lakshay have passed you today.",
-     "3072827": "Lakshay has passed you today, with 2 players still to come.",
-     "3314780": "Your differential captain Barnes scored 3, so 6 on your armband.",
-     "6476662": "You have passed Rajiv today, with Kinsky your differential still to come.",
-     "6279027": "You have passed Vinesh, Alia and Rajiv today.",
-     "6159011": "Pishu has passed you today, with no players left to come for you."
-    },
-    "ts": "2026-12-13T20:27:28Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:2-0|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "3029346": 1,
-     "2687116": 2,
-     "735721": 3,
-     "1036311": 4,
-     "3344797": 5,
-     "5474293": 6,
-     "5682768": 7,
-     "1921902": 8,
-     "3350483": 9,
-     "1655993": 10,
-     "3506595": 11,
-     "75778": 12,
-     "2934546": 13,
-     "2321301": 14,
-     "2465483": 14,
-     "6892917": 16,
-     "865376": 17,
-     "4487775": 18,
-     "3072827": 19,
-     "4922092": 20,
-     "3314780": 21,
-     "6476662": 22,
-     "6279027": 22,
-     "6159011": 24,
-     "6051923": 25,
-     "7043406": 26
-    },
-    "totals": {
-     "3029346": 989,
-     "2687116": 963,
-     "735721": 962,
-     "1036311": 960,
-     "3344797": 957,
-     "5474293": 942,
-     "5682768": 914,
-     "1921902": 910,
-     "3350483": 909,
-     "1655993": 904,
-     "3506595": 899,
-     "75778": 897,
-     "2934546": 895,
-     "2321301": 891,
-     "2465483": 891,
-     "6892917": 883,
-     "865376": 861,
-     "4487775": 860,
-     "3072827": 848,
-     "4922092": 839,
-     "3314780": 834,
-     "6476662": 829,
-     "6279027": 829,
-     "6159011": 820,
-     "6051923": 811,
-     "7043406": 807
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "534": [
-      0,
-      1
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "45": [
-      0,
-      1
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "86": [
-      1,
-      0
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "127": [
-      0,
-      2
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "481": [
-      0,
-      1
-     ],
-     "237": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-14T20:00:00Z",
-     "match": "HUL v TOT"
-    }
    }
   ],
   "desk_day": {
@@ -15997,7 +15994,7 @@
     "7043406": 26
    }
   },
-  "desk_last_ok": "2026-12-14T17:03:15Z",
+  "desk_last_ok": "2026-12-14T20:18:04Z",
   "plots": [
    {
     "id": "underdog:1036311",
@@ -18352,7 +18349,7 @@
     }
    },
    "15": {
-    "checked": 981,
+    "checked": 1013,
     "failed": 22,
     "why": [
      "you:1921902: true: 7th to 8th isn't a real move (it was 8th to 8th) || Vanessa passed you today, dropping you from 7th to 8th.",
@@ -18377,9 +18374,9 @@
      "you:3314780: true: 23rd to 22nd isn't a real move (it was 23rd to 23rd) || If Barry and Hall both haul, you could climb from 23rd to 22nd."
     ],
     "kinds": {
-     "level": 1,
      "only-left": 2,
-     "true": 19
+     "true": 19,
+     "level": 1
     }
    }
   },
@@ -18489,9 +18486,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 26,
-      "in": 480143,
-      "out": 45930,
+      "n": 27,
+      "in": 498526,
+      "out": 48314,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18499,9 +18496,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 24,
-      "in": 420182,
-      "out": 17799,
+      "n": 25,
+      "in": 437700,
+      "out": 19047,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18549,9 +18546,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 40,
-      "in": 516188,
-      "out": 187959,
+      "n": 41,
+      "in": 530019,
+      "out": 194335,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18559,9 +18556,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 40,
-      "in": 462505,
-      "out": 82597,
+      "n": 41,
+      "in": 475254,
+      "out": 86056,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18570,18 +18567,12 @@
      }
     },
     "runs": {
-     "refresh": 26,
-     "desk": 41,
+     "refresh": 27,
+     "desk": 42,
      "plots": 4
     },
-    "checks": 49
+    "checks": 50
    }
-  },
-  "desk_try": {
-   "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-   "ts": "2026-12-14T20:09:13Z",
-   "draft": "Matt's top spot rides on Van Hecke in HUL v TOT | **Matt** leads, and Chandru has nobody left to play, so everything hangs on **Van Hecke** in HUL v TOT, 0-0 with 7 minutes played. He is the one player still to come that only Matt owns, although 15 managers started him. If he blanks, Chandru can only watch.",
-   "why": "fact-check: ['headline', 'you:1036311', 'you:3029346', 'you:4487775', 'you:6051923']"
   }
  },
  "plot_log": {
@@ -19984,10 +19975,8 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-14T20:09:13Z",
-  "issues": [
-   "desk written from older totals (6 managers changed since)"
-  ],
+  "ts": "2026-12-14T20:18:04Z",
+  "issues": [],
   "page": []
  },
  "pwatch": {

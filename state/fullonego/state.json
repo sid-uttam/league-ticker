@@ -2840,8 +2840,8 @@
     "entry_name": "Brahmachari Sena",
     "rank": 1,
     "last_rank": 1,
-    "total": 957,
-    "event_total": 62
+    "total": 955,
+    "event_total": 60
    },
    {
     "entry": 6543415,
@@ -2849,8 +2849,8 @@
     "entry_name": "Skylark",
     "rank": 2,
     "last_rank": 2,
-    "total": 946,
-    "event_total": 62
+    "total": 944,
+    "event_total": 60
    },
    {
     "entry": 8849458,
@@ -2858,8 +2858,8 @@
     "entry_name": "Pain in Dias",
     "rank": 3,
     "last_rank": 3,
-    "total": 931,
-    "event_total": 80
+    "total": 929,
+    "event_total": 78
    },
    {
     "entry": 2994764,
@@ -2957,8 +2957,8 @@
     "entry_name": "Ashvatthama",
     "rank": 14,
     "last_rank": 10,
-    "total": 827,
-    "event_total": 43
+    "total": 825,
+    "event_total": 41
    },
    {
     "entry": 4979869,
@@ -11854,6 +11854,23 @@
  ],
  "stories": [
   {
+   "key": "d15:og:496:1",
+   "kind": "live",
+   "tag": "Drama",
+   "head": "Own goal: Kinsky puts one in his own net",
+   "body": "Not ideal for the 4 who start him.",
+   "stat": "4 of 24 start him",
+   "score": 60,
+   "who": [
+    3991082,
+    6519111,
+    6543415,
+    8849458
+   ],
+   "ts": "2026-12-14T20:17:32Z",
+   "gw": 15
+  },
+  {
    "key": "d15:onpitch:279",
    "kind": "live",
    "tag": "Bench",
@@ -14227,20 +14244,6 @@
    ],
    "ts": "2026-12-02T20:13:14Z",
    "gw": 13
-  },
-  {
-   "key": "d13:regret:155:1:0",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Shantanu benched Enzo. Enzo scores",
-   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
-   "stat": "Benched by 1 manager",
-   "score": 30,
-   "who": [
-    8824397
-   ],
-   "ts": "2026-12-02T20:03:42Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -14490,7 +14493,8 @@
   "z15:224457:gold",
   "d15:regret:427:1:0",
   "d15:onpitch:279",
-  "d15:onpitch:277"
+  "d15:onpitch:277",
+  "d15:og:496:1"
  ],
  "done": [
   "deadline:11",
@@ -14589,7 +14593,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -14644,7 +14648,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -14655,7 +14659,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -14721,7 +14725,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -14743,7 +14747,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -14875,7 +14879,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -14930,7 +14934,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15587,12 +15591,12 @@
    "496": [
     0,
     0,
+    -1,
+    0,
+    0,
+    14,
+    0,
     1,
-    0,
-    0,
-    4,
-    0,
-    0,
     0
    ],
    "497": [
@@ -15612,7 +15616,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15623,7 +15627,7 @@
     1,
     0,
     0,
-    4,
+    14,
     0,
     0,
     0
@@ -15711,7 +15715,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-14T20:08:15Z",
+ "updated": "2026-12-14T20:17:32Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -17435,12 +17439,9 @@
   },
   "desks": [
    {
-    "headline": "Sukrut leads top spot as Aditya Dalal closes in",
-    "text": "**Sukrut** still leads top spot, with Aditya Dalal closing and both managers still holding players to come. Barnes scored 3, so 6 on Sukrut's armband, while **Haaland's 6 points made 12** for Aditya Dalal's armband. HUL v TOT is in play, and Kinsky, owned by both top-spot managers, is one to watch.",
+    "headline": "Sukrut holds top spot as Aditya Dalal keeps closing in",
+    "text": "**Sukrut** still leads top spot, with Aditya Dalal closing and both managers having 2 players playing now. Barnes scored 3, which is 6 on Sukrut's armband, while Haaland's 6 points became **12** on Aditya Dalal's. HUL v TOT is in play at 1-0, and Kinsky, owned by both top-spot managers, is on minus 1.",
     "you": {
-     "3991082": "2 managers benched Muharemović, who is on the pitch now, a call you can enjoy.",
-     "6543415": "Haaland scored 6, which is 12 points on your armband, but Sukrut still sits ahead.",
-     "2994764": "Ødegaard's goal is a pick only you and Arya own, a helpful boost in your fight for the last Gold spot.",
      "224457": "Ajayi is a pick only you own, still to play, a chance to chase Anuj for the last Gold spot.",
      "3504829": "Calafiori has since set one up after you benched him, a call that is stinging now.",
      "8893621": "Gomez set one up for a helper only you own, leaving Aryan's Egan to decide it.",
@@ -17454,12 +17455,15 @@
      "4875847": "Wirtz scored 3, so 6 on your armband, a captain only 1 manager here picked.",
      "3188980": "N.Jackson's 20 points became 40 on your armband, a captain only 2 managers chose.",
      "10320954": "Egan is on the pitch now after 2 managers benched him.",
-     "9004622": "Isak scored 2, so 4 on your armband, a captain few here picked."
+     "9004622": "Isak scored 2, so 4 on your armband, a captain few here picked.",
+     "3991082": "Muharemović is on the pitch now, a bench call you can enjoy.",
+     "6543415": "Sukrut sits directly above you, and the top spot is still open to chase.",
+     "2994764": "Prerana sits above you but is inactive, so Kalash behind is the real threat."
     },
-    "ts": "2026-12-14T20:08:15Z",
+    "ts": "2026-12-14T20:17:32Z",
     "gw": 15,
     "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:1-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
     "ranks": {
      "3991082": 1,
      "6543415": 2,
@@ -17487,9 +17491,9 @@
      "9004622": 24
     },
     "totals": {
-     "3991082": 957,
-     "6543415": 946,
-     "8849458": 931,
+     "3991082": 955,
+     "6543415": 944,
+     "8849458": 929,
      "2994764": 876,
      "224457": 871,
      "2784861": 867,
@@ -17500,7 +17504,7 @@
      "5703947": 838,
      "748886": 836,
      "1979363": 830,
-     "6519111": 827,
+     "6519111": 825,
      "4979869": 798,
      "7244060": 794,
      "3234443": 793,
@@ -18146,7 +18150,7 @@
     }
    }
   ],
-  "desk_last_ok": "2026-12-14T20:08:15Z",
+  "desk_last_ok": "2026-12-14T20:17:32Z",
   "desk_day": {
    "date": "2026-12-14",
    "ranks": {
@@ -18307,7 +18311,7 @@
     }
    },
    "15": {
-    "checked": 727,
+    "checked": 735,
     "failed": 18,
     "why": [
      "you:8893621: true: 10th to 8th isn't a real move (it was 9th to 8th) || Passing Aryan and Parth today lifted you from 10th to 8th.",
@@ -18330,8 +18334,8 @@
      "you:3188980: true: 24th to 23rd isn't a real move (it was 24th to 24th) || If Roefs and Thiaw both haul, you could climb from 24th to 23rd. Thiaw is yours alone."
     ],
     "kinds": {
-     "only-left": 5,
-     "true": 13
+     "true": 13,
+     "only-left": 5
     }
    }
   },
@@ -18481,9 +18485,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 42,
-      "in": 435967,
-      "out": 165361,
+      "n": 43,
+      "in": 441799,
+      "out": 167537,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18491,9 +18495,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 42,
-      "in": 370055,
-      "out": 59382,
+      "n": 43,
+      "in": 374029,
+      "out": 59994,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18523,13 +18527,13 @@
     },
     "runs": {
      "refresh": 20,
-     "desk": 43,
+     "desk": 44,
      "plots": 3
     },
-    "checks": 44
+    "checks": 45
    }
   },
-  "_replaced_ts": "2026-12-14T17:02:26Z"
+  "_replaced_ts": "2026-12-14T20:08:15Z"
  },
  "plot_log": {
   "hot:6543415": [
@@ -20220,7 +20224,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-14T20:08:15Z",
+  "ts": "2026-12-14T20:17:32Z",
   "issues": [],
   "page": []
  },
@@ -20444,8 +20448,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · -1",
+      "pts": -1,
       "player": "Kinsky"
      }
     ]
