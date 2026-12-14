@@ -14110,15 +14110,6 @@
     "event_total": 58
    },
    {
-    "entry": 248721,
-    "player_name": "Raj Pratik",
-    "entry_name": "Mebesty",
-    "rank": 22,
-    "last_rank": 20,
-    "total": 925,
-    "event_total": 54
-   },
-   {
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
@@ -14126,6 +14117,15 @@
     "last_rank": 27,
     "total": 925,
     "event_total": 61
+   },
+   {
+    "entry": 248721,
+    "player_name": "Raj Pratik",
+    "entry_name": "Mebesty",
+    "rank": 23,
+    "last_rank": 20,
+    "total": 924,
+    "event_total": 53
    },
    {
     "entry": 2985014,
@@ -14673,8 +14673,8 @@
     "entry_name": "PalmerIsGlamour",
     "rank": 84,
     "last_rank": 74,
-    "total": 857,
-    "event_total": 43
+    "total": 858,
+    "event_total": 44
    },
    {
     "entry": 1443362,
@@ -77724,7 +77724,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -77765,10 +77765,10 @@
    "526": [
     0,
     0,
-    1,
+    2,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -77999,7 +77999,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -78087,7 +78087,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -78175,7 +78175,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -78755,10 +78755,10 @@
    "277": [
     0,
     0,
-    1,
     0,
     0,
-    24,
+    0,
+    32,
     0,
     0,
     0
@@ -78769,7 +78769,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -78780,7 +78780,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -78802,7 +78802,7 @@
     1,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -78813,7 +78813,7 @@
     6,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -79319,7 +79319,7 @@
     -2,
     0,
     0,
-    24,
+    32,
     0,
     1,
     0
@@ -79352,7 +79352,7 @@
     0,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -79374,7 +79374,7 @@
     0,
     0,
     0,
-    24,
+    32,
     0,
     0,
     0
@@ -79425,9 +79425,9 @@
    "3219276": 19,
    "3479732": 20,
    "1541394": 21,
-   "248721": 22,
    "3323262": 22,
-   "2985014": 24,
+   "248721": 23,
+   "2985014": 23,
    "13951": 25,
    "2429776": 25,
    "480904": 27,
@@ -79540,8 +79540,8 @@
    "3219276": "silver",
    "3479732": "silver",
    "1541394": "silver",
-   "248721": "silver",
    "3323262": "silver",
+   "248721": "silver",
    "2985014": "silver",
    "13951": "silver",
    "2429776": "silver",
@@ -79634,7 +79634,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-14T20:26:18Z",
+ "updated": "2026-12-14T20:35:22Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -79663,7 +79663,7 @@
    "1902223": "You are 15th on 881 after a 62, with B.Fernandes on the armband for 32. Your Free Hit is still available, so think about how to use it."
   },
   "key": "15:live",
-  "ts": "2026-12-14T20:06:32Z",
+  "ts": "2026-12-14T20:35:22Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -89846,7 +89846,7 @@
     }
    },
    "15": {
-    "checked": 1560,
+    "checked": 1564,
     "failed": 131,
     "why": [
      "you:2922453: true: Mohit took no hits this week (one swap that didn't pay is not a hit) || You passed Aniket and Shahan today, but Rajat Bhalla and Mohit passed you, and your -4 hit has paid for itself.",
@@ -89871,8 +89871,8 @@
      "you:3404613: true: Nanik is 6 ahead of Nishit, not 3 ahead of || Nanik passed you today, but you are 3 points ahead of Nishit."
     ],
     "kinds": {
-     "true": 124,
      "level": 4,
+     "true": 124,
      "only-left": 3
     }
    }
@@ -90013,9 +90013,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 35,
-      "in": 614714,
-      "out": 41418,
+      "n": 36,
+      "in": 631942,
+      "out": 43760,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -90023,9 +90023,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 33,
-      "in": 547531,
-      "out": 19544,
+      "n": 34,
+      "in": 563841,
+      "out": 20029,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -90114,11 +90114,11 @@
      }
     },
     "runs": {
-     "refresh": 35,
+     "refresh": 36,
      "desk": 47,
      "plots": 3
     },
-    "checks": 60
+    "checks": 61
    }
   }
  },
@@ -90137,8 +90137,10 @@
   }
  },
  "checks": {
-  "ts": "2026-12-14T20:26:18Z",
-  "issues": [],
+  "ts": "2026-12-14T20:35:22Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...ed · 5 didn't    Your Free Hit cost you 1 pts so far  G..."
@@ -90572,7 +90574,7 @@
   "seen": {
    "1": "a|100|",
    "31": "a|100|",
-   "112": "a|100|",
+   "112": "d|75|Illness - 75% chance of playing",
    "115": "a|None|",
    "427": "a|None|",
    "124": "a|None|",
@@ -90700,7 +90702,7 @@
    "101": "a|100|",
    "499": "a|100|",
    "481": "a|100|",
-   "455": "a|100|",
+   "455": "d|75|Unspecified injury - 75% chance of playing",
    "401": "a|100|",
    "495": "a|None|",
    "422": "a|100|",
@@ -90788,7 +90790,9 @@
    "182": "2026-12-13T15:34:18Z",
    "472": "2026-12-13T16:04:25Z",
    "553": "2026-12-13T16:34:09Z",
-   "428": "2026-12-13T19:04:00Z"
+   "428": "2026-12-13T19:04:00Z",
+   "112": "2026-12-14T20:35:22Z",
+   "455": "2026-12-14T20:35:22Z"
   },
   "price": {
    "1": 6.2,
@@ -92391,6 +92395,22 @@
     "el": 8,
     "kind": "surge",
     "net": -25011
+   },
+   {
+    "ts": "2026-12-14T20:35:22Z",
+    "el": 112,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Illness - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-14T20:35:22Z",
+    "el": 455,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Unspecified injury - 75% chance of playing"
    }
   ]
  },
