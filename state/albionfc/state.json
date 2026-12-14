@@ -2740,8 +2740,8 @@
     "entry_name": "Charli xGx",
     "rank": 7,
     "last_rank": 7,
-    "total": 876,
-    "event_total": 41
+    "total": 875,
+    "event_total": 40
    },
    {
     "entry": 8560172,
@@ -2803,8 +2803,8 @@
     "entry_name": "Sesko Meal Deal",
     "rank": 14,
     "last_rank": 14,
-    "total": 799,
-    "event_total": 45
+    "total": 798,
+    "event_total": 44
    },
    {
     "entry": 3138956,
@@ -2839,8 +2839,8 @@
     "entry_name": "On the GreLash",
     "rank": 18,
     "last_rank": 21,
-    "total": 764,
-    "event_total": 73
+    "total": 763,
+    "event_total": 72
    },
    {
     "entry": 8678175,
@@ -2848,8 +2848,8 @@
     "entry_name": "21incoming XI",
     "rank": 19,
     "last_rank": 19,
-    "total": 758,
-    "event_total": 63
+    "total": 763,
+    "event_total": 68
    },
    {
     "entry": 3853476,
@@ -11069,6 +11069,48 @@
  ],
  "stories": [
   {
+   "key": "l15:ret:295:1:0",
+   "kind": "live",
+   "tag": "Live",
+   "head": "McBurnie scores. Only Ade owns him",
+   "body": "No one else in the league is cashing in on this.",
+   "stat": "1 of 22 own him",
+   "score": 83,
+   "who": [
+    8678175
+   ],
+   "ts": "2026-12-14T20:25:37Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:regret:282:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Ben benched Giles. Giles sets one up",
+   "body": "That's one for the receipts.",
+   "stat": "Benched by 1 manager",
+   "score": 68,
+   "who": [
+    3904109
+   ],
+   "ts": "2026-12-14T20:25:37Z",
+   "gw": 15
+  },
+  {
+   "key": "d15:bought:295:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Ade's new signing McBurnie scores",
+   "body": "Money well spent, so far.",
+   "stat": "Bought by 1 manager",
+   "score": 66,
+   "who": [
+    8678175
+   ],
+   "ts": "2026-12-14T20:25:37Z",
+   "gw": 15
+  },
+  {
    "key": "d15:og:496:1",
    "kind": "live",
    "tag": "Drama",
@@ -13330,50 +13372,6 @@
    ],
    "ts": "2026-12-02T22:01:21Z",
    "gw": 13
-  },
-  {
-   "key": "d13:bought:453:2:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Alex Whichelo's new signing Barnes scores",
-   "body": "Straight into the team, straight into the points.",
-   "stat": "Bought by 1 manager",
-   "score": 58,
-   "who": [
-    1218410
-   ],
-   "ts": "2026-12-02T22:01:21Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:regret:32:0:1",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Sam benched Cash. Cash sets one up",
-   "body": "Right player, wrong side of the line.",
-   "stat": "Benched by 1 manager",
-   "score": 30,
-   "who": [
-    8560172
-   ],
-   "ts": "2026-12-02T21:41:40Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:capflop:379",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Isak blanks. 3 armbands wasted",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "3 captained him",
-   "score": 75,
-   "who": [
-    1322362,
-    1697954,
-    4015596
-   ],
-   "ts": "2026-12-02T21:31:50Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -13585,7 +13583,10 @@
   "d15:regret:427:1:0",
   "d15:capflop:426",
   "d15:onpitch:277",
-  "d15:og:496:1"
+  "d15:og:496:1",
+  "l15:ret:295:1:0",
+  "d15:regret:282:0:1",
+  "d15:bought:295:1:0"
  ],
  "done": [
   "deadline:12",
@@ -13616,7 +13617,7 @@
     1,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
@@ -13704,7 +13705,7 @@
     1,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
@@ -13733,11 +13734,11 @@
    ],
    "282": [
     0,
-    0,
     1,
+    7,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
@@ -13781,18 +13782,18 @@
     1,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
    ],
    "295": [
-    0,
-    0,
     1,
     0,
+    6,
     0,
-    12,
+    0,
+    22,
     0,
     0,
     0
@@ -13946,7 +13947,7 @@
     1,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
@@ -14122,7 +14123,7 @@
     1,
     0,
     0,
-    12,
+    22,
     0,
     0,
     0
@@ -14713,10 +14714,10 @@
    "496": [
     0,
     0,
-    -1,
+    -2,
     0,
     0,
-    12,
+    22,
     0,
     1,
     0
@@ -14735,10 +14736,10 @@
    "502": [
     0,
     0,
-    1,
     0,
     0,
-    12,
+    0,
+    22,
     0,
     0,
     0
@@ -14803,7 +14804,7 @@
    "308209": 16,
    "7066228": 17,
    "6848931": 18,
-   "8678175": 19,
+   "8678175": 18,
    "3853476": 20,
    "4015596": 21,
    "3904109": 22
@@ -14833,7 +14834,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-14T20:15:39Z",
+ "updated": "2026-12-14T20:25:37Z",
  "ai": {
   "briefings": {
    "4933906": "You are second on 892, 11 behind Fraser, after a 41 with Haaland captained for 12. Fraser's lead is the target, so watch your transfers and whether to keep backing Haaland.",
@@ -14858,7 +14859,7 @@
    "8678175": "Ade, you're 19th on 695 after 37 points. Your Wirtz armband returned only 4, and Stewart is level with you on points."
   },
   "key": "15:live",
-  "ts": "2026-12-14T20:05:33Z",
+  "ts": "2026-12-14T20:25:37Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -14906,6 +14907,169 @@
    "15:t:e0bc6b51ed50": 1
   },
   "desks": [
+   {
+    "headline": "McBurnie scores, and only Ade owns him",
+    "text": "McBurnie has scored, and **only Ade owns him**, so his **6 points** are all Ade's while nobody else cashes in. Ben benched Giles, who has now assisted, and the Tin Pot scrap with Ryan could tighten as HUL v TOT's players still to come play on.",
+    "you": {
+     "1697954": "You benched Egan, who is now on the pitch for HUL v TOT.",
+     "1322362": "Isak scored 2, so 4 points on your armband, a captain few others picked.",
+     "422906": "Tom Preston sits just behind you, with no player left to come for either of you.",
+     "4933906": "Andrew is just ahead of you, with no player left to come for you.",
+     "592236": "Groß scored after you and Cameron benched him, a call that has cost you.",
+     "2283156": "You benched Egan, who is on the pitch now, with 2 others.",
+     "1218410": "Everyone you started has now played, with Henry going past you.",
+     "3138956": "B.Fernandes scored 3, so 9 points on your Triple Captain, a costly flop.",
+     "3686348": "Rogers is your solo captain, scoring 10 points for **20 on your armband** while nobody else picked him.",
+     "467107": "Kinsky's own goal is a blow to your side, since he's one of your starters.",
+     "1920699": "Egan is on the pitch after you benched him with 2 others.",
+     "308209": "Scott is just above you, and one of your players is still on the pitch.",
+     "8678175": "Only you in the league own McBurnie, so his goal is all yours.",
+     "6848931": "Kinsky's own goal is a blow for you, since he's one of your starters.",
+     "3853476": "Barnes scored 3, so 6 points on your armband. Stewart is breathing down your neck."
+    },
+    "ts": "2026-12-14T20:25:37Z",
+    "gw": 15,
+    "moment": "matches_on",
+    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:2-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+    "ranks": {
+     "1697954": 1,
+     "1322362": 2,
+     "422906": 3,
+     "4933906": 4,
+     "592236": 5,
+     "3686348": 6,
+     "467107": 7,
+     "8560172": 8,
+     "1920699": 9,
+     "3692278": 10,
+     "4323427": 11,
+     "2283156": 11,
+     "1218410": 13,
+     "1934269": 14,
+     "3138956": 15,
+     "308209": 16,
+     "7066228": 17,
+     "6848931": 18,
+     "8678175": 18,
+     "3853476": 20,
+     "4015596": 21,
+     "3904109": 22
+    },
+    "totals": {
+     "1697954": 953,
+     "1322362": 947,
+     "422906": 941,
+     "4933906": 940,
+     "592236": 900,
+     "3686348": 887,
+     "467107": 875,
+     "8560172": 862,
+     "1920699": 851,
+     "3692278": 840,
+     "4323427": 838,
+     "2283156": 838,
+     "1218410": 826,
+     "1934269": 798,
+     "3138956": 786,
+     "308209": 783,
+     "7066228": 770,
+     "6848931": 763,
+     "8678175": 763,
+     "3853476": 755,
+     "4015596": 752,
+     "3904109": 750
+    },
+    "ga": {
+     "8": [
+      0,
+      1
+     ],
+     "15": [
+      2,
+      0
+     ],
+     "534": [
+      0,
+      1
+     ],
+     "26": [
+      1,
+      0
+     ],
+     "282": [
+      0,
+      1
+     ],
+     "295": [
+      1,
+      0
+     ],
+     "40": [
+      1,
+      0
+     ],
+     "553": [
+      1,
+      0
+     ],
+     "45": [
+      0,
+      1
+     ],
+     "52": [
+      2,
+      0
+     ],
+     "53": [
+      1,
+      1
+     ],
+     "60": [
+      1,
+      0
+     ],
+     "70": [
+      0,
+      1
+     ],
+     "95": [
+      0,
+      1
+     ],
+     "124": [
+      1,
+      0
+     ],
+     "391": [
+      0,
+      1
+     ],
+     "154": [
+      1,
+      0
+     ],
+     "411": [
+      1,
+      0
+     ],
+     "166": [
+      3,
+      1
+     ],
+     "167": [
+      1,
+      1
+     ],
+     "427": [
+      1,
+      0
+     ],
+     "237": [
+      1,
+      0
+     ]
+    }
+   },
    {
     "headline": "Fraser holds top spot as HUL v TOT gets underway",
     "text": "Fraser holds top spot, with Barnes scoring 3, so **6 points on the armband**, while Jack's Isak gives 4 points on the armband. The live piece is **Van Hecke**, benched by Scott and on the pitch as HUL v TOT starts, which could still shift the top spot.",
@@ -15544,168 +15708,6 @@
      "ko": "2026-12-14T20:00:00Z",
      "match": "HUL v TOT"
     }
-   },
-   {
-    "headline": "Scott benched Mbeumo, who scores; Triple Captain still live",
-    "text": "**Mbeumo** scored at CRY v MUN, but only Arsh and Scott own him, and Scott had him on the bench. **Scott's Triple Captain** on B.Fernandes is still live, with CRY v MUN at 85 minutes and the captain on 2 points.",
-    "you": {
-     "1697954": "**Van Hecke**, owned by you alone, is still to come, a chance to add to Barnes's 6 points on your armband.",
-     "1322362": "You have passed Andrew and Tom Preston today, helped by **Manzambi's** 11 points that only you started.",
-     "422906": "You have passed Tom Preston today, but Jack has gone past you.",
-     "467107": "Hector has passed you today. Selling N.Jackson stings, as he has 20 points this gameweek.",
-     "1920699": "Calafiori scored 5 points after you benched him, one of 3 managers who did so.",
-     "3692278": "You have passed Joe today. Egan, started only by you, is still to come under your Bench Boost.",
-     "2283156": "You have passed Alex Whichelo today. Ndiaye scored after you benched him.",
-     "8678175": "Scott and Cameron have passed you today. Cunha and McBurnie, owned only by you, are still to come.",
-     "6848931": "You have passed Ade, Tom Jeffries and Stewart today, with Alysson's 13 points yours alone.",
-     "1218410": "Henry has passed you today. Everyone you started has now played.",
-     "3138956": "You have passed Ryan and Ade today. B.Fernandes scored 2 points, so 6 on your Triple Captain.",
-     "308209": "You have passed Ryan today. Bogle, benched by 2 of you, is on the pitch.",
-     "4933906": "Jack and Andrew have both passed you today, and none of your players are left to play.",
-     "592236": "You have passed Barnaby and James today, with one of your players still playing.",
-     "3686348": "Hector has passed you today, though Rogers scored 10 points, which is **20 on your armband**.",
-     "3853476": "You passed Ben today, though Cameron has since passed you.",
-     "3904109": "Cameron and Tom Jeffries have both passed you today.",
-     "4015596": "Cameron has passed you today, with Tzolakis and Maddison still to come for you."
-    },
-    "ts": "2026-12-13T20:44:46Z",
-    "gw": 15,
-    "moment": "matches_on",
-    "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:i:2-1|145:f:0-2|146:n:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-    "ranks": {
-     "1697954": 1,
-     "1322362": 2,
-     "422906": 3,
-     "4933906": 4,
-     "592236": 5,
-     "3686348": 6,
-     "467107": 7,
-     "8560172": 8,
-     "1920699": 9,
-     "3692278": 10,
-     "4323427": 11,
-     "2283156": 11,
-     "1218410": 13,
-     "1934269": 14,
-     "308209": 15,
-     "3138956": 15,
-     "7066228": 17,
-     "6848931": 18,
-     "8678175": 19,
-     "3853476": 20,
-     "3904109": 21,
-     "4015596": 22
-    },
-    "totals": {
-     "1697954": 953,
-     "1322362": 947,
-     "422906": 941,
-     "4933906": 940,
-     "592236": 900,
-     "3686348": 887,
-     "467107": 877,
-     "8560172": 861,
-     "1920699": 851,
-     "3692278": 839,
-     "4323427": 838,
-     "2283156": 838,
-     "1218410": 826,
-     "1934269": 800,
-     "308209": 783,
-     "3138956": 783,
-     "7066228": 770,
-     "6848931": 763,
-     "8678175": 757,
-     "3853476": 755,
-     "3904109": 750,
-     "4015596": 749
-    },
-    "ga": {
-     "8": [
-      0,
-      1
-     ],
-     "15": [
-      2,
-      0
-     ],
-     "534": [
-      0,
-      1
-     ],
-     "26": [
-      1,
-      0
-     ],
-     "40": [
-      1,
-      0
-     ],
-     "553": [
-      1,
-      0
-     ],
-     "45": [
-      0,
-      1
-     ],
-     "52": [
-      2,
-      0
-     ],
-     "53": [
-      1,
-      1
-     ],
-     "60": [
-      1,
-      0
-     ],
-     "70": [
-      0,
-      1
-     ],
-     "95": [
-      0,
-      1
-     ],
-     "124": [
-      1,
-      0
-     ],
-     "391": [
-      0,
-      1
-     ],
-     "154": [
-      1,
-      0
-     ],
-     "411": [
-      1,
-      0
-     ],
-     "166": [
-      3,
-      1
-     ],
-     "167": [
-      1,
-      1
-     ],
-     "427": [
-      1,
-      0
-     ],
-     "237": [
-      1,
-      0
-     ]
-    },
-    "next": {
-     "ko": "2026-12-14T20:00:00Z",
-     "match": "HUL v TOT"
-    }
    }
   ],
   "desk_day": {
@@ -15735,7 +15737,7 @@
     "4015596": 21
    }
   },
-  "desk_last_ok": "2026-12-14T20:05:33Z",
+  "desk_last_ok": "2026-12-14T20:25:37Z",
   "plots_v_tries": {
    "8": 1,
    "9": 1,
@@ -17502,7 +17504,7 @@
     }
    },
    "15": {
-    "checked": 898,
+    "checked": 912,
     "failed": 21,
     "why": [
      "you:3138956: true: Triple Captain named but Ade didn't play it this week || You have passed Ryan and Ade today, and B.Fernandes's Triple Captain is live at CRY v MUN.",
@@ -17527,9 +17529,9 @@
      "you:6848931: true: 21st to 19th isn't a real move (it was 21st to 21st) || If Ajer and Kinsky both haul, you could climb from 21st to 19th."
     ],
     "kinds": {
-     "true": 10,
-     "only-left": 8,
      "level": 1,
+     "only-left": 8,
+     "true": 10,
      "chip": 2
     }
    }
@@ -17640,9 +17642,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 31,
-      "in": 529163,
-      "out": 46592,
+      "n": 32,
+      "in": 546280,
+      "out": 47279,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17670,9 +17672,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 27,
-      "in": 435370,
-      "out": 19490,
+      "n": 28,
+      "in": 451556,
+      "out": 20170,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17680,9 +17682,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 47,
-      "in": 515385,
-      "out": 191864,
+      "n": 48,
+      "in": 522611,
+      "out": 194687,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17690,9 +17692,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 47,
-      "in": 442943,
-      "out": 73792,
+      "n": 48,
+      "in": 448408,
+      "out": 74796,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17721,18 +17723,12 @@
      }
     },
     "runs": {
-     "refresh": 31,
-     "desk": 48,
+     "refresh": 32,
+     "desk": 49,
      "plots": 2
     },
-    "checks": 57
+    "checks": 58
    }
-  },
-  "desk_try": {
-   "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:1-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
-   "ts": "2026-12-14T20:15:39Z",
-   "draft": "Van Hecke's minutes could still shake up the top spot | **HUL v TOT** is 1-0 after 12 minutes, and Fraser's top spot is still in play. **Van Hecke**, started by 5 managers, is on the pitch with 0 points, though Scott benched him. Barnes has scored 3 for Fraser's **6 points on the armband**, so a Van Hecke goal could change the picture at the top.",
-   "why": "fact-check: ['headline']"
   }
  },
  "plot_log": {
@@ -19302,10 +19298,8 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-14T20:15:39Z",
-  "issues": [
-   "desk written from older totals (3 managers changed since)"
-  ],
+  "ts": "2026-12-14T20:25:37Z",
+  "issues": [],
   "page": []
  },
  "phase": "live",
@@ -19711,8 +19705,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · -1",
-      "pts": -1,
+      "label": "Playing · -2",
+      "pts": -2,
       "player": "Kinsky"
      }
     ]
