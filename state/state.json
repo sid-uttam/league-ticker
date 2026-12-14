@@ -1,6 +1,22 @@
 {
  "stories": [
   {
+   "key": "d15:onpitch:286",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Belloumi is on the pitch. 3 of you benched him",
+   "body": "Tonna, Hishaan and Simon will be watching through their fingers.",
+   "stat": "3 started him",
+   "score": 56,
+   "who": [
+    962024,
+    3506595,
+    7471754
+   ],
+   "ts": "2026-12-14T21:34:44Z",
+   "gw": 15
+  },
+  {
    "key": "l15:ret:295:1:0",
    "kind": "live",
    "tag": "Live",
@@ -2336,22 +2352,6 @@
    ],
    "ts": "2026-12-05T15:13:45Z",
    "gw": 14
-  },
-  {
-   "key": "d14:bought:346:1:0",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Calvert-Lewin, bought by 3 of you this week, scores",
-   "body": "Straight into the team, straight into the points.",
-   "stat": "Bought by 3 managers",
-   "score": 58,
-   "who": [
-    1541394,
-    4125292,
-    7273369
-   ],
-   "ts": "2026-12-05T15:13:45Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2823,7 +2823,8 @@
   "l15:ret:295:1:0",
   "l15:ret:282:0:1",
   "d15:regret:282:0:1",
-  "d15:bought:295:1:0"
+  "d15:bought:295:1:0",
+  "d15:onpitch:286"
  ],
  "done": [
   "deadline:10",
@@ -2849,7 +2850,7 @@
     2,
     0,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -2970,7 +2971,7 @@
     7,
     1,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -2981,7 +2982,7 @@
     6,
     1,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -3003,7 +3004,7 @@
     11,
     1,
     0,
-    62,
+    67,
     0,
     0,
     0
@@ -3022,10 +3023,10 @@
    "286": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -3209,10 +3210,10 @@
    "572": [
     0,
     0,
-    8,
+    9,
     1,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -3286,10 +3287,10 @@
    "586": [
     0,
     0,
-    6,
+    8,
     1,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -3960,7 +3961,7 @@
     -1,
     0,
     0,
-    62,
+    72,
     0,
     1,
     0
@@ -3982,7 +3983,7 @@
     0,
     0,
     0,
-    17,
+    27,
     0,
     0,
     0
@@ -3993,7 +3994,7 @@
     1,
     0,
     0,
-    62,
+    72,
     0,
     0,
     0
@@ -4042,7 +4043,7 @@
    "6341709": 14,
    "5028423": 15,
    "363548": 16,
-   "962024": 16,
+   "962024": 17,
    "6619523": 18,
    "7273369": 19,
    "4922092": 20,
@@ -4088,7 +4089,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-14T21:24:45Z",
+ "updated": "2026-12-14T21:34:44Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -7630,7 +7631,7 @@
    "GW14 between: Naishadh's 72 rips up the script at the top. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that keeps the chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th. Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
    "GW14 between: Naishadh's 72 rips up the Ayodele script. Ayodele still sits on top on 873, but only just: Tonna is 1 point back after a 51-point week that kept the Ayodele chase alive. Naishadh was the week's best score with 72, climbing 5 places to 17th, while Tomisin's 69 Bench Boost lifted them 8 places to 13th. Nanik's 58 and Calvert-Lewin's 26-point armband put them 3rd, 4 adrift. Choke City's Sid dropped 3 places to 5th after a 36-point week, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-14T20:24:43Z",
+  "ts": "2026-12-14T21:34:44Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -11184,7 +11185,7 @@
     }
    },
    "15": {
-    "checked": 1278,
+    "checked": 1281,
     "failed": 32,
     "why": [
      "you:3219276: true: Cherag has 0 players still to play, not one || Your last player to come could still change the top spot, with Ayodele ahead of you.",
@@ -11209,9 +11210,9 @@
      "you:4841175: true: 11th to 10th isn't a real move (it was 11th to 11th) || If Cunha and Jacquet both haul, you could climb from 11th to 10th."
     ],
     "kinds": {
+     "true": 27,
      "chip": 1,
-     "only-left": 4,
-     "true": 27
+     "only-left": 4
     }
    }
   },
@@ -11321,9 +11322,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 32,
-      "in": 629478,
-      "out": 51318,
+      "n": 33,
+      "in": 648856,
+      "out": 52002,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11331,9 +11332,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 29,
-      "in": 543205,
-      "out": 21931,
+      "n": 30,
+      "in": 561707,
+      "out": 23270,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11402,11 +11403,11 @@
      }
     },
     "runs": {
-     "refresh": 32,
+     "refresh": 33,
      "desk": 51,
      "plots": 2
     },
-    "checks": 57
+    "checks": 58
    }
   }
  },
@@ -11537,8 +11538,8 @@
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 14,
     "last_rank": 13,
-    "total": 864,
-    "event_total": 62
+    "total": 865,
+    "event_total": 63
    },
    {
     "entry": 5028423,
@@ -11555,8 +11556,8 @@
     "entry_name": "Crème De La Prèm",
     "rank": 16,
     "last_rank": 17,
-    "total": 854,
-    "event_total": 58
+    "total": 855,
+    "event_total": 59
    },
    {
     "entry": 962024,
@@ -11663,8 +11664,8 @@
     "entry_name": "GoonerVision",
     "rank": 28,
     "last_rank": 27,
-    "total": 731,
-    "event_total": 47
+    "total": 732,
+    "event_total": 48
    },
    {
     "entry": 5706920,
@@ -21164,8 +21165,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Belloumi"
      }
     ]
@@ -21721,8 +21722,10 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-14T21:24:45Z",
-  "issues": [],
+  "ts": "2026-12-14T21:34:44Z",
+  "issues": [
+   "desk written from older totals (3 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
@@ -21850,7 +21853,7 @@
    "223": "a|100|",
    "272": "a|None|",
    "306": "a|None|",
-   "295": "a|100|",
+   "295": "d|75|Unspecified injury - 75% chance of playing",
    "95": "a|None|"
   },
   "changed": {
@@ -21869,7 +21872,8 @@
    "356": "2026-12-11T11:35:16Z",
    "87": "2026-12-12T14:34:35Z",
    "428": "2026-12-13T19:02:27Z",
-   "112": "2026-12-14T20:34:44Z"
+   "112": "2026-12-14T20:34:44Z",
+   "295": "2026-12-14T21:34:44Z"
   },
   "price": {
    "1": 6.2,
@@ -23089,6 +23093,14 @@
     "status": "d",
     "chance": 75,
     "news": "Illness - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-14T21:34:44Z",
+    "el": 295,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Unspecified injury - 75% chance of playing"
    }
   ]
  },
