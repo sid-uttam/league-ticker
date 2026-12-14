@@ -79741,13 +79741,13 @@
    "6598615": null
   }
  },
- "updated": "2026-12-14T22:16:06Z",
+ "updated": "2026-12-14T22:26:04Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish."
   },
   "key": "15:live",
-  "ts": "2026-12-14T21:56:04Z",
+  "ts": "2026-12-14T22:26:04Z",
   "usage": {
    "10": {
     "in": 1227421,
@@ -89992,7 +89992,7 @@
     }
    },
    "15": {
-    "checked": 1686,
+    "checked": 1689,
     "failed": 134,
     "why": [
      "s:1: true: Neol's time on top was no weeks, not 8 weeks || Clawin now leads Neol by 3 at the top after ending Rajat Arora's 8 weeks on top.",
@@ -90018,8 +90018,8 @@
     ],
     "kinds": {
      "only-left": 3,
-     "level": 4,
-     "true": 127
+     "true": 127,
+     "level": 4
     }
    }
   },
@@ -90159,9 +90159,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 38,
-      "in": 666332,
-      "out": 45196,
+      "n": 39,
+      "in": 683425,
+      "out": 45784,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -90169,9 +90169,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 36,
-      "in": 596373,
-      "out": 20962,
+      "n": 37,
+      "in": 612530,
+      "out": 21655,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -90260,11 +90260,11 @@
      }
     },
     "runs": {
-     "refresh": 38,
+     "refresh": 39,
      "desk": 51,
      "plots": 4
     },
-    "checks": 65
+    "checks": 66
    }
   }
  },
@@ -90283,7 +90283,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-14T22:16:06Z",
+  "ts": "2026-12-14T22:26:04Z",
   "issues": [],
   "page": [],
   "wording": [
@@ -91165,7 +91165,7 @@
    "115": "15:up",
    "427": "15:down",
    "124": "15:up",
-   "68": "14:down",
+   "68": "15:up",
    "249": "14:up",
    "79": "15:up",
    "109": "15:up",
@@ -92595,6 +92595,12 @@
     "el": 368,
     "kind": "surge",
     "net": -25091
+   },
+   {
+    "ts": "2026-12-14T22:26:04Z",
+    "el": 68,
+    "kind": "surge",
+    "net": 25114
    }
   ]
  },
