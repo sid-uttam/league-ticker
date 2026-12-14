@@ -2867,8 +2867,8 @@
     "entry_name": "kitchingsimms",
     "rank": 4,
     "last_rank": 6,
-    "total": 877,
-    "event_total": 76
+    "total": 879,
+    "event_total": 78
    },
    {
     "entry": 2994764,
@@ -2975,8 +2975,8 @@
     "entry_name": "Raimon Eleven",
     "rank": 16,
     "last_rank": 18,
-    "total": 798,
-    "event_total": 73
+    "total": 797,
+    "event_total": 72
    },
    {
     "entry": 7244060,
@@ -14577,7 +14577,7 @@
     2,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -14632,7 +14632,7 @@
     7,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -14640,10 +14640,10 @@
    "279": [
     0,
     0,
-    7,
+    9,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -14698,7 +14698,7 @@
     1,
     0,
     0,
-    15,
+    22,
     0,
     0,
     0
@@ -14709,7 +14709,7 @@
     3,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -14863,7 +14863,7 @@
     10,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -14915,10 +14915,10 @@
    "586": [
     0,
     0,
-    9,
+    8,
     1,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -15578,7 +15578,7 @@
     0,
     0,
     0,
-    83,
+    90,
     0,
     1,
     0
@@ -15600,7 +15600,7 @@
     1,
     0,
     0,
-    83,
+    90,
     0,
     0,
     0
@@ -15699,7 +15699,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-14T21:45:26Z",
+ "updated": "2026-12-14T21:57:27Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds on as Calvert-Lewin's armbands steal GW14",
@@ -18302,7 +18302,7 @@
     }
    },
    "15": {
-    "checked": 775,
+    "checked": 787,
     "failed": 18,
     "why": [
      "you:8893621: true: 10th to 8th isn't a real move (it was 9th to 8th) || Passing Aryan and Parth today lifted you from 10th to 8th.",
@@ -18325,8 +18325,8 @@
      "you:3188980: true: 24th to 23rd isn't a real move (it was 24th to 24th) || If Roefs and Thiaw both haul, you could climb from 24th to 23rd. Thiaw is yours alone."
     ],
     "kinds": {
-     "only-left": 5,
-     "true": 13
+     "true": 13,
+     "only-left": 5
     }
    }
   },
@@ -18476,9 +18476,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 46,
-      "in": 465208,
-      "out": 176915,
+      "n": 47,
+      "in": 473065,
+      "out": 180319,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18486,9 +18486,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 46,
-      "in": 392434,
-      "out": 63541,
+      "n": 47,
+      "in": 398642,
+      "out": 64721,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18518,11 +18518,17 @@
     },
     "runs": {
      "refresh": 21,
-     "desk": 47,
+     "desk": 48,
      "plots": 3
     },
-    "checks": 48
+    "checks": 49
    }
+  },
+  "desk_try": {
+   "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:2-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+   "ts": "2026-12-14T21:57:27Z",
+   "draft": "Sukrut leads top spot with Aditya Dalal still in touch | **Sukrut** leads top spot after HUL v TOT ended 2-0, with Barnes's 3 points worth 6 on the armband. Haaland scored 6, so 12 on each of his 7 armbands, including **Aditya Dalal's**, and with no players left to come for either, the top-spot fight rests on the players still playing now.",
+   "why": "fact-check: ['headline']"
   }
  },
  "plot_log": {
@@ -19145,7 +19151,7 @@
    "597": "11:up",
    "367": "11:down",
    "388": "11:down",
-   "368": "14:up",
+   "368": "15:down",
    "579": "11:up",
    "464": "14:down",
    "237": "11:down",
@@ -20230,11 +20236,17 @@
     "status": "d",
     "chance": 75,
     "news": "Unspecified injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-14T21:57:27Z",
+    "el": 368,
+    "kind": "surge",
+    "net": -25091
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-14T21:45:26Z",
+  "ts": "2026-12-14T21:57:27Z",
   "issues": [
    "desk written from older totals (6 managers changed since)"
   ],
@@ -20699,8 +20711,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 9",
-      "pts": 9,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Mendy"
      }
     ]
