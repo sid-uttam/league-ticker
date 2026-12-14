@@ -507,21 +507,6 @@
    "gw": 15
   },
   {
-   "key": "z15:3375627:tin",
-   "kind": "live",
-   "tag": "Table",
-   "head": "IB climbs out of the Tin Pot",
-   "body": "Up to 22nd. Raushan goes down instead.",
-   "stat": "22nd (live)",
-   "score": 62,
-   "who": [
-    3359227,
-    3375627
-   ],
-   "ts": "2026-12-13T15:42:25Z",
-   "gw": 15
-  },
-  {
    "key": "l15:ret:127:0:2",
    "kind": "live",
    "tag": "Live",
@@ -2843,10 +2828,10 @@
    "512": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -2964,10 +2949,10 @@
    "277": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -2975,10 +2960,10 @@
    "279": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -2997,10 +2982,10 @@
    "282": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3052,10 +3037,10 @@
    "295": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3206,10 +3191,10 @@
    "572": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3283,10 +3268,10 @@
    "586": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3954,10 +3939,10 @@
    "496": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -3987,10 +3972,10 @@
    "499": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    3,
     0,
     0,
     0
@@ -4047,7 +4032,7 @@
    "3359227": 22,
    "383423": 23,
    "1474501": 24,
-   "3375627": 24,
+   "3375627": 25,
    "3552160": 26,
    "8316989": 27,
    "3591460": 28,
@@ -4078,14 +4063,14 @@
    "3359227": null,
    "383423": null,
    "1474501": null,
-   "3375627": null,
+   "3375627": "tinpot",
    "3552160": "tinpot",
    "8316989": "tinpot",
    "3591460": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-14T19:54:43Z",
+ "updated": "2026-12-14T20:04:45Z",
  "hist": {
   "key": "15:live",
   "data": {
@@ -11176,9 +11161,10 @@
     }
    },
    "15": {
-    "checked": 1169,
-    "failed": 31,
+    "checked": 1200,
+    "failed": 32,
     "why": [
+     "you:3219276: true: Cherag has 0 players still to play, not one || Your last player to come could still change the top spot, with Ayodele ahead of you.",
      "s:0: true: 3rd to 1st isn't a real move || Ayodele climbed from 3rd to 1st today, and the lead over Cherag is 5 points with both managers on Haaland, who has already played.",
      "you:1092588: true: 3rd to 1st isn't a real move (it was 1st to 1st) || Passing Cherag and Nanik today lifted you from 3rd to 1st, with 1 player still to play.",
      "you:6619523: true: Ravi has 2 players still to play, not one || Passing Ravi today is your win, and Giles, your last player to come, is nobody else's.",
@@ -11197,11 +11183,10 @@
      "you:4125292: true: 7th to 6th isn't a real move (it was 7th to 7th) || If Cunha and Kinsky both haul, you could climb from 7th to 6th. Cunha is your captain.",
      "you:5489583: true: 9th to 8th isn't a real move (it was 9th to 9th) || If Tavernier and Konsa both haul, you could climb from 9th to 8th.",
      "you:1378937: true: 9th to 8th isn't a real move (it was 9th to 9th) || If Ajer and B.Fernandes both haul, you could climb from 9th to 8th.",
-     "you:4841175: true: 11th to 10th isn't a real move (it was 11th to 11th) || If Cunha and Jacquet both haul, you could climb from 11th to 10th.",
-     "you:7273369: true: 12th to 8th isn't a real move (it was 12th to 12th) || If Rudoni and Ajer both haul, you could climb from 12th to 8th."
+     "you:4841175: true: 11th to 10th isn't a real move (it was 11th to 11th) || If Cunha and Jacquet both haul, you could climb from 11th to 10th."
     ],
     "kinds": {
-     "only-left": 3,
+     "only-left": 4,
      "true": 27,
      "chip": 1
     }
@@ -11353,9 +11338,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 45,
-      "in": 601055,
-      "out": 213273,
+      "n": 46,
+      "in": 614513,
+      "out": 218197,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11363,9 +11348,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 45,
-      "in": 540667,
-      "out": 92081,
+      "n": 46,
+      "in": 552978,
+      "out": 93815,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11395,11 +11380,17 @@
     },
     "runs": {
      "refresh": 30,
-     "desk": 46,
+     "desk": 47,
      "plots": 2
     },
-    "checks": 52
+    "checks": 53
    }
+  },
+  "desk_try": {
+   "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+   "ts": "2026-12-14T20:04:45Z",
+   "draft": "Ayodele leads Cherag with one player each still playing | **Ayodele leads Cherag** at the top, and both captain Haaland, who scored 6, so 12 on each of 16 armbands. Each has one player still playing, so if Cherag's last man scores, the **top spot could shift**. Van Hecke, owned by 12 managers, is in HUL v TOT.",
+   "why": "fact-check: ['headline', 'you:1092588', 'you:1378937', 'you:1474501', 'you:3591460', 'you:363548']"
   }
  },
  "league": {
@@ -11457,8 +11448,8 @@
     "entry_name": "Shawshank Relegation",
     "rank": 6,
     "last_rank": 7,
-    "total": 915,
-    "event_total": 67
+    "total": 916,
+    "event_total": 68
    },
    {
     "entry": 573491,
@@ -11484,8 +11475,8 @@
     "entry_name": "The Bench",
     "rank": 9,
     "last_rank": 19,
-    "total": 881,
-    "event_total": 88
+    "total": 882,
+    "event_total": 89
    },
    {
     "entry": 1378937,
@@ -11529,8 +11520,8 @@
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 14,
     "last_rank": 13,
-    "total": 858,
-    "event_total": 56
+    "total": 859,
+    "event_total": 57
    },
    {
     "entry": 5028423,
@@ -11565,8 +11556,8 @@
     "entry_name": "eyezil",
     "rank": 18,
     "last_rank": 12,
-    "total": 849,
-    "event_total": 36
+    "total": 850,
+    "event_total": 37
    },
    {
     "entry": 6619523,
@@ -11574,8 +11565,8 @@
     "entry_name": "Lav's Elite",
     "rank": 19,
     "last_rank": 15,
-    "total": 842,
-    "event_total": 41
+    "total": 843,
+    "event_total": 42
    },
    {
     "entry": 75187,
@@ -11592,8 +11583,8 @@
     "entry_name": "Ravi's Team",
     "rank": 21,
     "last_rank": 14,
-    "total": 839,
-    "event_total": 38
+    "total": 840,
+    "event_total": 39
    },
    {
     "entry": 3359227,
@@ -11619,14 +11610,14 @@
     "entry_name": "Lovdenya Bhojyam",
     "rank": 24,
     "last_rank": 23,
-    "total": 798,
-    "event_total": 41
+    "total": 799,
+    "event_total": 42
    },
    {
     "entry": 3375627,
     "player_name": "IB O",
     "entry_name": "Maximus",
-    "rank": 24,
+    "rank": 25,
     "last_rank": 25,
     "total": 798,
     "event_total": 48
@@ -20921,8 +20912,9 @@
       "player": "Cunha"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Kinsky"
      }
     ]
@@ -21154,8 +21146,9 @@
       "player": "Tavernier"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Belloumi"
      }
     ]
@@ -21417,8 +21410,9 @@
       "player": "Cunha"
      },
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Kinsky"
      }
     ]
@@ -21710,8 +21704,10 @@
   "ts": "2026-12-12T14:04:37Z"
  },
  "checks": {
-  "ts": "2026-12-14T19:54:43Z",
-  "issues": [],
+  "ts": "2026-12-14T20:04:45Z",
+  "issues": [
+   "desk written from older totals (7 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {

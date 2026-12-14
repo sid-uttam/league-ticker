@@ -3345,8 +3345,8 @@
     "entry_name": "Umm Suqeim FC",
     "rank": 14,
     "last_rank": 7,
-    "total": 892,
-    "event_total": 30
+    "total": 893,
+    "event_total": 31
    },
    {
     "entry": 2465483,
@@ -3354,8 +3354,8 @@
     "entry_name": "Inu10",
     "rank": 15,
     "last_rank": 15,
-    "total": 890,
-    "event_total": 72
+    "total": 891,
+    "event_total": 73
    },
    {
     "entry": 6892917,
@@ -3363,8 +3363,8 @@
     "entry_name": "Fifteen Fighters",
     "rank": 16,
     "last_rank": 17,
-    "total": 883,
-    "event_total": 68
+    "total": 884,
+    "event_total": 69
    },
    {
     "entry": 4487775,
@@ -3399,8 +3399,8 @@
     "entry_name": "Ravi's Team",
     "rank": 20,
     "last_rank": 20,
-    "total": 839,
-    "event_total": 38
+    "total": 840,
+    "event_total": 39
    },
    {
     "entry": 3314780,
@@ -3417,8 +3417,8 @@
     "entry_name": "Haalahfame",
     "rank": 22,
     "last_rank": 24,
-    "total": 830,
-    "event_total": 58
+    "total": 831,
+    "event_total": 59
    },
    {
     "entry": 6279027,
@@ -3453,8 +3453,8 @@
     "entry_name": "Rajiv's Team",
     "rank": 26,
     "last_rank": 21,
-    "total": 807,
-    "event_total": 33
+    "total": 808,
+    "event_total": 34
    }
   ]
  },
@@ -13956,10 +13956,10 @@
    "512": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -14000,10 +14000,10 @@
    "515": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -14066,10 +14066,10 @@
    "277": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -14088,10 +14088,10 @@
    "279": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -14231,10 +14231,10 @@
    "572": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -14935,10 +14935,10 @@
    "496": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -14957,10 +14957,10 @@
    "502": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -15026,7 +15026,7 @@
    "4922092": 20,
    "3314780": 21,
    "6476662": 22,
-   "6279027": 22,
+   "6279027": 23,
    "6159011": 24,
    "6051923": 25,
    "7043406": 26
@@ -15060,7 +15060,7 @@
    "7043406": "tinpot"
   }
  },
- "updated": "2026-12-14T19:55:44Z",
+ "updated": "2026-12-14T20:09:13Z",
  "ai": {
   "briefings": {
    "3506595": "You are 13th on 830 after a 34-point week, with Haaland's armband giving 12. Marcel is 24 ahead, so you need a solid run to get back into the mix.",
@@ -18352,7 +18352,7 @@
     }
    },
    "15": {
-    "checked": 950,
+    "checked": 981,
     "failed": 22,
     "why": [
      "you:1921902: true: 7th to 8th isn't a real move (it was 8th to 8th) || Vanessa passed you today, dropping you from 7th to 8th.",
@@ -18377,9 +18377,9 @@
      "you:3314780: true: 23rd to 22nd isn't a real move (it was 23rd to 23rd) || If Barry and Hall both haul, you could climb from 23rd to 22nd."
     ],
     "kinds": {
+     "level": 1,
      "only-left": 2,
-     "true": 19,
-     "level": 1
+     "true": 19
     }
    }
   },
@@ -18549,9 +18549,9 @@
       "big_out": 0
      },
      "desk|haiku": {
-      "n": 39,
-      "in": 502346,
-      "out": 180271,
+      "n": 40,
+      "in": 516188,
+      "out": 187959,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18559,9 +18559,9 @@
       "big_out": 0
      },
      "desk:check|haiku": {
-      "n": 39,
-      "in": 449615,
-      "out": 79581,
+      "n": 40,
+      "in": 462505,
+      "out": 82597,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18571,11 +18571,17 @@
     },
     "runs": {
      "refresh": 26,
-     "desk": 40,
+     "desk": 41,
      "plots": 4
     },
-    "checks": 48
+    "checks": 49
    }
+  },
+  "desk_try": {
+   "sig": "141:f:4-1|142:f:2-1|143:f:0-6|144:f:2-1|145:f:0-2|146:i:0-0|147:f:0-3|148:f:0-0|149:f:3-3|150:f:2-2",
+   "ts": "2026-12-14T20:09:13Z",
+   "draft": "Matt's top spot rides on Van Hecke in HUL v TOT | **Matt** leads, and Chandru has nobody left to play, so everything hangs on **Van Hecke** in HUL v TOT, 0-0 with 7 minutes played. He is the one player still to come that only Matt owns, although 15 managers started him. If he blanks, Chandru can only watch.",
+   "why": "fact-check: ['headline', 'you:1036311', 'you:3029346', 'you:4487775', 'you:6051923']"
   }
  },
  "plot_log": {
@@ -19043,8 +19049,9 @@
     "label": "Swing player",
     "branch": "haul",
     "status": {
-     "state": "to_play",
-     "label": "Still to play"
+     "state": "playing",
+     "label": "Playing · 0",
+     "pts": 0
     }
    },
    {
@@ -19394,8 +19401,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Belloumi"
      },
      {
@@ -19424,8 +19432,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Kudus"
      },
      {
@@ -19546,8 +19555,9 @@
     "you_captain": null,
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 1",
+      "pts": 1,
       "player": "Tzolakis"
      },
      {
@@ -19832,8 +19842,9 @@
     "text": "Sunil's dream week: if Belloumi and Evanilson both haul, Sunil could pass you.",
     "status": [
      {
-      "state": "to_play",
-      "label": "Still to play",
+      "state": "playing",
+      "label": "Playing · 0",
+      "pts": 0,
       "player": "Belloumi"
      },
      {
@@ -19973,8 +19984,10 @@
   "ts": "2026-12-12T14:09:25Z"
  },
  "checks": {
-  "ts": "2026-12-14T19:55:44Z",
-  "issues": [],
+  "ts": "2026-12-14T20:09:13Z",
+  "issues": [
+   "desk written from older totals (6 managers changed since)"
+  ],
   "page": []
  },
  "pwatch": {
