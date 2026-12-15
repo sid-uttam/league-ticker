@@ -15828,7 +15828,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-15T21:15:51Z",
+ "updated": "2026-12-15T21:45:52Z",
  "ai": {
   "briefings": {
    "3029346": "You top the table on 996 with a 74-point week, and Rohan sits 29 behind. Keep an eye on Rohan's Haaland armband and your Free Hit, which is still in the tank.",
@@ -19367,9 +19367,9 @@
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 21
+     "gaffer-backfill": 22
     },
-    "checks": 78
+    "checks": 79
    }
   }
  },
@@ -21053,7 +21053,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-15T21:15:51Z",
+  "ts": "2026-12-15T21:45:52Z",
   "issues": [],
   "page": []
  },
@@ -21339,7 +21339,7 @@
    "449": "14:up",
    "426": "15:down",
    "464": "10:down",
-   "453": "14:up",
+   "453": "15:down",
    "10": "11:down",
    "138": "13:down",
    "173": "10:down",
@@ -21359,7 +21359,7 @@
    "316": "10:down",
    "512": "14:up",
    "497": "13:down",
-   "496": "13:down",
+   "496": "15:down",
    "480": "14:up",
    "565": "11:down",
    "259": "11:down",
@@ -22157,6 +22157,18 @@
     "el": 330,
     "kind": "surge",
     "net": 25019
+   },
+   {
+    "ts": "2026-12-15T21:45:52Z",
+    "el": 453,
+    "kind": "surge",
+    "net": -25143
+   },
+   {
+    "ts": "2026-12-15T21:45:52Z",
+    "el": 496,
+    "kind": "surge",
+    "net": -25040
    }
   ]
  },
