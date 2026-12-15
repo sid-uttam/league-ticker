@@ -11838,35 +11838,45 @@
    "kind": "wrap",
    "tag": "Wrap",
    "head": "GW15 wrap: Sahil wins the week with 84",
-   "body": "Manager of the week: Sahil · 84 pts\nCaptain call: Matt's Haaland · 12\nTransfer of the week: Vanessa's N.Jackson · 20\nThe one that got away: Chandru sold N.Jackson · 20\nBench Disaster: Ravi Mahtani · 22 pts on the bench\nClimber of the week: Aashiv · up 3 to 8th\nThe Doghouse: Nikhil · 33 pts",
+   "body": "Sahil topped the gameweek with 84 points. Matt's Haaland captaincy returned 12, and Aashiv climbed 3 places to 8th.",
    "stat": "Top: 1 Matt · 2 Rohan · 3 Deepak",
    "score": 95,
    "who": [
     5474293
    ],
    "ts": "2026-12-15T12:24:00Z",
-   "gw": 15
+   "gw": 15,
+   "plain": {
+    "head": "GW15 wrap: Sahil wins the week with 84",
+    "body": "Manager of the week: Sahil · 84 pts\nCaptain call: Matt's Haaland · 12\nTransfer of the week: Vanessa's N.Jackson · 20\nThe one that got away: Chandru sold N.Jackson · 20\nBench Disaster: Ravi Mahtani · 22 pts on the bench\nClimber of the week: Aashiv · up 3 to 8th\nThe Doghouse: Nikhil · 33 pts"
+   },
+   "ai": true
   },
   {
    "key": "w15:hit:7043406",
    "kind": "wrap",
    "tag": "Transfers",
    "head": "The -4 backfires on Rajiv",
-   "body": "New signings scored 6, the players sold 18.",
+   "body": "Rajiv's new signings scored 6, while the players he sold scored 18.",
    "stat": "6 for -4",
    "score": 40,
    "who": [
     7043406
    ],
    "ts": "2026-12-15T12:24:00Z",
-   "gw": 15
+   "gw": 15,
+   "plain": {
+    "head": "The -4 backfires on Rajiv",
+    "body": "New signings scored 6, the players sold 18."
+   },
+   "ai": true
   },
   {
    "key": "w15:zones",
    "kind": "wrap",
    "tag": "Table",
    "head": "Chandru breaks into the Gold spots",
-   "body": "Into the Gold spots: Chandru\nEscaped the Tin Pot spots: Ravi Bhojwani\nInto the Tin Pot spots: Rajiv",
+   "body": "Chandru moved into the Gold spots. Ravi Bhojwani escaped the Tin Pot, while Rajiv dropped into it.",
    "stat": "GW15 table zones",
    "score": 80,
    "who": [
@@ -11875,14 +11885,19 @@
     7043406
    ],
    "ts": "2026-12-15T12:24:00Z",
-   "gw": 15
+   "gw": 15,
+   "plain": {
+    "head": "Chandru breaks into the Gold spots",
+    "body": "Into the Gold spots: Chandru\nEscaped the Tin Pot spots: Ravi Bhojwani\nInto the Tin Pot spots: Rajiv"
+   },
+   "ai": true
   },
   {
    "key": "chips:19:15",
    "kind": "wrap",
    "tag": "Chips",
    "head": "4 gameweeks left to use your chips",
-   "body": "This set of chips can be played up to GW19, then it's gone. 11 still have a Bench Boost, 10 still have a Free Hit, 9 still have a Triple Captain, 6 still have a Wildcard. Untouched: Prem.",
+   "body": "The chip set can be played up to GW19. Prem is the only manager who has not touched any chips this set.",
    "stat": "Before GW16",
    "score": 55,
    "who": [
@@ -11908,14 +11923,19 @@
     7043406
    ],
    "ts": "2026-12-15T12:24:00Z",
-   "gw": 15
+   "gw": 15,
+   "plain": {
+    "head": "4 gameweeks left to use your chips",
+    "body": "This set of chips can be played up to GW19, then it's gone. 11 still have a Bench Boost, 10 still have a Free Hit, 9 still have a Triple Captain, 6 still have a Wildcard. Untouched: Prem."
+   },
+   "ai": true
   },
   {
    "key": "news:112:Illness - 75% chance of playing",
    "kind": "news",
    "tag": "News",
    "head": "Injury watch: Van Hecke",
-   "body": "Illness - 75% chance of playing. 16 of you own him.",
+   "body": "Van Hecke is 75% to play with illness. 16 of you own him.",
    "stat": "75% to play",
    "score": 51,
    "who": [
@@ -11937,7 +11957,12 @@
     7043406
    ],
    "ts": "2026-12-15T12:24:00Z",
-   "gw": 15
+   "gw": 15,
+   "plain": {
+    "head": "Injury watch: Van Hecke",
+    "body": "Illness - 75% chance of playing. 16 of you own him."
+   },
+   "ai": true
   },
   {
    "key": "l15:top3:3344797:967",
@@ -15803,11 +15828,38 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-15T12:24:00Z",
+ "updated": "2026-12-15T12:42:50Z",
  "ai": {
-  "briefings": {},
-  "key": "15:live",
-  "ts": "2026-12-15T10:25:51Z",
+  "briefings": {
+   "3029346": "You top the table on 996 with a 74-point week, and Rohan sits 29 behind. Keep an eye on Rohan's Haaland armband and your Free Hit, which is still in the tank.",
+   "3344797": "You are 2nd on 967 after a 79-point week, 29 back from Matt. Your Template Lover approach has kept you close, so look at whether to push harder for the top.",
+   "735721": "You are 3rd on 963 after 73 points, 33 off the lead. Watch Amit's 73 breathing down your neck and your uncapped chip list.",
+   "1036311": "You are 4th on 962, just 1 behind Deepak after 73 points. Your Safe Hands approach is steady, so watch Chandru right behind you.",
+   "2687116": "You moved up to 4th on 962 after a 77-point week. Your Risk Taker style has paid off, but Sahil is 20 behind you and you have no chips left.",
+   "5474293": "You won the gameweek with 84 points and climbed to 6th on 942. Your chips still have Triple Captain and Bench Boost to play, so timing matters.",
+   "1655993": "You are 7th on 919 after a 50-point week, with Aashiv 3 behind. Your 12 bench points are a sore spot to fix.",
+   "3350483": "You are 8th on 916 after a 61-point week. Vanessa is only 2 behind, so the mid-table race is tight.",
+   "5682768": "You are 9th on 914 after a Free Hit week of 56 points. Marcel is 1 behind you, so hold your nerve.",
+   "75778": "You are 10th on 913 after 59 points. Ravin is 3 behind, so keep your eye on the chasers below.",
+   "1921902": "You are 11th on 910 after 52 points, with 10 bench points left out. Hishaan is 10 behind, so act quickly.",
+   "3506595": "You are 12th on 900 after 70 points, with 13 bench points to reflect on. Inesh is level, so the pressure is real.",
+   "2465483": "You are 12th on 900 after an 82-point week. Naresh is 5 behind, so keep stacking the gains.",
+   "2934546": "You are 14th on 895 after 77 points. Nikhil is level, so your Safe Hands approach is working.",
+   "2321301": "You are 14th on 895 after a Free Hit crash to 33. Poonam is 8 behind, so the next week matters.",
+   "6892917": "You are 16th on 887 after 72 points, with 20 bench points lost. Prem is 12 behind, so a bench clean-up would help.",
+   "4487775": "You are 17th on 875 after 63 points. Your Isak captaincy returned 4, and Sunil is 10 behind.",
+   "3072827": "You are 18th on 865 after 47 points. Lakshay is 3 behind, so recover soon.",
+   "865376": "You are 19th on 862 after 56 points. Your Free Hit did not save the week, and Ravi Mahtani is 18 behind.",
+   "4922092": "You are 20th on 844 after 43 points, with 22 bench points wasted. Ravi Bhojwani is 10 behind you.",
+   "3314780": "You escaped the Tin Pot after 61 points and are 21st on 834. Your Maverick risk style means Pishu is 2 behind.",
+   "6279027": "You are 22nd on 832 after 62 points. Bella is 2 behind, so the gap is small.",
+   "6476662": "You are 23rd on 830 after 58 points. Your Free Hit is used and Vinesh is 7 behind.",
+   "6159011": "You are 24th on 823 after 48 points, with 20 bench points left out. Rajiv is 1 behind.",
+   "7043406": "You are 25th on 822 after 44 points and a -4 hit that backfired. Alia is 11 behind.",
+   "6051923": "You are 26th on 811 after 41 points. Your Free Hit did not lift the week, and there is no one below you."
+  },
+  "key": "15:between",
+  "ts": "2026-12-15T12:42:50Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -16937,25 +16989,32 @@
   "plots_v": 11,
   "plots_sig": "34174a31035f",
   "group": {
-   "text": "*Matt holds on as the pack closes in*\nMatt leads on 922, 32 clear of Deepak, but Amit (68) and Rohan (63) are right behind.\nAashiv's Free Hit hauled 75 and took him up to 11th, and he has used all his chips.\nMatt still has a Free Hit left, so nobody is safe.",
-   "ts": "2026-12-12T12:16:10Z",
-   "gw": 14
+   "text": "*Matt's lead still stands*\nMatt sits top on 996, 29 clear of Rohan, after a 74-point week.\nSahil's 84 was the week's best, and Chandru's 77 took him up to 4th.\nRavi Mahtani's 22 points on the bench will haunt him.",
+   "ts": "2026-12-15T12:42:50Z",
+   "gw": 15
   },
   "storylines": [
    {
     "title": "Matt's lead holds",
-    "text": "Matt still leads by 32 from Deepak after a 50-point week. Amit's 68 could cut that margin next gameweek.",
+    "text": "Matt still leads by 29 from Rohan after a 74-point week. Rohan's 79 keeps the chasers close.",
     "who": [
      3029346,
-     735721,
-     1036311
+     3344797
     ]
    },
    {
-    "title": "Aashiv's Free Hit surge",
-    "text": "Aashiv's 75-point Free Hit lifted him 4 places to 11th, and he has now used all his chips.",
+    "title": "Sahil's rise",
+    "text": "Sahil won the week with 84 and climbed to 6th. Chandru's 77 also lifted him into the Gold spots.",
     "who": [
-     3350483
+     5474293,
+     2687116
+    ]
+   },
+   {
+    "title": "Rajiv's costly hit",
+    "text": "Rajiv's -4 backfired as new signings scored 6 against 18 for the players sold.",
+    "who": [
+     7043406
     ]
    }
   ],
@@ -18894,39 +18953,39 @@
    ]
   },
   "preview": {
-   "headline": "What's at stake for gameweek 15",
+   "headline": "Gameweek 16: Who blinks first at the top?",
    "points": [
     {
      "label": "Title race",
-     "text": "Matt leads Deepak by 32 and Amit is only 33 back, so one big week from Amit could make the top spot very interesting."
-    },
-    {
-     "label": "Armband dilemma",
-     "text": "Haaland is the most popular captain pick, but Calvert-Lewin and B.Fernandes have both delivered big hauls recently."
+     "text": "Matt leads Rohan by 29 and Deepak by 33. Rohan's 79 means a big week keeps the gap tight and the chasers hungry."
     },
     {
      "label": "Chips loaded",
-     "text": "Matt, Amit, Rohan and Nikhil all still hold a Free Hit, so expect plenty of chip drama before the next deadline."
+     "text": "Matt still holds a Free Hit, and Sahil has Triple Captain and Bench Boost to play before GW19."
     },
     {
      "label": "Injury sweat",
-     "text": "Okafor, Barcola and King are all out, so anyone relying on them needs a plan before the deadline in 1.2 hours."
+     "text": "Van Hecke is 75% to play with illness, and 16 managers own him, so benched and blanked risks are real."
+    },
+    {
+     "label": "Armband dilemma",
+     "text": "Haaland captained by 17 managers, returning 6 points. Isak and Barnes are the alternatives if you want to shake things up."
     }
    ],
-   "gw": 15,
-   "ts": "2026-12-12T12:16:10Z"
+   "gw": 16,
+   "ts": "2026-12-15T12:42:50Z"
   },
   "column": {
-   "headline": "Matt holds on as the chasing pack closes in",
-   "text": "Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the chasing pack is getting hungry. Amit's 68 and Rohan's 63 have pushed them into the Gold spots, with Amit 3rd on 889 and Rohan 4th on 888. Aashiv's Free Hit surge, 75 points, carried him 4 places up to 11th, and he has now used all his chips. Matt still has a Free Hit left, so the lead is far from safe.",
-   "ts": "2026-12-12T12:16:10Z",
-   "gw": 14
+   "headline": "Matt holds top spot as Sahil and Chandru surge",
+   "text": "Matt still leads Lammo's Lads on 996, and a 74-point week keeps the gap to Rohan at 29. Sahil's 84 was the week's best score, lifting Flick Ball from 8th to 6th, and Chandru's 77 pushed Bruno Dos Tres into the Gold spots. Ravi Mahtani's 22 points on the bench will hurt, and Nikhil's Free Hit ended in a 33-point disappointment. The chasing pack is closer than ever, so Matt's lead needs guarding.",
+   "ts": "2026-12-15T12:42:50Z",
+   "gw": 15
   },
   "history": [
+   "GW15 between: Matt holds top spot as Sahil and Chandru surge. Matt still leads Lammo's Lads on 996, and a 74-point week keeps the gap to Rohan at 29. Sahil's 84 was the week's best score, lifting Flick Ball from 8th to 6th, and Chandru's 77 pushed Bruno Dos Tres into the Gold spots. Ravi Mahtani's 22 points on the bench will hurt, and Nikhil's Free Hit ended in a 33-point disappointment. The chasing pack is closer than ever, so Matt's lead needs guarding.",
    "GW14 between: Matt holds on as the chasing pack closes in. Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the chasing pack is getting hungry. Amit's 68 and Rohan's 63 have pushed them into the Gold spots, with Amit 3rd on 889 and Rohan 4th on 888. Aashiv's Free Hit surge, 75 points, carried him 4 places up to 11th, and he has now used all his chips. Matt still has a Free Hit left, so the lead is far from safe.",
    "GW14 between: Matt holds on as Amit and Rohan close in. Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the chasing pack is getting hungry. Amit's 68 and Rohan's 63 have pushed them into the Gold spots, with Amit 3rd on 889 and Rohan 4th on 888. Aashiv's 75-point Free Hit surge took him 4 places up to 11th, and he has now used all his chips. Matt still has a Free Hit left, so the lead is far from safe.",
-   "GW14 between: Matt holds firm as the chasing pack closes in. Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the pack is hungry. Amit's 68 and Rohan's 63 have lifted them into the Gold spots, with Amit 3rd on 889 and Rohan 4th on 888. Aashiv's Free Hit surge, 75 points, carried him 4 places up to 11th, and he has now used all his chips. Rajiv's -4 backfired, with his new signings scoring 3 against 6 for the players he sold. Matt still has a Free Hit left, so the lead is far from safe.",
-   "GW14 between: Matt holds firm as Amit and Rohan close in. Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the chasing pack is getting hungry. Amit's 68 and Rohan's 63 have pushed them into the Gold spots, with Amit now 3rd on 889 and Rohan 4th on 888. Aashiv's Free Hit surge, 75 points, carried him 4 places up to 11th and he has used all his chips. Rajiv's -4 backfired, with his new signings scoring 3 against 6 for the players he sold. Matt still has a Free Hit left, so the lead is far from safe."
+   "GW14 between: Matt holds firm as the chasing pack closes in. Matt keeps top spot on 922 after a 50-point week, 32 clear of Deepak, but the pack is hungry. Amit's 68 and Rohan's 63 have lifted them into the Gold spots, with Amit 3rd on 889 and Rohan 4th on 888. Aashiv's Free Hit surge, 75 points, carried him 4 places up to 11th, and he has now used all his chips. Rajiv's -4 backfired, with his new signings scoring 3 against 6 for the players he sold. Matt still has a Free Hit left, so the lead is far from safe."
   ],
   "plots_scores": {
    "ts": "2026-12-15T12:24:00Z",
@@ -19056,7 +19115,7 @@
     }
    },
    "15": {
-    "checked": 1131,
+    "checked": 1171,
     "failed": 24,
     "why": [
      "you:6476662: true: Bella took no hits this week (one swap that didn't pay is not a hit) || Your Free Hit cost you 21 points against your old team, leaving Pishu 2 ahead.",
@@ -19081,9 +19140,9 @@
      "you:4922092: true: 20th to 18th isn't a real move (it was 20th to 20th) || If Rudoni and Ngumoha both haul, you could climb from 20th to 18th. Only you start Ngumoha."
     ],
     "kinds": {
-     "only-left": 2,
+     "level": 1,
      "true": 21,
-     "level": 1
+     "only-left": 2
     }
    }
   },
@@ -19193,9 +19252,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 30,
-      "in": 551436,
-      "out": 52161,
+      "n": 31,
+      "in": 567224,
+      "out": 54675,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -19203,9 +19262,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 27,
-      "in": 472643,
-      "out": 19768,
+      "n": 28,
+      "in": 489587,
+      "out": 22598,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -19304,13 +19363,13 @@
      }
     },
     "runs": {
-     "refresh": 30,
+     "refresh": 31,
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 1
+     "gaffer-backfill": 2
     },
-    "checks": 58
+    "checks": 59
    }
   }
  },
@@ -20994,7 +21053,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-15T12:24:00Z",
+  "ts": "2026-12-15T12:42:50Z",
   "issues": [],
   "page": []
  },
