@@ -15490,7 +15490,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-15T13:11:41Z",
+ "updated": "2026-12-15T13:41:41Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960 after a 57-point week, 13 clear of Jack. Jack's 73 this week is the main threat, so keep an eye on the gap next gameweek.",
@@ -18466,9 +18466,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 3
+     "gaffer-backfill": 4
     },
-    "checks": 66
+    "checks": 67
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -19068,7 +19068,7 @@
    "368": "15:down",
    "60": "15:up",
    "87": "15:down",
-   "330": "14:down",
+   "330": "15:up",
    "427": "15:down",
    "229": "14:down",
    "399": "15:down",
@@ -20022,11 +20022,17 @@
     "el": 82,
     "kind": "surge",
     "net": 25083
+   },
+   {
+    "ts": "2026-12-15T13:41:41Z",
+    "el": 330,
+    "kind": "surge",
+    "net": 25019
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-15T13:11:41Z",
+  "ts": "2026-12-15T13:41:41Z",
   "issues": [],
   "page": []
  },

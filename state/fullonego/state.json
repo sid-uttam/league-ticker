@@ -16429,7 +16429,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-15T13:12:06Z",
+ "updated": "2026-12-15T13:42:05Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson armband steals GW15 while Dharap's hit backfires",
@@ -19297,9 +19297,9 @@
      "desk": 50,
      "plots": 6,
      "gaffer-draft": 1,
-     "gaffer-backfill": 3
+     "gaffer-backfill": 4
     },
-    "checks": 54
+    "checks": 55
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19945,7 +19945,7 @@
    "391": "14:down",
    "399": "15:down",
    "572": "11:up",
-   "330": "14:down",
+   "330": "15:up",
    "350": "12:up",
    "385": "15:up",
    "138": "11:down",
@@ -20996,16 +20996,19 @@
     "el": 362,
     "kind": "surge",
     "net": 25026
+   },
+   {
+    "ts": "2026-12-15T13:42:05Z",
+    "el": 330,
+    "kind": "surge",
+    "net": 25019
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-15T13:12:06Z",
+  "ts": "2026-12-15T13:42:05Z",
   "issues": [],
-  "page": [
-   "briefing for Aditya Dalal: \"You sit 2nd on 951, 15 behind Sukrut, and your captain Haaland scored 12.\" says Haaland scored 12; he scored 6",
-   "briefing for Aary: \"Your captain N.Jackson scored 40, so keep the momentum going.\" says N.Jackson scored 40; he scored 20"
-  ]
+  "page": []
  },
  "phase": "between",
  "next_deadline": "2026-12-19T11:00:00Z",
