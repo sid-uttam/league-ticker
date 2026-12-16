@@ -78996,7 +78996,7 @@
    ],
    "ts": "2026-12-13T14:34:20Z",
    "gw": 15,
-   "img": "share/live/gw15-p60-8f76bce196.png"
+   "img": "share/live/gw15-p60-1065f7dc12.png"
   },
   {
    "key": "d15:sold:124:1:0",
@@ -79366,7 +79366,7 @@
    ],
    "ts": "2026-12-12T19:18:10Z",
    "gw": 15,
-   "img": "share/live/gw15-p40-00057fd0a5.png"
+   "img": "share/live/gw15-p40-30d6d63a25.png"
   },
   {
    "key": "d15:sold:154:1:0",
@@ -79385,7 +79385,7 @@
    ],
    "ts": "2026-12-12T19:18:10Z",
    "gw": 15,
-   "img": "share/live/gw15-p154-1345d0bd1f.png"
+   "img": "share/live/gw15-p154-906e33ead4.png"
   },
   {
    "key": "d15:regret:156:0:2",
@@ -79679,7 +79679,7 @@
    ],
    "ts": "2026-12-12T17:07:44Z",
    "gw": 15,
-   "img": "share/live/gw15-p379-f82548ef96.png"
+   "img": "share/live/gw15-p379-92a1724a87.png"
   },
   {
    "key": "d15:dnp:87",
@@ -82632,7 +82632,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-16T00:45:37Z",
+ "updated": "2026-12-16T01:15:38Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -87468,7 +87468,7 @@
      "name": "Sanket Nahata",
      "rating": 4,
      "points": 49,
-     "line": "Groß on the armband gave 20, and nobody else had him. 19 benched still hurt.",
+     "line": "Groß on the armband gave 20, and nobody else captained him. 19 benched still hurt.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -88959,7 +88959,13 @@
    "sig": "fca5be628c27",
    "resigned": false,
    "bd": "ok",
-   "published": "2026-12-15T12:15:21Z"
+   "published": "2026-12-15T12:15:21Z",
+   "hand_fixes": [
+    [
+     "Groß on the armband gave 20, and nobody else had him. 19 benched still hurt.",
+     "Groß on the armband gave 20, and nobody else captained him. 19 benched still hurt."
+    ]
+   ]
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -92996,9 +93002,9 @@
      "desk": 53,
      "plots": 6,
      "gaffer-draft": 1,
-     "gaffer-backfill": 28
+     "gaffer-backfill": 29
     },
-    "checks": 95
+    "checks": 96
    }
   }
  },
@@ -93017,7 +93023,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-16T00:45:37Z",
+  "ts": "2026-12-16T01:15:38Z",
   "issues": [],
   "page": [
    "story \"Own goal: Kinsky puts one in his own net\": \"21 of 113 start him\", data says 22 of 113"
@@ -95109,23 +95115,23 @@
    },
    "p379": {
     "key": "d15:capflop:379",
-    "sig": "f82548ef96",
-    "file": "share/live/gw15-p379-f82548ef96.png"
+    "sig": "92a1724a87",
+    "file": "share/live/gw15-p379-92a1724a87.png"
    },
    "p40": {
     "key": "d15:sold:40:1:0",
-    "sig": "00057fd0a5",
-    "file": "share/live/gw15-p40-00057fd0a5.png"
+    "sig": "30d6d63a25",
+    "file": "share/live/gw15-p40-30d6d63a25.png"
    },
    "p154": {
     "key": "d15:sold:154:1:0",
-    "sig": "1345d0bd1f",
-    "file": "share/live/gw15-p154-1345d0bd1f.png"
+    "sig": "906e33ead4",
+    "file": "share/live/gw15-p154-906e33ead4.png"
    },
    "p60": {
     "key": "d15:sold:60:1:0",
-    "sig": "8f76bce196",
-    "file": "share/live/gw15-p60-8f76bce196.png"
+    "sig": "1065f7dc12",
+    "file": "share/live/gw15-p60-1065f7dc12.png"
    },
    "p8": {
     "key": "d15:sold:8:0:1",

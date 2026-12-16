@@ -12826,7 +12826,7 @@
    ],
    "ts": "2026-12-13T18:25:56Z",
    "gw": 15,
-   "img": "share/live/gw15-p166-2bf4eeab26.png"
+   "img": "share/live/gw15-p166-f31ae87901.png"
   },
   {
    "key": "l15:ret:166:3:1",
@@ -13098,7 +13098,7 @@
    ],
    "ts": "2026-12-13T15:35:40Z",
    "gw": 15,
-   "img": "share/live/gw15-p557-552818f3de.png"
+   "img": "share/live/gw15-p557-8daed6b12a.png"
   },
   {
    "key": "l15:cs-lost:Brighton",
@@ -13228,7 +13228,7 @@
    ],
    "ts": "2026-12-13T15:15:41Z",
    "gw": 15,
-   "img": "share/live/gw15-p8-d996d5bbae.png"
+   "img": "share/live/gw15-p8-353fbb348f.png"
   },
   {
    "key": "l15:ret:60:1:0:bench",
@@ -13273,7 +13273,7 @@
    ],
    "ts": "2026-12-13T14:24:32Z",
    "gw": 15,
-   "img": "share/live/gw15-p124-e7a1c31113.png"
+   "img": "share/live/gw15-p124-62857116e2.png"
   },
   {
    "key": "l15:ret:124:1:0",
@@ -16430,7 +16430,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-16T00:45:51Z",
+ "updated": "2026-12-16T01:15:48Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson armband steals GW15 while Dharap's hit backfires",
@@ -16606,7 +16606,7 @@
     "id": "gold",
     "title": "Kalash Takes Last Gold",
     "status": "Twist",
-    "text": "Kalash has moved into the last Gold spot this week, with Aryamann dropping out. Anuj is first out, 3 points behind, down from a gap of 4 at GW12.",
+    "text": "Kalash has moved into the last Gold spot this week, with Aryamann dropping out. Anuj is first out, 3 points behind, having been 17 ahead of Kalash after GW14.",
     "next": "Can Anuj close that 3-point gap before the season ends?",
     "who": [
      224457,
@@ -16686,7 +16686,7 @@
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "SUKRUT STAYS CLEAR AS N.JACKSON SINKS THE HAALAAND CROWD",
+    "headline": "SUKRUT STAYS CLEAR AS N.JACKSON SINKS THE HAALAND CROWD",
     "standfirst": "Sukrut stretched the lead to 15 while Sudev's N.Jackson armband won the week. Half the league followed Haaland and got 12.",
     "big_picture": "Sukrut has been on top for 7 weeks running, and this week was a quiet one. Barnes on the armband returned 6, yet the lead over Aditya Dalal still grew from 11 to 15. Half the league backed Haaland, who scored 6, so 12 on each armband. Sukrut keeps the crown by leaving rivals little to chase.",
     "best_call": "Sudev and Aary ignored the Haaland crowd and backed N.Jackson. The gap between the armbands was 28 points. Easy to say afterwards, but they did it.",
@@ -17318,7 +17318,13 @@
    "rewritten": [
     15
    ],
-   "bd": "ok"
+   "bd": "ok",
+   "hand_fixes": [
+    [
+     "SUKRUT STAYS CLEAR AS N.JACKSON SINKS THE HAALAAND CROWD",
+     "SUKRUT STAYS CLEAR AS N.JACKSON SINKS THE HAALAND CROWD"
+    ]
+   ]
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -19157,12 +19163,13 @@
      "desk": 50,
      "plots": 7,
      "gaffer-draft": 2,
-     "gaffer-backfill": 28
+     "gaffer-backfill": 29
     },
-    "checks": 79
+    "checks": 80
    }
   },
-  "_replaced_ts": "2026-12-14T22:11:24Z"
+  "_replaced_ts": "2026-12-14T22:11:24Z",
+  "plots_recheck": "15:n:e136cffa721a"
  },
  "plot_log": {
   "hot:6543415": [
@@ -19299,7 +19306,7 @@
     "gw": 15,
     "day": "2026-12-16",
     "title": "Kalash Takes Last Gold",
-    "text": "Kalash has moved into the last Gold spot this week, with Aryamann dropping out. Anuj is first out, 3 points behind, down from a gap of 4 at GW12.",
+    "text": "Kalash has moved into the last Gold spot this week, with Aryamann dropping out. Anuj is first out, 3 points behind, having been 17 ahead of Kalash after GW14.",
     "next": "Can Anuj close that 3-point gap before the season ends?"
    }
   ],
@@ -19448,18 +19455,18 @@
   ]
  },
  "share": {
-  "key": "ad9793a163d1",
+  "key": "8e89b2659025",
   "gw": 15,
   "files": {
-   "week": "share/gw15-ad9793a163d1-week.png",
-   "motw": "share/gw15-ad9793a163d1-motw.png",
-   "captain": "share/gw15-ad9793a163d1-captain.png",
-   "genius": "share/gw15-ad9793a163d1-genius.png",
-   "bench": "share/gw15-ad9793a163d1-bench.png",
-   "armband": "share/gw15-ad9793a163d1-armband.png",
-   "gotaway": "share/gw15-ad9793a163d1-gotaway.png",
-   "fall": "share/gw15-ad9793a163d1-fall.png",
-   "spoon": "share/gw15-ad9793a163d1-spoon.png"
+   "week": "share/gw15-8e89b2659025-week.png",
+   "motw": "share/gw15-8e89b2659025-motw.png",
+   "captain": "share/gw15-8e89b2659025-captain.png",
+   "genius": "share/gw15-8e89b2659025-genius.png",
+   "bench": "share/gw15-8e89b2659025-bench.png",
+   "armband": "share/gw15-8e89b2659025-armband.png",
+   "gotaway": "share/gw15-8e89b2659025-gotaway.png",
+   "fall": "share/gw15-8e89b2659025-fall.png",
+   "spoon": "share/gw15-8e89b2659025-spoon.png"
   }
  },
  "moment_imgs": {
@@ -19487,18 +19494,18 @@
    },
    "p557": {
     "key": "d15:regret:557:0:2",
-    "sig": "552818f3de",
-    "file": "share/live/gw15-p557-552818f3de.png"
+    "sig": "8daed6b12a",
+    "file": "share/live/gw15-p557-8daed6b12a.png"
    },
    "p124": {
     "key": "d15:regret:124:1:0",
-    "sig": "e7a1c31113",
-    "file": "share/live/gw15-p124-e7a1c31113.png"
+    "sig": "62857116e2",
+    "file": "share/live/gw15-p124-62857116e2.png"
    },
    "p8": {
     "key": "d15:sold:8:0:1",
-    "sig": "d996d5bbae",
-    "file": "share/live/gw15-p8-d996d5bbae.png"
+    "sig": "353fbb348f",
+    "file": "share/live/gw15-p8-353fbb348f.png"
    },
    "p53": {
     "key": "d15:sold:53:1:1",
@@ -19507,8 +19514,8 @@
    },
    "p166": {
     "key": "d15:regret:166:3:1",
-    "sig": "2bf4eeab26",
-    "file": "share/live/gw15-p166-2bf4eeab26.png"
+    "sig": "f31ae87901",
+    "file": "share/live/gw15-p166-f31ae87901.png"
    },
    "p399": {
     "key": "d15:capflop:399",
@@ -20708,9 +20715,11 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-16T00:45:51Z",
+  "ts": "2026-12-16T01:15:48Z",
   "issues": [],
-  "page": []
+  "page": [
+   "storyline \"Who holds the last Gold spot?\": \"Anuj is first out, 3 points behind, having been 17 ahead of Kalash after GW14.\" has a gap of 17; the gaps between Anuj / Kalash are 3"
+  ]
  },
  "phase": "between",
  "next_deadline": "2026-12-19T11:00:00Z",
@@ -21587,8 +21596,8 @@
   "file": "share/card/league-c38c4526ce.jpg"
  },
  "share_cards": {
-  "week": "share/link/gw15-week-c7f40cd115.jpg",
-  "gaffer": "share/link/gw15-gaffer-f293fd8746.jpg",
+  "week": "share/link/gw15-week-cf65f517a0.jpg",
+  "gaffer": "share/link/gw15-gaffer-c6201d9b05.jpg",
   "race": "share/link/gw15-race-a09a8670a1.jpg",
   "race-pic": "share/link/gw15-race-pic-526ef4d011.png"
  }

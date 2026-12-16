@@ -12265,7 +12265,7 @@
    ],
    "ts": "2026-12-13T15:43:19Z",
    "gw": 15,
-   "img": "share/live/gw15-p15-3e57e08c02.png"
+   "img": "share/live/gw15-p15-c918824291.png"
   },
   {
    "key": "l15:cs-lost:Brighton",
@@ -12441,7 +12441,7 @@
    ],
    "ts": "2026-12-13T14:43:17Z",
    "gw": 15,
-   "img": "share/live/gw15-p60-a7672f6b31.png"
+   "img": "share/live/gw15-p60-72b8b3b84b.png"
   },
   {
    "key": "d15:sold:124:1:0",
@@ -12795,7 +12795,7 @@
    ],
    "ts": "2026-12-12T16:57:13Z",
    "gw": 15,
-   "img": "share/live/gw15-p379-a84c8ea19c.png"
+   "img": "share/live/gw15-p379-86fe03aa50.png"
   },
   {
    "key": "d15:capflop:453",
@@ -12811,7 +12811,7 @@
    ],
    "ts": "2026-12-12T16:57:13Z",
    "gw": 15,
-   "img": "share/live/gw15-p453-363d7b882c.png"
+   "img": "share/live/gw15-p453-e108edc7dc.png"
   },
   {
    "key": "l15:top3:422906:878",
@@ -15491,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-16T00:45:16Z",
+ "updated": "2026-12-16T01:15:14Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, after 57 this week. Jack's 73 is the threat, so keep an eye on the Valley of the Eagle's transfers before the deadline.",
@@ -16482,9 +16482,9 @@
    },
    {
     "id": "title",
-    "title": "Fraser's Lead Shrinks Fast",
+    "title": "13 Points in It",
     "status": "Heating up",
-    "text": "Fraser leads Jack 960 to 947, a gap of 13, after it shrank from 29 last week. Fraser has retaken the top spot, and the lead has changed hands 9 times this season.",
+    "text": "Fraser leads Jack 960 to 947. Jack was 29 behind last week, so the chase is on. The lead has changed hands 9 times this season.",
     "next": "Can Jack cut the 13-point gap?",
     "who": [
      1697954,
@@ -16708,8 +16708,8 @@
    "model": "claude-sonnet-5-5",
    "draft": true,
    "piece": {
-    "headline": "FRASER STRETCHES IT AS JACK STUMBLES",
-    "standfirst": "Cameron's Wildcard lit up the week, but the title race barely moved. Fraser leads Jack by 13 even after wasting plenty on the bench.",
+    "headline": "JACK CLOSES ON FRASER AS CAMERON TAKES THE WEEK",
+    "standfirst": "Cameron's Wildcard lit up the week, and the title race tightened. Fraser leads Jack by 13, down from 29, after wasting plenty on the bench.",
     "big_picture": "Fraser sits first again and left 22 points on the bench doing it. Jack is back up to 2nd after the Isak armband flopped. The gap to Jack is 13, down from 29 last week, so it shrank. Fraser climbed from 20th in GW1. The crown has changed hands 9 times, and nobody should trust it yet.",
     "best_call": "Cameron captained N.Jackson instead of Haaland: 40 with the armband against 12.",
     "worst_call": "Scott's XI sent its best returns to the dugout. Sound transfers can't save a lineup like that. The sums were costly and painful.",
@@ -16918,7 +16918,7 @@
      "name": "Barnaby",
      "rating": 5,
      "points": 46,
-     "line": "Rogers was a lone pick and he delivered. The bench threw away the rest.",
+     "line": "Nobody else captained Rogers, and he delivered. The bench threw away the rest.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -17026,7 +17026,7 @@
      "name": "Alex Green",
      "rating": 3,
      "points": 57,
-     "line": "A good run ends with 19 points benched. Muharemović was a lone 8.",
+     "line": "A good run ends with 19 points benched. Nobody else started Muharemović, who scored 8.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -17423,7 +17423,25 @@
    "sig": "41057a386bc1",
    "resigned": false,
    "bd": "ok",
-   "published": "2026-12-15T12:13:45Z"
+   "published": "2026-12-15T12:13:45Z",
+   "hand_fixes": [
+    [
+     "FRASER STRETCHES IT AS JACK STUMBLES",
+     "JACK CLOSES ON FRASER AS CAMERON TAKES THE WEEK"
+    ],
+    [
+     "Cameron's Wildcard lit up the week, but the title race barely moved. Fraser leads Jack by 13 even after wasting plenty on the bench.",
+     "Cameron's Wildcard lit up the week, and the title race tightened. Fraser leads Jack by 13, down from 29, after wasting plenty on the bench."
+    ],
+    [
+     "Rogers was a lone pick and he delivered. The bench threw away the rest.",
+     "Nobody else captained Rogers, and he delivered. The bench threw away the rest."
+    ],
+    [
+     "A good run ends with 19 points benched. Muharemović was a lone 8.",
+     "A good run ends with 19 points benched. Nobody else started Muharemović, who scored 8."
+    ]
+   ]
   },
   "gaffer_candidate": {
    "gw": 13,
@@ -18459,9 +18477,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 28
+     "gaffer-backfill": 29
     },
-    "checks": 91
+    "checks": 92
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18492,8 +18510,8 @@
    {
     "gw": 15,
     "day": "2026-12-15",
-    "title": "Fraser's Lead Shrinks Fast",
-    "text": "Fraser leads Jack 960 to 947, a gap of 13, after it shrank from 29 last week. Fraser has retaken the top spot, and the lead has changed hands 9 times this season.",
+    "title": "13 Points in It",
+    "text": "Fraser leads Jack 960 to 947. Jack was 29 behind last week, so the chase is on. The lead has changed hands 9 times this season.",
     "next": "Can Jack cut the 13-point gap?"
    }
   ],
@@ -18721,19 +18739,19 @@
   ]
  },
  "share": {
-  "key": "8f5067cdd071",
+  "key": "8d92bd61dd71",
   "gw": 15,
   "files": {
-   "week": "share/gw15-8f5067cdd071-week.png",
-   "motw": "share/gw15-8f5067cdd071-motw.png",
-   "captain": "share/gw15-8f5067cdd071-captain.png",
-   "rocket": "share/gw15-8f5067cdd071-rocket.png",
-   "bench": "share/gw15-8f5067cdd071-bench.png",
-   "armband": "share/gw15-8f5067cdd071-armband.png",
-   "flop": "share/gw15-8f5067cdd071-flop.png",
-   "gotaway": "share/gw15-8f5067cdd071-gotaway.png",
-   "fall": "share/gw15-8f5067cdd071-fall.png",
-   "spoon": "share/gw15-8f5067cdd071-spoon.png"
+   "week": "share/gw15-8d92bd61dd71-week.png",
+   "motw": "share/gw15-8d92bd61dd71-motw.png",
+   "captain": "share/gw15-8d92bd61dd71-captain.png",
+   "rocket": "share/gw15-8d92bd61dd71-rocket.png",
+   "bench": "share/gw15-8d92bd61dd71-bench.png",
+   "armband": "share/gw15-8d92bd61dd71-armband.png",
+   "flop": "share/gw15-8d92bd61dd71-flop.png",
+   "gotaway": "share/gw15-8d92bd61dd71-gotaway.png",
+   "fall": "share/gw15-8d92bd61dd71-fall.png",
+   "spoon": "share/gw15-8d92bd61dd71-spoon.png"
   }
  },
  "moment_imgs": {
@@ -18741,13 +18759,13 @@
   "files": {
    "p379": {
     "key": "d15:capflop:379",
-    "sig": "a84c8ea19c",
-    "file": "share/live/gw15-p379-a84c8ea19c.png"
+    "sig": "86fe03aa50",
+    "file": "share/live/gw15-p379-86fe03aa50.png"
    },
    "p453": {
     "key": "d15:capflop:453",
-    "sig": "363d7b882c",
-    "file": "share/live/gw15-p453-363d7b882c.png"
+    "sig": "e108edc7dc",
+    "file": "share/live/gw15-p453-e108edc7dc.png"
    },
    "lead": {
     "key": "l15:lead:4933906:924",
@@ -18771,13 +18789,13 @@
    },
    "p60": {
     "key": "d15:regret:60:1:0",
-    "sig": "a7672f6b31",
-    "file": "share/live/gw15-p60-a7672f6b31.png"
+    "sig": "72b8b3b84b",
+    "file": "share/live/gw15-p60-72b8b3b84b.png"
    },
    "p15": {
     "key": "d15:regret:15:2:0",
-    "sig": "3e57e08c02",
-    "file": "share/live/gw15-p15-3e57e08c02.png"
+    "sig": "c918824291",
+    "file": "share/live/gw15-p15-c918824291.png"
    },
    "p8": {
     "key": "d15:sold:8:0:1",
@@ -19896,7 +19914,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-16T00:45:16Z",
+  "ts": "2026-12-16T01:15:14Z",
   "issues": [],
   "page": []
  },
@@ -20622,8 +20640,8 @@
   "file": "share/card/league-09d588e11d.jpg"
  },
  "share_cards": {
-  "week": "share/link/gw15-week-7a6d02191a.jpg",
-  "gaffer": "share/link/gw15-gaffer-4d0ba02431.jpg",
+  "week": "share/link/gw15-week-04c6f3874b.jpg",
+  "gaffer": "share/link/gw15-gaffer-1d87861ff8.jpg",
   "race": "share/link/gw15-race-c87f78c144.jpg",
   "race-pic": "share/link/gw15-race-pic-936d62d9ba.png"
  }

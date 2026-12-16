@@ -303,7 +303,7 @@
    ],
    "ts": "2026-12-13T21:04:02Z",
    "gw": 15,
-   "img": "share/live/gw15-p426-b2a499891a.png"
+   "img": "share/live/gw15-p426-4d193d2fa4.png"
   },
   {
    "key": "d15:capdnp:428",
@@ -563,7 +563,7 @@
    ],
    "ts": "2026-12-13T17:52:26Z",
    "gw": 15,
-   "img": "share/live/gw15-p53-7a61ef4453.png"
+   "img": "share/live/gw15-p53-d1a8a0cfcd.png"
   },
   {
    "key": "d15:regret:166:2:0",
@@ -709,7 +709,7 @@
    ],
    "ts": "2026-12-13T16:02:27Z",
    "gw": 15,
-   "img": "share/live/gw15-p115-701914c3cf.png"
+   "img": "share/live/gw15-p115-2ab8cec05a.png"
   },
   {
    "key": "d15:dnp:31",
@@ -743,7 +743,7 @@
    ],
    "ts": "2026-12-13T15:42:25Z",
    "gw": 15,
-   "img": "share/live/gw15-p15-4838fad195.png"
+   "img": "share/live/gw15-p15-3be4792f5f.png"
   },
   {
    "key": "l15:cs-lost:Brighton",
@@ -4147,7 +4147,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-16T00:44:50Z",
+ "updated": "2026-12-16T01:14:50Z",
  "hist": {
   "key": "15:between",
   "data": {
@@ -8830,7 +8830,7 @@
     "id": "title",
     "title": "Sid Breathing Down Ayodele",
     "status": "Building",
-    "text": "Ayodele's lead has been cut from 9 to 5, with Sid 933 and Cherag also 5 behind. Ayodele has now been top for 6 weeks this run, and the crown has changed hands 4 times this season.",
+    "text": "Ayodele leads by 5, with Sid and Cherag level on 933. Sid was 9 behind last week. Ayodele has now been top for 6 weeks this run, and the crown has changed hands 4 times this season.",
     "next": "5 points. That's all.",
     "kept": true,
     "who": [
@@ -8940,9 +8940,9 @@
    },
    {
     "id": "rivalry:75187-6619523",
-    "title": "Lavesh Pulls Clear",
+    "title": "Dominic Closes In",
     "status": "Twist",
-    "text": "Lavesh has moved ahead of Dominic by 11 after leading by 27 in GW14. Since the level scoreline in GW13, the lead has swung firmly Lavesh's way.",
+    "text": "Lavesh leads Dominic by 11, down from 27 in GW14. They were level in GW13, so this one can turn fast.",
     "next": "27 to 11 in a week. Can Dominic reel it back?",
     "who": [
      6619523,
@@ -9111,7 +9111,7 @@
     "winners": [
      {
       "name": "Justin",
-      "verdict": "From 19th to 9th in a week. N.Jackson on the armband paid 40, and nobody else had him."
+      "verdict": "From 19th to 9th in a week. 16 managers started N.Jackson. Only Justin gave him the armband, and it paid 40."
      },
      {
       "name": "Isaiah",
@@ -9119,7 +9119,7 @@
      },
      {
       "name": "Naishadh",
-      "verdict": "Last place in GW13, now 13th. Manzambi, owned by nobody else, scored 11 and did the rescuing."
+      "verdict": "22nd after GW13, now 13th. Manzambi, owned by nobody else, scored 11 and did the rescuing."
      }
     ],
     "losers": [
@@ -9129,7 +9129,7 @@
      },
      {
       "name": "Will",
-      "verdict": "Justin, Naishadh and Tomisin all went past. Hill, the lone pick, scored 8 and could not rescue it."
+      "verdict": "Justin, Naishadh and Tomisin all went past. Hill came off the bench for 8 and could not rescue it."
      }
     ]
    },
@@ -9302,7 +9302,7 @@
      "name": "Tomisin",
      "rating": 6,
      "points": 66,
-     "line": "Naishadh is 5 points up the road. Ajayi's 9 as a lone pick keeps the chase on.",
+     "line": "Naishadh is 5 points up the road. Nobody else started Ajayi, and his 9 keeps the chase on.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -9746,7 +9746,7 @@
      "name": "Will",
      "rating": 3,
      "points": 44,
-     "line": "3 managers went past. Hill, picked by nobody else, scored 8 and could not save it.",
+     "line": "3 managers went past. Hill came off the bench for 8 and could not save it.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -9776,7 +9776,7 @@
      "name": "Lavesh",
      "rating": 2,
      "points": 51,
-     "line": "Giles, a lone pick, scored 10 but could not save the week. Simon is 2 ahead.",
+     "line": "Nobody else started Giles. His 10 could not save the week. Simon is 2 ahead.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -10063,7 +10063,33 @@
    "sig": "f1e9b12a8f74",
    "resigned": false,
    "bd": "ok",
-   "published": "2026-12-15T12:11:22Z"
+   "published": "2026-12-15T12:11:22Z",
+   "hand_fixes": [
+    [
+     "From 19th to 9th in a week. N.Jackson on the armband paid 40, and nobody else had him.",
+     "From 19th to 9th in a week. 16 managers started N.Jackson. Only Justin gave him the armband, and it paid 40."
+    ],
+    [
+     "Last place in GW13, now 13th. Manzambi, owned by nobody else, scored 11 and did the rescuing.",
+     "22nd after GW13, now 13th. Manzambi, owned by nobody else, scored 11 and did the rescuing."
+    ],
+    [
+     "Justin, Naishadh and Tomisin all went past. Hill, the lone pick, scored 8 and could not rescue it.",
+     "Justin, Naishadh and Tomisin all went past. Hill came off the bench for 8 and could not rescue it."
+    ],
+    [
+     "Naishadh is 5 points up the road. Ajayi's 9 as a lone pick keeps the chase on.",
+     "Naishadh is 5 points up the road. Nobody else started Ajayi, and his 9 keeps the chase on."
+    ],
+    [
+     "3 managers went past. Hill, picked by nobody else, scored 8 and could not save it.",
+     "3 managers went past. Hill came off the bench for 8 and could not save it."
+    ],
+    [
+     "Giles, a lone pick, scored 10 but could not save the week. Simon is 2 ahead.",
+     "Nobody else started Giles. His 10 could not save the week. Simon is 2 ahead."
+    ]
+   ]
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -11514,9 +11540,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 28
+     "gaffer-backfill": 29
     },
-    "checks": 90
+    "checks": 91
    }
   },
   "_replaced_ts": "2026-12-14T22:04:46Z"
@@ -21047,7 +21073,7 @@
     "gw": 15,
     "day": "2026-12-15",
     "title": "Sid Breathing Down Ayodele",
-    "text": "Ayodele's lead has been cut from 9 to 5, with Sid 933 and Cherag also 5 behind. Ayodele has now been top for 6 weeks this run, and the crown has changed hands 4 times this season.",
+    "text": "Ayodele leads by 5, with Sid and Cherag level on 933. Sid was 9 behind last week. Ayodele has now been top for 6 weeks this run, and the crown has changed hands 4 times this season.",
     "next": "5 points. That's all."
    }
   ],
@@ -21322,8 +21348,8 @@
    {
     "gw": 15,
     "day": "2026-12-15",
-    "title": "Lavesh Pulls Clear",
-    "text": "Lavesh has moved ahead of Dominic by 11 after leading by 27 in GW14. Since the level scoreline in GW13, the lead has swung firmly Lavesh's way.",
+    "title": "Dominic Closes In",
+    "text": "Lavesh leads Dominic by 11, down from 27 in GW14. They were level in GW13, so this one can turn fast.",
     "next": "27 to 11 in a week. Can Dominic reel it back?"
    }
   ],
@@ -22927,7 +22953,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-16T00:44:50Z",
+  "ts": "2026-12-16T01:14:50Z",
   "issues": [],
   "page": [
    "story \"Own goal: O'Shea puts one in his own net\": \"1 of 29 start him\", data says 2 of 29"
@@ -24135,18 +24161,18 @@
    },
    "p15": {
     "key": "d15:sold:15:2:0",
-    "sig": "4838fad195",
-    "file": "share/live/gw15-p15-4838fad195.png"
+    "sig": "3be4792f5f",
+    "file": "share/live/gw15-p15-3be4792f5f.png"
    },
    "p115": {
     "key": "d15:capflop:115",
-    "sig": "701914c3cf",
-    "file": "share/live/gw15-p115-701914c3cf.png"
+    "sig": "2ab8cec05a",
+    "file": "share/live/gw15-p115-2ab8cec05a.png"
    },
    "p53": {
     "key": "d15:sold:53:1:1",
-    "sig": "7a61ef4453",
-    "file": "share/live/gw15-p53-7a61ef4453.png"
+    "sig": "d1a8a0cfcd",
+    "file": "share/live/gw15-p53-d1a8a0cfcd.png"
    },
    "p427": {
     "key": "d15:sold:427:1:0",
@@ -24155,8 +24181,8 @@
    },
    "p426": {
     "key": "d15:capflop:426",
-    "sig": "b2a499891a",
-    "file": "share/live/gw15-p426-b2a499891a.png"
+    "sig": "4d193d2fa4",
+    "file": "share/live/gw15-p426-4d193d2fa4.png"
    }
   }
  },

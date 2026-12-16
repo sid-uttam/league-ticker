@@ -12129,7 +12129,7 @@
    ],
    "ts": "2026-12-13T18:26:46Z",
    "gw": 15,
-   "img": "share/live/gw15-p166-526f9ba6cb.png"
+   "img": "share/live/gw15-p166-40ff626ec6.png"
   },
   {
    "key": "d15:bought:166:3:1",
@@ -12238,7 +12238,7 @@
    ],
    "ts": "2026-12-13T17:45:01Z",
    "gw": 15,
-   "img": "share/live/gw15-p53-1b82fac918.png"
+   "img": "share/live/gw15-p53-ae27e64ddc.png"
   },
   {
    "key": "d15:sold:166:1:0",
@@ -12285,7 +12285,7 @@
    ],
    "ts": "2026-12-13T16:56:52Z",
    "gw": 15,
-   "img": "share/live/gw15-p45-5cd7d1e481.png"
+   "img": "share/live/gw15-p45-478e2d29e8.png"
   },
   {
    "key": "d15:onpitch:173",
@@ -12865,7 +12865,7 @@
    ],
    "ts": "2026-12-12T17:00:28Z",
    "gw": 15,
-   "img": "share/live/gw15-p453-88126593d7.png"
+   "img": "share/live/gw15-p453-099ae0d01d.png"
   },
   {
    "key": "d15:capflop:379",
@@ -15829,7 +15829,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-16T00:46:58Z",
+ "updated": "2026-12-16T01:16:12Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996, 29 clear of Rohan after a 74-point week. Keep an eye on Rohan's 79 and watch Haaland's armband before the deadline.",
@@ -17295,7 +17295,7 @@
      "name": "Aashiv",
      "rating": 7,
      "points": 61,
-     "line": "Passed Vanessa, Ravin and Nikhil. Sunil is 3 ahead now.",
+     "line": "Passed Vanessa, Ravin and Nikhil. Sunny is 3 ahead now.",
      "plain": false,
      "breakdown": {
       "start": 5.5,
@@ -18020,7 +18020,13 @@
    "sig": "34174a31035f",
    "resigned": false,
    "bd": "ok",
-   "published": "2026-12-15T12:24:00Z"
+   "published": "2026-12-15T12:24:00Z",
+   "hand_fixes": [
+    [
+     "Passed Vanessa, Ravin and Nikhil. Sunil is 3 ahead now.",
+     "Passed Vanessa, Ravin and Nikhil. Sunny is 3 ahead now."
+    ]
+   ]
   },
   "gaffer_backfill_tries": {
    "1": 1,
@@ -19364,9 +19370,9 @@
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 28
+     "gaffer-backfill": 29
     },
-    "checks": 85
+    "checks": 86
    }
   }
  },
@@ -21050,7 +21056,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-16T00:46:58Z",
+  "ts": "2026-12-16T01:16:12Z",
   "issues": [],
   "page": []
  },
@@ -22115,8 +22121,8 @@
   "files": {
    "p453": {
     "key": "d15:capflop:453",
-    "sig": "88126593d7",
-    "file": "share/live/gw15-p453-88126593d7.png"
+    "sig": "099ae0d01d",
+    "file": "share/live/gw15-p453-099ae0d01d.png"
    },
    "p481": {
     "key": "d15:sold:481:0:1",
@@ -22145,18 +22151,18 @@
    },
    "p166": {
     "key": "d15:regret:166:3:1",
-    "sig": "526f9ba6cb",
-    "file": "share/live/gw15-p166-526f9ba6cb.png"
+    "sig": "40ff626ec6",
+    "file": "share/live/gw15-p166-40ff626ec6.png"
    },
    "p45": {
     "key": "d15:sold:45:0:1",
-    "sig": "5cd7d1e481",
-    "file": "share/live/gw15-p45-5cd7d1e481.png"
+    "sig": "478e2d29e8",
+    "file": "share/live/gw15-p45-478e2d29e8.png"
    },
    "p53": {
     "key": "d15:sold:53:1:1",
-    "sig": "1b82fac918",
-    "file": "share/live/gw15-p53-1b82fac918.png"
+    "sig": "ae27e64ddc",
+    "file": "share/live/gw15-p53-ae27e64ddc.png"
    },
    "p427": {
     "key": "d15:sold:427:1:0",
