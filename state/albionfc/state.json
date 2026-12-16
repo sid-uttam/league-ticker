@@ -15491,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-16T21:22:15Z",
+ "updated": "2026-12-16T21:52:15Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, after 57 this week. Jack's 73 is the threat, so keep an eye on the Valley of the Eagle's transfers before the deadline.",
@@ -18477,9 +18477,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 73
+     "gaffer-backfill": 74
     },
-    "checks": 136
+    "checks": 137
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -19083,7 +19083,7 @@
    "399": "15:down",
    "13": "13:down",
    "165": "15:down",
-   "480": "14:up",
+   "480": "15:down",
    "356": "15:down",
    "138": "12:down",
    "124": "15:up",
@@ -19834,11 +19834,17 @@
     "el": 106,
     "kind": "surge",
     "net": 25067
+   },
+   {
+    "ts": "2026-12-16T21:52:15Z",
+    "el": 480,
+    "kind": "surge",
+    "net": -25097
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-16T21:22:15Z",
+  "ts": "2026-12-16T21:52:15Z",
   "issues": [],
   "page": []
  },
