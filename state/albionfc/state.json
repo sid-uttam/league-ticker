@@ -2679,6 +2679,7 @@
  "league": {
   "gw": 15,
   "name": "Albion FC League",
+  "start": 1,
   "managers": [
    {
     "entry": 1697954,
@@ -12014,7 +12015,7 @@
    ],
    "ts": "2026-12-13T18:23:38Z",
    "gw": 15,
-   "img": "share/live/gw15-p166-7e653a8ee1.png"
+   "img": "share/live/gw15-p166-5607a0732b.png"
   },
   {
    "key": "d15:bought:52:2:0",
@@ -12424,7 +12425,7 @@
    ],
    "ts": "2026-12-13T14:43:17Z",
    "gw": 15,
-   "img": "share/live/gw15-p70-54d6be7482.png"
+   "img": "share/live/gw15-p70-fb608ad7b0.png"
   },
   {
    "key": "d15:regret:60:1:0",
@@ -12603,7 +12604,7 @@
    ],
    "ts": "2026-12-12T19:27:20Z",
    "gw": 15,
-   "img": "share/live/gw15-p391-28907d63fd.png"
+   "img": "share/live/gw15-p391-4b845eac08.png"
   },
   {
    "key": "l15:cap-haul:40",
@@ -12735,7 +12736,7 @@
    ],
    "ts": "2026-12-12T18:47:08Z",
    "gw": 15,
-   "img": "share/live/gw15-lead-d5c67fc64c.png"
+   "img": "share/live/gw15-lead-0788db639e.png"
   },
   {
    "key": "l15:top3:422906:895",
@@ -15490,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-16T00:15:33Z",
+ "updated": "2026-12-16T00:45:16Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, after 57 this week. Jack's 73 is the threat, so keep an eye on the Valley of the Eagle's transfers before the deadline.",
@@ -18458,9 +18459,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 27
+     "gaffer-backfill": 28
     },
-    "checks": 90
+    "checks": 91
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18720,19 +18721,19 @@
   ]
  },
  "share": {
-  "key": "b69c091bc97f",
+  "key": "8f5067cdd071",
   "gw": 15,
   "files": {
-   "week": "share/gw15-b69c091bc97f-week.png",
-   "motw": "share/gw15-b69c091bc97f-motw.png",
-   "captain": "share/gw15-b69c091bc97f-captain.png",
-   "rocket": "share/gw15-b69c091bc97f-rocket.png",
-   "bench": "share/gw15-b69c091bc97f-bench.png",
-   "armband": "share/gw15-b69c091bc97f-armband.png",
-   "flop": "share/gw15-b69c091bc97f-flop.png",
-   "gotaway": "share/gw15-b69c091bc97f-gotaway.png",
-   "fall": "share/gw15-b69c091bc97f-fall.png",
-   "spoon": "share/gw15-b69c091bc97f-spoon.png"
+   "week": "share/gw15-8f5067cdd071-week.png",
+   "motw": "share/gw15-8f5067cdd071-motw.png",
+   "captain": "share/gw15-8f5067cdd071-captain.png",
+   "rocket": "share/gw15-8f5067cdd071-rocket.png",
+   "bench": "share/gw15-8f5067cdd071-bench.png",
+   "armband": "share/gw15-8f5067cdd071-armband.png",
+   "flop": "share/gw15-8f5067cdd071-flop.png",
+   "gotaway": "share/gw15-8f5067cdd071-gotaway.png",
+   "fall": "share/gw15-8f5067cdd071-fall.png",
+   "spoon": "share/gw15-8f5067cdd071-spoon.png"
   }
  },
  "moment_imgs": {
@@ -18750,13 +18751,13 @@
    },
    "lead": {
     "key": "l15:lead:4933906:924",
-    "sig": "d5c67fc64c",
-    "file": "share/live/gw15-lead-d5c67fc64c.png"
+    "sig": "0788db639e",
+    "file": "share/live/gw15-lead-0788db639e.png"
    },
    "p391": {
     "key": "d15:sold:391:0:1",
-    "sig": "28907d63fd",
-    "file": "share/live/gw15-p391-28907d63fd.png"
+    "sig": "4b845eac08",
+    "file": "share/live/gw15-p391-4b845eac08.png"
    },
    "p534": {
     "key": "d15:sold:534:0:1",
@@ -18765,8 +18766,8 @@
    },
    "p70": {
     "key": "d15:sold:70:0:1",
-    "sig": "54d6be7482",
-    "file": "share/live/gw15-p70-54d6be7482.png"
+    "sig": "fb608ad7b0",
+    "file": "share/live/gw15-p70-fb608ad7b0.png"
    },
    "p60": {
     "key": "d15:regret:60:1:0",
@@ -18785,8 +18786,8 @@
    },
    "p166": {
     "key": "d15:sold:166:3:1",
-    "sig": "7e653a8ee1",
-    "file": "share/live/gw15-p166-7e653a8ee1.png"
+    "sig": "5607a0732b",
+    "file": "share/live/gw15-p166-5607a0732b.png"
    }
   }
  },
@@ -19895,7 +19896,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-16T00:15:33Z",
+  "ts": "2026-12-16T00:45:16Z",
   "issues": [],
   "page": []
  },
@@ -20621,9 +20622,9 @@
   "file": "share/card/league-09d588e11d.jpg"
  },
  "share_cards": {
-  "week": "share/link/gw15-week-793507ac94.jpg",
+  "week": "share/link/gw15-week-7a6d02191a.jpg",
   "gaffer": "share/link/gw15-gaffer-4d0ba02431.jpg",
-  "race": "share/link/gw15-race-8d27feedaf.jpg",
+  "race": "share/link/gw15-race-c87f78c144.jpg",
   "race-pic": "share/link/gw15-race-pic-936d62d9ba.png"
  }
 }

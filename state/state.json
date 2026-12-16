@@ -332,7 +332,7 @@
    ],
    "ts": "2026-12-13T20:44:01Z",
    "gw": 15,
-   "img": "share/live/gw15-p427-cc62d6a616.png"
+   "img": "share/live/gw15-p427-4ad3219405.png"
   },
   {
    "key": "l15:ret:223:2:0",
@@ -1167,7 +1167,7 @@
    ],
    "ts": "2026-12-12T19:16:09Z",
    "gw": 15,
-   "img": "share/live/gw15-p40-03fd077e80.png"
+   "img": "share/live/gw15-p40-102d1813ae.png"
   },
   {
    "key": "l15:ret:40:1:0:bench",
@@ -1357,7 +1357,7 @@
    ],
    "ts": "2026-12-12T16:56:10Z",
    "gw": 15,
-   "img": "share/live/gw15-p379-3030e77111.png"
+   "img": "share/live/gw15-p379-2afbc15456.png"
   },
   {
    "key": "d15:capflop:346",
@@ -1400,7 +1400,7 @@
    ],
    "ts": "2026-12-12T16:26:09Z",
    "gw": 15,
-   "img": "share/live/gw15-lead-5bf94711cd.png"
+   "img": "share/live/gw15-lead-0d38b7501b.png"
   },
   {
    "key": "l15:top3:3219276:882",
@@ -4147,7 +4147,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-16T00:14:50Z",
+ "updated": "2026-12-16T00:44:50Z",
  "hist": {
   "key": "15:between",
   "data": {
@@ -11514,9 +11514,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 27
+     "gaffer-backfill": 28
     },
-    "checks": 89
+    "checks": 90
    }
   },
   "_replaced_ts": "2026-12-14T22:04:46Z"
@@ -11524,6 +11524,7 @@
  "league": {
   "gw": 15,
   "name": "Shoaru's Revenge",
+  "start": 1,
   "managers": [
    {
     "entry": 1092588,
@@ -21000,17 +21001,17 @@
   ]
  },
  "share": {
-  "key": "99b7aa085681",
+  "key": "ac94265934e3",
   "gw": 15,
   "files": {
-   "week": "share/gw15-99b7aa085681-week.png",
-   "motw": "share/gw15-99b7aa085681-motw.png",
-   "captain": "share/gw15-99b7aa085681-captain.png",
-   "rocket": "share/gw15-99b7aa085681-rocket.png",
-   "bench": "share/gw15-99b7aa085681-bench.png",
-   "gotaway": "share/gw15-99b7aa085681-gotaway.png",
-   "fall": "share/gw15-99b7aa085681-fall.png",
-   "spoon": "share/gw15-99b7aa085681-spoon.png"
+   "week": "share/gw15-ac94265934e3-week.png",
+   "motw": "share/gw15-ac94265934e3-motw.png",
+   "captain": "share/gw15-ac94265934e3-captain.png",
+   "rocket": "share/gw15-ac94265934e3-rocket.png",
+   "bench": "share/gw15-ac94265934e3-bench.png",
+   "gotaway": "share/gw15-ac94265934e3-gotaway.png",
+   "fall": "share/gw15-ac94265934e3-fall.png",
+   "spoon": "share/gw15-ac94265934e3-spoon.png"
   }
  },
  "plot_log": {
@@ -22926,10 +22927,9 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-16T00:14:50Z",
+  "ts": "2026-12-16T00:44:50Z",
   "issues": [],
   "page": [
-   "briefing for Nihal: \"Sold N.Jackson scored 40 for Justin, so avoid another costly sale.\" says N.Jackson scored 40; he scored 20",
    "story \"Own goal: O'Shea puts one in his own net\": \"1 of 29 start him\", data says 2 of 29"
   ]
  },
@@ -24110,18 +24110,18 @@
   "files": {
    "lead": {
     "key": "l15:lead:1541394:888",
-    "sig": "5bf94711cd",
-    "file": "share/live/gw15-lead-5bf94711cd.png"
+    "sig": "0d38b7501b",
+    "file": "share/live/gw15-lead-0d38b7501b.png"
    },
    "p379": {
     "key": "d15:capflop:379",
-    "sig": "3030e77111",
-    "file": "share/live/gw15-p379-3030e77111.png"
+    "sig": "2afbc15456",
+    "file": "share/live/gw15-p379-2afbc15456.png"
    },
    "p40": {
     "key": "d15:sold:40:1:0",
-    "sig": "03fd077e80",
-    "file": "share/live/gw15-p40-03fd077e80.png"
+    "sig": "102d1813ae",
+    "file": "share/live/gw15-p40-102d1813ae.png"
    },
    "p154": {
     "key": "d15:sold:154:1:0",
@@ -24150,8 +24150,8 @@
    },
    "p427": {
     "key": "d15:sold:427:1:0",
-    "sig": "cc62d6a616",
-    "file": "share/live/gw15-p427-cc62d6a616.png"
+    "sig": "4ad3219405",
+    "file": "share/live/gw15-p427-4ad3219405.png"
    },
    "p426": {
     "key": "d15:capflop:426",
@@ -24165,9 +24165,9 @@
   "file": "share/card/league-77dee5e477.jpg"
  },
  "share_cards": {
-  "week": "share/link/gw15-week-3bf64f4376.jpg",
+  "week": "share/link/gw15-week-14e83cc75b.jpg",
   "gaffer": "share/link/gw15-gaffer-88aca4c533.jpg",
-  "race": "share/link/gw15-race-998f30a5c9.jpg",
+  "race": "share/link/gw15-race-c1d0307905.jpg",
   "race-pic": "share/link/gw15-race-pic-d5915dcbd6.png"
  }
 }

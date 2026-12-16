@@ -3221,6 +3221,7 @@
  "league": {
   "gw": 15,
   "name": "Badmaash Premier League",
+  "start": 1,
   "managers": [
    {
     "entry": 3029346,
@@ -12080,7 +12081,7 @@
    ],
    "ts": "2026-12-13T20:47:12Z",
    "gw": 15,
-   "img": "share/live/gw15-p427-2d47c9bbd7.png"
+   "img": "share/live/gw15-p427-d58a8ff369.png"
   },
   {
    "key": "l15:ret:427:1:0",
@@ -12529,7 +12530,7 @@
    ],
    "ts": "2026-12-13T14:25:23Z",
    "gw": 15,
-   "img": "share/live/gw15-p124-04395a6fea.png"
+   "img": "share/live/gw15-p124-472747cd3e.png"
   },
   {
    "key": "d15:bought:124:1:0",
@@ -12678,7 +12679,7 @@
    ],
    "ts": "2026-12-12T19:20:40Z",
    "gw": 15,
-   "img": "share/live/gw15-p40-94bcbff8b4.png"
+   "img": "share/live/gw15-p40-addc4e5077.png"
   },
   {
    "key": "d15:regret:391:0:1",
@@ -12751,7 +12752,7 @@
    ],
    "ts": "2026-12-12T18:59:18Z",
    "gw": 15,
-   "img": "share/live/gw15-p481-2b2c9cba93.png"
+   "img": "share/live/gw15-p481-1783f9d146.png"
   },
   {
    "key": "l15:ret:411:1:0",
@@ -15828,7 +15829,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-16T00:17:11Z",
+ "updated": "2026-12-16T00:46:58Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996, 29 clear of Rohan after a 74-point week. Keep an eye on Rohan's 79 and watch Haaland's armband before the deadline.",
@@ -19363,9 +19364,9 @@
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 27
+     "gaffer-backfill": 28
     },
-    "checks": 84
+    "checks": 85
    }
   }
  },
@@ -19762,17 +19763,17 @@
   ]
  },
  "share": {
-  "key": "7a48b0867dab",
+  "key": "053aa251e5d1",
   "gw": 15,
   "files": {
-   "week": "share/gw15-7a48b0867dab-week.png",
-   "motw": "share/gw15-7a48b0867dab-motw.png",
-   "captain": "share/gw15-7a48b0867dab-captain.png",
-   "rocket": "share/gw15-7a48b0867dab-rocket.png",
-   "bench": "share/gw15-7a48b0867dab-bench.png",
-   "flop": "share/gw15-7a48b0867dab-flop.png",
-   "fall": "share/gw15-7a48b0867dab-fall.png",
-   "spoon": "share/gw15-7a48b0867dab-spoon.png"
+   "week": "share/gw15-053aa251e5d1-week.png",
+   "motw": "share/gw15-053aa251e5d1-motw.png",
+   "captain": "share/gw15-053aa251e5d1-captain.png",
+   "rocket": "share/gw15-053aa251e5d1-rocket.png",
+   "bench": "share/gw15-053aa251e5d1-bench.png",
+   "flop": "share/gw15-053aa251e5d1-flop.png",
+   "fall": "share/gw15-053aa251e5d1-fall.png",
+   "spoon": "share/gw15-053aa251e5d1-spoon.png"
   }
  },
  "phase": "between",
@@ -21049,7 +21050,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-16T00:17:11Z",
+  "ts": "2026-12-16T00:46:58Z",
   "issues": [],
   "page": []
  },
@@ -22119,13 +22120,13 @@
    },
    "p481": {
     "key": "d15:sold:481:0:1",
-    "sig": "2b2c9cba93",
-    "file": "share/live/gw15-p481-2b2c9cba93.png"
+    "sig": "1783f9d146",
+    "file": "share/live/gw15-p481-1783f9d146.png"
    },
    "p40": {
     "key": "d15:sold:40:1:0",
-    "sig": "94bcbff8b4",
-    "file": "share/live/gw15-p40-94bcbff8b4.png"
+    "sig": "addc4e5077",
+    "file": "share/live/gw15-p40-addc4e5077.png"
    },
    "p391": {
     "key": "d15:sold:391:0:1",
@@ -22134,8 +22135,8 @@
    },
    "p124": {
     "key": "d15:sold:124:1:0",
-    "sig": "04395a6fea",
-    "file": "share/live/gw15-p124-04395a6fea.png"
+    "sig": "472747cd3e",
+    "file": "share/live/gw15-p124-472747cd3e.png"
    },
    "p60": {
     "key": "d15:sold:60:1:0",
@@ -22159,8 +22160,8 @@
    },
    "p427": {
     "key": "d15:sold:427:1:0",
-    "sig": "2d47c9bbd7",
-    "file": "share/live/gw15-p427-2d47c9bbd7.png"
+    "sig": "d58a8ff369",
+    "file": "share/live/gw15-p427-d58a8ff369.png"
    }
   }
  },
@@ -22169,9 +22170,9 @@
   "file": "share/card/league-696403449c.jpg"
  },
  "share_cards": {
-  "week": "share/link/gw15-week-a2edcfe39d.jpg",
-  "gaffer": "share/link/gw15-gaffer-2106f5e9e1.jpg",
-  "race": "share/link/gw15-race-e25beec519.jpg",
+  "week": "share/link/gw15-week-9d2bc148a9.jpg",
+  "gaffer": "share/link/gw15-gaffer-77cdfd40c7.jpg",
+  "race": "share/link/gw15-race-4fa30e2f3a.jpg",
   "race-pic": "share/link/gw15-race-pic-c7c5287c72.png"
  }
 }
