@@ -16430,7 +16430,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-16T11:19:23Z",
+ "updated": "2026-12-16T11:49:20Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson armband steals GW15 while Dharap's hit backfires",
@@ -19203,9 +19203,9 @@
      "desk": 50,
      "plots": 8,
      "gaffer-draft": 2,
-     "gaffer-backfill": 51
+     "gaffer-backfill": 52
     },
-    "checks": 102
+    "checks": 103
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19865,7 +19865,7 @@
    "4": "15:up",
    "356": "15:down",
    "8": "15:down",
-   "566": "13:up",
+   "566": "15:up",
    "249": "14:up",
    "277": "13:down",
    "605": "12:down",
@@ -20745,11 +20745,17 @@
     "el": 127,
     "kind": "surge",
     "net": 25042
+   },
+   {
+    "ts": "2026-12-16T11:49:20Z",
+    "el": 566,
+    "kind": "surge",
+    "net": 25043
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-16T11:19:23Z",
+  "ts": "2026-12-16T11:49:20Z",
   "issues": [],
   "page": []
  },
