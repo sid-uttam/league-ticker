@@ -15697,7 +15697,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-16T19:22:58Z",
+ "updated": "2026-12-16T19:52:58Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996, 29 clear of Rohan after a 74-point week. Keep an eye on Rohan's 79 and watch Haaland's armband before the deadline.",
@@ -19250,9 +19250,9 @@
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 69
+     "gaffer-backfill": 70
     },
-    "checks": 126
+    "checks": 127
    }
   }
  },
@@ -20936,7 +20936,7 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-16T19:22:58Z",
+  "ts": "2026-12-16T19:52:58Z",
   "issues": [],
   "page": []
  },
@@ -21276,15 +21276,10 @@
    "67": "14:down",
    "356": "15:down",
    "428": "15:down",
-   "82": "15:up"
+   "82": "15:up",
+   "106": "15:up"
   },
   "log": [
-   {
-    "ts": "2026-12-06T19:41:04Z",
-    "el": 79,
-    "kind": "surge",
-    "net": -25198
-   },
    {
     "ts": "2026-12-06T20:24:24Z",
     "el": 31,
@@ -21919,6 +21914,12 @@
     "el": 566,
     "kind": "surge",
     "net": 25043
+   },
+   {
+    "ts": "2026-12-16T19:52:58Z",
+    "el": 106,
+    "kind": "surge",
+    "net": 25067
    }
   ]
  },

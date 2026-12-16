@@ -15491,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-16T19:22:14Z",
+ "updated": "2026-12-16T19:52:14Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, after 57 this week. Jack's 73 is the threat, so keep an eye on the Valley of the Eagle's transfers before the deadline.",
@@ -18477,9 +18477,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 69
+     "gaffer-backfill": 70
     },
-    "checks": 132
+    "checks": 133
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18927,7 +18927,6 @@
    "397": "a|100|"
   },
   "changed": {
-   "13": "2026-12-02T19:31:28Z",
    "504": "2026-12-02T20:01:40Z",
    "330": "2026-12-02T22:01:21Z",
    "106": "2026-12-02T22:31:26Z",
@@ -19101,7 +19100,7 @@
    "249": "14:up",
    "497": "13:down",
    "350": "12:up",
-   "106": "14:up",
+   "106": "15:up",
    "286": "15:down",
    "277": "13:down",
    "627": "14:down",
@@ -19124,18 +19123,6 @@
    "82": "15:up"
   },
   "log": [
-   {
-    "ts": "2026-12-06T19:30:19Z",
-    "el": 109,
-    "kind": "surge",
-    "net": 25364
-   },
-   {
-    "ts": "2026-12-06T19:40:16Z",
-    "el": 79,
-    "kind": "surge",
-    "net": -25198
-   },
    {
     "ts": "2026-12-06T20:23:44Z",
     "el": 31,
@@ -19848,11 +19835,17 @@
     "el": 566,
     "kind": "surge",
     "net": 25043
+   },
+   {
+    "ts": "2026-12-16T19:52:14Z",
+    "el": 106,
+    "kind": "surge",
+    "net": 25067
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-16T19:22:14Z",
+  "ts": "2026-12-16T19:52:14Z",
   "issues": [],
   "page": []
  },
