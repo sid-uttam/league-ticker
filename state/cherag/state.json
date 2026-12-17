@@ -82577,7 +82577,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-17T05:55:49Z",
+ "updated": "2026-12-17T06:25:48Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -92947,9 +92947,9 @@
      "desk": 53,
      "plots": 6,
      "gaffer-draft": 1,
-     "gaffer-backfill": 92
+     "gaffer-backfill": 93
     },
-    "checks": 159
+    "checks": 160
    }
   }
  },
@@ -92968,7 +92968,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-17T05:55:49Z",
+  "ts": "2026-12-17T06:25:48Z",
   "issues": [],
   "page": [
    "story \"Own goal: Kinsky puts one in his own net\": \"21 of 113 start him\", data says 22 of 113"
@@ -93609,7 +93609,7 @@
    "467": "a|None|",
    "579": "a|None|",
    "465": "a|100|",
-   "553": "d|75|Hamstring injury - 75% chance of playing",
+   "553": "d|50|Hamstring injury - 50% chance of playing",
    "194": "a|None|",
    "355": "a|None|",
    "36": "a|100|",
@@ -93659,7 +93659,7 @@
    "159": "2026-12-13T14:03:56Z",
    "182": "2026-12-13T15:34:18Z",
    "472": "2026-12-13T16:04:25Z",
-   "553": "2026-12-13T16:34:09Z",
+   "553": "2026-12-17T06:25:48Z",
    "428": "2026-12-13T19:04:00Z",
    "112": "2026-12-14T20:35:22Z",
    "455": "2026-12-14T20:35:22Z"
@@ -94871,6 +94871,14 @@
     "kind": "price",
     "change": 0.1,
     "price": 6.7
+   },
+   {
+    "ts": "2026-12-17T06:25:48Z",
+    "el": 553,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Hamstring injury - 50% chance of playing"
    }
   ]
  },

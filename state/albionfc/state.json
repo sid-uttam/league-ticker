@@ -15491,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-17T05:55:33Z",
+ "updated": "2026-12-17T06:25:33Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, and your Barnes armband returned 6 this week. Jack's 73 is the main threat, so watch the gap closely.",
@@ -18486,9 +18486,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 92
+     "gaffer-backfill": 93
     },
-    "checks": 155
+    "checks": 156
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18874,7 +18874,7 @@
    "469": "a|100|",
    "259": "a|None|",
    "338": "a|None|",
-   "553": "d|75|Hamstring injury - 75% chance of playing",
+   "553": "d|50|Hamstring injury - 50% chance of playing",
    "57": "a|None|",
    "13": "a|100|",
    "165": "i|0|Thigh injury - Unknown return date",
@@ -18944,7 +18944,7 @@
    "356": "2026-12-11T11:36:00Z",
    "87": "2026-12-12T14:34:59Z",
    "159": "2026-12-13T14:03:15Z",
-   "553": "2026-12-13T16:33:19Z",
+   "553": "2026-12-17T06:25:33Z",
    "428": "2026-12-13T19:03:18Z",
    "112": "2026-12-14T20:35:05Z",
    "295": "2026-12-14T23:08:00Z"
@@ -19793,11 +19793,19 @@
     "kind": "price",
     "change": 0.1,
     "price": 6.7
+   },
+   {
+    "ts": "2026-12-17T06:25:33Z",
+    "el": 553,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Hamstring injury - 50% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-17T05:55:33Z",
+  "ts": "2026-12-17T06:25:33Z",
   "issues": [],
   "page": []
  },
