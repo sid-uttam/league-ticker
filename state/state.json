@@ -4147,7 +4147,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-17T22:32:29Z",
+ "updated": "2026-12-17T23:02:29Z",
  "hist": {
   "key": "15:between",
   "data": {
@@ -11541,9 +11541,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 128
+     "gaffer-backfill": 129
     },
-    "checks": 190
+    "checks": 191
    }
   },
   "_replaced_ts": "2026-12-14T22:04:46Z"
@@ -22954,7 +22954,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-17T22:32:29Z",
+  "ts": "2026-12-17T23:02:29Z",
   "issues": [],
   "page": [
    "story \"Own goal: O'Shea puts one in his own net\": \"1 of 29 start him\", data says 2 of 29"
@@ -23318,7 +23318,8 @@
    "67": "14:down",
    "95": "15:up",
    "223": "15:up",
-   "88": "15:up"
+   "88": "15:up",
+   "295": "15:down"
   },
   "log": [
    {
@@ -24011,6 +24012,12 @@
     "status": "i",
     "chance": 0,
     "news": "Calf injury - Expected back 26 Dec"
+   },
+   {
+    "ts": "2026-12-17T23:02:29Z",
+    "el": 295,
+    "kind": "surge",
+    "net": -25064
    }
   ]
  },

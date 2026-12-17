@@ -16451,7 +16451,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-17T22:33:32Z",
+ "updated": "2026-12-17T23:03:18Z",
  "ai": {
   "column": {
    "headline": "Sukrut holds firm as Sudev and Aary feast on N.Jackson",
@@ -19233,9 +19233,9 @@
      "desk": 50,
      "plots": 8,
      "gaffer-draft": 2,
-     "gaffer-backfill": 128
+     "gaffer-backfill": 129
     },
-    "checks": 179
+    "checks": 180
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19877,7 +19877,7 @@
    "385": "15:up",
    "138": "11:down",
    "60": "15:up",
-   "295": "14:up",
+   "295": "15:down",
    "346": "15:up",
    "106": "15:up",
    "379": "15:down",
@@ -20639,11 +20639,17 @@
     "status": "d",
     "chance": 75,
     "news": "Knock - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T23:03:18Z",
+    "el": 295,
+    "kind": "surge",
+    "net": -25064
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-17T22:33:32Z",
+  "ts": "2026-12-17T23:03:18Z",
   "issues": [],
   "page": []
  },
