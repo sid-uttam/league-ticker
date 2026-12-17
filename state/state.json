@@ -1,6 +1,35 @@
 {
  "stories": [
   {
+   "key": "news:346:Knock - 75% chance of playing",
+   "kind": "news",
+   "tag": "News",
+   "head": "Calvert-Lewin is a doubt with a knock",
+   "body": "Calvert-Lewin is 75% to play after a knock, and 11 of you own him. Check your team before the deadline.",
+   "stat": "75% to play",
+   "score": 46,
+   "who": [
+    1457736,
+    1541394,
+    3219276,
+    3375627,
+    3552160,
+    3591460,
+    4125292,
+    5873092,
+    6341709,
+    6619523,
+    7273369
+   ],
+   "ts": "2026-12-17T15:57:08Z",
+   "gw": 15,
+   "plain": {
+    "head": "Injury watch: Calvert-Lewin",
+    "body": "Knock - 75% chance of playing. 11 of you own him."
+   },
+   "ai": true
+  },
+  {
    "key": "w15",
    "kind": "wrap",
    "tag": "Wrap",
@@ -2381,25 +2410,6 @@
    ],
    "ts": "2026-12-05T16:49:12Z",
    "gw": 14
-  },
-  {
-   "key": "d14:onpitch:173",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Thomas is on the pitch. 6 of you benched him",
-   "body": "6 managers will be watching through their fingers.",
-   "stat": "1 started him",
-   "score": 48,
-   "who": [
-    363548,
-    1378937,
-    3359227,
-    3506595,
-    4125292,
-    5489583
-   ],
-   "ts": "2026-12-05T16:43:46Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2881,7 +2891,8 @@
   "w15:zones",
   "chips:19:15",
   "news:112:Illness - 75% chance of playing",
-  "news:87:Illness - 75% chance of playing"
+  "news:87:Illness - 75% chance of playing",
+  "news:346:Knock - 75% chance of playing"
  ],
  "done": [
   "deadline:10",
@@ -4136,7 +4147,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-17T15:27:08Z",
+ "updated": "2026-12-17T15:57:08Z",
  "hist": {
   "key": "15:between",
   "data": {
@@ -7667,18 +7678,18 @@
  },
  "ai": {
   "column": {
-   "headline": "Justin's 88 and Sid's Choke City keep the summit tight",
-   "text": "Justin stole gameweek 15 with 88 points, the week's best, and their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, only 5 clear of Cherag, and both captained Haaland, who managed just 6 points. Sid climbed into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The top of the table is alive, and Justin's climb from 19th to 9th is the story everyone will be talking about.",
-   "ts": "2026-12-17T00:23:30Z",
+   "headline": "Justin's 88 blows the summit wide open",
+   "text": "Justin stole gameweek 15 with 88 points, the week's best, and climbed 10 places to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, just 5 clear of Cherag, and both captained Haaland, who managed only 6 points. Sid moved into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The chase at the top is alive, and the Justin and N.Jackson story is the one everyone will be talking about.",
+   "ts": "2026-12-17T15:57:08Z",
    "gw": 15
   },
   "history": [
+   "GW15 between: Justin's 88 blows the summit wide open. Justin stole gameweek 15 with 88 points, the week's best, and climbed 10 places to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, just 5 clear of Cherag, and both captained Haaland, who managed only 6 points. Sid moved into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The chase at the top is alive, and the Justin and N.Jackson story is the one everyone will be talking about.",
    "GW15 between: Justin's 88 and Sid's Choke City keep the summit tight. Justin stole gameweek 15 with 88 points, the week's best, and their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, only 5 clear of Cherag, and both captained Haaland, who managed just 6 points. Sid climbed into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The top of the table is alive, and Justin's climb from 19th to 9th is the story everyone will be talking about.",
    "GW15 between: Justin's 88 blows the table open at the top. Justin stole gameweek 15 with 88 points, the best score of the week, and climbed 10 places to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, with Cherag only 5 behind, and both captained Haaland, who managed just 6 points. Sid moved into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The chase at the summit is alive, and the Justin and N.Jackson story is the one everyone will be talking about.",
-   "GW14 between: Ayodele hangs on as Naishadh's 72 rewrites the table. Ayodele still sits top on 873, but Tonna is only 1 point back after a 51-point week that keeps the chase alive. The week's standout was Naishadh, who romped to 72, the best score of the week, and climbed 5 places to 17th. Nanik's 58 and Calvert-Lewin's 26-point armband lifted them to 3rd, 4 adrift. Choke City's Sid slipped to 5th on 36, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing.",
-   "GW14 between: Ayodele hangs on as Naishadh rips up the script. Ayodele still sits top on 873, but Tonna is just 1 point back after a 51-point week that keeps the chase alive. The week's standout was Naishadh, who romped to 72, the best score of the week, and climbed 5 places to 17th. Nanik's 58 and Calvert-Lewin's 26-point armband lifted them to 3rd, 4 adrift. Sid's 36 slipped Choke City to 5th, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
+   "GW14 between: Ayodele hangs on as Naishadh's 72 rewrites the table. Ayodele still sits top on 873, but Tonna is only 1 point back after a 51-point week that keeps the chase alive. The week's standout was Naishadh, who romped to 72, the best score of the week, and climbed 5 places to 17th. Nanik's 58 and Calvert-Lewin's 26-point armband lifted them to 3rd, 4 adrift. Choke City's Sid slipped to 5th on 36, though there's still no choke yet. Calvert-Lewin remains the armband everyone is chasing."
   ],
-  "ts": "2026-12-17T00:23:30Z",
+  "ts": "2026-12-17T15:57:08Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7717,39 +7728,39 @@
    }
   ],
   "group": {
-   "text": "*Justin's 88 shakes up the top*\nJustin took gameweek 15 with 88 points, and their N.Jackson armband paid 40, which is a painful one for Nihal.\nAyodele still leads on 938, with Cherag just 5 behind and Sid on 933 with Choke City still choke-free.",
-   "ts": "2026-12-17T00:23:30Z",
+   "text": "*Justin's 88 shakes up the summit*\nJustin's N.Jackson armband paid 40, and Nihal is still watching him score after selling him.\nAyodele still leads on 938, but Cherag is only 5 behind and Sid is breathing down their necks on 933.\nChoke City still has no choke yet.",
+   "ts": "2026-12-17T15:57:08Z",
    "gw": 15
   },
   "briefings": {
-   "1092588": "You lead on 938 and Cherag is only 5 behind, so the safe hands approach is holding up for now. Watch Cherag and Sid closely, as both are on 933 and close enough to pounce on a bad week.",
-   "3219276": "You sit 2nd on 933, 5 adrift of Ayodele, and your risk-taking style gives you a real chance to close that gap. Keep an eye on Szoboszlai and Wirtz, since they will decide whether you can out-score the leader.",
-   "3323262": "Choke City are 2nd on 933 with no choke yet, and a 69-point week has you right in the mix. Your bench is quiet, so the test next is whether Isak can deliver more than 4 points from the armband.",
-   "1541394": "You are 4th on 931, 2 behind Sid and 7 off the top, and a 62-point week keeps you in contention. N.Jackson is the player everyone is watching, so consider whether to chase him or hold your ground.",
-   "7471754": "Tonna, you slipped to 5th on 923 after a 51-point week, with B.Fernandes returning just 6 on the armband. Your chips are all still available, so use them to close the gap.",
-   "4125292": "Bhavik, you're 6th on 920 after a 72-point week. Cunha's blank on the armband was costly, so check his availability before the next deadline.",
-   "3506595": "You are 8th on 900, 15 behind Nihal, and a 70-point week has kept you moving. Your Free Hit is still available, so think carefully about whether it is the right time to deploy it.",
-   "5873092": "You are 9th on 881 after a stunning 88-point week that jumped you 10 places, and your N.Jackson armband paid 40. Your chips are all still available, so think about how to use them while the chasers close in.",
-   "5489583": "You are 10th on 880, just 1 behind Justin, and a 62-point week kept you in touch. Verbruggen is your recent buy, so watch his form and decide whether your Boost is worth saving.",
-   "1378937": "You are 11th on 878 and used your Free Hit this week, scoring 60. Haaland was your armband and he disappointed, so think about whether to switch approach before the next deadline.",
-   "4841175": "You are 12th on 876 after a 62-point week and also used your Free Hit. Wirtz as armband gave you 6, so look at your squad again before committing to the next gameweek.",
-   "6341709": "You are 14th on 868 after a 66-point week, and your Calvert-Lewin signing has been a point of interest. Your Triple Captain is still available, so think about whether to use it soon.",
-   "7273369": "You dropped to 15th on 857 after a 44-point week and Haaland's 6-point return did little to help. Your Boost and Free Hit are still available, so think about how to use them to recover.",
+   "1092588": "You lead on 938 and hold a 5-point cushion over Cherag. Your bench cost you 10 points, so tidy that up before the deadline, and watch Cherag and Sid closing in.",
+   "3219276": "You sit 2nd on 933, 5 behind Ayodele, and you captained Haaland who managed only 6. Your bench left 18 points on the table, so find a better armband and keep an eye on Sid level on points.",
+   "3323262": "Choke City are 2nd on 933 after a 69-point week, level with Cherag and 5 off the top. Your Isak armband managed just 4, so pick a stronger captain and keep an eye on Nanik just 2 behind.",
+   "1541394": "You are 4th on 931, 2 behind Sid and 7 behind the leader. Haaland's 12 points on your armband helped, so keep the pressure on Sid and stay clear of Tonna, who is 8 behind you.",
+   "7471754": "You fell from 2nd to 5th after a 51-point week and sit 8 behind Nanik. Your B.Fernandes armband managed 6, so you need a stronger captain and a quick response to close the gap.",
+   "4125292": "You are 6th on 920 after a strong 72-point week, 3 behind Tonna. Your Wirtz armband managed only 6, so keep the momentum going and watch Nihal just 5 behind you.",
+   "3506595": "You are 8th on 900 after a 70-point week, 15 behind Nihal. Haaland's 12 points helped, but Justin is 19 behind and ready to chase you.",
+   "5873092": "You climbed from 19th to 9th after an 88-point week, the best of gameweek 15. Your N.Jackson armband paid 40, so keep building and watch Hishaan 19 points ahead.",
+   "5489583": "You are 10th on 880, 1 behind Justin and 2 ahead of Edd. Your bench left 20 points unused, so sort your lineup and hold off the chasers below.",
+   "1378937": "You are 11th on 878 with a 60-point week, and your Freehit chip was used this gameweek. Keep an eye on Omar just 2 ahead and Maanav just 2 behind you.",
+   "4841175": "You are 12th on 876 after a 62-point week, with your Freehit chip used this gameweek. Your Wirtz armband managed 6, so look for a stronger captain and watch Edd just 2 ahead.",
+   "6341709": "You are 14th on 868 after a 66-point week, with 11 points ahead of Will. Your Haaland armband paid 12, so keep chasing Naishadh 5 ahead and hold off Will.",
+   "7273369": "You are 15th on 857 after a 44-point week, 11 behind Tomisin and 1 ahead of Ahmad. Your Haaland armband paid 12, but your bench cost you 11, so tidy up before the deadline.",
    "363548": "You are 16th on 856 after a 60-point week, just 1 behind Will. Gibbs-White is your new signing, so watch whether he can give you the lift you need.",
-   "5028423": "You are 16th on 856 after a 74-point week, a strong result that has kept you in touch. Your chips are all still available, so think carefully about how to use them over the final gameweeks.",
-   "962024": "You are 18th on 854 after a 56-point week, 2 behind Isaiah. Wirtz is your new signing, so see whether he can lift your score in the coming weeks.",
-   "6619523": "You are 19th on 852 after a 51-point week, and the B.Fernandes armband brought just 6. Your Boost and Free Hit are both still available, so think about whether they can help you climb.",
-   "4922092": "You are 20th on 844 after a 43-point week, the bench held 22 points that could not be used. Isak as armband gave you 4, so review your captain choice before the next deadline.",
-   "3359227": "You are 22nd on 832 after a 61-point week, with 31 points left on the bench. De Cuyper was your armband and brought just 4, so think about whether your bench decisions need fixing.",
+   "5028423": "You are 16th on 856 after a 74-point week, level with Ahmad and 2 ahead of Simon. Your Haaland armband paid 12, and your chips are all still unused, so consider when to play them.",
+   "962024": "You are 18th on 854 after a 56-point week, 2 behind Isaiah and 2 ahead of Lavesh. Your Haaland armband paid 12, but you have all your chips to play, so make them count.",
+   "6619523": "You are 19th on 852 after a 51-point week, 2 behind Simon and 8 ahead of Ravi. Your B.Fernandes armband managed 6, so look for a bigger captain pick and keep an eye on Simon.",
+   "4922092": "You are 20th on 844 after a 43-point week, 8 behind Lavesh and 3 ahead of Dominic. Your Isak armband managed only 4 and your bench cost you 22, so improve your lineup.",
+   "3359227": "You are 22nd on 832 after a 61-point week, 9 behind Dominic and 13 ahead of Tobi. Your De Cuyper armband managed only 4 and your bench cost you 31, so fix your bench and armband.",
    "383423": "You climbed 3 places to 23rd on 819 after a 74-point week. Isak and Gibbs-White are your new signings, so watch whether they can push you further up.",
-   "1474501": "You are 24th on 804 after a 47-point week, and your Haaland armband gave you 12. McBurnie is your new signing, and his thigh injury is worth watching.",
+   "1474501": "You are 24th on 804 after a 47-point week, 15 behind Tobi and 6 ahead of IB. Your Haaland armband paid 12, but the 97 risk score suggests bold moves are your style, so pick wisely.",
    "3375627": "You are 25th on 798 after a 48-point week, and your Haaland armband gave you 12. Your Barnes and O.Dango signings are worth tracking as you look to move up.",
-   "3552160": "You are 25th on 798 after a 43-point week, and Isak as armband gave you 4. Your chips are all still available, so think about how to use them in the coming gameweeks.",
-   "8316989": "Elvin, you're 27th on 735 after a 56-point week. Your Cherki armband returned just 2, so pick a stronger captain next time.",
-   "3591460": "You are 28th on 733 after a 49-point week, with Isak as armband giving you 4. Your Triple Captain and Free Hit are still available, so think about how to use them well.",
-   "5706920": "You are 29th on 656 after a 38-point week, and Thiago as armband gave you 4. Your chips are all still available, so think about whether you can start to climb back up the table.",
-   "75187": "You are 21st on 841 after a 67-point week, a solid result given the state of the table. Verbruggen and Gibbs-White are your signings, so watch whether they can keep your score moving.",
-   "573491": "You slipped to 7th on 915 after the -4 hit backfired, and the 54-point week was not enough to save it. Thiago and Vuskovic are your own players, so the next move is about rebuilding trust in your squad."
+   "3552160": "You are 25th on 798 after a 43-point week, level with IB and 63 ahead of Elvin. Your Isak armband managed 4, and your chips are all still unused, so consider the ghost threshold.",
+   "8316989": "You are 27th on 735 after a 56-point week, 63 behind Saurabh and 2 ahead of Iain. Your Cherki armband managed just 2, so look at a better captain and keep an eye on Iain.",
+   "3591460": "You are 28th on 733 after a 49-point week, 2 behind Elvin and 77 ahead of Sasha. Your Isak armband managed 4, so find a stronger captain and watch Elvin closely.",
+   "5706920": "You are 29th on 656 after a 38-point week, 77 behind Iain and at the bottom of the table. Your Thiago armband managed 4, and all your chips are still unused, so use them wisely.",
+   "75187": "You are 21st on 841 after a 67-point week, 3 behind Ravi and 9 ahead of Raushan. Your Haaland armband paid 12, so keep building and watch Ravi closely.",
+   "573491": "You are 7th on 915 and hit a 4-point penalty this week, which hurt your 54 total. Your Haaland armband paid 12, but keep an eye on Bhavik just 5 ahead of you."
   },
   "storylines": [
    {
@@ -9067,15 +9078,19 @@
   "plots_v": 11,
   "plots_sig": "f1e9b12a8f74",
   "preview": {
-   "headline": "Gameweek 16: Ayodele's lead is under pressure",
+   "headline": "Gameweek 16: the summit is still wide open",
    "points": [
     {
      "label": "Armband dilemma",
-     "text": "Haaland was captained by 16 managers and only scored 6 this week, so plenty of you will be weighing up whether to keep faith with him."
+     "text": "Haaland was captained by 16 managers but managed just 6 points, so there is pressure to find a different armband this time."
+    },
+    {
+     "label": "Injury sweat",
+     "text": "Calvert-Lewin is a 75% doubt and 11 of you own him, so check your fitness news before the deadline."
     }
    ],
    "gw": 16,
-   "ts": "2026-12-17T00:23:30Z"
+   "ts": "2026-12-17T15:57:08Z"
   },
   "gaffer_draft": {
    "gw": 15,
@@ -11273,9 +11288,12 @@
     }
    },
    "15": {
-    "checked": 1483,
-    "failed": 36,
+    "checked": 1522,
+    "failed": 39,
     "why": [
+     "brief:1457736: true: Tomisin is 5 behind Naishadh, not 5 ahead || You jumped from 17th to 13th with a 77-point week, the second best of the round. Your Calvert-Lewin armband paid just 4, so keep the momentum going and watch Tomisin 5 ahead.",
+     "brief:363548: true: Will is 1 ahead of Isaiah, not level || You are 16th on 856 after a 60-point week, 1 behind Will and level with Isaiah. Your Haaland armband paid 12, so find a stronger captain and watch Isaiah right behind you.",
+     "brief:3375627: true: Dinesh is 6 ahead of Saurabh, not level || You are 25th on 798 after a 48-point week, 6 behind Dinesh and level with Saurabh. Your Haaland armband paid 12, and your risk score is 99, so keep the bold picks coming.",
      "brief:4125292: true: Free Hit named but Bhavik didn't play it this week || You climbed to 6th on 920 after a 72-point week and are only 3 behind Tonna. Cunha is a 75% doubt, so check his fitness before you commit to your Free Hit.",
      "brief:573491: true: Nihal's swap N.Jackson to Thiago didn't pay (Thiago 2, N.Jackson 20); only say a swap paid if the new player scored more than the one sold || Nihal, you're 7th on 915 after a 54-point week that included a -4 hit. Your Thiago and Vuskovic signings need to pay off.",
      "brief:75187: true: Free Hit named but Dominic didn't play it this week || Dominic, you're 21st on 841 after a 67-point week. Your Haaland armband returned 12, with a Free Hit already spent.",
@@ -11292,16 +11310,13 @@
      "you:573491: true: Tonna took no hits this week (one swap that didn't pay is not a hit) || Tonna is just above you, with your 4-point hit already taken this week.",
      "you:1541394: true: Ayodele has 8 players still to play, not one || You have passed Tonna and Ayodele today, with Konsa the only one still to come for you alone.",
      "you:7471754: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If B.Fernandes and Tavernier both haul, you could climb from 2nd to 1st. B.Fernandes is your captain.",
-     "you:1541394: true: 3rd to 2nd isn't a real move (it was 3rd to 3rd) || If Jacquet and Muharemović both haul, you could climb from 3rd to 2nd. Muharemović is yours alone to start.",
-     "you:3219276: true: 4th to 2nd isn't a real move (it was 4th to 4th) || If Szoboszlai and Tavernier both haul, you could climb from 4th to 2nd.",
-     "you:3323262: true: 5th to 4th isn't a real move (it was 5th to 5th) || If Hall hauls, you could climb from 5th to 4th.",
-     "you:573491: true: 6th to 2nd isn't a real move (it was 6th to 6th) || If Vuskovic and Thiago both haul, you could climb from 6th to 2nd."
+     "you:1541394: true: 3rd to 2nd isn't a real move (it was 3rd to 3rd) || If Jacquet and Muharemović both haul, you could climb from 3rd to 2nd. Muharemović is yours alone to start."
     ],
     "kinds": {
-     "level": 1,
+     "true": 29,
      "chip": 3,
-     "only-left": 4,
-     "true": 28
+     "level": 3,
+     "only-left": 4
     }
    }
   },
@@ -11411,9 +11426,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 39,
-      "in": 756169,
-      "out": 63833,
+      "n": 40,
+      "in": 772316,
+      "out": 66930,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11421,9 +11436,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 35,
-      "in": 651880,
-      "out": 36141,
+      "n": 36,
+      "in": 669637,
+      "out": 39488,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11522,13 +11537,13 @@
      }
     },
     "runs": {
-     "refresh": 39,
+     "refresh": 40,
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 112
+     "gaffer-backfill": 113
     },
-    "checks": 174
+    "checks": 175
    }
   },
   "_replaced_ts": "2026-12-14T22:04:46Z"
@@ -22939,7 +22954,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-17T15:27:08Z",
+  "ts": "2026-12-17T15:57:08Z",
   "issues": [],
   "page": [
    "story \"Own goal: O'Shea puts one in his own net\": \"1 of 29 start him\", data says 2 of 29"
@@ -22965,7 +22980,7 @@
    "8": "a|100|",
    "154": "a|100|",
    "67": "a|None|",
-   "346": "a|100|",
+   "346": "d|75|Knock - 75% chance of playing",
    "497": "a|None|",
    "124": "a|None|",
    "334": "a|None|",
@@ -23020,7 +23035,7 @@
    "212": "a|None|",
    "385": "a|None|",
    "156": "a|None|",
-   "332": "a|None|",
+   "332": "d|75|Knock - 75% chance of playing",
    "4": "a|None|",
    "579": "a|None|",
    "279": "a|100|",
@@ -23086,7 +23101,9 @@
    "428": "2026-12-13T19:02:27Z",
    "112": "2026-12-14T20:34:44Z",
    "295": "2026-12-17T14:57:09Z",
-   "165": "2026-12-17T14:57:09Z"
+   "165": "2026-12-17T14:57:09Z",
+   "346": "2026-12-17T15:57:08Z",
+   "332": "2026-12-17T15:57:08Z"
   },
   "price": {
    "1": 6.2,
@@ -23304,12 +23321,6 @@
    "88": "15:up"
   },
   "log": [
-   {
-    "ts": "2026-12-07T15:32:46Z",
-    "el": 427,
-    "kind": "surge",
-    "net": -25162
-   },
    {
     "ts": "2026-12-07T20:04:31Z",
     "el": 15,
@@ -23982,6 +23993,22 @@
     "status": "d",
     "chance": 75,
     "news": "Thigh injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T15:57:08Z",
+    "el": 346,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Knock - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T15:57:08Z",
+    "el": 332,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Knock - 75% chance of playing"
    }
   ]
  },
