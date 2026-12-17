@@ -15491,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-17T14:27:29Z",
+ "updated": "2026-12-17T14:57:29Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, and your Barnes armband returned 6 this week. Jack's 73 is the main threat, so watch the gap closely.",
@@ -18486,9 +18486,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 110
+     "gaffer-backfill": 111
     },
-    "checks": 173
+    "checks": 174
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18874,10 +18874,10 @@
    "469": "a|100|",
    "259": "a|None|",
    "338": "a|None|",
-   "553": "d|50|Hamstring injury - 50% chance of playing",
+   "553": "d|75|Hamstring injury - 75% chance of playing",
    "57": "a|None|",
    "13": "a|100|",
-   "165": "i|0|Thigh injury - Unknown return date",
+   "165": "d|75|Thigh injury - 75% chance of playing",
    "32": "a|100|",
    "480": "a|100|",
    "497": "a|None|",
@@ -18926,13 +18926,13 @@
    "279": "a|100|",
    "6": "a|100|",
    "211": "a|100|",
-   "159": "d|75|Back injury - 75% chance of playing",
+   "159": "a|100|",
    "155": "a|None|",
    "95": "a|None|",
    "113": "a|100|",
    "167": "a|100|",
    "428": "d|75|Unspecified injury - 75% chance of playing",
-   "295": "d|75|Thigh injury - 75% chance of playing",
+   "295": "i|0|Thigh injury - Unknown return date",
    "397": "a|100|"
   },
   "changed": {
@@ -18943,11 +18943,12 @@
    "229": "2026-12-06T16:30:37Z",
    "356": "2026-12-11T11:36:00Z",
    "87": "2026-12-12T14:34:59Z",
-   "159": "2026-12-13T14:03:15Z",
-   "553": "2026-12-17T06:25:33Z",
+   "159": "2026-12-17T14:57:29Z",
+   "553": "2026-12-17T14:57:29Z",
    "428": "2026-12-13T19:03:18Z",
    "112": "2026-12-14T20:35:05Z",
-   "295": "2026-12-14T23:08:00Z"
+   "295": "2026-12-17T14:57:29Z",
+   "165": "2026-12-17T14:57:29Z"
   },
   "price": {
    "496": 4.5,
@@ -19803,11 +19804,43 @@
     "el": 53,
     "kind": "surge",
     "net": -25008
+   },
+   {
+    "ts": "2026-12-17T14:57:29Z",
+    "el": 159,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
+   },
+   {
+    "ts": "2026-12-17T14:57:29Z",
+    "el": 553,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Hamstring injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T14:57:29Z",
+    "el": 165,
+    "kind": "flag",
+    "status": "d",
+    "chance": 75,
+    "news": "Thigh injury - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T14:57:29Z",
+    "el": 295,
+    "kind": "flag",
+    "status": "i",
+    "chance": 0,
+    "news": "Thigh injury - Unknown return date"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-17T14:27:29Z",
+  "ts": "2026-12-17T14:57:29Z",
   "issues": [],
   "page": []
  },
