@@ -15497,7 +15497,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-17T21:32:50Z",
+ "updated": "2026-12-17T22:02:59Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, and your Barnes armband returned 6 this week. Jack's 73 is the main threat, so watch the gap closely.",
@@ -18488,9 +18488,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 126
+     "gaffer-backfill": 127
     },
-    "checks": 189
+    "checks": 190
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18911,7 +18911,7 @@
    "572": "a|None|",
    "127": "a|None|",
    "110": "a|None|",
-   "282": "a|100|",
+   "282": "i|0|Calf injury - Expected back 26 Dec",
    "214": "a|None|",
    "138": "a|None|",
    "201": "a|None|",
@@ -18939,7 +18939,7 @@
   },
   "changed": {
    "552": "2026-12-13T13:31:17Z",
-   "282": "2026-12-05T14:34:34Z",
+   "282": "2026-12-17T22:02:59Z",
    "627": "2026-12-05T14:04:39Z",
    "336": "2026-12-11T13:37:18Z",
    "229": "2026-12-06T16:30:37Z",
@@ -19829,11 +19829,19 @@
     "status": "d",
     "chance": 75,
     "news": "Knock - 75% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T22:02:59Z",
+    "el": 282,
+    "kind": "flag",
+    "status": "i",
+    "chance": 0,
+    "news": "Calf injury - Expected back 26 Dec"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-17T21:32:50Z",
+  "ts": "2026-12-17T22:02:59Z",
   "issues": [],
   "page": []
  },
