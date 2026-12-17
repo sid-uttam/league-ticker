@@ -15491,7 +15491,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-17T09:25:33Z",
+ "updated": "2026-12-17T09:55:33Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960, 13 clear of Jack, and your Barnes armband returned 6 this week. Jack's 73 is the main threat, so watch the gap closely.",
@@ -18486,9 +18486,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 99
+     "gaffer-backfill": 100
     },
-    "checks": 162
+    "checks": 163
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -19126,7 +19126,8 @@
    "95": "15:up",
    "428": "15:down",
    "88": "15:up",
-   "82": "15:up"
+   "82": "15:up",
+   "6": "15:up"
   },
   "log": [
    {
@@ -19789,11 +19790,17 @@
     "status": "d",
     "chance": 50,
     "news": "Hamstring injury - 50% chance of playing"
+   },
+   {
+    "ts": "2026-12-17T09:55:33Z",
+    "el": 6,
+    "kind": "surge",
+    "net": 25039
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-17T09:25:33Z",
+  "ts": "2026-12-17T09:55:33Z",
   "issues": [],
   "page": []
  },
