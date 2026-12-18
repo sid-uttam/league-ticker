@@ -11686,6 +11686,26 @@
  ],
  "stories": [
   {
+   "key": "news:165:Thigh injury - 75% chance of playing",
+   "kind": "news",
+   "tag": "News",
+   "head": "Injury watch: João Pedro's thigh niggle",
+   "body": "João Pedro has a thigh injury and is a 75% chance of playing. 2 of you own him, so keep an eye on the team news.",
+   "stat": "75% to play",
+   "score": 37,
+   "who": [
+    4015596,
+    8560172
+   ],
+   "ts": "2026-12-18T16:38:36Z",
+   "gw": 15,
+   "plain": {
+    "head": "Injury watch: João Pedro",
+    "body": "Thigh injury - 75% chance of playing. 2 of you own him."
+   },
+   "ai": true
+  },
+  {
    "key": "news:346:Knock - 75% chance of playing",
    "kind": "news",
    "tag": "News",
@@ -14003,27 +14023,6 @@
     "body": "Manager of the week: Alex Whichelo · 70 pts\nCaptain call: Alex Green's Wirtz · 20\nTransfer of the week: Alex Whichelo's Barnes · 15\nThe one that got away: Alex Whichelo sold Silva · 9\nBench Disaster: Andrew · 18 pts on the bench\nClimber of the week: Alex Whichelo · up 3 to 8th\nThe Doghouse: Henry · 37 pts"
    },
    "ai": true
-  },
-  {
-   "key": "news:229:Suspended until 13 Dec",
-   "kind": "news",
-   "tag": "News",
-   "head": "Tarkowski out until 13 Dec",
-   "body": "Tarkowski is suspended until 13 Dec, and 3 of you own him.",
-   "stat": "0% to play",
-   "score": 38,
-   "who": [
-    3853476,
-    4323427,
-    6848931
-   ],
-   "ts": "2026-12-04T12:37:16Z",
-   "gw": 13,
-   "plain": {
-    "head": "Injury watch: Tarkowski",
-    "body": "Suspended until 13 Dec. 3 of you own him."
-   },
-   "ai": true
   }
  ],
  "seen": [
@@ -14248,7 +14247,8 @@
   "chips:19:15",
   "news:112:Illness - 75% chance of playing",
   "news:87:Illness - 75% chance of playing",
-  "news:346:Knock - 75% chance of playing"
+  "news:346:Knock - 75% chance of playing",
+  "news:165:Thigh injury - 75% chance of playing"
  ],
  "done": [
   "deadline:12",
@@ -15497,33 +15497,34 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-18T16:08:05Z",
+ "updated": "2026-12-18T16:38:36Z",
  "ai": {
   "briefings": {
-   "1697954": "You sit top on 960 with a 13 point gap to Jack. Jack's 73 this week is the threat, so watch Haaland and differential armband choices in GW16.",
-   "1322362": "You are 2nd on 947, 13 behind Fraser, after climbing from 4th with 73. Keep the momentum by watching Wirtz and De Cuyper, both popular players you do not own.",
+   "1697954": "You sit top on 960, 13 clear of Jack, with 57 points this week. Jack is the threat, so watch that gap before the deadline.",
+   "1322362": "You climbed from 4th to 2nd with 73 points and sit 13 behind Fraser. Keep chasing the top spot.",
    "422906": "You are 3rd on 944 after a -4 hit that cost you. Your nearest threat is Jack 3 points ahead, so avoid hits in GW16.",
-   "4933906": "You are 4th on 940, 4 behind Andrew. Hector sits 40 points back, so the gap is safe for now. Watch Saliba and your Haaland armband.",
-   "3686348": "You are 6th on 887, 13 behind Hector. James is 8 back, so watch your Rogers armband and Groß, a popular player you do not own.",
-   "467107": "You are 7th on 879 after selling N.Jackson, which backfired. Sam is 18 behind, so a strong GW16 is needed to stop the slide.",
-   "8560172": "You are 8th on 861, a ghost who has not played a chip. Alex Green is 10 behind, so the chips you are holding are your main opportunity.",
-   "1920699": "You are 9th on 851 with 57 this week. Dan is 5 behind, so watch Wirtz and keep your bench tidy.",
+   "4933906": "You are 4th on 940, 4 behind Andrew. Your Haaland armband returned 12, so keep the momentum.",
+   "3686348": "You are 6th on 887 with 46 points, and Rogers' armband got you 20. Watch Hector's gap.",
+   "467107": "You are 7th on 879. Selling N.Jackson hurt you badly this week, so learn from it.",
+   "8560172": "You are 8th on 861 with 40 points, and Haaland gave you 12. Watch your gap to James.",
+   "1920699": "You are 9th on 851 with 57 points. Wirtz's armband returned 6, so a bounce-back is needed.",
    "2283156": "You are 11th on 845 after a 75 point week. Dan is 1 ahead, so keep Wirtz and Van Hecke in your plans.",
-   "4323427": "You are 12th on 837, a ghost with a dead Ice Cold tag. Henry is 8 ahead, so consider your chips soon.",
-   "1218410": "You're 13th on 826, 11 behind Joe. Watch Arsh and Joe as the gap to them remains close.",
-   "1934269": "You are 14th on 809, a ghost with 55 this week. Tom South is 18 behind, so watch your chips.",
-   "308209": "You are 15th on 791 after 62 this week. Scott is 5 behind, so keep your Virgil and Okafor pick in check.",
-   "3138956": "You are 16th on 786 after the -4 hit backfired. Cameron is 11 behind, so watch your armband and avoid more hits.",
-   "6848931": "You are 17th on 775 after winning GW15 with 84 points. Ryan is level with you, so your N.Jackson armband gives you momentum.",
-   "7066228": "You are 17th on 775, a ghost with no chips used. Ade is 6 behind, so use your chips to move up.",
-   "8678175": "You are 19th on 769 after 74 this week. Stewart is 2 behind, so watch McBurnie and Cunha.",
-   "4015596": "You are 20th on 767 after 72 this week. Tom Jeffries is 12 behind, so Semenyo and Rudoni are your key players to watch.",
-   "3853476": "You are 21st on 755 after 73 this week. Ben is 5 behind, so keep Barnes and your bench in form.",
-   "3904109": "You are 22nd on 750 with no chips used. Tom Jeffries is 5 ahead, so your chips are your main way up.",
-   "3692278": "You are 10th on 846 after a Bench Boost with 58 points. Henry is just 1 behind, so watch the Haaland armband."
+   "4323427": "You are 12th on 837 with 43 points. Your Haaland armband returned 12 and you need to climb.",
+   "1218410": "You are 13th on 826 with 46 points. Haaland gave you 12, so watch the gap to Joe.",
+   "1934269": "You are 14th on 809 with 55 points. Haaland gave you 12, so keep climbing.",
+   "308209": "You are 15th on 791 with 62 points, and Haaland gave you 12. Keep pushing.",
+   "3138956": "You are 16th on 786 after a 63-point week that ran into a -4 hit. Triple Captain flopped, so reset before the deadline.",
+   "6848931": "You are 17th on 775 after a Wildcard win with 84 points. N.Jackson's armband hauled 40, so ride the high.",
+   "7066228": "You are tied 17th on 775, with 44 points. Watch the gap to Cameron and Ade.",
+   "8678175": "You are 19th on 769 with 74 points, and Haaland gave you 12. Watch Stewart behind you.",
+   "4015596": "You are 20th on 767 with 72 points, and Isak gave you 4. Watch Ade's gap.",
+   "3853476": "You are 21st on 755 with 73 points, and Barnes gave you 6. Watch Ben's gap.",
+   "3904109": "You are 22nd on 750 with 45 points. Haaland gave you 12, so start climbing.",
+   "3692278": "You are 10th on 846 with 58 points, and a Bench Boost returned 0 off the bench. Learn from it.",
+   "592236": "You are 5th on 900, 40 behind Tom Preston. Your Haaland armband returned 12, but you need more."
   },
   "key": "15:between",
-  "ts": "2026-12-18T00:03:13Z",
+  "ts": "2026-12-18T16:38:36Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -16636,70 +16637,67 @@
   "plots_v": 11,
   "plots_sig": "41057a386bc1",
   "column": {
-   "headline": "Cameron's Wildcard crowns GW15 as Fraser keeps the top",
-   "text": "Cameron wins GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for them and lifting Cameron 4 places to 17th. Fraser still leads on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed, with 44 points. Haaland remains the league's most trusted armband, captained by 10 managers for 12 each.",
-   "ts": "2026-12-18T00:03:13Z",
+   "headline": "Cameron's Wildcard crowns GW15 as Fraser holds the top",
+   "text": "Cameron won GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for Cameron and lifting them 4 places to 17th. Fraser still leads on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed, with 44 points. Haaland remains the league's most trusted armband, captained by 10 managers for 12 each.",
+   "ts": "2026-12-18T16:38:36Z",
    "gw": 15
   },
   "history": [
+   "GW15 between: Cameron's Wildcard crowns GW15 as Fraser holds the top. Cameron won GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for Cameron and lifting them 4 places to 17th. Fraser still leads on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed, with 44 points. Haaland remains the league's most trusted armband, captained by 10 managers for 12 each.",
    "GW15 between: Cameron's Wildcard crowns GW15 as Fraser keeps the top. Cameron wins GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for them and lifting Cameron 4 places to 17th. Fraser still leads on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed, with 44 points. Haaland remains the league's most trusted armband, captained by 10 managers for 12 each.",
    "GW15 between: Cameron's Wildcard and Haaland's armband rule GW15. Cameron pulled off the gameweek's loudest move, winning GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for them and lifting Cameron 4 places to 17th. Fraser still sits top on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed, with 44 points and a slide. Haaland remains the league's most trusted armband, captained by 10 managers for 12 each.",
-   "GW15 between: Fraser holds the top as Cameron's Wildcard and Haaland rule GW15. Cameron pulled off the gameweek's loudest move, winning GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for them and lifting Cameron 4 places to 17th. Fraser still sits top on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed. Andrew's -4 hit backfired too, and Haaland remains the league's most trusted armband.",
-   "GW15 between: Cameron's Wildcard and N.Jackson armband steal the show. Cameron tops GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for them and lifting them 4 places to 17th. Fraser still leads on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson for 20 this week and got the armband nightmare in return, with a 44 haul and a spot in the Doghouse. Andrew's -4 hit backfired too, the new signings scoring 5 against the 6 of those sold. Fraser's lead is at 13 and the Haaland armband still rules the league."
+   "GW15 between: Fraser holds the top as Cameron's Wildcard and Haaland rule GW15. Cameron pulled off the gameweek's loudest move, winning GW15 with 84 points on a Wildcard, with N.Jackson's armband hauling 40 for them and lifting Cameron 4 places to 17th. Fraser still sits top on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed. Andrew's -4 hit backfired too, and Haaland remains the league's most trusted armband."
   ],
   "preview": {
-   "headline": "GW16: Fraser's lead under pressure from Jack",
+   "headline": "What's at stake for gameweek 16",
    "points": [
     {
      "label": "Title race",
-     "text": "Fraser leads Jack by 13 points, with Andrew 16 back. Jack's 73 this week shows the gap can close quickly."
+     "text": "Fraser leads Jack by 13 points, and Fraser's lead is 13 with Jack a hot 2nd after 73 points. Jack's rise will be the one to watch."
     },
     {
      "label": "Armband dilemma",
-     "text": "Haaland was captained by 10 managers for 12 each, but Rogers and N.Jackson both showed how a differential armband can swing a week."
+     "text": "Haaland was captained by 10 managers for 12 each. Everyone is chasing the same safe bet, so a blank would sting the whole league."
     },
     {
      "label": "Injury sweat",
-     "text": "Calvert-Lewin, Van Hecke and Ajer are all at 75% to play, with Virgil at 50%. Check your lineups before the deadline."
-    },
-    {
-     "label": "Chips loaded",
-     "text": "Sam and Ryan still hold every chip, with Joe and Arsh only having used the 3xc. Expect some big moves before the deadline."
+     "text": "Calvert-Lewin is a 75% chance to play, and Virgil sits at 25%. Check your lineups before the deadline."
     }
    ],
    "gw": 16,
-   "ts": "2026-12-18T00:03:13Z"
+   "ts": "2026-12-18T16:38:36Z"
   },
   "storylines": [
    {
     "title": "The Haaland armband",
-    "text": "Haaland was captained by 8 managers and returned 12 for each. He remains the league's most trusted armband.",
+    "text": "Haaland was captained by 10 managers for 12 each. He remains the league's most trusted armband.",
     "who": [
-     1697954,
-     4933906,
-     422906,
      1322362,
+     422906,
+     4933906,
      592236,
-     3686348,
-     467107,
-     8560172,
-     1920699,
-     4323427
+     4323427,
+     1218410,
+     1934269,
+     308209,
+     8678175,
+     3904109
     ]
    },
    {
     "title": "Fraser's lead",
-    "text": "Fraser leads by 11 after a week where his B.Fernandes armband returned 32. Preston is the nearest chaser.",
+    "text": "Fraser leads by 13 after 57 points this week, with Jack chasing on 73.",
     "who": [
      1697954,
-     4933906
+     1322362
     ]
    },
    {
-    "title": "Henry's Free Hit surge",
-    "text": "Henry's Free Hit returned 77, the week's biggest score, climbing from 14th to 13th.",
+    "title": "James's N.Jackson regret",
+    "text": "James sold N.Jackson this week and the armband nightmare followed, with 44 points.",
     "who": [
-     2283156
+     467107,
+     6848931
     ]
    }
   ],
@@ -18107,8 +18105,8 @@
    "11": 1
   },
   "group": {
-   "text": "*Cameron's Wildcard crowns GW15*\nCameron's 84 points on a Wildcard tops the week, with N.Jackson's armband hauling 40.\nJames sold N.Jackson and paid the price with 44 points.\nFraser still leads Jack by 13 points.",
-   "ts": "2026-12-18T00:03:13Z",
+   "text": "*Cameron takes GW15 on a Wildcard*\nN.Jackson's armband hauled 40 for Cameron, who won the week with 84.\nJames sold N.Jackson and the armband nightmare followed.\nFraser still leads Jack by 13, and Haaland's 10 armbands are still the league's safest bet.",
+   "ts": "2026-12-18T16:38:36Z",
    "gw": 15
   },
   "plots_scores": {
@@ -18238,9 +18236,10 @@
     }
    },
    "15": {
-    "checked": 1143,
-    "failed": 27,
+    "checked": 1173,
+    "failed": 28,
     "why": [
+     "brief:422906: true: Jack took no hits this week (one swap that didn't pay is not a hit) || You hold 3rd on 944, 3 behind Jack, after a 4-point hit this week. Those hits are biting, so be careful.",
      "brief:1697954: true: the gap between Jack and Jack went from 0 to 0, so it didn't shrink || You're top on 960 and 13 clear of Jack, but Jack's 73 this week closed the gap fast. Watch Jack's next move and the injury news on Mykolenko and Trafford.",
      "brief:592236: true: Free Hit named but Hector didn't play it this week || You're 5th on 900, 40 behind Preston. Watch Calvert-Lewin's fitness, and consider a Free Hit before it's too late.",
      "brief:467107: true: Bench Boost named but James didn't play it this week || You're 7th on 879 after the N.Jackson sale backfired hard. Your Wildcard is spent, so the Bench Boost and Free Hit must do the work.",
@@ -18259,14 +18258,13 @@
      "you:4933906: true: Tom Preston has 6 players still to play, not one || You have passed Fraser today. Saliba is the only player still to come that you alone own.",
      "story:column: true: Free Hit named but nobody here played it this week || Preston takes the lead as Haaland's armband keeps paying. Tom Preston moves to the top with 924, 2 clear of Fraser, on a week where Haaland has returned 16 on each of the 10 armbands. Andrew climbs in",
      "you:8678175: true: Ade is 10 ahead of Stewart, not level || Level with Stewart, you have Cunha and McBurnie still to come, both yours alone.",
-     "you:422906: true: 4th to 3rd isn't a real move (it was 3rd to 4th) || If Thomas and McGinn both haul, you could climb from 4th to 3rd. Thomas is yours alone.",
-     "you:467107: true: 7th to 5th isn't a real move (it was 7th to 7th) || If O.Dango and Ajer both haul, you could climb from 7th to 5th. O.Dango is yours alone."
+     "you:422906: true: 4th to 3rd isn't a real move (it was 3rd to 4th) || If Thomas and McGinn both haul, you could climb from 4th to 3rd. Thomas is yours alone."
     ],
     "kinds": {
-     "only-left": 8,
      "level": 1,
+     "only-left": 8,
      "chip": 7,
-     "true": 11
+     "true": 12
     }
    }
   },
@@ -18376,9 +18374,9 @@
    "15": {
     "calls": {
      "refresh|haiku": {
-      "n": 39,
-      "in": 649990,
-      "out": 59685,
+      "n": 40,
+      "in": 663959,
+      "out": 61633,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18406,9 +18404,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 35,
-      "in": 556271,
-      "out": 33398,
+      "n": 36,
+      "in": 570630,
+      "out": 35241,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18487,13 +18485,13 @@
      }
     },
     "runs": {
-     "refresh": 39,
+     "refresh": 40,
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 166
+     "gaffer-backfill": 167
     },
-    "checks": 229
+    "checks": 230
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18860,7 +18858,7 @@
    "60": "a|None|",
    "627": "s|0|Suspended until 19 Dec",
    "250": "a|None|",
-   "87": "d|75|Illness - 75% chance of playing",
+   "87": "a|100|",
    "330": "a|100|",
    "4": "a|None|",
    "236": "a|None|",
@@ -18947,7 +18945,7 @@
    "336": "2026-12-11T13:37:18Z",
    "229": "2026-12-06T16:30:37Z",
    "356": "2026-12-18T15:08:06Z",
-   "87": "2026-12-12T14:34:59Z",
+   "87": "2026-12-18T16:38:36Z",
    "159": "2026-12-17T14:57:29Z",
    "553": "2026-12-17T14:57:29Z",
    "428": "2026-12-13T19:03:18Z",
@@ -19870,11 +19868,19 @@
     "status": "d",
     "chance": 25,
     "news": "Knee injury - 25% chance of playing"
+   },
+   {
+    "ts": "2026-12-18T16:38:36Z",
+    "el": 87,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-18T16:08:05Z",
+  "ts": "2026-12-18T16:38:36Z",
   "issues": [],
   "page": []
  },
