@@ -15497,7 +15497,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-18T14:38:05Z",
+ "updated": "2026-12-18T15:08:06Z",
  "ai": {
   "briefings": {
    "1697954": "You sit top on 960 with a 13 point gap to Jack. Jack's 73 this week is the threat, so watch Haaland and differential armband choices in GW16.",
@@ -18491,9 +18491,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 163
+     "gaffer-backfill": 164
     },
-    "checks": 226
+    "checks": 227
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -18843,7 +18843,7 @@
    "385": "a|None|",
    "31": "a|100|",
    "115": "a|None|",
-   "112": "d|75|Illness - 75% chance of playing",
+   "112": "a|100|",
    "154": "a|100|",
    "366": "a|100|",
    "79": "a|None|",
@@ -18903,7 +18903,7 @@
    "45": "a|None|",
    "320": "a|None|",
    "336": "i|0|Thigh injury - Expected back 1 Jan",
-   "356": "d|50|Knee injury - 50% chance of playing",
+   "356": "d|25|Knee injury - 25% chance of playing",
    "82": "a|None|",
    "579": "a|None|",
    "16": "a|100|",
@@ -18946,12 +18946,12 @@
    "627": "2026-12-05T14:04:39Z",
    "336": "2026-12-11T13:37:18Z",
    "229": "2026-12-06T16:30:37Z",
-   "356": "2026-12-11T11:36:00Z",
+   "356": "2026-12-18T15:08:06Z",
    "87": "2026-12-12T14:34:59Z",
    "159": "2026-12-17T14:57:29Z",
    "553": "2026-12-17T14:57:29Z",
    "428": "2026-12-13T19:03:18Z",
-   "112": "2026-12-14T20:35:05Z",
+   "112": "2026-12-18T15:08:06Z",
    "295": "2026-12-17T14:57:29Z",
    "165": "2026-12-17T14:57:29Z",
    "346": "2026-12-17T15:57:53Z"
@@ -19854,11 +19854,27 @@
     "el": 259,
     "kind": "surge",
     "net": -25082
+   },
+   {
+    "ts": "2026-12-18T15:08:06Z",
+    "el": 112,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
+   },
+   {
+    "ts": "2026-12-18T15:08:06Z",
+    "el": 356,
+    "kind": "flag",
+    "status": "d",
+    "chance": 25,
+    "news": "Knee injury - 25% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-18T14:38:05Z",
+  "ts": "2026-12-18T15:08:06Z",
   "issues": [],
   "page": []
  },

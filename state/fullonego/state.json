@@ -16451,7 +16451,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-18T14:38:28Z",
+ "updated": "2026-12-18T15:08:28Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson armbands steal GW15, Sukrut still on top",
@@ -19236,9 +19236,9 @@
      "desk": 50,
      "plots": 8,
      "gaffer-draft": 2,
-     "gaffer-backfill": 163
+     "gaffer-backfill": 164
     },
-    "checks": 214
+    "checks": 215
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19619,7 +19619,7 @@
    "175": "a|100|",
    "165": "d|75|Thigh injury - 75% chance of playing",
    "115": "a|None|",
-   "112": "d|75|Illness - 75% chance of playing",
+   "112": "a|100|",
    "53": "a|100|",
    "79": "a|None|",
    "109": "a|None|",
@@ -19650,7 +19650,7 @@
    "212": "a|None|",
    "423": "a|100|",
    "350": "a|None|",
-   "356": "d|50|Knee injury - 50% chance of playing",
+   "356": "d|25|Knee injury - 25% chance of playing",
    "15": "a|None|",
    "495": "a|None|",
    "38": "u|0|Has joined Getafe on loan for the rest of the season",
@@ -19678,7 +19678,7 @@
    "321": "a|None|",
    "279": "a|100|",
    "379": "a|100|",
-   "455": "d|75|Unspecified injury - 75% chance of playing",
+   "455": "a|100|",
    "605": "i|0|Knee injury - Unknown return date",
    "229": "s|0|Suspended until 13 Dec",
    "151": "a|100|",
@@ -19724,13 +19724,13 @@
    "593": "2026-12-12T17:09:15Z",
    "268": "2026-12-11T10:36:02Z",
    "419": "2026-12-18T11:36:45Z",
-   "356": "2026-12-11T11:36:45Z",
+   "356": "2026-12-18T15:08:28Z",
    "335": "2026-12-12T14:35:24Z",
    "605": "2026-12-11T18:39:51Z",
    "87": "2026-12-12T14:35:24Z",
    "159": "2026-12-17T14:57:52Z",
-   "112": "2026-12-14T20:35:40Z",
-   "455": "2026-12-14T20:35:40Z",
+   "112": "2026-12-18T15:08:28Z",
+   "455": "2026-12-18T15:08:28Z",
    "165": "2026-12-17T14:57:52Z",
    "346": "2026-12-17T15:59:02Z"
   },
@@ -19927,7 +19927,8 @@
    "271": "14:up",
    "159": "14:up",
    "88": "15:up",
-   "127": "15:up"
+   "127": "15:up",
+   "539": "15:up"
   },
   "log": [
    {
@@ -20681,11 +20682,41 @@
     "el": 259,
     "kind": "surge",
     "net": -25082
+   },
+   {
+    "ts": "2026-12-18T15:08:28Z",
+    "el": 112,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
+   },
+   {
+    "ts": "2026-12-18T15:08:28Z",
+    "el": 539,
+    "kind": "surge",
+    "net": 25166
+   },
+   {
+    "ts": "2026-12-18T15:08:28Z",
+    "el": 455,
+    "kind": "back",
+    "status": "a",
+    "chance": 100,
+    "news": ""
+   },
+   {
+    "ts": "2026-12-18T15:08:28Z",
+    "el": 356,
+    "kind": "flag",
+    "status": "d",
+    "chance": 25,
+    "news": "Knee injury - 25% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-18T14:38:28Z",
+  "ts": "2026-12-18T15:08:28Z",
   "issues": [],
   "page": []
  },
