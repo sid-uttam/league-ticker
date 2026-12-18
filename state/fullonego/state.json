@@ -16451,7 +16451,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-18T14:08:28Z",
+ "updated": "2026-12-18T14:38:28Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson armbands steal GW15, Sukrut still on top",
@@ -19236,9 +19236,9 @@
      "desk": 50,
      "plots": 8,
      "gaffer-draft": 2,
-     "gaffer-backfill": 162
+     "gaffer-backfill": 163
     },
-    "checks": 213
+    "checks": 214
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19903,7 +19903,7 @@
    "31": "15:down",
    "362": "15:up",
    "10": "11:down",
-   "259": "11:down",
+   "259": "15:down",
    "426": "15:down",
    "155": "13:up",
    "13": "13:down",
@@ -20675,11 +20675,17 @@
     "el": 597,
     "kind": "surge",
     "net": -25079
+   },
+   {
+    "ts": "2026-12-18T14:38:28Z",
+    "el": 259,
+    "kind": "surge",
+    "net": -25082
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-18T14:08:28Z",
+  "ts": "2026-12-18T14:38:28Z",
   "issues": [],
   "page": []
  },

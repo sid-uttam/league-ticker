@@ -4147,7 +4147,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-18T14:07:45Z",
+ "updated": "2026-12-18T14:37:45Z",
  "hist": {
   "key": "15:between",
   "data": {
@@ -11542,9 +11542,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 162
+     "gaffer-backfill": 163
     },
-    "checks": 224
+    "checks": 225
    }
   },
   "_replaced_ts": "2026-12-14T22:04:46Z"
@@ -22955,7 +22955,7 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-18T14:07:45Z",
+  "ts": "2026-12-18T14:37:45Z",
   "issues": [],
   "page": [
    "story \"Own goal: O'Shea puts one in his own net\": \"1 of 29 start him\", data says 2 of 29"
@@ -23288,7 +23288,7 @@
    "496": "15:down",
    "480": "15:down",
    "565": "11:down",
-   "259": "11:down",
+   "259": "15:down",
    "423": "10:down",
    "277": "13:down",
    "15": "15:up",
@@ -24018,6 +24018,12 @@
     "el": 597,
     "kind": "surge",
     "net": -25079
+   },
+   {
+    "ts": "2026-12-18T14:37:45Z",
+    "el": 259,
+    "kind": "surge",
+    "net": -25082
    }
   ]
  },
