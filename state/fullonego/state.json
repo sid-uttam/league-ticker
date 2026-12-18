@@ -16451,7 +16451,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-18T11:06:43Z",
+ "updated": "2026-12-18T11:36:45Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson armbands steal GW15, Sukrut still on top",
@@ -19236,9 +19236,9 @@
      "desk": 50,
      "plots": 8,
      "gaffer-draft": 2,
-     "gaffer-backfill": 155
+     "gaffer-backfill": 156
     },
-    "checks": 206
+    "checks": 207
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19695,7 +19695,7 @@
    "335": "a|100|",
    "368": "a|100|",
    "172": "a|None|",
-   "419": "d|25|Unspecified injury - 25% chance of playing",
+   "419": "d|50|Unspecified injury - 50% chance of playing",
    "542": "d|50|Knee injury - 50% chance of playing",
    "159": "a|100|",
    "58": "a|None|",
@@ -19723,7 +19723,7 @@
    "627": "2026-12-12T17:09:15Z",
    "593": "2026-12-12T17:09:15Z",
    "268": "2026-12-11T10:36:02Z",
-   "419": "2026-12-11T14:37:47Z",
+   "419": "2026-12-18T11:36:45Z",
    "356": "2026-12-11T11:36:45Z",
    "335": "2026-12-12T14:35:24Z",
    "605": "2026-12-11T18:39:51Z",
@@ -20661,11 +20661,19 @@
     "status": "d",
     "chance": 50,
     "news": "Knee injury - 50% chance of playing"
+   },
+   {
+    "ts": "2026-12-18T11:36:45Z",
+    "el": 419,
+    "kind": "flag",
+    "status": "d",
+    "chance": 50,
+    "news": "Unspecified injury - 50% chance of playing"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-18T11:06:43Z",
+  "ts": "2026-12-18T11:36:45Z",
   "issues": [],
   "page": []
  },
