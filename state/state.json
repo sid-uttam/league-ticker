@@ -4074,8 +4074,8 @@
    "1457736": 13,
    "6341709": 14,
    "7273369": 15,
-   "363548": 16,
    "5028423": 16,
+   "363548": 16,
    "962024": 18,
    "6619523": 19,
    "4922092": 20,
@@ -4105,8 +4105,8 @@
    "1457736": null,
    "6341709": null,
    "7273369": null,
-   "363548": null,
    "5028423": null,
+   "363548": null,
    "962024": null,
    "6619523": null,
    "4922092": null,
@@ -4121,7 +4121,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-19T11:37:33Z",
+ "updated": "2026-12-19T11:47:31Z",
  "hist": {
   "key": "16:live",
   "data": {
@@ -7878,7 +7878,7 @@
    "GW15 between: Justin's 88 blows the summit race wide open. Justin took gameweek 15 with 88 points, the week's best, climbing from 19th to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, just 5 clear of Cherag, and both captained Haaland, who managed only 6. Sid climbed into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The chase at the top is alive.",
    "GW15 between: Justin's 88 blows the summit race wide open. Justin stole gameweek 15 with 88 points, the week's best, and climbed from 19th to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, only 5 clear of Cherag, and both captained Haaland, who managed just 6 points. Sid moved into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The top of the table is alive, and the N.Jackson story is the one everyone will be talking about."
   ],
-  "ts": "2026-12-19T09:13:27Z",
+  "ts": "2026-12-19T11:47:31Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -7975,7 +7975,7 @@
     ]
    }
   ],
-  "key": "15:between",
+  "key": "16:live",
   "usage": {
    "10": {
     "in": 2190294,
@@ -10635,7 +10635,7 @@
     }
    },
    "16": {
-    "checked": 25,
+    "checked": 28,
     "failed": 16,
     "why": [
      "you:3323262: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If Hill and Hall both haul, you could climb from 2nd to 1st.",
@@ -10888,9 +10888,9 @@
    "16": {
     "calls": {
      "refresh|haiku": {
-      "n": 1,
-      "in": 19458,
-      "out": 3063,
+      "n": 2,
+      "in": 39098,
+      "out": 6516,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -10916,13 +10916,23 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "refresh:check|haiku": {
+      "n": 1,
+      "in": 18552,
+      "out": 1059,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
-     "refresh": 1,
+     "refresh": 2,
      "desk": 1
     },
-    "checks": 1
+    "checks": 2
    }
   }
  },
@@ -10938,61 +10948,61 @@
     "rank": 1,
     "last_rank": 1,
     "total": 938,
-    "event_total": 65
+    "event_total": 0
    },
    {
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
     "rank": 2,
-    "last_rank": 5,
+    "last_rank": 2,
     "total": 933,
-    "event_total": 69
+    "event_total": 0
    },
    {
     "entry": 3219276,
     "player_name": "Cherag Ramnathan",
     "entry_name": "Pav Bhaji+Jodi Extra",
     "rank": 3,
-    "last_rank": 4,
+    "last_rank": 3,
     "total": 933,
-    "event_total": 66
+    "event_total": 0
    },
    {
     "entry": 1541394,
     "player_name": "Nanik Samtani",
     "entry_name": "Red Devils",
     "rank": 4,
-    "last_rank": 3,
+    "last_rank": 4,
     "total": 931,
-    "event_total": 62
+    "event_total": 0
    },
    {
     "entry": 7471754,
     "player_name": "Tonna Egbuchunam",
     "entry_name": "Tonnatus",
     "rank": 5,
-    "last_rank": 2,
+    "last_rank": 5,
     "total": 923,
-    "event_total": 51
+    "event_total": 0
    },
    {
     "entry": 4125292,
     "player_name": "Bhavik Desai",
     "entry_name": "Shawshank Relegation",
     "rank": 6,
-    "last_rank": 7,
+    "last_rank": 6,
     "total": 920,
-    "event_total": 72
+    "event_total": 0
    },
    {
     "entry": 573491,
     "player_name": "nihal shetty",
     "entry_name": "Saka Senapati XI",
     "rank": 7,
-    "last_rank": 6,
+    "last_rank": 7,
     "total": 915,
-    "event_total": 58
+    "event_total": 0
    },
    {
     "entry": 3506595,
@@ -11001,115 +11011,115 @@
     "rank": 8,
     "last_rank": 8,
     "total": 900,
-    "event_total": 70
+    "event_total": 0
    },
    {
     "entry": 5873092,
     "player_name": "Justin Deniese",
     "entry_name": "The Bench",
     "rank": 9,
-    "last_rank": 19,
+    "last_rank": 9,
     "total": 881,
-    "event_total": 88
+    "event_total": 0
    },
    {
     "entry": 5489583,
     "player_name": "Omar Penagos",
     "entry_name": "Boooooooca",
     "rank": 10,
-    "last_rank": 9,
+    "last_rank": 10,
     "total": 880,
-    "event_total": 62
+    "event_total": 0
    },
    {
     "entry": 1378937,
     "player_name": "Edd Moore",
     "entry_name": "Wirtz My Jacquet",
     "rank": 11,
-    "last_rank": 10,
+    "last_rank": 11,
     "total": 878,
-    "event_total": 60
+    "event_total": 0
    },
    {
     "entry": 4841175,
     "player_name": "Maanav Sagar",
     "entry_name": "Brewmore",
     "rank": 12,
-    "last_rank": 11,
+    "last_rank": 12,
     "total": 876,
-    "event_total": 62
+    "event_total": 0
    },
    {
     "entry": 1457736,
     "player_name": "Naishadh Bhonsle",
     "entry_name": "Sound of da Tzolis",
     "rank": 13,
-    "last_rank": 17,
+    "last_rank": 13,
     "total": 873,
-    "event_total": 77
+    "event_total": 0
    },
    {
     "entry": 6341709,
     "player_name": "Tomisin Adeshiyan",
     "entry_name": "Chalupa Batmen 3.0�",
     "rank": 14,
-    "last_rank": 13,
+    "last_rank": 14,
     "total": 868,
-    "event_total": 66
+    "event_total": 0
    },
    {
     "entry": 7273369,
     "player_name": "Will Zahn",
     "entry_name": "eyezil",
     "rank": 15,
-    "last_rank": 12,
+    "last_rank": 15,
     "total": 857,
-    "event_total": 44
-   },
-   {
-    "entry": 363548,
-    "player_name": "Ahmad Ali",
-    "entry_name": "Crème De La Prèm",
-    "rank": 16,
-    "last_rank": 17,
-    "total": 856,
-    "event_total": 60
+    "event_total": 0
    },
    {
     "entry": 5028423,
     "player_name": "Isaiah page",
     "entry_name": "Kolo's sidepiece",
     "rank": 16,
-    "last_rank": 20,
+    "last_rank": 16,
     "total": 856,
-    "event_total": 74
+    "event_total": 0
+   },
+   {
+    "entry": 363548,
+    "player_name": "Ahmad Ali",
+    "entry_name": "Crème De La Prèm",
+    "rank": 17,
+    "last_rank": 16,
+    "total": 856,
+    "event_total": 0
    },
    {
     "entry": 962024,
     "player_name": "Simon Morrison",
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 18,
-    "last_rank": 16,
+    "last_rank": 18,
     "total": 854,
-    "event_total": 56
+    "event_total": 0
    },
    {
     "entry": 6619523,
     "player_name": "Lavesh Sakhrani",
     "entry_name": "Lav's Elite",
     "rank": 19,
-    "last_rank": 15,
+    "last_rank": 19,
     "total": 852,
-    "event_total": 51
+    "event_total": 0
    },
    {
     "entry": 4922092,
     "player_name": "Ravi Mahtani",
     "entry_name": "Ravi's Team",
     "rank": 20,
-    "last_rank": 14,
+    "last_rank": 20,
     "total": 844,
-    "event_total": 43
+    "event_total": 0
    },
    {
     "entry": 75187,
@@ -11118,7 +11128,7 @@
     "rank": 21,
     "last_rank": 21,
     "total": 841,
-    "event_total": 67
+    "event_total": 0
    },
    {
     "entry": 3359227,
@@ -11127,61 +11137,61 @@
     "rank": 22,
     "last_rank": 22,
     "total": 832,
-    "event_total": 61
+    "event_total": 0
    },
    {
     "entry": 383423,
     "player_name": "Tobi Abiodun",
     "entry_name": "Quantum of Tzolis",
     "rank": 23,
-    "last_rank": 26,
+    "last_rank": 23,
     "total": 819,
-    "event_total": 74
+    "event_total": 0
    },
    {
     "entry": 1474501,
     "player_name": "Dinesh Relwani",
     "entry_name": "Lovdenya Bhojyam",
     "rank": 24,
-    "last_rank": 23,
+    "last_rank": 24,
     "total": 804,
-    "event_total": 47
+    "event_total": 0
    },
    {
     "entry": 3552160,
     "player_name": "Saurabh Tiku",
     "entry_name": "LET'S RUMBLE!!!",
     "rank": 25,
-    "last_rank": 24,
+    "last_rank": 25,
     "total": 798,
-    "event_total": 43
+    "event_total": 0
    },
    {
     "entry": 3375627,
     "player_name": "IB O",
     "entry_name": "Maximus",
     "rank": 26,
-    "last_rank": 25,
+    "last_rank": 26,
     "total": 798,
-    "event_total": 48
+    "event_total": 0
    },
    {
     "entry": 8316989,
     "player_name": "Elvin Alegria",
     "entry_name": "EA FC",
     "rank": 27,
-    "last_rank": 28,
+    "last_rank": 27,
     "total": 735,
-    "event_total": 56
+    "event_total": 0
    },
    {
     "entry": 3591460,
     "player_name": "Iain Thomas",
     "entry_name": "GoonerVision",
     "rank": 28,
-    "last_rank": 27,
+    "last_rank": 28,
     "total": 733,
-    "event_total": 49
+    "event_total": 0
    },
    {
     "entry": 5706920,
@@ -11190,7 +11200,7 @@
     "rank": 29,
     "last_rank": 29,
     "total": 656,
-    "event_total": 38
+    "event_total": 0
    }
   ]
  },
@@ -21929,7 +21939,7 @@
   "ts": "2026-12-19T11:37:33Z"
  },
  "checks": {
-  "ts": "2026-12-19T11:37:33Z",
+  "ts": "2026-12-19T11:47:31Z",
   "issues": [],
   "page": []
  },
