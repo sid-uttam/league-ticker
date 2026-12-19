@@ -15711,7 +15711,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-19T00:13:45Z",
+ "updated": "2026-12-19T00:42:29Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996 after a 74-point week, with Rohan 29 behind. Rohan's 79 is the threat, so keep an eye on the gap. Watch Calvert-Lewin's fitness, since you bought him and he's a 75% knock.",
@@ -19263,9 +19263,9 @@
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 184
+     "gaffer-backfill": 185
     },
-    "checks": 241
+    "checks": 242
    }
   }
  },
@@ -20949,13 +20949,9 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-19T00:13:45Z",
+  "ts": "2026-12-19T00:42:29Z",
   "issues": [],
-  "page": [
-   "briefing for Poonam: \"You bought Barnes and Gibbs-White, and your bench scored 20.\" says Barnes scored 20; he scored 3",
-   "briefing for Poonam: \"You bought Barnes and Gibbs-White, and your bench scored 20.\" says Gibbs-White scored 20; he scored 2",
-   "briefing for Sunil: \"You are 18th on 865 after a 47-point week, with captain Isak scoring 4.\" says Isak scored 4; he scored 2"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
@@ -21272,7 +21268,7 @@
    "367": "13:down",
    "504": "15:up",
    "400": "12:down",
-   "183": "14:up",
+   "183": "15:down",
    "350": "12:up",
    "579": "11:up",
    "237": "11:down",
@@ -21297,13 +21293,6 @@
    "534": "15:up"
   },
   "log": [
-   {
-    "ts": "2026-12-09T00:17:36Z",
-    "el": 86,
-    "kind": "price",
-    "change": 0.1,
-    "price": 5.6
-   },
    {
     "ts": "2026-12-10T00:26:04Z",
     "el": 8,
@@ -21972,6 +21961,12 @@
     "el": 534,
     "kind": "surge",
     "net": 25170
+   },
+   {
+    "ts": "2026-12-19T00:42:29Z",
+    "el": 183,
+    "kind": "surge",
+    "net": -25078
    }
   ]
  },
