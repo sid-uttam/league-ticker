@@ -1,8 +1,7 @@
 {
  "hist": {
-  "key": "partial:16:live",
-  "data": {},
-  "old": {
+  "key": "16:live",
+  "data": {
    "3991082": {
     "past": 7,
     "cur": [
@@ -110,6 +109,13 @@
       0,
       0,
       2
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -238,6 +244,13 @@
       0,
       0,
       4
+     ],
+     [
+      16,
+      0,
+      2,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -358,6 +371,13 @@
       0,
       0,
       5
+     ],
+     [
+      16,
+      0,
+      4,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -474,6 +494,13 @@
       0,
       0,
       0
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": []
@@ -585,6 +612,13 @@
       0,
       0,
       20
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -709,12 +743,23 @@
       0,
       0,
       4
+     ],
+     [
+      16,
+      0,
+      4,
+      0,
+      0
      ]
     ],
     "chips": [
      [
       "wildcard",
       3
+     ],
+     [
+      "3xc",
+      16
      ]
     ]
    },
@@ -825,6 +870,13 @@
       0,
       0,
       5
+     ],
+     [
+      16,
+      0,
+      3,
+      4,
+      0
      ]
     ],
     "chips": [
@@ -939,6 +991,13 @@
       15,
       62,
       1,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0,
       0,
       0
      ]
@@ -1065,6 +1124,13 @@
       0,
       0,
       11
+     ],
+     [
+      16,
+      0,
+      2,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -1181,6 +1247,13 @@
       0,
       0,
       7
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -1301,6 +1374,13 @@
       0,
       0,
       0
+     ],
+     [
+      16,
+      0,
+      3,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -1315,6 +1395,10 @@
      [
       "wildcard",
       5
+     ],
+     [
+      "3xc",
+      16
      ]
     ]
    },
@@ -1425,6 +1509,13 @@
       0,
       0,
       -1
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": []
@@ -1533,6 +1624,13 @@
      [
       15,
       61,
+      1,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
       1,
       0,
       0
@@ -1652,6 +1750,13 @@
       0,
       0,
       -2
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -1776,6 +1881,13 @@
       0,
       0,
       7
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -1892,6 +2004,13 @@
       0,
       0,
       14
+     ],
+     [
+      16,
+      0,
+      2,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -1902,130 +2021,10 @@
      [
       "wildcard",
       6
-     ]
-    ]
-   },
-   "7244060": {
-    "past": 9,
-    "cur": [
-     [
-      1,
-      43,
-      0,
-      0,
-      3
-     ],
-     [
-      2,
-      97,
-      2,
-      4,
-      2
-     ],
-     [
-      3,
-      56,
-      0,
-      0,
-      8
-     ],
-     [
-      4,
-      88,
-      0,
-      0,
-      4
-     ],
-     [
-      5,
-      45,
-      0,
-      0,
-      23
-     ],
-     [
-      6,
-      65,
-      2,
-      0,
-      9
-     ],
-     [
-      7,
-      48,
-      2,
-      4,
-      4
-     ],
-     [
-      8,
-      31,
-      2,
-      4,
-      10
-     ],
-     [
-      9,
-      56,
-      0,
-      0,
-      6
-     ],
-     [
-      10,
-      64,
-      3,
-      4,
-      15
-     ],
-     [
-      11,
-      39,
-      0,
-      0,
-      18
-     ],
-     [
-      12,
-      44,
-      4,
-      8,
-      14
-     ],
-     [
-      13,
-      51,
-      0,
-      0,
-      11
-     ],
-     [
-      14,
-      44,
-      1,
-      0,
-      21
-     ],
-     [
-      15,
-      56,
-      0,
-      0,
-      28
-     ]
-    ],
-    "chips": [
-     [
-      "freehit",
-      3
-     ],
-     [
-      "wildcard",
-      4
      ],
      [
       "3xc",
-      14
+      16
      ]
     ]
    },
@@ -2136,6 +2135,13 @@
       3,
       8,
       13
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -2150,6 +2156,137 @@
      [
       "bboost",
       10
+     ]
+    ]
+   },
+   "7244060": {
+    "past": 9,
+    "cur": [
+     [
+      1,
+      43,
+      0,
+      0,
+      3
+     ],
+     [
+      2,
+      97,
+      2,
+      4,
+      2
+     ],
+     [
+      3,
+      56,
+      0,
+      0,
+      8
+     ],
+     [
+      4,
+      88,
+      0,
+      0,
+      4
+     ],
+     [
+      5,
+      45,
+      0,
+      0,
+      23
+     ],
+     [
+      6,
+      65,
+      2,
+      0,
+      9
+     ],
+     [
+      7,
+      48,
+      2,
+      4,
+      4
+     ],
+     [
+      8,
+      31,
+      2,
+      4,
+      10
+     ],
+     [
+      9,
+      56,
+      0,
+      0,
+      6
+     ],
+     [
+      10,
+      64,
+      3,
+      4,
+      15
+     ],
+     [
+      11,
+      39,
+      0,
+      0,
+      18
+     ],
+     [
+      12,
+      44,
+      4,
+      8,
+      14
+     ],
+     [
+      13,
+      51,
+      0,
+      0,
+      11
+     ],
+     [
+      14,
+      44,
+      1,
+      0,
+      21
+     ],
+     [
+      15,
+      56,
+      0,
+      0,
+      28
+     ],
+     [
+      16,
+      0,
+      4,
+      4,
+      0
+     ]
+    ],
+    "chips": [
+     [
+      "freehit",
+      3
+     ],
+     [
+      "wildcard",
+      4
+     ],
+     [
+      "3xc",
+      14
      ]
     ]
    },
@@ -2260,6 +2397,13 @@
       0,
       0,
       9
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -2376,6 +2520,13 @@
       0,
       0,
       0
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": []
@@ -2487,6 +2638,13 @@
       0,
       0,
       0
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": []
@@ -2584,6 +2742,13 @@
       2,
       4,
       18
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -2704,6 +2869,13 @@
       0,
       0,
       14
+     ],
+     [
+      16,
+      0,
+      2,
+      0,
+      0
      ]
     ],
     "chips": [
@@ -2825,6 +2997,13 @@
       0,
       0,
       18
+     ],
+     [
+      16,
+      0,
+      0,
+      0,
+      0
      ]
     ],
     "chips": []
@@ -2843,7 +3022,7 @@
     "rank": 1,
     "last_rank": 1,
     "total": 966,
-    "event_total": 71
+    "event_total": 0
    },
    {
     "entry": 6543415,
@@ -2852,7 +3031,7 @@
     "rank": 2,
     "last_rank": 2,
     "total": 951,
-    "event_total": 67
+    "event_total": 0
    },
    {
     "entry": 8849458,
@@ -2861,7 +3040,7 @@
     "rank": 3,
     "last_rank": 3,
     "total": 930,
-    "event_total": 79
+    "event_total": 0
    },
    {
     "entry": 224457,
@@ -2870,7 +3049,7 @@
     "rank": 4,
     "last_rank": 6,
     "total": 879,
-    "event_total": 78
+    "event_total": 0
    },
    {
     "entry": 2994764,
@@ -2879,7 +3058,7 @@
     "rank": 5,
     "last_rank": 5,
     "total": 876,
-    "event_total": 58
+    "event_total": 0
    },
    {
     "entry": 2784861,
@@ -2888,7 +3067,7 @@
     "rank": 6,
     "last_rank": 8,
     "total": 875,
-    "event_total": 81
+    "event_total": 0
    },
    {
     "entry": 3504829,
@@ -2896,8 +3075,8 @@
     "entry_name": "Recky RaGers",
     "rank": 7,
     "last_rank": 4,
-    "total": 873,
-    "event_total": 49
+    "total": 869,
+    "event_total": 0
    },
    {
     "entry": 1310155,
@@ -2906,7 +3085,7 @@
     "rank": 8,
     "last_rank": 7,
     "total": 862,
-    "event_total": 62
+    "event_total": 0
    },
    {
     "entry": 8893621,
@@ -2915,7 +3094,7 @@
     "rank": 9,
     "last_rank": 9,
     "total": 861,
-    "event_total": 76
+    "event_total": 0
    },
    {
     "entry": 5772383,
@@ -2924,7 +3103,7 @@
     "rank": 10,
     "last_rank": 11,
     "total": 848,
-    "event_total": 64
+    "event_total": 0
    },
    {
     "entry": 748886,
@@ -2933,7 +3112,7 @@
     "rank": 11,
     "last_rank": 13,
     "total": 845,
-    "event_total": 75
+    "event_total": 0
    },
    {
     "entry": 1979363,
@@ -2942,7 +3121,7 @@
     "rank": 12,
     "last_rank": 15,
     "total": 838,
-    "event_total": 81
+    "event_total": 0
    },
    {
     "entry": 5703947,
@@ -2951,7 +3130,7 @@
     "rank": 13,
     "last_rank": 12,
     "total": 838,
-    "event_total": 61
+    "event_total": 0
    },
    {
     "entry": 6519111,
@@ -2960,7 +3139,7 @@
     "rank": 14,
     "last_rank": 10,
     "total": 832,
-    "event_total": 48
+    "event_total": 0
    },
    {
     "entry": 4875847,
@@ -2969,7 +3148,7 @@
     "rank": 15,
     "last_rank": 18,
     "total": 806,
-    "event_total": 81
+    "event_total": 0
    },
    {
     "entry": 4979869,
@@ -2978,25 +3157,25 @@
     "rank": 16,
     "last_rank": 19,
     "total": 803,
-    "event_total": 87
-   },
-   {
-    "entry": 7244060,
-    "player_name": "Sahil Phadnis",
-    "entry_name": "Swami",
-    "rank": 17,
-    "last_rank": 16,
-    "total": 803,
-    "event_total": 56
+    "event_total": 0
    },
    {
     "entry": 3234443,
     "player_name": "Aditya Dharap",
     "entry_name": "darp.",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 14,
     "total": 803,
-    "event_total": 44
+    "event_total": 0
+   },
+   {
+    "entry": 7244060,
+    "player_name": "Sahil Phadnis",
+    "entry_name": "Swami",
+    "rank": 18,
+    "last_rank": 16,
+    "total": 799,
+    "event_total": 0
    },
    {
     "entry": 5781412,
@@ -3005,7 +3184,7 @@
     "rank": 19,
     "last_rank": 17,
     "total": 790,
-    "event_total": 48
+    "event_total": 0
    },
    {
     "entry": 8824397,
@@ -3014,7 +3193,7 @@
     "rank": 20,
     "last_rank": 20,
     "total": 730,
-    "event_total": 31
+    "event_total": 0
    },
    {
     "entry": 5733897,
@@ -3023,7 +3202,7 @@
     "rank": 21,
     "last_rank": 21,
     "total": 728,
-    "event_total": 30
+    "event_total": 0
    },
    {
     "entry": 10320954,
@@ -3032,7 +3211,7 @@
     "rank": 22,
     "last_rank": 22,
     "total": 711,
-    "event_total": 51
+    "event_total": 0
    },
    {
     "entry": 3188980,
@@ -3041,7 +3220,7 @@
     "rank": 23,
     "last_rank": 24,
     "total": 710,
-    "event_total": 72
+    "event_total": 0
    },
    {
     "entry": 9004622,
@@ -3050,7 +3229,7 @@
     "rank": 24,
     "last_rank": 23,
     "total": 704,
-    "event_total": 61
+    "event_total": 0
    }
   ]
  },
@@ -12437,6 +12616,15 @@
     "stat": "40 pts"
    },
    {
+    "key": "genius",
+    "title": "Transfer Genius",
+    "who": [
+     1310155
+    ],
+    "name": "Aryan",
+    "stat": "+7 on the swap"
+   },
+   {
     "key": "bench",
     "title": "Bench Disaster",
     "who": [
@@ -12454,6 +12642,16 @@
     ],
     "name": "Arya and Sahil Phadnis",
     "stat": "4 pts"
+   },
+   {
+    "key": "gotaway",
+    "title": "The One That Got Away",
+    "who": [
+     3234443,
+     10320954
+    ],
+    "name": "Aditya Dharap and Rushikesh",
+    "stat": "20 pts missed"
    },
    {
     "key": "fall",
@@ -12493,12 +12691,64 @@
  ],
  "stories": [
   {
+   "key": "d16:hit:7244060",
+   "kind": "deadline",
+   "tag": "Transfers",
+   "head": "Sahil Phadnis takes a -4",
+   "body": "In come Hill, Calvert-Lewin, Muharemović and Jacquet. Full time will tell if it was worth it.",
+   "stat": "-4 points",
+   "score": 57,
+   "who": [
+    7244060
+   ],
+   "ts": "2026-12-19T11:42:31Z",
+   "gw": 16
+  },
+  {
+   "key": "d16:bandwagon:15",
+   "kind": "deadline",
+   "tag": "Transfers",
+   "head": "Everyone wants Ødegaard: 4 of you bring him in",
+   "body": "Aditya Dalal, Aryamann, Atharva Kshirsagar and Prerana all moved for Ødegaard this week.",
+   "stat": "4 buys",
+   "score": 50,
+   "who": [],
+   "ts": "2026-12-19T11:42:31Z",
+   "gw": 16
+  },
+  {
+   "key": "d16:bandwagon:346",
+   "kind": "deadline",
+   "tag": "Transfers",
+   "head": "Everyone wants Calvert-Lewin: 3 of you bring him in",
+   "body": "Aarin, Sahil Phadnis and Sudev all moved for Calvert-Lewin this week.",
+   "stat": "3 buys",
+   "score": 50,
+   "who": [],
+   "ts": "2026-12-19T11:42:31Z",
+   "gw": 16
+  },
+  {
+   "key": "d16:hit:3504829",
+   "kind": "deadline",
+   "tag": "Transfers",
+   "head": "Aryamann takes a -4",
+   "body": "In come Jacquet, Ødegaard and N.Jackson. Full time will tell if it was worth it.",
+   "stat": "-4 points",
+   "score": 49,
+   "who": [
+    3504829
+   ],
+   "ts": "2026-12-19T11:42:31Z",
+   "gw": 16
+  },
+  {
    "key": "d16:lone-wolf:5703947",
    "kind": "deadline",
    "tag": "Captains",
    "head": "Arya goes rogue: Isak gets the armband",
-   "body": "The only active manager on Isak. The popular pick is Haaland with 10. High risk, high reward.",
-   "stat": "1 of 15 active on Isak (C)",
+   "body": "The only active manager on Isak. The popular pick is Haaland with 12. High risk, high reward.",
+   "stat": "1 of 17 active on Isak (C)",
    "score": 70,
    "who": [
     5703947
@@ -12511,8 +12761,8 @@
    "kind": "deadline",
    "tag": "Captains",
    "head": "Aary goes rogue: N.Jackson gets the armband",
-   "body": "The only active manager on N.Jackson. The popular pick is Haaland with 10. High risk, high reward.",
-   "stat": "1 of 15 active on N.Jackson (C)",
+   "body": "The only active manager on N.Jackson. The popular pick is Haaland with 12. High risk, high reward.",
+   "stat": "1 of 17 active on N.Jackson (C)",
    "score": 70,
    "who": [
     3188980
@@ -14877,63 +15127,6 @@
    ],
    "ts": "2026-12-02T22:02:40Z",
    "gw": 13
-  },
-  {
-   "key": "l13:shuffle:2026-12-02T21",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Atharva Kshirsagar climbs 2 places to 8th",
-   "body": "Up: Atharva Kshirsagar 8th. Down: Arya 10th.",
-   "stat": "2 on the move",
-   "score": 30,
-   "who": [
-    2784861,
-    5703947
-   ],
-   "ts": "2026-12-02T21:44:16Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:ret:151:0:1",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Acheampong sets one up. Only Nihar owns him",
-   "body": "A differential return: nobody else gets these points.",
-   "stat": "1 of 24 own him",
-   "score": 83,
-   "who": [
-    5781412
-   ],
-   "ts": "2026-12-02T21:34:42Z",
-   "gw": 13
-  },
-  {
-   "key": "l13:ret:627:1:0",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Barcola scores. Only Sudev owns him",
-   "body": "A differential return: nobody else gets these points.",
-   "stat": "1 of 24 own him",
-   "score": 75,
-   "who": [
-    4979869
-   ],
-   "ts": "2026-12-02T21:34:42Z",
-   "gw": 13
-  },
-  {
-   "key": "d13:capflop:334",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Atharva Singh's armband flops: Muharemović gets 1",
-   "body": "That captaincy call will be discussed in the group chat.",
-   "stat": "1 captained him",
-   "score": 65,
-   "who": [
-    5772383
-   ],
-   "ts": "2026-12-02T21:34:42Z",
-   "gw": 13
   }
  ],
  "seen": [
@@ -15203,7 +15396,11 @@
   "d16:chip-clash:3xc",
   "d16:rivals:2994764:2784861",
   "d16:template",
-  "d16:rivals:5703947:1979363"
+  "d16:rivals:5703947:1979363",
+  "d16:hit:7244060",
+  "d16:bandwagon:15",
+  "d16:bandwagon:346",
+  "d16:hit:3504829"
  ],
  "done": [
   "deadline:11",
@@ -15211,6 +15408,7 @@
   "deadline:13",
   "deadline:14",
   "deadline:15",
+  "deadline:16",
   "wrap:11",
   "wrap:12",
   "wrap:13",
@@ -15275,6 +15473,17 @@
     0,
     0
    ],
+   "268": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "13": [
     0,
     0,
@@ -15320,6 +15529,17 @@
     0
    ],
    "529": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "271": [
     0,
     0,
     0,
@@ -15419,6 +15639,17 @@
     0
    ],
    "38": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "295": [
     0,
     0,
     0,
@@ -16199,6 +16430,28 @@
     0,
     0
    ],
+   "455": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "464": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "469": [
     0,
     0,
@@ -16332,8 +16585,8 @@
    "6519111": 14,
    "4875847": 15,
    "4979869": 16,
-   "7244060": 18,
    "3234443": 16,
+   "7244060": 18,
    "5781412": 19,
    "8824397": 20,
    "5733897": 21,
@@ -16358,8 +16611,8 @@
    "6519111": null,
    "4875847": null,
    "4979869": null,
-   "7244060": null,
    "3234443": null,
+   "7244060": null,
    "5781412": null,
    "8824397": "tinpot",
    "5733897": "tinpot",
@@ -16368,7 +16621,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-19T11:34:05Z",
+ "updated": "2026-12-19T11:42:31Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson double takes GW15 as Sukrut holds top",
@@ -18857,16 +19110,18 @@
   ]
  },
  "share": {
-  "key": "d163b75a2c06",
+  "key": "5a58384bee4e",
   "gw": 15,
   "files": {
-   "week": "share/gw15-d163b75a2c06-week.png",
-   "motw": "share/gw15-d163b75a2c06-motw.png",
-   "captain": "share/gw15-d163b75a2c06-captain.png",
-   "bench": "share/gw15-d163b75a2c06-bench.png",
-   "armband": "share/gw15-d163b75a2c06-armband.png",
-   "fall": "share/gw15-d163b75a2c06-fall.png",
-   "spoon": "share/gw15-d163b75a2c06-spoon.png"
+   "week": "share/gw15-5a58384bee4e-week.png",
+   "motw": "share/gw15-5a58384bee4e-motw.png",
+   "captain": "share/gw15-5a58384bee4e-captain.png",
+   "genius": "share/gw15-5a58384bee4e-genius.png",
+   "bench": "share/gw15-5a58384bee4e-bench.png",
+   "armband": "share/gw15-5a58384bee4e-armband.png",
+   "gotaway": "share/gw15-5a58384bee4e-gotaway.png",
+   "fall": "share/gw15-5a58384bee4e-fall.png",
+   "spoon": "share/gw15-5a58384bee4e-spoon.png"
   }
  },
  "moment_imgs": {
@@ -20090,7 +20345,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-19T11:34:05Z",
+  "ts": "2026-12-19T11:42:31Z",
   "issues": [],
   "page": []
  },
@@ -20882,6 +21137,6 @@
   "gaffer": "share/link/gw15-gaffer-c6201d9b05.jpg",
   "race": "share/link/gw15-race-a09a8670a1.jpg",
   "race-pic": "share/link/gw15-race-pic-526ef4d011.png",
-  "reveal": "share/link/gw16-reveal-09109acce9.jpg"
+  "reveal": "share/link/gw16-reveal-fb9f4c64e8.jpg"
  }
 }
