@@ -15711,7 +15711,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-19T11:18:33Z",
+ "updated": "2026-12-19T11:25:03Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996 after a 74-point week, 29 clear of Rohan. Watch Rohan's 79 and guard the lead.",
@@ -15733,8 +15733,6 @@
    "6279027": "You are 22nd on 832, 2 ahead of Bella. Keep an eye on the chasers.",
    "6476662": "You are 23rd on 830, 7 ahead of Vinesh. Your Free Hit is active, so use it well.",
    "6159011": "You are 24th on 823 after a 48-point week. Look at Rajiv 1 point behind.",
-   "7043406": "You are 25th on 822 after a -4 hit gamble that backfired. Watch Alia 11 behind.",
-   "6051923": "You are 26th on 811 after 41 points, 11 behind Rajiv. Your Free Hit is still in play, so use it wisely.",
    "1655993": "You are 7th on 919 after a 50-point week, 23 behind Sahil and 3 ahead of Aashiv. Watch Aashiv closely.",
    "6892917": "You are 16th on 887 after a 72-point week. Your bench cost you 20 points, so fix it.",
    "3072827": "You are 18th on 865 after a 47-point week. Watch Lakshay 3 behind.",
@@ -20950,9 +20948,15 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-19T11:18:33Z",
-  "issues": [],
-  "page": []
+  "ts": "2026-12-19T11:25:03Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)",
+   "storylines written from older totals"
+  ],
+  "page": [
+   "briefing for Rajiv: \"You are 25th on 822 after a -4 hit gamble that backfired.\" has a total of 822; Rajiv are on 818",
+   "briefing for Alia: \"You are 26th on 811 after 41 points, 11 behind Rajiv.\" has a gap of 11; the gaps between Alia / Rajiv are 7"
+  ]
  },
  "pwatch": {
   "seen": {
@@ -22075,5 +22079,11 @@
   "gaffer": "share/link/gw15-gaffer-77cdfd40c7.jpg",
   "race": "share/link/gw15-race-4fa30e2f3a.jpg",
   "race-pic": "share/link/gw15-race-pic-c7c5287c72.png"
+ },
+ "hist_wait": {
+  "since": "2026-12-19T11:25:03Z",
+  "why": [
+   "1 of 26 managers' weeks don't add up to the table: Rajiv (822 in weeks, 818 in the table)"
+  ]
  }
 }

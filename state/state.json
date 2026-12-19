@@ -4149,7 +4149,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-19T11:17:02Z",
+ "updated": "2026-12-19T11:22:02Z",
  "hist": {
   "key": "15:between",
   "data": {
@@ -7741,7 +7741,6 @@
    "1541394": "You're 4th on 931, 2 behind Sid and 7 off the summit. Haaland's 6 points cost you the armband, so look for a better captain pick.",
    "7471754": "You've slipped to 5th on 923 after a 51-point week, with B.Fernandes managing just 6 on the armband. You still hold your Chip set, so use them to recover.",
    "4125292": "You're 6th on 920 after a 72-point week, which is a strong result. Your Wirtz armband managed only 6, so keep building on that momentum.",
-   "3506595": "You're 8th on 900 after a 70-point week, 15 behind Nihal. Your Haaland armband paid 12, so the gap is still beatable.",
    "5873092": "You climbed from 19th to 9th with 88 points, the week's best. Your N.Jackson armband paid 40, so keep the momentum and watch Hishaan 19 ahead.",
    "5489583": "You're 10th on 880 after a 62-point week, just 1 behind Justin. Your bench was 20, so the gap is close enough to chase.",
    "1378937": "You're 11th on 878 after a 60-point week, and your Free Hit is now spent. Haaland's 12 points gave you a solid armband return.",
@@ -7762,7 +7761,6 @@
    "3591460": "You're 28th on 733 after a 49-point week. Your Isak armband paid only 4, so reconsider your captaincy.",
    "5706920": "You're 29th on 656 after a 38-point week, and your Thiago armband paid only 4. Your Chip set is fully available.",
    "75187": "You're 21st on 841 after a 67-point week. Your Haaland armband paid 12, and your Chip set is fully used.",
-   "573491": "You're 7th on 915 after a 54-point week, and the -4 hit backfired. Haaland's 12 points on the armband were your best return, so keep your Free Hit ready.",
    "1457736": "You're 13th on 873 after a 77-point week, climbing from 17th. Your Calvert-Lewin armband paid only 4, but your momentum is strong."
   },
   "storylines": [
@@ -22953,9 +22951,14 @@
   "graded": 5
  },
  "checks": {
-  "ts": "2026-12-19T11:17:02Z",
-  "issues": [],
+  "ts": "2026-12-19T11:22:02Z",
+  "issues": [
+   "desk written from older totals (1 managers changed since)",
+   "storylines written from older totals"
+  ],
   "page": [
+   "briefing for Hishaan: \"You're 8th on 900 after a 70-point week, 15 behind Nihal.\" has a gap of 15; the gaps between Hishaan / Nihal are 11",
+   "briefing for Nihal: \"You're 7th on 915 after a 54-point week, and the -4 hit backfired.\" has a total of 915; Nihal are on 911",
    "story \"Own goal: O'Shea puts one in his own net\": \"1 of 29 start him\", data says 2 of 29"
   ]
  },
@@ -24240,5 +24243,11 @@
   "gaffer": "share/link/gw15-gaffer-88aca4c533.jpg",
   "race": "share/link/gw15-race-c1d0307905.jpg",
   "race-pic": "share/link/gw15-race-pic-d5915dcbd6.png"
+ },
+ "hist_wait": {
+  "since": "2026-12-19T11:22:02Z",
+  "why": [
+   "1 of 29 managers' weeks don't add up to the table: Nihal (915 in weeks, 911 in the table)"
+  ]
  }
 }

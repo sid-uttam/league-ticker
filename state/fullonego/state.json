@@ -16416,12 +16416,12 @@
    "4875847": 15,
    "4979869": 16,
    "7244060": 16,
-   "3234443": 16,
+   "3234443": 18,
    "5781412": 19,
    "8824397": 20,
    "5733897": 21,
-   "10320954": 22,
-   "3188980": 23,
+   "10320954": 23,
+   "3188980": 22,
    "9004622": 24
   },
   "zones": {
@@ -16451,7 +16451,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-19T11:18:16Z",
+ "updated": "2026-12-19T11:24:15Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson double takes GW15 as Sukrut holds top",
@@ -16505,8 +16505,6 @@
    "3188980": "You are 23rd on 710 after a 72-point week, with N.Jackson's armband paying 40. Watch Sahil Gore, 6 behind.",
    "6543415": "You sit 15 behind Sukrut in 2nd, with Haaland's curse having cost you little. Your opportunity is to strike with your remaining chips before the deadline.",
    "748886": "You rose to 11th on 845, with a lone Triple Captain chip left. Watch Arya, just 7 behind.",
-   "10320954": "You are 22nd on 711 after a -4 hit cost you 4 points. Watch Aary, 1 behind.",
-   "3234443": "You are 16th on 803 after 36 points (-8 hit). Your N.Jackson sale backfired, so reassess your transfers.",
    "2994764": "You hold 5th on 876, just 3 behind Kalash. Your 20 bench points this week hurt, so tighten your starting XI.",
    "3991082": "You top the table on 966 with a 15-point cushion over Aditya Dalal. Your main threat is Skylark's Bench Boost and Wildcard, so watch their next move closely."
   },
@@ -18109,7 +18107,6 @@
      "3234443": "Selling N.Jackson was the costly call, dropping you 2 places to 16th this week.",
      "7244060": "Your bench held N.Jackson's 20 points, a 28-point Bench Disaster you'll want to forget.",
      "4979869": "Manager of the Week with 87 points, your N.Jackson armband paid out 40.",
-     "10320954": "Selling N.Jackson was your costly move, as Aary now sits 1 behind you.",
      "9004622": "Rushikesh was beaten by you this week, but Aary outscored you by 11."
     },
     "ts": "2026-12-15T10:24:33Z",
@@ -20806,9 +20803,16 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-19T11:18:16Z",
-  "issues": [],
-  "page": []
+  "ts": "2026-12-19T11:24:15Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)",
+   "storylines written from older totals"
+  ],
+  "page": [
+   "line for Rushikesh: \"Selling N.Jackson was your costly move, as Aary now sits 1 behind you.\" has a gap of 1; the gaps between Aary / Rushikesh are 3",
+   "briefing for Rushikesh: \"You are 22nd on 711 after a -4 hit cost you 4 points.\" has a total of 711; Rushikesh are on 707",
+   "briefing for Aditya Dharap: \"You are 16th on 803 after 36 points (-8 hit).\" has a total of 803; Aditya Dharap are on 795"
+  ]
  },
  "phase": "between",
  "next_deadline": "2026-12-19T11:00:00Z",
@@ -21287,7 +21291,7 @@
       "Barnes": 3,
       "Ajer": 0
      },
-     "rank": 16
+     "rank": 18
     }
    },
    "7244060": {
@@ -21403,7 +21407,7 @@
       "Roefs": 1,
       "Thiaw": 8
      },
-     "rank": 23
+     "rank": 22
     }
    }
   },
@@ -21689,5 +21693,11 @@
   "gaffer": "share/link/gw15-gaffer-c6201d9b05.jpg",
   "race": "share/link/gw15-race-a09a8670a1.jpg",
   "race-pic": "share/link/gw15-race-pic-526ef4d011.png"
+ },
+ "hist_wait": {
+  "since": "2026-12-19T11:24:15Z",
+  "why": [
+   "2 of 24 managers' weeks don't add up to the table: Aditya Dharap (803 in weeks, 795 in the table), Rushikesh (711 in weeks, 707 in the table)"
+  ]
  }
 }

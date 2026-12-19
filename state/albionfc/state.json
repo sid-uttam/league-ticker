@@ -15452,7 +15452,7 @@
    "1697954": 1,
    "1322362": 2,
    "422906": 3,
-   "4933906": 4,
+   "4933906": 3,
    "592236": 5,
    "3686348": 6,
    "467107": 7,
@@ -15497,12 +15497,10 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-19T11:17:22Z",
+ "updated": "2026-12-19T11:22:52Z",
  "ai": {
   "briefings": {
    "1697954": "You lead the league on 960 with 57 points this week, 13 clear of Jack. Jack is the main threat after a 73 haul, so watch the gap closely. Check Calvert-Lewin and João Pedro's fitness before the deadline.",
-   "1322362": "You are 2nd on 947 after a 73 haul, 13 behind Fraser and 3 ahead of Andrew. Your captain Isak only managed 4, so rethink the armband. Keep an eye on Fraser's gap, which you can close.",
-   "422906": "You are 3rd on 944 after 67 points, but the -4 hit cost you. Haaland is the popular armband, so consider your captain carefully. Watch Tom Preston just 4 behind you.",
    "3686348": "You are 6th on 887 with 46 points, 13 behind Hector. Your Rogers captain hauled 20 and helped a lot. Watch James just 8 behind you.",
    "467107": "You are 7th on 879 after 44 points, 8 behind Barnaby. The N.Jackson sale is a regret, so watch your armband choices. Sam sits 18 behind, so keep your distance.",
    "8560172": "You are 8th on 861 with 40 points, 18 behind James. You are a ghost, so the league is watching your next moves. Alex Green sits 10 behind you.",
@@ -15511,8 +15509,6 @@
    "4323427": "You are 12th on 837 with 43 points, 8 behind Henry. You are a ghost in the league, so the table is watching. Alex Whichelo sits 11 behind.",
    "1218410": "You are 13th on 826 with 46 points, 11 behind Joe. Your Haaland captain scored 12. Arsh sits 17 behind you.",
    "1934269": "You are 14th on 809 after 55 points, 17 behind Alex Whichelo. You are a ghost, so the table is watching. Tom South sits 18 behind.",
-   "308209": "You are 15th on 791 after 62 points, 18 behind Arsh. Your Haaland captain scored 12. Scott sits 5 behind you.",
-   "3138956": "You are 16th on 786 with 63 points, 5 behind Tom South. Your Triple Captain flopped with B.Fernandes on 3. Cameron sits 11 behind.",
    "6848931": "You are 17th on 775 after 84 this week and a Wildcard win. Your N.Jackson armband hauled 40, so the gameweek was a strong one.",
    "7066228": "You are 17th on 775 with 44 points, level with Cameron. You are a ghost, so the league is watching. Ade sits 6 behind you.",
    "8678175": "You are 19th on 769 after 74 points, 6 behind Ryan. Your Haaland captain scored 12. Stewart is just 2 behind you.",
@@ -15578,7 +15574,6 @@
     "text": "Cameron won the gameweek with **84 points** on a Wildcard, and N.Jackson's armband hauled 40 for them. Fraser still leads, **13 clear of Jack**, after Jack climbed from 4th to 2nd. Our preview said Barnaby could pass Hector if Rogers hauled: **Rogers got 10** and Hector stayed ahead.",
     "you": {
      "1697954": "Jack outscored you by 16 this week, but you still hold top spot, 13 clear.",
-     "1322362": "You gained 6 on Andrew this week, leaving them just 3 behind you.",
      "422906": "Jack gained 6 on you this week, so the gap above you is only 3 now.",
      "4933906": "Andrew's 19-point swing dropped you 2 places to 4th this week.",
      "592236": "You beat Barnaby by 11 this week, keeping your Silver spot firmly yours.",
@@ -19969,9 +19964,20 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-19T11:17:22Z",
-  "issues": [],
-  "page": []
+  "ts": "2026-12-19T11:22:52Z",
+  "issues": [
+   "desk written from older totals (2 managers changed since)",
+   "storylines written from older totals"
+  ],
+  "page": [
+   "line for Jack: \"You gained 6 on Andrew this week, leaving them just 3 behind you.\" has a gap of 3; the gaps between Andrew / Jack are 6, 7",
+   "briefing for Jack: \"You are 2nd on 947 after a 73 haul, 13 behind Fraser and 3 ahead of Andrew.\" has a gap of 3; the gaps between Andrew / Fraser / Jack are 7, 13, 20",
+   "briefing for Andrew: \"You are 3rd on 944 after 67 points, but the -4 hit cost you.\" has a total of 944; Andrew are on 940",
+   "briefing for Andrew: \"Watch Tom Preston just 4 behind you.\" has a gap of 4; the gaps between Andrew / Tom Preston are 0",
+   "briefing for Tom South: \"Scott sits 5 behind you.\" has a gap of 5; the gaps between Scott / Tom South are 9",
+   "briefing for Scott: \"You are 16th on 786 with 63 points, 5 behind Tom South.\" has a total of 786; Scott / Tom South are on 782, 791",
+   "briefing for Scott: \"You are 16th on 786 with 63 points, 5 behind Tom South.\" has a gap of 5; the gaps between Scott / Tom South are 9"
+  ]
  },
  "phase": "between",
  "next_deadline": "2026-12-19T11:00:00Z",
@@ -20699,5 +20705,11 @@
   "gaffer": "share/link/gw15-gaffer-1d87861ff8.jpg",
   "race": "share/link/gw15-race-c87f78c144.jpg",
   "race-pic": "share/link/gw15-race-pic-936d62d9ba.png"
+ },
+ "hist_wait": {
+  "since": "2026-12-19T11:22:52Z",
+  "why": [
+   "2 of 22 managers' weeks don't add up to the table: Andrew (944 in weeks, 940 in the table), Scott (786 in weeks, 782 in the table)"
+  ]
  }
 }
