@@ -15497,7 +15497,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-19T08:13:46Z",
+ "updated": "2026-12-19T08:43:47Z",
  "ai": {
   "briefings": {
    "1697954": "You lead on 960 and took 57 this week, 13 clear of Jack. Jack's 73 is the threat, so watch your Barnes and Gabriel signings closely.",
@@ -18487,9 +18487,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 201
+     "gaffer-backfill": 202
     },
-    "checks": 264
+    "checks": 265
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -19120,7 +19120,7 @@
    "385": "15:up",
    "109": "15:up",
    "336": "15:down",
-   "57": "13:up",
+   "57": "15:up",
    "183": "15:down",
    "170": "14:up",
    "391": "14:down",
@@ -19937,11 +19937,17 @@
     "el": 183,
     "kind": "surge",
     "net": -25078
+   },
+   {
+    "ts": "2026-12-19T08:43:47Z",
+    "el": 57,
+    "kind": "surge",
+    "net": 25339
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-19T08:13:46Z",
+  "ts": "2026-12-19T08:43:47Z",
   "issues": [],
   "page": []
  },
