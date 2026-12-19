@@ -15497,7 +15497,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-19T09:14:11Z",
+ "updated": "2026-12-19T09:43:46Z",
  "ai": {
   "briefings": {
    "1697954": "You lead the league on 960 with 57 points this week, 13 clear of Jack. Jack is the main threat after a 73 haul, so watch the gap closely. Check Calvert-Lewin and João Pedro's fitness before the deadline.",
@@ -18490,9 +18490,9 @@
      "desk": 54,
      "plots": 5,
      "gaffer-draft": 1,
-     "gaffer-backfill": 203
+     "gaffer-backfill": 204
     },
-    "checks": 266
+    "checks": 267
    }
   },
   "_replaced_ts": "2026-12-14T22:06:24Z"
@@ -19127,7 +19127,7 @@
    "183": "15:down",
    "170": "14:up",
    "391": "14:down",
-   "236": "14:up",
+   "236": "15:down",
    "502": "14:up",
    "95": "15:up",
    "428": "15:down",
@@ -19137,7 +19137,8 @@
    "26": "15:up",
    "295": "15:down",
    "259": "15:down",
-   "305": "15:down"
+   "305": "15:down",
+   "173": "15:down"
   },
   "log": [
    {
@@ -19946,15 +19947,25 @@
     "el": 57,
     "kind": "surge",
     "net": 25339
+   },
+   {
+    "ts": "2026-12-19T09:43:46Z",
+    "el": 173,
+    "kind": "surge",
+    "net": -25459
+   },
+   {
+    "ts": "2026-12-19T09:43:46Z",
+    "el": 236,
+    "kind": "surge",
+    "net": -25175
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-19T09:14:11Z",
+  "ts": "2026-12-19T09:43:46Z",
   "issues": [],
-  "page": [
-   "briefing for Tom Preston: \"Your captain Haaland scored 12, which helped.\" says Haaland scored 12; he scored 6"
-  ]
+  "page": []
  },
  "phase": "between",
  "next_deadline": "2026-12-19T11:00:00Z",

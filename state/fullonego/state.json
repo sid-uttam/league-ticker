@@ -16451,7 +16451,7 @@
    "9004622": "tinpot"
   }
  },
- "updated": "2026-12-19T09:15:11Z",
+ "updated": "2026-12-19T09:44:08Z",
  "ai": {
   "column": {
    "headline": "Sudev's N.Jackson double takes GW15 as Sukrut holds top",
@@ -19231,9 +19231,9 @@
      "desk": 50,
      "plots": 8,
      "gaffer-draft": 2,
-     "gaffer-backfill": 203
+     "gaffer-backfill": 204
     },
-    "checks": 254
+    "checks": 255
    }
   },
   "_replaced_ts": "2026-12-14T22:11:24Z"
@@ -19925,7 +19925,8 @@
    "127": "15:up",
    "539": "15:up",
    "305": "15:down",
-   "279": "15:up"
+   "279": "15:up",
+   "173": "15:down"
   },
   "log": [
    {
@@ -20789,11 +20790,17 @@
     "el": 412,
     "kind": "surge",
     "net": -25491
+   },
+   {
+    "ts": "2026-12-19T09:44:08Z",
+    "el": 173,
+    "kind": "surge",
+    "net": -25459
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-19T09:15:11Z",
+  "ts": "2026-12-19T09:44:08Z",
   "issues": [],
   "page": []
  },

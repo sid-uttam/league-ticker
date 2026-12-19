@@ -82649,7 +82649,7 @@
    "6598615": null
   }
  },
- "updated": "2026-12-19T09:14:44Z",
+ "updated": "2026-12-19T09:44:01Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -93010,9 +93010,9 @@
      "desk": 53,
      "plots": 6,
      "gaffer-draft": 1,
-     "gaffer-backfill": 203
+     "gaffer-backfill": 204
     },
-    "checks": 270
+    "checks": 271
    }
   }
  },
@@ -93031,7 +93031,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-19T09:14:44Z",
+  "ts": "2026-12-19T09:44:01Z",
   "issues": [],
   "page": [
    "story \"Own goal: Kinsky puts one in his own net\": \"21 of 113 start him\", data says 22 of 113"
@@ -93941,7 +93941,7 @@
    "453": "15:down",
    "94": "15:down",
    "504": "15:up",
-   "236": "14:up",
+   "236": "15:down",
    "138": "15:up",
    "426": "15:down",
    "106": "15:up",
@@ -93951,7 +93951,7 @@
    "10": "11:down",
    "45": "15:down",
    "200": "10:down",
-   "173": "10:down",
+   "173": "15:down",
    "334": "15:up",
    "127": "15:up",
    "286": "15:down",
@@ -95090,6 +95090,18 @@
     "el": 412,
     "kind": "surge",
     "net": -25491
+   },
+   {
+    "ts": "2026-12-19T09:44:01Z",
+    "el": 236,
+    "kind": "surge",
+    "net": -25175
+   },
+   {
+    "ts": "2026-12-19T09:44:01Z",
+    "el": 173,
+    "kind": "surge",
+    "net": -25459
    }
   ]
  },

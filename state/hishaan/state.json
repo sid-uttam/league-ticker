@@ -15711,7 +15711,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-19T09:15:46Z",
+ "updated": "2026-12-19T09:44:24Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996 after a 74-point week, 29 clear of Rohan. Watch Rohan's 79 and guard the lead.",
@@ -19264,9 +19264,9 @@
      "desk": 48,
      "plots": 8,
      "gaffer-draft": 1,
-     "gaffer-backfill": 203
+     "gaffer-backfill": 204
     },
-    "checks": 260
+    "checks": 261
    }
   }
  },
@@ -20950,11 +20950,9 @@
   "graded": 4
  },
  "checks": {
-  "ts": "2026-12-19T09:15:46Z",
+  "ts": "2026-12-19T09:44:24Z",
   "issues": [],
-  "page": [
-   "briefing for Ravi Bhojwani: \"You are 21st on 834, 10 ahead of Pishu.\" has a gap of 10; the gaps between Pishu / Ravi Bhojwani are 2"
-  ]
+  "page": []
  },
  "pwatch": {
   "seen": {
@@ -21231,7 +21229,7 @@
    "427": "15:down",
    "165": "12:down",
    "79": "15:up",
-   "236": "14:up",
+   "236": "15:down",
    "388": "11:down",
    "449": "14:up",
    "426": "15:down",
@@ -21239,7 +21237,7 @@
    "453": "15:down",
    "10": "11:down",
    "138": "13:down",
-   "173": "10:down",
+   "173": "15:down",
    "334": "15:up",
    "127": "15:up",
    "286": "15:down",
@@ -21976,6 +21974,18 @@
     "el": 412,
     "kind": "surge",
     "net": -25491
+   },
+   {
+    "ts": "2026-12-19T09:44:24Z",
+    "el": 173,
+    "kind": "surge",
+    "net": -25459
+   },
+   {
+    "ts": "2026-12-19T09:44:24Z",
+    "el": 236,
+    "kind": "surge",
+    "net": -25175
    }
   ]
  },
