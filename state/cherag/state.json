@@ -84131,7 +84131,7 @@
    "9531391": null
   }
  },
- "updated": "2026-12-19T14:48:04Z",
+ "updated": "2026-12-19T14:58:33Z",
  "ai": {
   "briefings": {
    "3566356": "You jumped from 45th to 32nd with a 45-point week. Your Bboost and Free Hit are still available for a strong finish.",
@@ -85482,11 +85482,47 @@
   ],
   "plots": [
    {
+    "id": "title",
+    "title": "Clawin's Lead Tightens Live",
+    "status": "Heating up",
+    "text": "Clawin leads Biswadeep 994 to 988 live, with the gap down to 6 from 19 after GW15. Rajat Arora is 3rd, 6 points off the top, and the lead has changed hands 5 times this season.",
+    "next": "Can Clawin hold on to a 6-point lead?",
+    "who": [
+     2671682,
+     4722308
+    ],
+    "kind": "title race",
+    "episode": 4,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:33Z",
+    "question": "Who can hold the crown?",
+    "line": [
+     [
+      "GW13",
+      "Rajat"
+     ],
+     [
+      "GW14",
+      "Rajat"
+     ],
+     [
+      "GW15",
+      "Clawin"
+     ],
+     [
+      "GW16",
+      "Clawin"
+     ]
+    ],
+    "since": 10,
+    "streak": null
+   },
+   {
     "id": "underdog:1312692",
-    "title": "Adrian Keeps Climbing",
-    "status": "Building",
-    "text": "Adrian has climbed 91 places from a worst of 96th in GW1 to 5th out of 113. He moved up from 9th this week, and the climb is still one of the season's biggest.",
-    "next": "Can Adrian break into the top 4?",
+    "title": "Adrian Slips One Place",
+    "status": "Twist",
+    "text": "Adrian is 6th live with 10 players still to play, one place below 5th after GW15. The climb still stands at 91 places from a worst of 96th in GW1.",
+    "next": "Will Adrian reclaim 5th before the final whistle?",
     "low": [
      96,
      "GW1"
@@ -85495,9 +85531,9 @@
      1312692
     ],
     "kind": "underdog",
-    "episode": 4,
-    "gw": 15,
-    "ts": "2026-12-15T12:15:21Z",
+    "episode": 5,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:33Z",
     "question": "How high can Adrian go?",
     "line": [
      [
@@ -85529,54 +85565,18 @@
     "streak": null
    },
    {
-    "id": "title",
-    "title": "Clawin Seizes the Crown",
-    "status": "Twist",
-    "text": "Clawin has moved ahead of Rajat Arora, leading 989 to 983 after trailing by 18 last gameweek. Arora had topped the table for 8 weeks, and the lead has changed hands 5 times this season.",
-    "next": "Can Rajat Arora hit back?",
-    "who": [
-     2671682,
-     5949580
-    ],
-    "kind": "title race",
-    "episode": 3,
-    "gw": 15,
-    "ts": "2026-12-15T12:15:21Z",
-    "question": "Who can hold the crown?",
-    "line": [
-     [
-      "GW12",
-      "Rajat"
-     ],
-     [
-      "GW13",
-      "Rajat"
-     ],
-     [
-      "GW14",
-      "Rajat"
-     ],
-     [
-      "GW15",
-      "Clawin"
-     ]
-    ],
-    "since": 10,
-    "streak": null
-   },
-   {
     "id": "slump:249619",
-    "title": "Mayuresh's Best Week Yet",
+    "title": "Mayuresh's Slump Continues",
     "status": "Building",
-    "text": "Mayuresh has now been below league average for 8 weeks in a row. Their 62 points in GW15 is the highest of this run, up from 51 in GW14.",
-    "next": "62 points in a week is a start. Can they keep it up?",
+    "text": "Mayuresh has been below league average for 8 weeks in a row. Live in GW16 they have 0 points against an average of 7, with 11 players still to play.",
+    "next": "Can Mayuresh beat the 62 points from GW15?",
     "who": [
      249619
     ],
     "kind": "slump",
-    "episode": 2,
-    "gw": 15,
-    "ts": "2026-12-15T12:15:21Z",
+    "episode": 3,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:33Z",
     "question": "Can Mayuresh snap out of it?",
     "line": [
      [
@@ -85605,24 +85605,20 @@
    },
    {
     "id": "rivalry:1305406-2554077",
-    "title": "Soham Edges Ahead",
-    "status": "Twist",
-    "text": "Soham has moved ahead of Tanmay by 1 point, after Tanmay led by 6 in GW14. The pair have swapped places 9 times this season.",
-    "next": "1 point. Tanmay's next move decides it.",
+    "title": "Soham and Tanmay Stay Tight",
+    "status": "Heating up",
+    "text": "Soham leads Tanmay by 1 point live, the same gap as after GW15. The pair have swapped places 9 times this season, and the gap has been as wide as 11 in GW13.",
+    "next": "1 point. That's all.",
     "who": [
      2554077,
      1305406
     ],
     "kind": "rivalry",
-    "episode": 2,
-    "gw": 15,
-    "ts": "2026-12-15T12:15:21Z",
+    "episode": 3,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:33Z",
     "question": "Soham v Tanmay: who blinks first?",
     "line": [
-     [
-      "GW12",
-      "Tanmay +1"
-     ],
      [
       "GW13",
       "Tanmay +11"
@@ -85634,6 +85630,10 @@
      [
       "GW15",
       "Soham +1"
+     ],
+     [
+      "GW16",
+      "Soham +1"
      ]
     ],
     "since": 12,
@@ -85641,17 +85641,17 @@
    },
    {
     "id": "hot:3404613",
-    "title": "Zishan Keeps Firing",
-    "status": "Heating up",
-    "text": "Zishan has been above league average for 7 weeks in a row, scoring 67 in GW15. Their lowest week in the run is 50 in GW11.",
-    "next": "7 weeks. An 8th keeps the streak alive.",
+    "title": "Zishan's Streak Faces Its Test",
+    "status": "Building",
+    "text": "Zishan has been above league average for 7 weeks in a row, with a low of 50 in GW11 and 67 in GW15. Live in GW16 they have 0 points against an average of 7, with 11 players still to play.",
+    "next": "Will GW16 keep the streak alive at 8 weeks?",
     "who": [
      3404613
     ],
     "kind": "hot streak",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:15:21Z",
+    "episode": 2,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:33Z",
     "question": "How long can Zishan stay hot?",
     "line": [
      [
@@ -85677,12 +85677,33 @@
     ],
     "since": 15,
     "streak": 7
+   },
+   {
+    "id": "ghosts",
+    "title": "Akash Sinks Deeper",
+    "status": "Twist",
+    "text": "Akash is now the biggest slide among 4 inactive managers, Aritra, Akash, Janak and Janit. Akash sits 80th, far from a best of 12th this season.",
+    "next": "Will any of the 4 pick a team this week?",
+    "who": [
+     531033,
+     2868149,
+     7613031,
+     9531391
+    ],
+    "kind": "ghosts",
+    "episode": 5,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:33Z",
+    "question": "Will the ghosts ever wake up?",
+    "line": [],
+    "since": 11,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-15T12:15:21Z",
-  "plots_key": "15:between",
+  "plots_ts": "2026-12-19T14:58:33Z",
+  "plots_key": "16:live",
   "plots_v": 11,
-  "plots_sig": "fca5be628c27",
+  "plots_sig": "9c0792ca9ea0",
   "gaffer_draft": {
    "gw": 15,
    "v": 4,
@@ -92899,19 +92920,19 @@
    ]
   },
   "plots_scores": {
-   "ts": "2026-12-15T12:15:21Z",
-   "gw": 15,
+   "ts": "2026-12-19T14:58:33Z",
+   "gw": 16,
    "top": [
+    [
+     "title",
+     "title race",
+     123,
+     true
+    ],
     [
      "underdog:1312692",
      "underdog",
      114.3,
-     true
-    ],
-    [
-     "title",
-     "title race",
-     108,
      true
     ],
     [
@@ -92927,12 +92948,6 @@
      true
     ],
     [
-     "bench:8779992",
-     "bench curse",
-     90.4,
-     true
-    ],
-    [
      "hot:3404613",
      "hot streak",
      89,
@@ -92941,13 +92956,25 @@
     [
      "ghosts",
      "ghosts",
-     86,
+     88,
+     true
+    ],
+    [
+     "bench:8779992",
+     "bench curse",
+     82.2,
      false
     ],
     [
      "gold",
      "zone line",
      77,
+     false
+    ],
+    [
+     "chase:13951",
+     "chaser",
+     73,
      false
     ],
     [
@@ -92966,12 +92993,6 @@
      "award:captain:6034028",
      "repeat glory",
      62,
-     false
-    ],
-    [
-     "fall:3234577",
-     "fall",
-     61.9,
      false
     ]
    ]
@@ -93407,13 +93428,34 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "plots|haiku": {
+      "n": 1,
+      "in": 4315,
+      "out": 2705,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
+     },
+     "plots:check|haiku": {
+      "n": 1,
+      "in": 3582,
+      "out": 812,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
      "refresh": 6,
-     "desk": 8
+     "desk": 8,
+     "plots": 1
     },
-    "checks": 10
+    "checks": 11
    }
   },
   "desk_mem": {
@@ -94206,7 +94248,7 @@
   }
  },
  "checks": {
-  "ts": "2026-12-19T14:48:04Z",
+  "ts": "2026-12-19T14:58:33Z",
   "issues": [],
   "page": []
  },
@@ -94233,6 +94275,13 @@
     "title": "Clawin Seizes the Crown",
     "text": "Clawin has moved ahead of Rajat Arora, leading 989 to 983 after trailing by 18 last gameweek. Arora had topped the table for 8 weeks, and the lead has changed hands 5 times this season.",
     "next": "Can Rajat Arora hit back?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Clawin's Lead Tightens Live",
+    "text": "Clawin leads Biswadeep 994 to 988 live, with the gap down to 6 from 19 after GW15. Rajat Arora is 3rd, 6 points off the top, and the lead has changed hands 5 times this season.",
+    "next": "Can Clawin hold on to a 6-point lead?"
    }
   ],
   "underdog:4722308": [
@@ -94445,6 +94494,13 @@
     "title": "Silence Continues Unbroken",
     "text": "Aritra, Rohan, Janak and Janit remain inactive, with Aritra the biggest slide. Aritra sits 111th, far from a best of 62nd this season.",
     "next": "Will any of them wake before the season ends?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Akash Sinks Deeper",
+    "text": "Akash is now the biggest slide among 4 inactive managers, Aritra, Akash, Janak and Janit. Akash sits 80th, far from a best of 12th this season.",
+    "next": "Will any of the 4 pick a team this week?"
    }
   ],
   "chase:780469": [
@@ -94486,6 +94542,13 @@
     "title": "Soham Edges Ahead",
     "text": "Soham has moved ahead of Tanmay by 1 point, after Tanmay led by 6 in GW14. The pair have swapped places 9 times this season.",
     "next": "1 point. Tanmay's next move decides it."
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Soham and Tanmay Stay Tight",
+    "text": "Soham leads Tanmay by 1 point live, the same gap as after GW15. The pair have swapped places 9 times this season, and the gap has been as wide as 11 in GW13.",
+    "next": "1 point. That's all."
    }
   ],
   "underdog:1312692": [
@@ -94516,6 +94579,13 @@
     "title": "Adrian Keeps Climbing",
     "text": "Adrian has climbed 91 places from a worst of 96th in GW1 to 5th out of 113. He moved up from 9th this week, and the climb is still one of the season's biggest.",
     "next": "Can Adrian break into the top 4?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Adrian Slips One Place",
+    "text": "Adrian is 6th live with 10 players still to play, one place below 5th after GW15. The climb still stands at 91 places from a worst of 96th in GW1.",
+    "next": "Will Adrian reclaim 5th before the final whistle?"
    }
   ],
   "rivalry:1967440-5660348": [
@@ -94616,6 +94686,13 @@
     "title": "Mayuresh's Best Week Yet",
     "text": "Mayuresh has now been below league average for 8 weeks in a row. Their 62 points in GW15 is the highest of this run, up from 51 in GW14.",
     "next": "62 points in a week is a start. Can they keep it up?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Mayuresh's Slump Continues",
+    "text": "Mayuresh has been below league average for 8 weeks in a row. Live in GW16 they have 0 points against an average of 7, with 11 players still to play.",
+    "next": "Can Mayuresh beat the 62 points from GW15?"
    }
   ],
   "rivalry:3991082-4722308": [
@@ -94670,6 +94747,13 @@
     "title": "Zishan Keeps Firing",
     "text": "Zishan has been above league average for 7 weeks in a row, scoring 67 in GW15. Their lowest week in the run is 50 in GW11.",
     "next": "7 weeks. An 8th keeps the streak alive."
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Zishan's Streak Faces Its Test",
+    "text": "Zishan has been above league average for 7 weeks in a row, with a low of 50 in GW11 and 67 in GW15. Live in GW16 they have 0 points against an average of 7, with 11 players still to play.",
+    "next": "Will GW16 keep the streak alive at 8 weeks?"
    }
   ],
   "bench:8779992": [

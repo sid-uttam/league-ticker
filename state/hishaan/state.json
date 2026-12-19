@@ -15978,7 +15978,7 @@
    "7043406": "tinpot"
   }
  },
- "updated": "2026-12-19T14:48:25Z",
+ "updated": "2026-12-19T14:59:27Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996 after a 74-point week, 29 clear of Rohan. Watch Rohan's 79 and guard the lead.",
@@ -16292,25 +16292,57 @@
   "desk_last_ok": "2026-12-19T14:40:25Z",
   "plots": [
    {
-    "id": "title",
-    "title": "Matt's Lead Slips Again",
+    "id": "chase:2465483",
+    "title": "Sunny's Lead Down to 1",
     "status": "Heating up",
-    "text": "Matt still leads on 996 to Rohan's 967, but the gap has shrunk from 34 to 29 since last week. Deepak sits third, 33 points off the top, after Matt's run at the summit reached 5 weeks.",
-    "next": "Can Deepak, 33 back in third, make a move?",
+    "text": "Inesh's chase has closed from 65 behind Sunny in GW13 to 19 after GW15, and is now 1 behind live. Every match still to come could decide whether the chase finally ends.",
+    "next": "1 point. That's all.",
+    "who": [
+     2465483,
+     1655993
+    ],
+    "kind": "chaser",
+    "episode": 1,
+    "gw": 16,
+    "ts": "2026-12-19T14:59:27Z",
+    "question": "Can Inesh catch Sunny?",
+    "line": [
+     [
+      "GW13",
+      "Sunny +65"
+     ],
+     [
+      "GW14",
+      "Sunny +51"
+     ],
+     [
+      "GW15",
+      "Sunny +19"
+     ],
+     [
+      "GW16",
+      "Sunny +1"
+     ]
+    ],
+    "since": 16,
+    "streak": null
+   },
+   {
+    "id": "title",
+    "title": "Matt's Gap Shrinks to 29",
+    "status": "Heating up",
+    "text": "Matt still leads, and the gap to Chandru is 29 live, down from 34 after GW15. Matt has been top for 6 weeks in this run, and the lead has changed hands 6 times this season.",
+    "next": "Will Chandru close the 29-point gap?",
     "who": [
      3029346,
-     3344797
+     2687116
     ],
     "kind": "title race",
     "episode": 6,
-    "gw": 15,
-    "ts": "2026-12-15T12:24:00Z",
+    "gw": 16,
+    "ts": "2026-12-19T14:59:27Z",
     "question": "Can anyone stop Matt?",
     "line": [
-     [
-      "GW12",
-      "Matt"
-     ],
      [
       "GW13",
       "Matt"
@@ -16322,24 +16354,28 @@
      [
       "GW15",
       "Matt"
+     ],
+     [
+      "GW16",
+      "Matt"
      ]
     ],
-    "since": 10,
+    "since": 11,
     "streak": null
    },
    {
     "id": "fall:2321301",
-    "title": "Nikhil's Slide Deepens",
-    "status": "Building",
-    "text": "Nikhil has dropped from 2nd in GW11 to 14th now, passing through 4th, 4th and 7th along the way. This week's fall of 7 places was the sharpest step down yet.",
-    "next": "7 places in a week. Where does the slide stop?",
+    "title": "Nikhil Slides to 15th",
+    "status": "Heating up",
+    "text": "Nikhil has dropped from 2nd in GW11 to 14th after GW15, and is 15th live. The slide has not stopped yet.",
+    "next": "11 players still to play, and the slide is far from over.",
     "who": [
      2321301
     ],
     "kind": "collapse",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:24:00Z",
+    "episode": 2,
+    "gw": 16,
+    "ts": "2026-12-19T14:59:27Z",
     "question": "Can Nikhil stop the slide?",
     "line": [
      [
@@ -16367,29 +16403,11 @@
     "streak": null
    },
    {
-    "id": "bench:7043406",
-    "title": "Rajiv's Bench Bleeds On",
-    "status": "Building",
-    "text": "Rajiv has left 238 points on the bench this season, up from 226 last time, against a league average of 137. The wrong 11 keeps going out, and the gap to the rest of the league keeps widening.",
-    "next": "",
-    "who": [
-     7043406
-    ],
-    "kind": "bench curse",
-    "episode": 4,
-    "gw": 15,
-    "ts": "2026-12-15T12:24:00Z",
-    "question": "Will Rajiv ever pick the right 11?",
-    "line": [],
-    "since": 12,
-    "streak": null
-   },
-   {
     "id": "underdog:1036311",
-    "title": "Amit's Climb Stalls",
-    "status": "Building",
-    "text": "Amit has climbed 11 places from 15th in GW1 to 4th of 26, with a 4th-place finish this week after 6th in GW13. The rise has slowed, and the top 3 is now the next target.",
-    "next": "Can Amit break into the top 3?",
+    "title": "Amit Slips to 5th Live",
+    "status": "Twist",
+    "text": "Amit has climbed 11 places from 15th in GW1 to 4th after GW15, but is 5th live with 11 players still to play. The top 3 is the next target if the climb continues.",
+    "next": "Could Amit still reach the top 3 this week?",
     "low": [
      15,
      "GW1"
@@ -16398,9 +16416,9 @@
      1036311
     ],
     "kind": "underdog",
-    "episode": 2,
-    "gw": 15,
-    "ts": "2026-12-15T12:24:00Z",
+    "episode": 3,
+    "gw": 16,
+    "ts": "2026-12-19T14:59:27Z",
     "question": "How high can Amit go?",
     "line": [
      [
@@ -16432,62 +16450,26 @@
     "streak": null
    },
    {
-    "id": "chase:865376",
-    "title": "Lakshay Closes In",
-    "status": "Heating up",
-    "text": "Lakshay has cut Sunil's lead from 40 in GW12 to just 3 in GW15, shrinking every week. The chase is now down to a handful of points.",
-    "next": "3 points. That's all.",
-    "who": [
-     865376,
-     3072827
-    ],
-    "kind": "chaser",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:24:00Z",
-    "question": "Can Lakshay catch Sunil?",
-    "line": [
-     [
-      "GW12",
-      "Sunil +40"
-     ],
-     [
-      "GW13",
-      "Sunil +33"
-     ],
-     [
-      "GW14",
-      "Sunil +12"
-     ],
-     [
-      "GW15",
-      "Sunil +3"
-     ]
-    ],
-    "since": 15,
-    "streak": null
-   },
-   {
     "id": "award:captain:3344797",
-    "title": "Rohan Extends the Record",
-    "status": "Heating up",
-    "text": "Rohan has now won Captain of the Week 6 times, pushing the record further ahead of the rest of the league. Every new captaincy pick is a fresh chance for someone to start chasing.",
-    "next": "Who will be the next captain to threaten that total?",
+    "title": "6 Crowns and Counting",
+    "status": "Building",
+    "text": "6 Captain of the Week wins, the record the rest of the league is chasing. A 7th would stretch the gap further and raise the stakes for every captaincy pick.",
+    "next": "",
     "who": [
      3344797
     ],
     "kind": "repeat glory",
-    "episode": 5,
-    "gw": 15,
-    "ts": "2026-12-15T12:24:00Z",
+    "episode": 6,
+    "gw": 16,
+    "ts": "2026-12-19T14:59:27Z",
     "question": "Can anyone match Rohan?",
     "line": [],
     "since": 10,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-15T12:24:00Z",
-  "plots_key": "15:between",
+  "plots_ts": "2026-12-19T14:59:27Z",
+  "plots_key": "16:live",
   "verdict_tries": {
    "10:2": 1,
    "10:3": 1,
@@ -16526,7 +16508,7 @@
    "11": 1
   },
   "plots_v": 11,
-  "plots_sig": "34174a31035f",
+  "plots_sig": "eaefc6da383b",
   "group": {
    "text": "*Sahil steals the show with 84*\nSahil's 84 was the week's best haul and lifted Flick Ball from 8th to 6th.\nMatt still leads by 29 over Rohan, whose 79 kept the chasers close.\nVanessa's Free Hit was undone when B.Fernandes managed just 3 on the armband.",
    "ts": "2026-12-19T09:15:46Z",
@@ -18528,13 +18510,19 @@
    "GW15 between: Matt holds firm as the chasers circle. Matt still sits top on 996 after a 74-point week, 29 clear of Rohan, whose 79 keeps the chasers close. Sahil's 84 was the week's best haul and lifted Flick Ball from 8th to 6th, while Chandru's 77 pushed Bruno Dos Tres into the Gold spots. Vanessa's Free Hit was undone when B.Fernandes managed just 3 on the armband. Matt's lead needs guarding, and the pack behind is tighter than ever."
   ],
   "plots_scores": {
-   "ts": "2026-12-15T12:24:00Z",
-   "gw": 15,
+   "ts": "2026-12-19T14:59:27Z",
+   "gw": 16,
    "top": [
+    [
+     "chase:2465483",
+     "chaser",
+     106,
+     true
+    ],
     [
      "title",
      "title race",
-     95,
+     103,
      true
     ],
     [
@@ -18556,12 +18544,6 @@
      true
     ],
     [
-     "chase:865376",
-     "chaser",
-     87,
-     true
-    ],
-    [
      "award:captain:3344797",
      "repeat glory",
      86,
@@ -18580,7 +18562,7 @@
      false
     ],
     [
-     "rivalry:75778-3506595",
+     "rivalry:735721-2687116",
      "rivalry",
      70,
      false
@@ -18995,13 +18977,34 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "plots|haiku": {
+      "n": 1,
+      "in": 4019,
+      "out": 4316,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
+     },
+     "plots:check|haiku": {
+      "n": 1,
+      "in": 3206,
+      "out": 753,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
      "refresh": 7,
-     "desk": 3
+     "desk": 3,
+     "plots": 1
     },
-    "checks": 9
+    "checks": 10
    }
   },
   "desk_mem": {
@@ -19190,13 +19193,6 @@
   ],
   "title": [
    {
-    "gw": 10,
-    "day": "2026-11-21",
-    "title": "One Point Separates Them",
-    "text": "Nikhil's lead collapsed from 24 to 1 this week, leaving Matt just one point behind on 722 to Nikhil's 723. Deepak sits 15 points off the top, and the crown has changed hands 3 times this season.",
-    "next": "If Matt completes the overtake, Nikhil could be chasing the crown back from a single point."
-   },
-   {
     "gw": 11,
     "day": "2026-11-24",
     "title": "Matt Seizes the Crown",
@@ -19230,6 +19226,13 @@
     "title": "Matt's Lead Slips Again",
     "text": "Matt still leads on 996 to Rohan's 967, but the gap has shrunk from 34 to 29 since last week. Deepak sits third, 33 points off the top, after Matt's run at the summit reached 5 weeks.",
     "next": "Can Deepak, 33 back in third, make a move?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Matt's Gap Shrinks to 29",
+    "text": "Matt still leads, and the gap to Chandru is 29 live, down from 34 after GW15. Matt has been top for 6 weeks in this run, and the lead has changed hands 6 times this season.",
+    "next": "Will Chandru close the 29-point gap?"
    }
   ],
   "rivalry:4922092-5682768": [
@@ -19366,6 +19369,13 @@
     "title": "Rohan Extends the Record",
     "text": "Rohan has now won Captain of the Week 6 times, pushing the record further ahead of the rest of the league. Every new captaincy pick is a fresh chance for someone to start chasing.",
     "next": "Who will be the next captain to threaten that total?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "6 Crowns and Counting",
+    "text": "6 Captain of the Week wins, the record the rest of the league is chasing. A 7th would stretch the gap further and raise the stakes for every captaincy pick.",
+    "next": ""
    }
   ],
   "rise:2934546": [
@@ -19541,6 +19551,13 @@
     "title": "Amit's Climb Stalls",
     "text": "Amit has climbed 11 places from 15th in GW1 to 4th of 26, with a 4th-place finish this week after 6th in GW13. The rise has slowed, and the top 3 is now the next target.",
     "next": "Can Amit break into the top 3?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Amit Slips to 5th Live",
+    "text": "Amit has climbed 11 places from 15th in GW1 to 4th after GW15, but is 5th live with 11 players still to play. The top 3 is the next target if the climb continues.",
+    "next": "Could Amit still reach the top 3 this week?"
    }
   ],
   "rivalry:75778-3506595": [
@@ -19559,6 +19576,13 @@
     "title": "Nikhil's Slide Deepens",
     "text": "Nikhil has dropped from 2nd in GW11 to 14th now, passing through 4th, 4th and 7th along the way. This week's fall of 7 places was the sharpest step down yet.",
     "next": "7 places in a week. Where does the slide stop?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Nikhil Slides to 15th",
+    "text": "Nikhil has dropped from 2nd in GW11 to 14th after GW15, and is 15th live. The slide has not stopped yet.",
+    "next": "11 players still to play, and the slide is far from over."
    }
   ],
   "chase:865376": [
@@ -19568,6 +19592,15 @@
     "title": "Lakshay Closes In",
     "text": "Lakshay has cut Sunil's lead from 40 in GW12 to just 3 in GW15, shrinking every week. The chase is now down to a handful of points.",
     "next": "3 points. That's all."
+   }
+  ],
+  "chase:2465483": [
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Sunny's Lead Down to 1",
+    "text": "Inesh's chase has closed from 65 behind Sunny in GW13 to 19 after GW15, and is now 1 behind live. Every match still to come could decide whether the chase finally ends.",
+    "next": "1 point. That's all."
    }
   ]
  },
@@ -20342,7 +20375,7 @@
   "ts": "2026-12-19T11:35:15Z"
  },
  "checks": {
-  "ts": "2026-12-19T14:48:25Z",
+  "ts": "2026-12-19T14:59:27Z",
   "issues": [],
   "page": [],
   "wording": [

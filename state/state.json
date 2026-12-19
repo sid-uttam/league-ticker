@@ -4136,7 +4136,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-19T14:47:31Z",
+ "updated": "2026-12-19T14:57:31Z",
  "hist": {
   "key": "16:live",
   "data": {
@@ -8430,25 +8430,20 @@
   "plots": [
    {
     "id": "title",
-    "title": "Sid Breathing Down Ayodele",
-    "status": "Building",
-    "text": "Ayodele leads by 5, with Sid and Cherag level on 933. Sid was 9 behind last week. Ayodele has now been top for 6 weeks this run, and the crown has changed hands 4 times this season.",
-    "next": "5 points. That's all.",
-    "kept": true,
+    "title": "Sid Edges Ahead Live",
+    "status": "Twist",
+    "text": "Sid sits top live on 958, 2 ahead of Ayodele on 956, after Ayodele led by 5 at GW15. Cherag is third, 25 back, and Sid's first week on top this season is still in progress.",
+    "next": "Can Ayodele strike back before the final whistle?",
     "who": [
-     1092588,
-     3323262
+     3323262,
+     1092588
     ],
     "kind": "title race",
-    "episode": 5,
-    "gw": 15,
-    "ts": "2026-12-15T12:11:22Z",
-    "question": "Can anyone stop Ayodele?",
+    "episode": 6,
+    "gw": 16,
+    "ts": "2026-12-19T14:57:31Z",
+    "question": "Who can hold the crown?",
     "line": [
-     [
-      "GW12",
-      "Ayodele"
-     ],
      [
       "GW13",
       "Ayodele"
@@ -8460,60 +8455,28 @@
      [
       "GW15",
       "Ayodele"
+     ],
+     [
+      "GW16",
+      "Sid"
      ]
     ],
     "since": 10,
     "streak": null
    },
    {
-    "id": "chase:4125292",
-    "title": "Bhavik Closes the Gap",
-    "status": "Heating up",
-    "text": "Bhavik trails Tonna by just 3 points, down from 41 in GW12. The gap has fallen every week since, so the chase is getting real.",
-    "next": "3 points. That's all that separates them.",
-    "who": [
-     4125292,
-     7471754
-    ],
-    "kind": "chaser",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:11:22Z",
-    "question": "Can Bhavik catch Tonna?",
-    "line": [
-     [
-      "GW12",
-      "Tonna +41"
-     ],
-     [
-      "GW13",
-      "Tonna +39"
-     ],
-     [
-      "GW14",
-      "Tonna +24"
-     ],
-     [
-      "GW15",
-      "Tonna +3"
-     ]
-    ],
-    "since": 15,
-    "streak": null
-   },
-   {
     "id": "fall:4922092",
-    "title": "Ravi's Slide Deepens",
-    "status": "Building",
-    "text": "Ravi has dropped from 8th in GW11 to 20th in GW15, the biggest fall of the run this week. Each gameweek has taken them further down the table.",
-    "next": "Does Ravi find the brakes before the bottom?",
+    "title": "Ravi Claws Back Places",
+    "status": "Twist",
+    "text": "Ravi is up to 17th live, climbing from 20th after GW15 with 3 places gained so far this week. The slide started from 8th in GW11, and 10 players are still to play.",
+    "next": "10 players still to play. Enough for more climbing?",
     "who": [
      4922092
     ],
     "kind": "fall",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:11:22Z",
+    "episode": 2,
+    "gw": 16,
+    "ts": "2026-12-19T14:57:31Z",
     "question": "Can Ravi stop the slide?",
     "line": [
      [
@@ -8541,72 +8504,18 @@
     "streak": null
    },
    {
-    "id": "rivalry:75187-6619523",
-    "title": "Dominic Closes In",
-    "status": "Twist",
-    "text": "Lavesh leads Dominic by 11, down from 27 in GW14. They were level in GW13, so this one can turn fast.",
-    "next": "27 to 11 in a week. Can Dominic reel it back?",
-    "who": [
-     6619523,
-     75187
-    ],
-    "kind": "rivalry",
-    "episode": 2,
-    "gw": 15,
-    "ts": "2026-12-15T12:11:22Z",
-    "question": "Lavesh v Dominic: who blinks first?",
-    "line": [
-     [
-      "GW12",
-      "Lavesh +2"
-     ],
-     [
-      "GW13",
-      "level"
-     ],
-     [
-      "GW14",
-      "Lavesh +27"
-     ],
-     [
-      "GW15",
-      "Lavesh +11"
-     ]
-    ],
-    "since": 13,
-    "streak": null
-   },
-   {
-    "id": "award:spoon:3591460",
-    "title": "Iain's Doghouse Trademark",
-    "status": "Building",
-    "text": "Iain has won The Doghouse 4 times this season, and the award is becoming their unwanted trademark. A 5th win would turn that trademark into a full habit.",
-    "next": "",
-    "who": [
-     3591460
-    ],
-    "kind": "repeat shame",
-    "episode": 3,
-    "gw": 15,
-    "ts": "2026-12-15T12:11:22Z",
-    "question": "Can Iain shake off the Doghouse habit?",
-    "line": [],
-    "since": 13,
-    "streak": null
-   },
-   {
     "id": "slump:3359227",
-    "title": "Raushan's Rough Patch",
+    "title": "Raushan Still Stuck Low",
     "status": "Building",
-    "text": "Raushan has been below the league average for 6 weeks in a row, scoring between 25 and 61 points. GW15's 61 is the best of that run, which could be the first sign of a turn.",
-    "next": "Does 61 mark the start of the recovery?",
+    "text": "Raushan has 0 points live so far against a league average of 7, with 11 players yet to play. It is 6 weeks below average in a row, but GW15's 61 was the best of that run.",
+    "next": "Can Raushan turn 0 into something useful tonight?",
     "who": [
      3359227
     ],
     "kind": "slump",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:11:22Z",
+    "episode": 2,
+    "gw": 16,
+    "ts": "2026-12-19T14:57:31Z",
     "question": "Can Raushan snap out of it?",
     "line": [
      [
@@ -8632,10 +8541,82 @@
     ],
     "since": 15,
     "streak": 6
+   },
+   {
+    "id": "rivalry:363548-4922092",
+    "title": "Ravi Retakes the Lead",
+    "status": "Twist",
+    "text": "Ravi is ahead of Ahmad by 6 live, after Ahmad was 12 clear at GW15. The pair have swapped places 8 times this season, so the lead has never been settled.",
+    "next": "8 swaps so far. Could there be a 9th?",
+    "who": [
+     4922092,
+     363548
+    ],
+    "kind": "rivalry",
+    "episode": 2,
+    "gw": 16,
+    "ts": "2026-12-19T14:57:31Z",
+    "question": "Ravi v Ahmad: who blinks first?",
+    "line": [
+     [
+      "GW13",
+      "Ahmad +5"
+     ],
+     [
+      "GW14",
+      "Ravi +5"
+     ],
+     [
+      "GW15",
+      "Ahmad +12"
+     ],
+     [
+      "GW16",
+      "Ravi +6"
+     ]
+    ],
+    "since": 15,
+    "streak": null
+   },
+   {
+    "id": "award:spoon:3591460",
+    "title": "Iain's Doghouse Trademark",
+    "status": "Building",
+    "text": "Iain has won The Doghouse 4 times this season, and the award is now a firm trademark. A 5th win would turn that trademark into a full habit.",
+    "next": "",
+    "who": [
+     3591460
+    ],
+    "kind": "repeat shame",
+    "episode": 4,
+    "gw": 16,
+    "ts": "2026-12-19T14:57:31Z",
+    "question": "Can Iain shake off the Doghouse habit?",
+    "line": [],
+    "since": 13,
+    "streak": null
+   },
+   {
+    "id": "bench:1092588",
+    "title": "Ayodele's Bench Problem",
+    "status": "Building",
+    "text": "Ayodele has left 209 points on the bench this season, while the league average is 142. Every week on the bench is a chance lost, and the bill keeps adding up.",
+    "next": "Will the bench bleed finally stop?",
+    "who": [
+     1092588
+    ],
+    "kind": "bench curse",
+    "episode": 1,
+    "gw": 16,
+    "ts": "2026-12-19T14:57:31Z",
+    "question": "Will Ayodele ever pick the right 11?",
+    "line": [],
+    "since": 16,
+    "streak": null
    }
   ],
-  "plots_ts": "2026-12-15T12:11:22Z",
-  "plots_key": "15:between",
+  "plots_ts": "2026-12-19T14:57:31Z",
+  "plots_key": "16:live",
   "verdict_tries": {
    "10:2": 1,
    "10:3": 1,
@@ -8677,7 +8658,7 @@
    "11": 1
   },
   "plots_v": 11,
-  "plots_sig": "f1e9b12a8f74",
+  "plots_sig": "074ceb2eb368",
   "preview": {
    "headline": "What's at stake for gameweek 16",
    "points": [
@@ -10758,19 +10739,13 @@
    "f1e9b12a8f74": 1
   },
   "plots_scores": {
-   "ts": "2026-12-15T12:11:22Z",
-   "gw": 15,
+   "ts": "2026-12-19T14:57:31Z",
+   "gw": 16,
    "top": [
     [
      "title",
      "title race",
-     119,
-     true
-    ],
-    [
-     "chase:4125292",
-     "chaser",
-     88,
+     108,
      true
     ],
     [
@@ -10780,9 +10755,15 @@
      true
     ],
     [
-     "rivalry:75187-6619523",
+     "slump:3359227",
+     "slump",
+     82,
+     true
+    ],
+    [
+     "rivalry:363548-4922092",
      "rivalry",
-     78,
+     80,
      true
     ],
     [
@@ -10792,16 +10773,10 @@
      true
     ],
     [
-     "slump:3359227",
-     "slump",
-     74,
-     true
-    ],
-    [
      "bench:1092588",
      "bench curse",
      63.7,
-     false
+     true
     ],
     [
      "rise:5028423",
@@ -10831,6 +10806,12 @@
      "tinpot",
      "zone line",
      53,
+     false
+    ],
+    [
+     "chips",
+     "chip war",
+     52,
      false
     ]
    ]
@@ -11230,13 +11211,34 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "plots|haiku": {
+      "n": 1,
+      "in": 3612,
+      "out": 2294,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
+     },
+     "plots:check|haiku": {
+      "n": 1,
+      "in": 2842,
+      "out": 562,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
      "refresh": 7,
-     "desk": 9
+     "desk": 9,
+     "plots": 1
     },
-    "checks": 10
+    "checks": 11
    }
   },
   "desk_mem": {
@@ -21139,6 +21141,13 @@
     "title": "Sid Breathing Down Ayodele",
     "text": "Ayodele leads by 5, with Sid and Cherag level on 933. Sid was 9 behind last week. Ayodele has now been top for 6 weeks this run, and the crown has changed hands 4 times this season.",
     "next": "5 points. That's all."
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Sid Edges Ahead Live",
+    "text": "Sid sits top live on 958, 2 ahead of Ayodele on 956, after Ayodele led by 5 at GW15. Cherag is third, 25 back, and Sid's first week on top this season is still in progress.",
+    "next": "Can Ayodele strike back before the final whistle?"
    }
   ],
   "gamble:3506595:10": [
@@ -21447,6 +21456,13 @@
     "title": "Iain's Doghouse Trademark",
     "text": "Iain has won The Doghouse 4 times this season, and the award is becoming their unwanted trademark. A 5th win would turn that trademark into a full habit.",
     "next": ""
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Iain's Doghouse Trademark",
+    "text": "Iain has won The Doghouse 4 times this season, and the award is now a firm trademark. A 5th win would turn that trademark into a full habit.",
+    "next": ""
    }
   ],
   "hot:7471754": [
@@ -21508,6 +21524,13 @@
     "title": "Ravi Stretches Ahead",
     "text": "Ravi has pulled the gap over Ahmad out to 12 live in GW15, up from 5 after GW14. The pair have swapped places 6 times this season, so the lead has never been safe.",
     "next": "Does Ahmad have an answer, or does Ravi pull away?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Ravi Retakes the Lead",
+    "text": "Ravi is ahead of Ahmad by 6 live, after Ahmad was 12 clear at GW15. The pair have swapped places 8 times this season, so the lead has never been settled.",
+    "next": "8 swaps so far. Could there be a 9th?"
    }
   ],
   "fall:4922092": [
@@ -21517,6 +21540,13 @@
     "title": "Ravi's Slide Deepens",
     "text": "Ravi has dropped from 8th in GW11 to 20th in GW15, the biggest fall of the run this week. Each gameweek has taken them further down the table.",
     "next": "Does Ravi find the brakes before the bottom?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Ravi Claws Back Places",
+    "text": "Ravi is up to 17th live, climbing from 20th after GW15 with 3 places gained so far this week. The slide started from 8th in GW11, and 10 players are still to play.",
+    "next": "10 players still to play. Enough for more climbing?"
    }
   ],
   "slump:962024": [
@@ -21535,6 +21565,22 @@
     "title": "Raushan's Rough Patch",
     "text": "Raushan has been below the league average for 6 weeks in a row, scoring between 25 and 61 points. GW15's 61 is the best of that run, which could be the first sign of a turn.",
     "next": "Does 61 mark the start of the recovery?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Raushan Still Stuck Low",
+    "text": "Raushan has 0 points live so far against a league average of 7, with 11 players yet to play. It is 6 weeks below average in a row, but GW15's 61 was the best of that run.",
+    "next": "Can Raushan turn 0 into something useful tonight?"
+   }
+  ],
+  "bench:1092588": [
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Ayodele's Bench Problem",
+    "text": "Ayodele has left 209 points on the bench this season, while the league average is 142. Every week on the bench is a chance lost, and the bill keeps adding up.",
+    "next": "Will the bench bleed finally stop?"
    }
   ]
  },
@@ -22614,7 +22660,7 @@
   "ts": "2026-12-19T11:37:33Z"
  },
  "checks": {
-  "ts": "2026-12-19T14:47:31Z",
+  "ts": "2026-12-19T14:57:31Z",
   "issues": [],
   "page": []
  },

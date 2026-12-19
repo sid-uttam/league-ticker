@@ -15586,7 +15586,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-19T14:47:49Z",
+ "updated": "2026-12-19T14:58:03Z",
  "ai": {
   "briefings": {
    "1697954": "You lead the league on 960 with 57 points this week, 13 clear of Jack. Jack is the main threat after a 73 haul, so watch the gap closely. Check Calvert-Lewin and João Pedro's fitness before the deadline.",
@@ -15977,11 +15977,47 @@
   },
   "plots": [
    {
+    "id": "title",
+    "title": "Jack Edges Back Ahead",
+    "status": "Twist",
+    "text": "Jack is 1st live in GW16, 5 ahead of Fraser on 965 to 960, after Fraser led by 13 last week. The lead has changed hands 10 times this season, and Andrew sits 21 behind the leader.",
+    "next": "Does Fraser hit back before the final matches finish?",
+    "who": [
+     1322362,
+     1697954
+    ],
+    "kind": "title race",
+    "episode": 5,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:03Z",
+    "question": "Who can hold the crown?",
+    "line": [
+     [
+      "GW13",
+      "Tom"
+     ],
+     [
+      "GW14",
+      "Fraser"
+     ],
+     [
+      "GW15",
+      "Fraser"
+     ],
+     [
+      "GW16",
+      "Jack"
+     ]
+    ],
+    "since": 12,
+    "streak": null
+   },
+   {
     "id": "underdog:1697954",
-    "title": "Top of a 22-Man Field",
-    "status": "Heating up",
-    "text": "Fraser still sits first of 22, having climbed 19 places from 20th in GW1. The climb is now a genuine title question rather than a novelty.",
-    "next": "Can the climb from 20th survive another week at the top?",
+    "title": "Fraser Slips Live",
+    "status": "Twist",
+    "text": "Fraser has dropped to 2nd live with 11 players still to play, after finishing GW15 top of 22. He has climbed 19 places from 20th in GW1.",
+    "next": "11 players still to play could settle it.",
     "low": [
      20,
      "GW1"
@@ -15990,9 +16026,9 @@
      1697954
     ],
     "kind": "underdog",
-    "episode": 4,
-    "gw": 15,
-    "ts": "2026-12-15T12:13:45Z",
+    "episode": 5,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:03Z",
     "question": "Can Fraser really win this?",
     "line": [
      [
@@ -16024,154 +16060,100 @@
     "streak": null
    },
    {
-    "id": "title",
-    "title": "13 Points in It",
-    "status": "Heating up",
-    "text": "Fraser leads Jack 960 to 947. Jack was 29 behind last week, so the chase is on. The lead has changed hands 9 times this season.",
-    "next": "Can Jack cut the 13-point gap?",
+    "id": "rivalry:1218410-2283156",
+    "title": "Alex Retakes the Lead",
+    "status": "Twist",
+    "text": "Alex Whichelo is 3 ahead of Henry live in GW16, after Henry led by 19 at the end of GW15. The pair have swapped places 7 times this season.",
+    "next": "Who blinks first when the gap is this small?",
     "who": [
-     1697954,
-     1322362
+     1218410,
+     2283156
     ],
-    "kind": "title race",
-    "episode": 4,
-    "gw": 15,
-    "ts": "2026-12-15T12:13:45Z",
-    "question": "Who can hold the crown?",
+    "kind": "rivalry",
+    "episode": 1,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:03Z",
+    "question": "Alex Whichelo v Henry: who blinks first?",
     "line": [
      [
-      "GW12",
-      "Jack"
-     ],
-     [
       "GW13",
-      "Tom"
+      "Alex +55"
      ],
      [
       "GW14",
-      "Fraser"
+      "Alex +10"
      ],
      [
       "GW15",
-      "Fraser"
+      "Henry +19"
+     ],
+     [
+      "GW16",
+      "Alex +3"
      ]
     ],
+    "since": 16,
+    "streak": null
+   },
+   {
+    "id": "bench:592236",
+    "title": "Bench Bleeding Deeper",
+    "status": "Heating up",
+    "text": "Hector has left 210 points on the bench this season, against a league average of 139. Last time the figures were 181 and 115, so the leak has grown on both counts.",
+    "next": "Will the bench total stop climbing past 210?",
+    "who": [
+     592236
+    ],
+    "kind": "bench curse",
+    "episode": 4,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:03Z",
+    "question": "Will Hector ever pick the right 11?",
+    "line": [],
     "since": 12,
     "streak": null
    },
    {
-    "id": "rivalry:422906-1322362",
-    "title": "Jack Edges Back Ahead",
-    "status": "Twist",
-    "text": "Jack leads Andrew by 3 after Andrew edged ahead in GW14. The pair have swapped places 6 times this season, and a 12-point gap opened in GW12.",
-    "next": "3 points. That's the whole gap between them.",
-    "who": [
-     1322362,
-     422906
-    ],
-    "kind": "rivalry",
-    "episode": 1,
-    "gw": 15,
-    "ts": "2026-12-15T12:13:45Z",
-    "question": "Jack v Andrew: who blinks first?",
-    "line": [
-     [
-      "GW12",
-      "Jack +12"
-     ],
-     [
-      "GW13",
-      "Jack +3"
-     ],
-     [
-      "GW14",
-      "Andrew +3"
-     ],
-     [
-      "GW15",
-      "Jack +3"
-     ]
-    ],
-    "since": 15,
-    "streak": null
-   },
-   {
-    "id": "tinpot",
-    "title": "Cameron Level With Ryan",
-    "status": "Twist",
-    "text": "Ryan is now the last safe spot, with Cameron first in the Tin Pot zone and no gap between them. Cameron has spent 12 of 15 weeks in the zone, the most of anyone this season.",
-    "next": "If Cameron slips clear, who takes the drop?",
-    "who": [
-     7066228,
-     6848931
-    ],
-    "kind": "zone line",
-    "episode": 2,
-    "gw": 15,
-    "ts": "2026-12-15T12:13:45Z",
-    "question": "Who escapes the Tin Pot spots?",
-    "line": [
-     [
-      "GW12",
-      "Ryan +19"
-     ],
-     [
-      "GW13",
-      "Ryan +9"
-     ],
-     [
-      "GW14",
-      "Ryan +40"
-     ],
-     [
-      "GW15",
-      "level"
-     ]
-    ],
-    "since": 13,
-    "streak": null
-   },
-   {
     "id": "award:motw:4933906",
-    "title": "Preston's 4 Wins Stand",
+    "title": "Preston's 4 Wins",
     "status": "Building",
-    "text": "Tom Preston has 4 Manager of the Week wins this season, and was top of the table in GW13. A 5th win would turn a strong run into a clear pattern.",
-    "next": "",
+    "text": "Tom Preston has won Manager of the Week 4 times this season, the count the league has been tracking since GW13. One more would make it a pattern rather than a streak.",
+    "next": "Can anyone else break the Manager of the Week pattern?",
     "who": [
      4933906
     ],
     "kind": "repeat glory",
-    "episode": 3,
-    "gw": 15,
-    "ts": "2026-12-15T12:13:45Z",
+    "episode": 4,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:03Z",
     "question": "Can anyone match Tom Preston?",
     "line": [],
     "since": 13,
     "streak": null
    },
    {
-    "id": "bench:592236",
-    "title": "Hector's Bench Bleeds On",
+    "id": "award:spoon:4015596",
+    "title": "Stewart's Doghouse Habit",
     "status": "Building",
-    "text": "Hector has left 210 points on the bench this season, against a league average of 139. Last time the figures were 181 and 115, so the gap has widened.",
+    "text": "Stewart has taken The Doghouse 3 times this season, making it a repeat shame rather than a one-off. The next visit to the bottom would make the habit hard to deny.",
     "next": "",
     "who": [
-     592236
+     4015596
     ],
-    "kind": "bench curse",
-    "episode": 3,
-    "gw": 15,
-    "ts": "2026-12-15T12:13:45Z",
-    "question": "Will Hector ever pick the right 11?",
+    "kind": "repeat shame",
+    "episode": 1,
+    "gw": 16,
+    "ts": "2026-12-19T14:58:03Z",
+    "question": "Can Stewart shake off the Doghouse habit?",
     "line": [],
-    "since": 12,
+    "since": 16,
     "streak": null
    }
   ],
-  "plots_ts": "2026-12-15T12:13:45Z",
-  "plots_key": "15:between",
+  "plots_ts": "2026-12-19T14:58:03Z",
+  "plots_key": "16:live",
   "plots_v": 11,
-  "plots_sig": "41057a386bc1",
+  "plots_sig": "0b8053a2d2f9",
   "column": {
    "headline": "Cameron's Wildcard crowns GW15 as Fraser holds the top",
    "text": "Cameron took gameweek 15 with 84 points on a Wildcard, and N.Jackson's armband hauled 40 for them, lifting Cameron 4 places to 17th. Fraser still leads on 960, 13 clear of Jack, who climbed from 4th to 2nd with 73. James is the cautionary tale: they sold N.Jackson this week and the armband nightmare followed, with 44 points. Haaland remains the league's most trusted armband, captained by 10 managers for 12 each.",
@@ -17648,9 +17630,15 @@
    "gw": 15
   },
   "plots_scores": {
-   "ts": "2026-12-15T12:13:45Z",
-   "gw": 15,
+   "ts": "2026-12-19T14:58:03Z",
+   "gw": 16,
    "top": [
+    [
+     "title",
+     "title race",
+     108,
+     true
+    ],
     [
      "underdog:1697954",
      "underdog",
@@ -17658,21 +17646,15 @@
      true
     ],
     [
-     "title",
-     "title race",
-     98,
-     true
-    ],
-    [
-     "rivalry:422906-1322362",
+     "rivalry:1218410-2283156",
      "rivalry",
-     78,
+     75,
      true
     ],
     [
-     "tinpot",
-     "zone line",
-     73,
+     "bench:592236",
+     "bench curse",
+     73.6,
      true
     ],
     [
@@ -17682,14 +17664,14 @@
      true
     ],
     [
-     "bench:592236",
-     "bench curse",
-     65.6,
+     "award:spoon:4015596",
+     "repeat shame",
+     61,
      true
     ],
     [
-     "award:spoon:4015596",
-     "repeat shame",
+     "tinpot",
+     "zone line",
      61,
      false
     ],
@@ -17720,7 +17702,7 @@
     [
      "ghosts",
      "ghosts",
-     30,
+     31,
      false
     ]
    ]
@@ -18094,13 +18076,34 @@
       "big": 0,
       "big_in": 0,
       "big_out": 0
+     },
+     "plots|haiku": {
+      "n": 1,
+      "in": 3838,
+      "out": 2465,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
+     },
+     "plots:check|haiku": {
+      "n": 1,
+      "in": 3052,
+      "out": 685,
+      "cr": 0,
+      "cw": 0,
+      "big": 0,
+      "big_in": 0,
+      "big_out": 0
      }
     },
     "runs": {
      "refresh": 4,
-     "desk": 3
+     "desk": 3,
+     "plots": 1
     },
-    "checks": 5
+    "checks": 6
    }
   },
   "desk_mem": {
@@ -18419,6 +18422,13 @@
     "title": "13 Points in It",
     "text": "Fraser leads Jack 960 to 947. Jack was 29 behind last week, so the chase is on. The lead has changed hands 9 times this season.",
     "next": "Can Jack cut the 13-point gap?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Jack Edges Back Ahead",
+    "text": "Jack is 1st live in GW16, 5 ahead of Fraser on 965 to 960, after Fraser led by 13 last week. The lead has changed hands 10 times this season, and Andrew sits 21 behind the leader.",
+    "next": "Does Fraser hit back before the final matches finish?"
    }
   ],
   "underdog:1697954": [
@@ -18449,6 +18459,13 @@
     "title": "Top of a 22-Man Field",
     "text": "Fraser still sits first of 22, having climbed 19 places from 20th in GW1. The climb is now a genuine title question rather than a novelty.",
     "next": "Can the climb from 20th survive another week at the top?"
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Fraser Slips Live",
+    "text": "Fraser has dropped to 2nd live with 11 players still to play, after finishing GW15 top of 22. He has climbed 19 places from 20th in GW1.",
+    "next": "11 players still to play could settle it."
    }
   ],
   "chase:4933906": [
@@ -18497,6 +18514,13 @@
     "title": "Hector's Bench Bleeds On",
     "text": "Hector has left 210 points on the bench this season, against a league average of 139. Last time the figures were 181 and 115, so the gap has widened.",
     "next": ""
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Bench Bleeding Deeper",
+    "text": "Hector has left 210 points on the bench this season, against a league average of 139. Last time the figures were 181 and 115, so the leak has grown on both counts.",
+    "next": "Will the bench total stop climbing past 210?"
    }
   ],
   "rivalry:1218410-3692278": [
@@ -18591,6 +18615,13 @@
     "title": "Preston's 4 Wins Stand",
     "text": "Tom Preston has 4 Manager of the Week wins this season, and was top of the table in GW13. A 5th win would turn a strong run into a clear pattern.",
     "next": ""
+   },
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Preston's 4 Wins",
+    "text": "Tom Preston has won Manager of the Week 4 times this season, the count the league has been tracking since GW13. One more would make it a pattern rather than a streak.",
+    "next": "Can anyone else break the Manager of the Week pattern?"
    }
   ],
   "slump:6848931": [
@@ -18641,6 +18672,24 @@
     "title": "Jack Edges Back Ahead",
     "text": "Jack leads Andrew by 3 after Andrew edged ahead in GW14. The pair have swapped places 6 times this season, and a 12-point gap opened in GW12.",
     "next": "3 points. That's the whole gap between them."
+   }
+  ],
+  "rivalry:1218410-2283156": [
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Alex Retakes the Lead",
+    "text": "Alex Whichelo is 3 ahead of Henry live in GW16, after Henry led by 19 at the end of GW15. The pair have swapped places 7 times this season.",
+    "next": "Who blinks first when the gap is this small?"
+   }
+  ],
+  "award:spoon:4015596": [
+   {
+    "gw": 16,
+    "day": "2026-12-19",
+    "title": "Stewart's Doghouse Habit",
+    "text": "Stewart has taken The Doghouse 3 times this season, making it a repeat shame rather than a one-off. The next visit to the bottom would make the habit hard to deny.",
+    "next": ""
    }
   ]
  },
@@ -19863,7 +19912,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-19T14:47:49Z",
+  "ts": "2026-12-19T14:58:03Z",
   "issues": [],
   "page": [],
   "wording": [
