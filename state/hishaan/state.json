@@ -3502,10 +3502,19 @@
     "event_total": 0
    },
    {
+    "entry": 2465483,
+    "player_name": "Inesh Uttamchandani",
+    "entry_name": "Inu10",
+    "rank": 8,
+    "last_rank": 13,
+    "total": 917,
+    "event_total": 17
+   },
+   {
     "entry": 3350483,
     "player_name": "Aashiv Adnani",
     "entry_name": "Aashiv's 11",
-    "rank": 8,
+    "rank": 9,
     "last_rank": 8,
     "total": 916,
     "event_total": 0
@@ -3514,28 +3523,19 @@
     "entry": 5682768,
     "player_name": "Vanessa Jethwani",
     "entry_name": "super squad",
-    "rank": 9,
+    "rank": 10,
     "last_rank": 9,
-    "total": 915,
-    "event_total": 1
+    "total": 914,
+    "event_total": 0
    },
    {
     "entry": 75778,
     "player_name": "Marcel Smit",
     "entry_name": "Magic Mikel",
-    "rank": 10,
+    "rank": 11,
     "last_rank": 10,
     "total": 913,
     "event_total": 0
-   },
-   {
-    "entry": 2465483,
-    "player_name": "Inesh Uttamchandani",
-    "entry_name": "Inu10",
-    "rank": 11,
-    "last_rank": 13,
-    "total": 912,
-    "event_total": 12
    },
    {
     "entry": 1921902,
@@ -3547,22 +3547,22 @@
     "event_total": 1
    },
    {
-    "entry": 3506595,
-    "player_name": "Hishaan Mahtani",
-    "entry_name": "Jacquet Potato",
-    "rank": 13,
-    "last_rank": 12,
-    "total": 900,
-    "event_total": 0
-   },
-   {
     "entry": 6892917,
     "player_name": "Poonam Mahtani",
     "entry_name": "Fifteen Fighters",
-    "rank": 14,
+    "rank": 13,
     "last_rank": 16,
-    "total": 899,
-    "event_total": 12
+    "total": 904,
+    "event_total": 17
+   },
+   {
+    "entry": 3506595,
+    "player_name": "Hishaan Mahtani",
+    "entry_name": "Jacquet Potato",
+    "rank": 14,
+    "last_rank": 12,
+    "total": 900,
+    "event_total": 0
    },
    {
     "entry": 2934546,
@@ -3583,31 +3583,31 @@
     "event_total": 0
    },
    {
-    "entry": 4487775,
-    "player_name": "Prem Balani",
-    "entry_name": "Leaf Green",
-    "rank": 17,
-    "last_rank": 17,
-    "total": 879,
-    "event_total": 4
-   },
-   {
     "entry": 865376,
     "player_name": "Lakshay Vachani",
     "entry_name": "Net Six and Chill",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 19,
-    "total": 878,
-    "event_total": 16
+    "total": 883,
+    "event_total": 21
    },
    {
     "entry": 3072827,
     "player_name": "Sunil Balani",
     "entry_name": "Red Devils United",
-    "rank": 19,
+    "rank": 18,
     "last_rank": 18,
-    "total": 877,
-    "event_total": 12
+    "total": 882,
+    "event_total": 17
+   },
+   {
+    "entry": 4487775,
+    "player_name": "Prem Balani",
+    "entry_name": "Leaf Green",
+    "rank": 19,
+    "last_rank": 17,
+    "total": 878,
+    "event_total": 3
    },
    {
     "entry": 4922092,
@@ -3615,8 +3615,8 @@
     "entry_name": "Ravi's Team",
     "rank": 20,
     "last_rank": 20,
-    "total": 856,
-    "event_total": 12
+    "total": 861,
+    "event_total": 17
    },
    {
     "entry": 3314780,
@@ -3651,8 +3651,8 @@
     "entry_name": "Your Wirtz Nightmare",
     "rank": 24,
     "last_rank": 26,
-    "total": 823,
-    "event_total": 12
+    "total": 828,
+    "event_total": 17
    },
    {
     "entry": 6159011,
@@ -12050,6 +12050,57 @@
  },
  "stories": [
   {
+   "key": "d16:sold:453:2:1",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Vanessa, Hishaan and Naresh sold Barnes this week. Barnes scores",
+   "body": "Timing is everything in this game.",
+   "stat": "Sold by 3 managers",
+   "score": 72,
+   "who": [
+    2934546,
+    3506595,
+    5682768
+   ],
+   "ts": "2026-12-19T13:50:36Z",
+   "gw": 16,
+   "img": "share/live/gw16-p453-e0677a16e3.png",
+   "_tail": "Matt 996. Rohan 967. Chandru 966."
+  },
+  {
+   "key": "l16:ret:453:2:1:bench",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Bench agony: Barnes scores on the benches of Matt, Sunny, Ravi Bhojwani and Rajiv",
+   "body": "Watching from the bench, scoring for nobody.",
+   "stat": "4 managers benched him",
+   "score": 58,
+   "who": [
+    1655993,
+    3029346,
+    3314780,
+    7043406
+   ],
+   "ts": "2026-12-19T13:50:36Z",
+   "gw": 16,
+   "_tail": "Matt 996. Rohan 967. Chandru 966."
+  },
+  {
+   "key": "l16:climb:2465483:917",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Inesh climbs 3 places to 8th",
+   "body": "Up from 11th.",
+   "stat": "8th (live)",
+   "score": 40,
+   "who": [
+    2465483
+   ],
+   "ts": "2026-12-19T13:50:36Z",
+   "gw": 16,
+   "_tail": "Matt 996. Rohan 967. Chandru 966."
+  },
+  {
    "key": "d16:sold:453:1:1",
    "kind": "live",
    "tag": "Transfers",
@@ -12064,7 +12115,6 @@
    ],
    "ts": "2026-12-19T13:39:24Z",
    "gw": 16,
-   "img": "share/live/gw16-p453-b7a8fceef2.png",
    "_tail": "Matt 996. Rohan 967. Chandru 966."
   },
   {
@@ -14479,52 +14529,6 @@
    ],
    "ts": "2026-12-05T16:25:33Z",
    "gw": 14
-  },
-  {
-   "key": "l14:top3:3344797:851",
-   "kind": "live",
-   "tag": "Live",
-   "head": "Live: Rohan moves into 3rd",
-   "body": "Up from 4th.",
-   "stat": "3rd (live)",
-   "score": 63,
-   "who": [
-    3344797
-   ],
-   "ts": "2026-12-05T15:26:08Z",
-   "gw": 14
-  },
-  {
-   "key": "d14:hitpaid:7043406",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Rajiv's -4 has paid for itself",
-   "body": "Wirtz and Hill have already outscored the players sold.",
-   "stat": "-4 hit",
-   "score": 63,
-   "who": [
-    7043406
-   ],
-   "ts": "2026-12-05T15:26:08Z",
-   "gw": 14
-  },
-  {
-   "key": "l14:ret:346:1:0",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Calvert-Lewin scores for his 5 captains",
-   "body": "Good news for Rohan, Amit, Marcel, Lakshay and Poonam.",
-   "stat": "12 of 26 own him",
-   "score": 58,
-   "who": [
-    75778,
-    865376,
-    1036311,
-    3344797,
-    6892917
-   ],
-   "ts": "2026-12-05T15:07:36Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -14941,7 +14945,10 @@
   "d16:sold:453:1:0",
   "l16:ret:453:1:0:bench",
   "l16:red:82",
-  "d16:sold:453:1:1"
+  "d16:sold:453:1:1",
+  "d16:sold:453:2:1",
+  "l16:ret:453:2:1:bench",
+  "l16:climb:2465483:917"
  ],
  "done": [
   "deadline:10",
@@ -15327,7 +15334,7 @@
    "82": [
     0,
     0,
-    -3,
+    -4,
     0,
     1,
     30,
@@ -15352,7 +15359,7 @@
     1,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -15360,10 +15367,10 @@
    "87": [
     0,
     0,
+    -1,
     0,
     0,
-    0,
-    48,
+    59,
     0,
     0,
     0
@@ -15418,7 +15425,7 @@
     4,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -15715,7 +15722,7 @@
     4,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -15732,12 +15739,12 @@
     0
    ],
    "453": [
+    2,
     1,
-    1,
-    12,
+    17,
     0,
     0,
-    48,
+    59,
     0,
     0,
     0
@@ -15922,25 +15929,25 @@
    "1036311": 5,
    "5474293": 6,
    "1655993": 7,
-   "3350483": 8,
-   "5682768": 9,
-   "75778": 10,
-   "2465483": 11,
+   "2465483": 8,
+   "3350483": 9,
+   "5682768": 10,
+   "75778": 11,
    "1921902": 12,
-   "3506595": 13,
-   "6892917": 14,
+   "6892917": 13,
+   "3506595": 14,
    "2934546": 15,
    "2321301": 15,
-   "4487775": 17,
-   "865376": 18,
-   "3072827": 19,
+   "865376": 17,
+   "3072827": 18,
+   "4487775": 19,
    "4922092": 20,
    "3314780": 21,
    "6279027": 22,
    "6476662": 23,
    "6051923": 24,
-   "6159011": 24,
-   "7043406": 24
+   "6159011": 25,
+   "7043406": 25
   },
   "zones": {
    "3029346": "gold",
@@ -15950,18 +15957,18 @@
    "1036311": "silver",
    "5474293": "silver",
    "1655993": "silver",
-   "3350483": "silver",
+   "2465483": "silver",
+   "3350483": null,
    "5682768": null,
    "75778": null,
-   "2465483": null,
    "1921902": null,
-   "3506595": null,
    "6892917": null,
+   "3506595": null,
    "2934546": null,
    "2321301": null,
-   "4487775": null,
    "865376": null,
    "3072827": null,
+   "4487775": null,
    "4922092": null,
    "3314780": null,
    "6279027": "tinpot",
@@ -15971,7 +15978,7 @@
    "7043406": "tinpot"
   }
  },
- "updated": "2026-12-19T13:39:24Z",
+ "updated": "2026-12-19T13:50:36Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996 after a 74-point week, 29 clear of Rohan. Watch Rohan's 79 and guard the lead.",
@@ -15999,7 +16006,7 @@
    "5682768": "You are 9th on 914 after your Free Hit was undone by B.Fernandes's 3 on the armband. Watch Marcel 1 point behind."
   },
   "key": "16:live",
-  "ts": "2026-12-19T13:10:12Z",
+  "ts": "2026-12-19T13:50:36Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -18659,7 +18666,7 @@
     }
    },
    "16": {
-    "checked": 62,
+    "checked": 65,
     "failed": 11,
     "why": [
      "you:3350483: true: 8th to 7th isn't a real move (it was 8th to 8th) || If Szoboszlai and Vuskovic both haul, you could climb from 8th to 7th.",
@@ -18907,9 +18914,9 @@
    "16": {
     "calls": {
      "refresh|haiku": {
-      "n": 6,
-      "in": 107441,
-      "out": 7427,
+      "n": 7,
+      "in": 125463,
+      "out": 8487,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18917,9 +18924,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 4,
-      "in": 66841,
-      "out": 3058,
+      "n": 5,
+      "in": 83760,
+      "out": 3872,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18968,10 +18975,10 @@
      }
     },
     "runs": {
-     "refresh": 6,
+     "refresh": 7,
      "desk": 2
     },
-    "checks": 7
+    "checks": 8
    }
   },
   "desk_mem": {
@@ -19815,8 +19822,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · -3",
-      "pts": -3,
+      "label": "Playing · -4",
+      "pts": -4,
       "player": "Kelleher"
      },
      {
@@ -19920,8 +19927,8 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 12",
-      "pts": 12,
+      "label": "Hauling · 17",
+      "pts": 17,
       "player": "Barnes"
      },
      {
@@ -19955,8 +19962,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 0",
-      "pts": 0,
+      "label": "Playing · -1",
+      "pts": -1,
       "player": "Ajer"
      }
     ]
@@ -19980,8 +19987,8 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 12",
-      "pts": 12,
+      "label": "Hauling · 17",
+      "pts": 17,
       "player": "Barnes"
      },
      {
@@ -20304,20 +20311,18 @@
   "ts": "2026-12-19T11:35:15Z"
  },
  "checks": {
-  "ts": "2026-12-19T13:39:24Z",
+  "ts": "2026-12-19T13:50:36Z",
   "issues": [
    "desk written from older totals (8 managers changed since)"
   ],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Amit nor Sunny has these ·  1 pts       Lew...",
-   "wording (1 points): ...Neither Aashiv nor Marcel has these ·  1 pts       Thi...",
-   "wording (1 points): ...Neither Inesh nor Hishaan has these ·  1 pts       Lew...",
+   "wording (1 points): ...Neither Marcel nor Poonam has these ·  1 pts       Lew...",
    "wording (1 points): ...Neither Alia nor Vinesh has these ·  1 pts       Lew...",
    "wording (1 points): ...Who has players left     Ravin  12th · 1 pts so far...",
    "wording (1 points): ...ar   10 still to play      Sahil  6th · 1 pts so far...",
-   "wording (1 points): ...r   10 still to play      Rajiv  24th · 1 pts so far...",
-   "wording (1 points): ...10 still to play      Vanessa  9th · 1 pts so far..."
+   "wording (1 points): ...r   10 still to play      Rajiv  25th · 1 pts so far..."
   ]
  },
  "pwatch": {
@@ -21416,9 +21421,9 @@
   "gw": 16,
   "files": {
    "p453": {
-    "key": "d16:sold:453:1:1",
-    "sig": "b7a8fceef2",
-    "file": "share/live/gw16-p453-b7a8fceef2.png"
+    "key": "d16:sold:453:2:1",
+    "sig": "e0677a16e3",
+    "file": "share/live/gw16-p453-e0677a16e3.png"
    },
    "p82": {
     "key": "l16:red:82",
