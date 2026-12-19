@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "l16:level-top:1092588:3323262:956",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Ayodele and Sid level at the top",
+   "body": "Both on 956. Next goal could settle it.",
+   "stat": "Joint 1st (live)",
+   "score": 88,
+   "who": [
+    1092588,
+    3323262
+   ],
+   "ts": "2026-12-19T13:57:31Z",
+   "gw": 16
+  },
+  {
    "key": "d16:sold:453:2:1",
    "kind": "live",
    "tag": "Transfers",
@@ -2386,21 +2401,6 @@
    ],
    "ts": "2026-12-05T21:39:12Z",
    "gw": 14
-  },
-  {
-   "key": "d14:onpitch:94",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Schade is on the pitch. 2 of you benched him",
-   "body": "Maanav and Iain will be watching through their fingers.",
-   "stat": "1 started him",
-   "score": 48,
-   "who": [
-    3591460,
-    4841175
-   ],
-   "ts": "2026-12-05T21:29:12Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2903,7 +2903,8 @@
   "l16:shuffle:2026-12-19T13",
   "l16:level-top:1092588:3323262:946",
   "d16:sold:453:2:1",
-  "l16:ret:453:2:1:bench"
+  "l16:ret:453:2:1:bench",
+  "l16:level-top:1092588:3323262:956"
  ],
  "done": [
   "deadline:10",
@@ -3437,7 +3438,7 @@
     0,
     0,
     0,
-    56,
+    67,
     0,
     0,
     0
@@ -3448,7 +3449,7 @@
     0,
     0,
     0,
-    56,
+    67,
     0,
     0,
     0
@@ -3478,10 +3479,10 @@
    "94": [
     0,
     0,
+    1,
     0,
     0,
-    0,
-    0,
+    4,
     0,
     0,
     0
@@ -3489,10 +3490,10 @@
    "95": [
     1,
     0,
-    7,
+    9,
     0,
     0,
-    56,
+    62,
     0,
     0,
     0
@@ -3522,10 +3523,10 @@
    "106": [
     0,
     1,
-    4,
+    5,
     0,
     0,
-    56,
+    67,
     0,
     0,
     0
@@ -3907,10 +3908,10 @@
    "449": [
     0,
     1,
-    4,
+    5,
     0,
     0,
-    56,
+    67,
     0,
     0,
     0
@@ -3918,10 +3919,10 @@
    "453": [
     2,
     1,
-    17,
+    18,
     0,
     0,
-    56,
+    67,
     0,
     0,
     0
@@ -4073,13 +4074,13 @@
    "_bench": {}
   },
   "ranks": {
+   "3323262": 1,
    "1092588": 1,
-   "3323262": 2,
    "3219276": 3,
    "1541394": 4,
    "7471754": 5,
    "4125292": 6,
-   "573491": 7,
+   "573491": 6,
    "3506595": 8,
    "1378937": 9,
    "4841175": 10,
@@ -4104,8 +4105,8 @@
    "5706920": 29
   },
   "zones": {
-   "1092588": "gold",
    "3323262": "gold",
+   "1092588": "gold",
    "3219276": "gold",
    "1541394": "gold",
    "7471754": "silver",
@@ -4135,7 +4136,7 @@
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-19T13:47:31Z",
+ "updated": "2026-12-19T13:57:31Z",
  "hist": {
   "key": "16:live",
   "data": {
@@ -7892,7 +7893,7 @@
    "GW15 between: Justin's 88 blows the summit race wide open. Justin took gameweek 15 with 88 points, the week's best, climbing from 19th to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, just 5 clear of Cherag, and both captained Haaland, who managed only 6. Sid climbed into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The chase at the top is alive.",
    "GW15 between: Justin's 88 blows the summit race wide open. Justin stole gameweek 15 with 88 points, the week's best, and climbed from 19th to 9th. Their N.Jackson armband paid 40, a costly lesson for Nihal, who sold him and now watches him score. Ayodele still leads on 938, only 5 clear of Cherag, and both captained Haaland, who managed just 6 points. Sid moved into 2nd on 933 after a 69-point week, and Choke City still has no choke yet. The top of the table is alive, and the N.Jackson story is the one everyone will be talking about."
   ],
-  "ts": "2026-12-19T13:47:31Z",
+  "ts": "2026-12-19T13:57:31Z",
   "takes": [
    {
     "text": "Hishaan's Barry is paying off in a big way, and Hishaan is the clear winner. Haaland's 0 is a nervous moment for 21 managers, Ayodele most of all.",
@@ -8048,42 +8049,41 @@
     "headline": "Hall's assist pulls Sid level with Ayodele at the top",
     "text": "**Hall's 1 assist and 5 points** swung it: Sid started him and Ayodele didn't, so **Sid and Ayodele are level at the top**. Still to come, Isak and Groß could push Sid on, while Evanilson could help Ayodele fight back.",
     "you": {
-     "1092588": "**Level with Sid at the top** right now, and Haaland is still to play for your 20 armband holders as well as you.",
+     "1092588": "**Level with Sid at the top** with Haaland still to play, and the 20 armband holders are all waiting on him with you.",
      "3323262": "**Level with Ayodele at the top** after Hall's assist, with Haaland still to play on your armband.",
-     "3219276": "Your side has not yet had a player score, with 11 still to come and Haaland's 20 armbands still waiting to pay.",
+     "3219276": "Still no points on the board for you, with 11 players to come and Haaland's 20 armbands waiting to pay.",
      "1541394": "Cherag is directly ahead of you, and Haaland's armband is still to play before you can hunt them down.",
-     "7471754": "Bhavik is breathing down your neck, and Elvedi is a pick nobody else starts, still to play.",
+     "7471754": "**Bhavik is breathing down your neck**, and Elvedi is a pick nobody else starts, still to play.",
      "4125292": "**Tonna sits directly above you**, and your captain Evanilson hasn't played yet.",
      "573491": "**Thiago has set up a goal** for your side, with 10 players still to come.",
-     "3506595": "**Barnes scored 1 goal** after you and Bhavik sold him this week, and Suzuki is still to come.",
      "1378937": "Edd has climbed past Justin and Omar today, with 10 players still to come for your side.",
      "4841175": "Van Hecke is the pick nobody else starts for you, and Edd is directly ahead of you.",
      "5873092": "Edd has climbed past you today, and all 11 of your players are still to come.",
      "5489583": "Edd and Maanav have both passed you today, and Justin is directly ahead with Naishadh close behind.",
+     "962024": "**Simon is in the thick of it** with 2 players on the pitch, having passed Will, Naishadh and Tomisin today.",
+     "7273369": "Simon has passed you today, while you've got Naishadh and Tomisin behind you and 10 players still to come.",
      "1457736": "Your Triple Captain is on the line, with Havertz a pick only you own still to come.",
-     "5028423": "Ajer is on the pitch and you benched him, with Ahmad directly above.",
-     "6341709": "**Simon is closing right behind you**, and your Triple Captain is still in play.",
      "4922092": "Your Triple Captain is on the line, with Rudoni still to come, a pick nobody else starts.",
      "363548": "Groß has the armband on your side, the only captain on him, and he's still to play.",
+     "5028423": "Ajer is on the pitch and you benched him, with Ahmad directly above.",
      "6619523": "Evanilson is your captain and still to play, with only 3 managers having captained him.",
-     "75187": "Ravi is directly above you, and you're hunting them down with all 11 players still to come.",
      "3359227": "Pau is a pick nobody else starts, still to play for you.",
      "3375627": "O.Dango has scored for your side, and only you own him in this league.",
      "383423": "Madueke is the pick nobody else starts for you, still to play.",
      "1474501": "You've dropped into the Tin Pot, and your captain Calvert-Lewin is still to play after you backed him against the crowd."
     },
-    "ts": "2026-12-19T13:47:31Z",
+    "ts": "2026-12-19T13:57:31Z",
     "gw": 16,
     "moment": "matches_on",
-    "sig": "151:n:0-0|152:n:0-0|153:i:1-3|154:n:0-0|155:n:0-0|156:n:0-0|157:n:0-0|158:n:0-0|159:n:0-0|160:n:0-0",
+    "sig": "151:n:0-0|152:n:0-0|153:i:1-4|154:n:0-0|155:n:0-0|156:n:0-0|157:n:0-0|158:n:0-0|159:n:0-0|160:n:0-0",
     "ranks": {
+     "3323262": 1,
      "1092588": 1,
-     "3323262": 2,
      "3219276": 3,
      "1541394": 4,
      "7471754": 5,
      "4125292": 6,
-     "573491": 7,
+     "573491": 6,
      "3506595": 8,
      "1378937": 9,
      "4841175": 10,
@@ -8108,35 +8108,35 @@
      "5706920": 29
     },
     "totals": {
-     "1092588": 955,
-     "3323262": 954,
+     "3323262": 956,
+     "1092588": 956,
      "3219276": 933,
      "1541394": 931,
      "7471754": 923,
      "4125292": 920,
-     "573491": 919,
+     "573491": 920,
      "3506595": 900,
-     "1378937": 895,
-     "4841175": 893,
+     "1378937": 896,
+     "4841175": 894,
      "5873092": 881,
      "5489583": 880,
-     "962024": 875,
-     "7273369": 874,
+     "962024": 877,
+     "7273369": 875,
      "1457736": 873,
      "6341709": 868,
-     "4922092": 861,
+     "4922092": 862,
      "5028423": 856,
      "363548": 856,
      "6619523": 852,
      "75187": 841,
      "3359227": 832,
-     "3375627": 822,
+     "3375627": 825,
      "383423": 819,
      "1474501": 804,
      "3552160": 798,
      "8316989": 735,
      "3591460": 733,
-     "5706920": 664
+     "5706920": 666
     },
     "ga": {
      "95": [
@@ -8424,7 +8424,7 @@
     "5706920": 29
    }
   },
-  "desk_last_ok": "2026-12-19T13:47:31Z",
+  "desk_last_ok": "2026-12-19T13:57:31Z",
   "plots": [
    {
     "id": "title",
@@ -10897,7 +10897,7 @@
     }
    },
    "16": {
-    "checked": 83,
+    "checked": 85,
     "failed": 16,
     "why": [
      "you:3323262: true: 2nd to 1st isn't a real move (it was 2nd to 2nd) || If Hill and Hall both haul, you could climb from 2nd to 1st.",
@@ -11150,9 +11150,9 @@
    "16": {
     "calls": {
      "refresh|haiku": {
-      "n": 6,
-      "in": 116497,
-      "out": 9405,
+      "n": 7,
+      "in": 135809,
+      "out": 9699,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11180,9 +11180,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 5,
-      "in": 91189,
-      "out": 3503,
+      "n": 6,
+      "in": 109336,
+      "out": 4166,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11210,9 +11210,9 @@
       "big_out": 0
      },
      "desk/you|haiku": {
-      "n": 2,
-      "in": 23783,
-      "out": 1904,
+      "n": 3,
+      "in": 36426,
+      "out": 2987,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11220,9 +11220,9 @@
       "big_out": 0
      },
      "desk/you:check|haiku": {
-      "n": 2,
-      "in": 21706,
-      "out": 4198,
+      "n": 3,
+      "in": 33479,
+      "out": 6604,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -11231,10 +11231,10 @@
      }
     },
     "runs": {
-     "refresh": 6,
-     "desk": 5
+     "refresh": 7,
+     "desk": 6
     },
-    "checks": 6
+    "checks": 7
    }
   },
   "desk_mem": {
@@ -11470,46 +11470,46 @@
     "recap": false
    },
    "latest": {
-    "ts": "2026-12-19T13:47:31Z",
+    "ts": "2026-12-19T13:57:31Z",
     "totals": {
-     "1092588": 955,
-     "3323262": 954,
+     "3323262": 956,
+     "1092588": 956,
      "3219276": 933,
      "1541394": 931,
      "7471754": 923,
      "4125292": 920,
-     "573491": 919,
+     "573491": 920,
      "3506595": 900,
-     "1378937": 895,
-     "4841175": 893,
+     "1378937": 896,
+     "4841175": 894,
      "5873092": 881,
      "5489583": 880,
-     "962024": 875,
-     "7273369": 874,
+     "962024": 877,
+     "7273369": 875,
      "1457736": 873,
      "6341709": 868,
-     "4922092": 861,
+     "4922092": 862,
      "5028423": 856,
      "363548": 856,
      "6619523": 852,
      "75187": 841,
      "3359227": 832,
-     "3375627": 822,
+     "3375627": 825,
      "383423": 819,
      "1474501": 804,
      "3552160": 798,
      "8316989": 735,
      "3591460": 733,
-     "5706920": 664
+     "5706920": 666
     },
     "ranks": {
+     "3323262": 1,
      "1092588": 1,
-     "3323262": 2,
      "3219276": 3,
      "1541394": 4,
      "7471754": 5,
      "4125292": 6,
-     "573491": 7,
+     "573491": 6,
      "3506595": 8,
      "1378937": 9,
      "4841175": 10,
@@ -11534,10 +11534,10 @@
      "5706920": 29
     },
     "pts": {
-     "95": 7,
-     "106": 4,
-     "449": 4,
-     "453": 17
+     "95": 9,
+     "106": 5,
+     "449": 5,
+     "453": 18
     }
    },
    "seen": {
@@ -11604,22 +11604,22 @@
   "start": 1,
   "managers": [
    {
-    "entry": 1092588,
-    "player_name": "Ayodele Moses",
-    "entry_name": "Ay",
-    "rank": 1,
-    "last_rank": 1,
-    "total": 955,
-    "event_total": 17
-   },
-   {
     "entry": 3323262,
     "player_name": "Sid Uttam",
     "entry_name": "Choke City",
-    "rank": 2,
+    "rank": 1,
     "last_rank": 2,
-    "total": 954,
-    "event_total": 21
+    "total": 956,
+    "event_total": 23
+   },
+   {
+    "entry": 1092588,
+    "player_name": "Ayodele Moses",
+    "entry_name": "Ay",
+    "rank": 2,
+    "last_rank": 1,
+    "total": 956,
+    "event_total": 18
    },
    {
     "entry": 3219276,
@@ -11663,8 +11663,8 @@
     "entry_name": "Saka Senapati XI",
     "rank": 7,
     "last_rank": 7,
-    "total": 919,
-    "event_total": 4
+    "total": 920,
+    "event_total": 5
    },
    {
     "entry": 3506595,
@@ -11681,8 +11681,8 @@
     "entry_name": "Wirtz My Jacquet",
     "rank": 9,
     "last_rank": 11,
-    "total": 895,
-    "event_total": 17
+    "total": 896,
+    "event_total": 18
    },
    {
     "entry": 4841175,
@@ -11690,8 +11690,8 @@
     "entry_name": "Brewmore",
     "rank": 10,
     "last_rank": 12,
-    "total": 893,
-    "event_total": 17
+    "total": 894,
+    "event_total": 18
    },
    {
     "entry": 5873092,
@@ -11717,8 +11717,8 @@
     "entry_name": "Kobbie Wan Kenobi",
     "rank": 13,
     "last_rank": 18,
-    "total": 875,
-    "event_total": 21
+    "total": 877,
+    "event_total": 23
    },
    {
     "entry": 7273369,
@@ -11726,8 +11726,8 @@
     "entry_name": "eyezil",
     "rank": 14,
     "last_rank": 15,
-    "total": 874,
-    "event_total": 17
+    "total": 875,
+    "event_total": 18
    },
    {
     "entry": 1457736,
@@ -11753,8 +11753,8 @@
     "entry_name": "Ravi's Team",
     "rank": 17,
     "last_rank": 20,
-    "total": 861,
-    "event_total": 17
+    "total": 862,
+    "event_total": 18
    },
    {
     "entry": 5028423,
@@ -11807,8 +11807,8 @@
     "entry_name": "Maximus",
     "rank": 23,
     "last_rank": 26,
-    "total": 823,
-    "event_total": 25
+    "total": 825,
+    "event_total": 27
    },
    {
     "entry": 383423,
@@ -11861,8 +11861,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 664,
-    "event_total": 8
+    "total": 666,
+    "event_total": 10
    }
   ]
  },
@@ -21662,8 +21662,8 @@
     "branch": "haul",
     "status": {
      "state": "happening",
-     "label": "Hauling · 17",
-     "pts": 17
+     "label": "Hauling · 18",
+     "pts": 18
     }
    },
    {
@@ -21795,8 +21795,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 4",
-      "pts": 4,
+      "label": "Playing · 5",
+      "pts": 5,
       "player": "Hall"
      }
     ]
@@ -22068,8 +22068,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 4",
-      "pts": 4,
+      "label": "Playing · 5",
+      "pts": 5,
       "player": "Hall"
      },
      {
@@ -22214,8 +22214,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "O.Dango"
      }
     ]
@@ -22258,8 +22258,8 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 17",
-      "pts": 17,
+      "label": "Hauling · 18",
+      "pts": 18,
       "player": "Barnes"
      }
     ]
@@ -22358,8 +22358,8 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 17",
-      "pts": 17,
+      "label": "Hauling · 18",
+      "pts": 18,
       "player": "Barnes"
      }
     ]
@@ -22477,14 +22477,14 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 17",
-      "pts": 17,
+      "label": "Hauling · 18",
+      "pts": 18,
       "player": "Barnes"
      },
      {
       "state": "playing",
-      "label": "Playing · 4",
-      "pts": 4,
+      "label": "Playing · 5",
+      "pts": 5,
       "player": "Hall"
      }
     ]
@@ -22578,8 +22578,8 @@
     "status": [
      {
       "state": "happening",
-      "label": "Hauling · 17",
-      "pts": 17,
+      "label": "Hauling · 18",
+      "pts": 18,
       "player": "Barnes"
      },
      {
@@ -22611,7 +22611,7 @@
   "ts": "2026-12-19T11:37:33Z"
  },
  "checks": {
-  "ts": "2026-12-19T13:47:31Z",
+  "ts": "2026-12-19T13:57:31Z",
   "issues": [],
   "page": []
  },
@@ -23857,6 +23857,6 @@
   "race": "share/link/gw15-race-c1d0307905.jpg",
   "race-pic": "share/link/gw15-race-pic-d5915dcbd6.png",
   "reveal": "share/link/gw16-reveal-280418e438.jpg",
-  "live": "share/link/gw16-live-65d2b93497.jpg"
+  "live": "share/link/gw16-live-a15ede5f4c.jpg"
  }
 }
