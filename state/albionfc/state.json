@@ -15577,7 +15577,7 @@
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-19T13:27:49Z",
+ "updated": "2026-12-19T13:37:49Z",
  "ai": {
   "briefings": {
    "1697954": "You lead the league on 960 with 57 points this week, 13 clear of Jack. Jack is the main threat after a 73 haul, so watch the gap closely. Check Calvert-Lewin and João Pedro's fitness before the deadline.",
@@ -18509,7 +18509,7 @@
    "320": "a|None|",
    "336": "i|0|Thigh injury - Expected back 1 Jan",
    "356": "d|25|Knee injury - 25% chance of playing",
-   "82": "a|None|",
+   "82": "s|0|Suspended until 30 Dec",
    "579": "a|None|",
    "16": "a|100|",
    "176": "a|None|",
@@ -18561,7 +18561,8 @@
    "112": "2026-12-18T15:08:06Z",
    "295": "2026-12-17T14:57:29Z",
    "165": "2026-12-17T14:57:29Z",
-   "346": "2026-12-17T15:57:53Z"
+   "346": "2026-12-17T15:57:53Z",
+   "82": "2026-12-19T13:37:49Z"
   },
   "price": {
    "496": 4.5,
@@ -19582,11 +19583,19 @@
     "kind": "price",
     "change": -0.2,
     "price": 5.4
+   },
+   {
+    "ts": "2026-12-19T13:37:49Z",
+    "el": 82,
+    "kind": "flag",
+    "status": "s",
+    "chance": 0,
+    "news": "Suspended until 30 Dec"
    }
   ]
  },
  "checks": {
-  "ts": "2026-12-19T13:27:49Z",
+  "ts": "2026-12-19T13:37:49Z",
   "issues": [
    "desk written from older totals (10 managers changed since)"
   ],
