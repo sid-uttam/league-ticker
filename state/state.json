@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "key": "z16:1474501:tin",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Dinesh drops into the Tin Pot",
+   "body": "Down to 25th.",
+   "stat": "25th (live)",
+   "score": 60,
+   "who": [
+    1474501
+   ],
+   "ts": "2026-12-19T12:57:31Z",
+   "gw": 16,
+   "_tail": "Ayodele 939. Sid 935. Cherag 933."
+  },
+  {
    "key": "l16:ret:95:1:0",
    "kind": "live",
    "tag": "Live",
@@ -2396,21 +2411,6 @@
    ],
    "ts": "2026-12-05T17:39:12Z",
    "gw": 14
-  },
-  {
-   "key": "l14:ret:426:1:2",
-   "kind": "live",
-   "tag": "Live",
-   "head": "B.Fernandes scores. Only Tonna and Naishadh own him",
-   "body": "No one else in the league is cashing in on this.",
-   "stat": "2 of 29 own him",
-   "score": 83,
-   "who": [
-    1457736,
-    7471754
-   ],
-   "ts": "2026-12-05T17:09:12Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -2905,7 +2905,8 @@
   "l16:ret:106:0:1",
   "d16:onpitch:453",
   "d16:onpitch:87",
-  "z16:3375627:tin"
+  "z16:3375627:tin",
+  "z16:1474501:tin"
  ],
  "done": [
   "deadline:10",
@@ -3439,7 +3440,7 @@
     1,
     0,
     0,
-    16,
+    26,
     0,
     0,
     0
@@ -3450,7 +3451,7 @@
     1,
     0,
     0,
-    16,
+    26,
     0,
     0,
     0
@@ -3491,10 +3492,10 @@
    "95": [
     1,
     0,
-    6,
+    9,
     0,
     0,
-    16,
+    26,
     0,
     0,
     0
@@ -3524,10 +3525,10 @@
    "106": [
     0,
     1,
-    4,
+    6,
     0,
     0,
-    16,
+    26,
     0,
     0,
     0
@@ -3912,7 +3913,7 @@
     1,
     0,
     0,
-    16,
+    26,
     0,
     0,
     0
@@ -3923,7 +3924,7 @@
     1,
     0,
     0,
-    16,
+    26,
     0,
     0,
     0
@@ -4080,8 +4081,8 @@
    "3219276": 3,
    "1541394": 4,
    "7471754": 5,
-   "4125292": 6,
-   "573491": 7,
+   "573491": 6,
+   "4125292": 7,
    "3506595": 8,
    "5873092": 9,
    "5489583": 10,
@@ -4098,8 +4099,8 @@
    "75187": 21,
    "3359227": 22,
    "383423": 23,
-   "1474501": 24,
    "3375627": 24,
+   "1474501": 25,
    "3552160": 26,
    "8316989": 27,
    "3591460": 28,
@@ -4111,8 +4112,8 @@
    "3219276": "gold",
    "1541394": "gold",
    "7471754": "silver",
-   "4125292": "silver",
    "573491": "silver",
+   "4125292": "silver",
    "3506595": "silver",
    "5873092": null,
    "5489583": null,
@@ -4129,15 +4130,15 @@
    "75187": null,
    "3359227": null,
    "383423": null,
-   "1474501": null,
    "3375627": null,
+   "1474501": "tinpot",
    "3552160": "tinpot",
    "8316989": "tinpot",
    "3591460": "tinpot",
    "5706920": "tinpot"
   }
  },
- "updated": "2026-12-19T12:47:31Z",
+ "updated": "2026-12-19T12:57:31Z",
  "hist": {
   "key": "16:live",
   "data": {
@@ -11326,22 +11327,22 @@
     "event_total": 0
    },
    {
-    "entry": 4125292,
-    "player_name": "Bhavik Desai",
-    "entry_name": "Shawshank Relegation",
-    "rank": 6,
-    "last_rank": 6,
-    "total": 920,
-    "event_total": 0
-   },
-   {
     "entry": 573491,
     "player_name": "nihal shetty",
     "entry_name": "Saka Senapati XI",
-    "rank": 7,
+    "rank": 6,
     "last_rank": 7,
-    "total": 919,
-    "event_total": 4
+    "total": 921,
+    "event_total": 6
+   },
+   {
+    "entry": 4125292,
+    "player_name": "Bhavik Desai",
+    "entry_name": "Shawshank Relegation",
+    "rank": 7,
+    "last_rank": 6,
+    "total": 920,
+    "event_total": 0
    },
    {
     "entry": 3506595,
@@ -11488,22 +11489,22 @@
     "event_total": 0
    },
    {
-    "entry": 1474501,
-    "player_name": "Dinesh Relwani",
-    "entry_name": "Lovdenya Bhojyam",
-    "rank": 24,
-    "last_rank": 24,
-    "total": 805,
-    "event_total": 1
-   },
-   {
     "entry": 3375627,
     "player_name": "IB O",
     "entry_name": "Maximus",
     "rank": 24,
     "last_rank": 26,
+    "total": 808,
+    "event_total": 10
+   },
+   {
+    "entry": 1474501,
+    "player_name": "Dinesh Relwani",
+    "entry_name": "Lovdenya Bhojyam",
+    "rank": 25,
+    "last_rank": 24,
     "total": 805,
-    "event_total": 7
+    "event_total": 1
    },
    {
     "entry": 3552160,
@@ -11538,8 +11539,8 @@
     "entry_name": "Vicecityfc",
     "rank": 29,
     "last_rank": 29,
-    "total": 664,
-    "event_total": 8
+    "total": 668,
+    "event_total": 12
    }
   ]
  },
@@ -21891,8 +21892,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 6",
-      "pts": 6,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "O.Dango"
      }
     ]
@@ -22288,14 +22289,16 @@
   "ts": "2026-12-19T11:37:33Z"
  },
  "checks": {
-  "ts": "2026-12-19T12:47:31Z",
-  "issues": [],
+  "ts": "2026-12-19T12:57:31Z",
+  "issues": [
+   "desk written from older totals (3 managers changed since)"
+  ],
   "page": [],
   "wording": [
    "wording (1 points): ...Neither Ayodele nor Cherag has these ·  1 pts       Hal...",
    "wording (1 points): ...Neither Tomisin nor Ahmad has these ·  1 pts       Bar...",
    "wording (1 points): ...Neither Lavesh nor Dominic has these ·  1 pts       Bar...",
-   "wording (1 points): ...15     Neither Tobi nor IB has these ·  1 pts       Aje...",
+   "wording (1 points): ...Neither IB nor Saurabh has these ·  1 pts       Aje...",
    "wording (1 points): ...Neither Elvin nor Sasha has these ·  1 pts       Aje...",
    "wording (1 points): ...11 still to play      Ayodele  1st · 1 pts so far...",
    "wording (1 points): ...far   10 still to play      Edd  11th · 1 pts so far...",
