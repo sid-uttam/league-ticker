@@ -2858,8 +2858,8 @@
     "entry_name": "Valley of the Eagle",
     "rank": 2,
     "last_rank": 2,
-    "total": 948,
-    "event_total": 1
+    "total": 955,
+    "event_total": 8
    },
    {
     "entry": 422906,
@@ -2894,8 +2894,8 @@
     "entry_name": "Charli xGx",
     "rank": 6,
     "last_rank": 7,
-    "total": 890,
-    "event_total": 11
+    "total": 897,
+    "event_total": 18
    },
    {
     "entry": 3686348,
@@ -2921,8 +2921,8 @@
     "entry_name": "Tinker Winker",
     "rank": 9,
     "last_rank": 9,
-    "total": 852,
-    "event_total": 1
+    "total": 859,
+    "event_total": 8
    },
    {
     "entry": 3692278,
@@ -2939,8 +2939,8 @@
     "entry_name": "Clapx6 Fish",
     "rank": 11,
     "last_rank": 12,
-    "total": 843,
-    "event_total": 6
+    "total": 842,
+    "event_total": 5
    },
    {
     "entry": 2283156,
@@ -2957,8 +2957,8 @@
     "entry_name": "Hotel? Thiago",
     "rank": 13,
     "last_rank": 13,
-    "total": 827,
-    "event_total": 1
+    "total": 834,
+    "event_total": 8
    },
    {
     "entry": 1934269,
@@ -2966,8 +2966,8 @@
     "entry_name": "Sesko Meal Deal",
     "rank": 14,
     "last_rank": 14,
-    "total": 811,
-    "event_total": 2
+    "total": 818,
+    "event_total": 9
    },
    {
     "entry": 308209,
@@ -2975,8 +2975,8 @@
     "entry_name": "Funny name",
     "rank": 15,
     "last_rank": 15,
-    "total": 792,
-    "event_total": 1
+    "total": 799,
+    "event_total": 8
    },
    {
     "entry": 3138956,
@@ -2984,26 +2984,26 @@
     "entry_name": "Day Dream Baleba",
     "rank": 16,
     "last_rank": 16,
-    "total": 787,
-    "event_total": 1
-   },
-   {
-    "entry": 7066228,
-    "player_name": "Ryan Poon",
-    "entry_name": "moyesiah",
-    "rank": 17,
-    "last_rank": 17,
-    "total": 781,
-    "event_total": 6
+    "total": 790,
+    "event_total": 4
    },
    {
     "entry": 6848931,
     "player_name": "Cameron Pallister",
     "entry_name": "On the GreLash",
-    "rank": 18,
+    "rank": 17,
     "last_rank": 18,
-    "total": 776,
-    "event_total": 1
+    "total": 783,
+    "event_total": 8
+   },
+   {
+    "entry": 7066228,
+    "player_name": "Ryan Poon",
+    "entry_name": "moyesiah",
+    "rank": 18,
+    "last_rank": 17,
+    "total": 780,
+    "event_total": 5
    },
    {
     "entry": 8678175,
@@ -3011,8 +3011,8 @@
     "entry_name": "21incoming XI",
     "rank": 19,
     "last_rank": 19,
-    "total": 771,
-    "event_total": 2
+    "total": 768,
+    "event_total": -1
    },
    {
     "entry": 4015596,
@@ -3029,8 +3029,8 @@
     "entry_name": "Can't get any Wirtz",
     "rank": 21,
     "last_rank": 21,
-    "total": 756,
-    "event_total": 1
+    "total": 763,
+    "event_total": 8
    },
    {
     "entry": 3904109,
@@ -11848,6 +11848,72 @@
  ],
  "stories": [
   {
+   "key": "d16:regret:449:0:1",
+   "kind": "live",
+   "tag": "Bench",
+   "head": "Arsh and Tom Jeffries benched Hall. Hall sets one up",
+   "body": "Somewhere, a bench is getting very expensive.",
+   "stat": "Benched by 2 managers",
+   "score": 68,
+   "who": [
+    1934269,
+    3853476
+   ],
+   "ts": "2026-12-19T13:08:07Z",
+   "gw": 16,
+   "img": "share/live/gw16-p449-5b1ed35b3c.png",
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
+  },
+  {
+   "key": "l16:ret:453:1:0:bench",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Bench agony: Barnes scores on the benches of Fraser, Tom Preston, Hector and Dan",
+   "body": "Those points don't count unless an autosub comes to the rescue.",
+   "stat": "4 managers benched him",
+   "score": 58,
+   "who": [
+    592236,
+    1697954,
+    3692278,
+    4933906
+   ],
+   "ts": "2026-12-19T13:08:07Z",
+   "gw": 16,
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
+  },
+  {
+   "key": "l16:red:82",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Red card: Kelleher sent off",
+   "body": "Costly for Ade.",
+   "stat": "Sent off",
+   "score": 45,
+   "who": [
+    8678175
+   ],
+   "ts": "2026-12-19T13:08:07Z",
+   "gw": 16,
+   "img": "share/live/gw16-p82-62f68466c2.png",
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
+  },
+  {
+   "key": "z16:7066228:tin",
+   "kind": "live",
+   "tag": "Table",
+   "head": "Ryan drops into the Tin Pot",
+   "body": "Down to 18th.",
+   "stat": "18th (live)",
+   "score": 60,
+   "who": [
+    7066228
+   ],
+   "ts": "2026-12-19T13:08:07Z",
+   "gw": 16,
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
+  },
+  {
    "key": "l16:ret:95:1:0",
    "kind": "live",
    "tag": "Live",
@@ -11860,7 +11926,7 @@
    ],
    "ts": "2026-12-19T12:38:35Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:onpitch:87",
@@ -11876,7 +11942,7 @@
    ],
    "ts": "2026-12-19T12:38:35Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:onpitch:88",
@@ -11892,7 +11958,7 @@
    ],
    "ts": "2026-12-19T12:38:35Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "l16:ret:106:0:1",
@@ -11908,22 +11974,7 @@
    ],
    "ts": "2026-12-19T12:38:35Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
-  },
-  {
-   "key": "z16:6848931:tin",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Cameron drops into the Tin Pot",
-   "body": "Down to 18th.",
-   "stat": "18th (live)",
-   "score": 60,
-   "who": [
-    6848931
-   ],
-   "ts": "2026-12-19T12:38:35Z",
-   "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:lone-wolves",
@@ -11942,7 +11993,7 @@
    ],
    "ts": "2026-12-19T11:38:44Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:chip:467107",
@@ -11957,7 +12008,7 @@
    ],
    "ts": "2026-12-19T11:38:44Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:chip:3692278",
@@ -11972,7 +12023,7 @@
    ],
    "ts": "2026-12-19T11:38:44Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:rivals:1322362:422906",
@@ -11988,7 +12039,7 @@
    ],
    "ts": "2026-12-19T11:38:44Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:rivals:422906:4933906",
@@ -12004,7 +12055,7 @@
    ],
    "ts": "2026-12-19T11:38:44Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "d16:hit:2283156",
@@ -12019,7 +12070,7 @@
    ],
    "ts": "2026-12-19T11:38:44Z",
    "gw": 16,
-   "_tail": "Fraser 960. Jack 948. Andrew 944."
+   "_tail": "Fraser 960. Jack 955. Andrew 944."
   },
   {
    "key": "news:165:Thigh injury - 75% chance of playing",
@@ -14136,51 +14187,6 @@
    ],
    "ts": "2026-12-05T14:34:34Z",
    "gw": 14
-  },
-  {
-   "key": "d14:capflop:379",
-   "kind": "live",
-   "tag": "Captains",
-   "head": "Stewart's armband flops: Isak gets 2",
-   "body": "The armband giveth, the armband taketh away.",
-   "stat": "1 captained him",
-   "score": 65,
-   "who": [
-    4015596
-   ],
-   "ts": "2026-12-05T14:34:34Z",
-   "gw": 14
-  },
-  {
-   "key": "d14:sold:154:0:1",
-   "kind": "live",
-   "tag": "Transfers",
-   "head": "Fraser, Andrew, Hector and Henry sold Palmer this week. Palmer sets one up",
-   "body": "That one is going to sting.",
-   "stat": "Sold by 4 managers",
-   "score": 80,
-   "who": [
-    422906,
-    592236,
-    1697954,
-    2283156
-   ],
-   "ts": "2026-12-05T14:24:43Z",
-   "gw": 14
-  },
-  {
-   "key": "d14:regret:170:1:0",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Andrew benched Emegha. Emegha scores",
-   "body": "Those points are sitting on the bench, unless an autosub rescues them.",
-   "stat": "Benched by 1 manager",
-   "score": 76,
-   "who": [
-    422906
-   ],
-   "ts": "2026-12-05T14:24:43Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -14417,7 +14423,11 @@
   "d16:onpitch:87",
   "d16:onpitch:88",
   "l16:ret:106:0:1",
-  "z16:6848931:tin"
+  "z16:6848931:tin",
+  "d16:regret:449:0:1",
+  "l16:ret:453:1:0:bench",
+  "l16:red:82",
+  "z16:7066228:tin"
  ],
  "done": [
   "deadline:12",
@@ -14843,10 +14853,10 @@
    "82": [
     0,
     0,
+    -2,
+    0,
     1,
-    0,
-    0,
-    26,
+    30,
     0,
     0,
     0
@@ -14868,7 +14878,7 @@
     1,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
@@ -14879,7 +14889,7 @@
     1,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
@@ -14890,7 +14900,7 @@
     1,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
@@ -14923,7 +14933,7 @@
     9,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
@@ -14942,10 +14952,10 @@
    "106": [
     0,
     1,
-    6,
+    5,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
@@ -15297,29 +15307,29 @@
     1,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
    ],
    "449": [
     0,
-    0,
     1,
+    4,
     0,
     0,
-    26,
+    37,
     0,
     0,
     0
    ],
    "453": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    26,
+    0,
+    37,
     0,
     0,
     0
@@ -15535,8 +15545,8 @@
    "1934269": 14,
    "308209": 15,
    "3138956": 16,
-   "7066228": 17,
-   "6848931": 18,
+   "6848931": 17,
+   "7066228": 18,
    "8678175": 19,
    "4015596": 20,
    "3853476": 21,
@@ -15559,15 +15569,15 @@
    "1934269": null,
    "308209": null,
    "3138956": null,
-   "7066228": null,
-   "6848931": "tinpot",
+   "6848931": null,
+   "7066228": "tinpot",
    "8678175": "tinpot",
    "4015596": "tinpot",
    "3853476": "tinpot",
    "3904109": "tinpot"
   }
  },
- "updated": "2026-12-19T12:57:49Z",
+ "updated": "2026-12-19T13:08:07Z",
  "ai": {
   "briefings": {
    "1697954": "You lead the league on 960 with 57 points this week, 13 clear of Jack. Jack is the main threat after a 73 haul, so watch the gap closely. Check Calvert-Lewin and João Pedro's fitness before the deadline.",
@@ -15589,7 +15599,7 @@
    "592236": "You are 5th on 900 after 57 points, 40 behind Tom Preston. Your bench points were 16, so consider your lineup. Barnaby sits 13 behind you, so stay alert."
   },
   "key": "16:live",
-  "ts": "2026-12-19T12:38:35Z",
+  "ts": "2026-12-19T13:08:07Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -17664,7 +17674,7 @@
     }
    },
    "16": {
-    "checked": 50,
+    "checked": 53,
     "failed": 10,
     "why": [
      "you:422906: true: 3rd to 2nd isn't a real move (it was 3rd to 3rd) || If Ødegaard and Silva both haul, you could climb from 3rd to 2nd.",
@@ -17911,9 +17921,9 @@
    "16": {
     "calls": {
      "refresh|haiku": {
-      "n": 2,
-      "in": 33543,
-      "out": 3919,
+      "n": 3,
+      "in": 50317,
+      "out": 6527,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17921,9 +17931,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 2,
-      "in": 31334,
-      "out": 1182,
+      "n": 3,
+      "in": 46895,
+      "out": 1814,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -17972,10 +17982,10 @@
      }
     },
     "runs": {
-     "refresh": 2,
+     "refresh": 3,
      "desk": 2
     },
-    "checks": 2
+    "checks": 3
    }
   },
   "desk_mem": {
@@ -18405,7 +18415,18 @@
  },
  "moment_imgs": {
   "gw": 16,
-  "files": {}
+  "files": {
+   "p449": {
+    "key": "d16:regret:449:0:1",
+    "sig": "5b1ed35b3c",
+    "file": "share/live/gw16-p449-5b1ed35b3c.png"
+   },
+   "p82": {
+    "key": "l16:red:82",
+    "sig": "62f68466c2",
+    "file": "share/live/gw16-p82-62f68466c2.png"
+   }
+  }
  },
  "pwatch": {
   "seen": {
@@ -19565,22 +19586,15 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-19T12:57:49Z",
+  "ts": "2026-12-19T13:08:07Z",
   "issues": [
-   "desk written from older totals (3 managers changed since)"
+   "desk written from older totals (12 managers changed since)"
   ],
   "page": [],
   "wording": [
-   "wording (1 points): ...lex Whichelo nor Tom South has these ·  1 pts       Kay...",
-   "wording (1 points): ...Neither Tom South nor Ryan has these ·  1 pts       Hal...",
-   "wording (1 points): ...5     Neither Ryan nor Ade has these ·  1 pts       Bar...",
-   "wording (1 points): ...Neither Stewart nor Ben has these ·  1 pts       Bar...",
-   "wording (1 points): ...far   11 still to play      Jack  2nd · 1 pts so far...",
-   "wording (1 points): ...10 still to play      Alex Green  9th · 1 pts so far...",
-   "wording (1 points): ...till to play      Alex Whichelo  13th · 1 pts so far...",
-   "wording (1 points): ...10 still to play      Tom South  15th · 1 pts so far...",
-   "wording (1 points): ...r   10 still to play      Scott  16th · 1 pts so far...",
-   "wording (1 points): ...10 still to play      Cameron  18th · 1 pts so far..."
+   "wording (1 points): ...lex Whichelo nor Tom South has these ·  1 pts       Bar...",
+   "wording (1 points): ...Neither Ryan nor Stewart has these ·  -1 pts       Kay...",
+   "wording (1 points): ...far   10 still to play      Ade  19th · -1 pts so far..."
   ]
  },
  "phase": "live",
@@ -19962,8 +19976,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · -2",
+      "pts": -2,
       "player": "Kelleher"
      },
      {
@@ -20064,8 +20078,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Barnes"
      }
     ]
@@ -20123,8 +20137,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Barnes"
      }
     ]
@@ -20216,8 +20230,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Barnes"
      }
     ]
@@ -20235,6 +20249,6 @@
   "race": "share/link/gw15-race-c87f78c144.jpg",
   "race-pic": "share/link/gw15-race-pic-936d62d9ba.png",
   "reveal": "share/link/gw16-reveal-cc2a22f93c.jpg",
-  "live": "share/link/gw16-live-b608e9ab9d.jpg"
+  "live": "share/link/gw16-live-b4355e545b.jpg"
  }
 }

@@ -3453,8 +3453,8 @@
     "entry_name": "Bruno Dos Tres",
     "rank": 2,
     "last_rank": 4,
-    "total": 968,
-    "event_total": 6
+    "total": 967,
+    "event_total": 5
    },
    {
     "entry": 3344797,
@@ -3493,22 +3493,22 @@
     "event_total": 1
    },
    {
-    "entry": 5682768,
-    "player_name": "Vanessa Jethwani",
-    "entry_name": "super squad",
-    "rank": 7,
-    "last_rank": 9,
-    "total": 921,
-    "event_total": 7
-   },
-   {
     "entry": 1655993,
     "player_name": "Sunny Aswani",
     "entry_name": "RedArmy",
-    "rank": 8,
+    "rank": 7,
     "last_rank": 7,
     "total": 919,
     "event_total": 0
+   },
+   {
+    "entry": 5682768,
+    "player_name": "Vanessa Jethwani",
+    "entry_name": "super squad",
+    "rank": 8,
+    "last_rank": 9,
+    "total": 917,
+    "event_total": 3
    },
    {
     "entry": 3350483,
@@ -3543,8 +3543,8 @@
     "entry_name": "Inu10",
     "rank": 12,
     "last_rank": 13,
-    "total": 901,
-    "event_total": 1
+    "total": 908,
+    "event_total": 8
    },
    {
     "entry": 3506595,
@@ -3577,10 +3577,10 @@
     "entry": 6892917,
     "player_name": "Poonam Mahtani",
     "entry_name": "Fifteen Fighters",
-    "rank": 16,
+    "rank": 15,
     "last_rank": 16,
-    "total": 888,
-    "event_total": 1
+    "total": 895,
+    "event_total": 8
    },
    {
     "entry": 4487775,
@@ -3588,26 +3588,26 @@
     "entry_name": "Leaf Green",
     "rank": 17,
     "last_rank": 17,
-    "total": 882,
-    "event_total": 7
-   },
-   {
-    "entry": 3072827,
-    "player_name": "Sunil Balani",
-    "entry_name": "Red Devils United",
-    "rank": 18,
-    "last_rank": 18,
-    "total": 866,
-    "event_total": 1
+    "total": 881,
+    "event_total": 6
    },
    {
     "entry": 865376,
     "player_name": "Lakshay Vachani",
     "entry_name": "Net Six and Chill",
-    "rank": 19,
+    "rank": 18,
     "last_rank": 19,
-    "total": 864,
-    "event_total": 2
+    "total": 874,
+    "event_total": 12
+   },
+   {
+    "entry": 3072827,
+    "player_name": "Sunil Balani",
+    "entry_name": "Red Devils United",
+    "rank": 19,
+    "last_rank": 18,
+    "total": 873,
+    "event_total": 8
    },
    {
     "entry": 4922092,
@@ -3615,8 +3615,8 @@
     "entry_name": "Ravi's Team",
     "rank": 20,
     "last_rank": 20,
-    "total": 845,
-    "event_total": 1
+    "total": 852,
+    "event_total": 8
    },
    {
     "entry": 3314780,
@@ -3669,8 +3669,8 @@
     "entry_name": "Your Wirtz Nightmare",
     "rank": 26,
     "last_rank": 26,
-    "total": 812,
-    "event_total": 1
+    "total": 819,
+    "event_total": 8
    }
   ]
  },
@@ -12050,6 +12050,58 @@
  },
  "stories": [
   {
+   "key": "d16:sold:453:1:0",
+   "kind": "live",
+   "tag": "Transfers",
+   "head": "Vanessa, Hishaan and Naresh sold Barnes this week. Barnes scores",
+   "body": "That one is going to sting.",
+   "stat": "Sold by 3 managers",
+   "score": 72,
+   "who": [
+    2934546,
+    3506595,
+    5682768
+   ],
+   "ts": "2026-12-19T13:10:12Z",
+   "gw": 16,
+   "img": "share/live/gw16-p453-da993e41d2.png",
+   "_tail": "Matt 996. Chandru and Rohan 967."
+  },
+  {
+   "key": "l16:ret:453:1:0:bench",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Bench agony: Barnes scores on the benches of Matt, Sunny, Ravi Bhojwani and Rajiv",
+   "body": "Those points don't count unless an autosub comes to the rescue.",
+   "stat": "4 managers benched him",
+   "score": 58,
+   "who": [
+    1655993,
+    3029346,
+    3314780,
+    7043406
+   ],
+   "ts": "2026-12-19T13:10:12Z",
+   "gw": 16,
+   "_tail": "Matt 996. Chandru and Rohan 967."
+  },
+  {
+   "key": "l16:red:82",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Red card: Kelleher sent off",
+   "body": "Costly for Vanessa.",
+   "stat": "Sent off",
+   "score": 45,
+   "who": [
+    5682768
+   ],
+   "ts": "2026-12-19T13:10:12Z",
+   "gw": 16,
+   "img": "share/live/gw16-p82-0cd0c87b55.png",
+   "_tail": "Matt 996. Chandru and Rohan 967."
+  },
+  {
    "key": "l16:top3:2687116:966",
    "kind": "live",
    "tag": "Live",
@@ -12062,7 +12114,7 @@
    ],
    "ts": "2026-12-19T12:42:26Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:bought:106:0:1",
@@ -12077,7 +12129,7 @@
    ],
    "ts": "2026-12-19T12:42:26Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:onpitch:449",
@@ -12095,7 +12147,7 @@
    ],
    "ts": "2026-12-19T12:42:26Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:onpitch:453",
@@ -12113,7 +12165,7 @@
    ],
    "ts": "2026-12-19T12:42:26Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "z16:1036311:gold",
@@ -12128,7 +12180,7 @@
    ],
    "ts": "2026-12-19T12:42:26Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:rivals:3344797:735721",
@@ -12144,7 +12196,7 @@
    ],
    "ts": "2026-12-19T11:43:02Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:armband-template",
@@ -12157,7 +12209,7 @@
    "who": [],
    "ts": "2026-12-19T11:43:02Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:bandwagon:60",
@@ -12170,7 +12222,7 @@
    "who": [],
    "ts": "2026-12-19T11:43:02Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:bandwagon:15",
@@ -12183,7 +12235,7 @@
    "who": [],
    "ts": "2026-12-19T11:43:02Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:template",
@@ -12196,7 +12248,7 @@
    "who": [],
    "ts": "2026-12-19T11:43:02Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:lone-wolf:6279027",
@@ -12211,7 +12263,7 @@
    ],
    "ts": "2026-12-19T11:35:15Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:chip-clash:3xc",
@@ -12229,7 +12281,7 @@
    ],
    "ts": "2026-12-19T11:35:15Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:lone-wolf:2465483",
@@ -12244,7 +12296,7 @@
    ],
    "ts": "2026-12-19T11:35:15Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:chip:5682768",
@@ -12259,7 +12311,7 @@
    ],
    "ts": "2026-12-19T11:35:15Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:chip-clash:bboost",
@@ -12276,7 +12328,7 @@
    ],
    "ts": "2026-12-19T11:35:15Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "d16:rivals:735721:1036311",
@@ -12292,7 +12344,7 @@
    ],
    "ts": "2026-12-19T11:35:15Z",
    "gw": 16,
-   "_tail": "Matt 996. Chandru 968. Rohan 967."
+   "_tail": "Matt 996. Chandru and Rohan 967."
   },
   {
    "key": "news:332:Knock - 75% chance of playing",
@@ -14473,51 +14525,6 @@
    ],
    "ts": "2026-12-05T15:07:36Z",
    "gw": 14
-  },
-  {
-   "key": "d14:onpitch:330",
-   "kind": "live",
-   "tag": "Bench",
-   "head": "Bogle is on the pitch. 2 of you benched him",
-   "body": "Sahil and Vanessa will be watching through their fingers.",
-   "stat": "1 started him",
-   "score": 48,
-   "who": [
-    5474293,
-    5682768
-   ],
-   "ts": "2026-12-05T15:07:36Z",
-   "gw": 14
-  },
-  {
-   "key": "z14:3344797:gold",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Rohan breaks into the Gold spots",
-   "body": "Up to 4th. Nikhil drops out to make room.",
-   "stat": "4th (live)",
-   "score": 70,
-   "who": [
-    2321301,
-    3344797
-   ],
-   "ts": "2026-12-05T15:07:36Z",
-   "gw": 14
-  },
-  {
-   "key": "z14:2321301:gold",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Nikhil drops out of the Gold spots",
-   "body": "Down to 5th. Rohan takes the place.",
-   "stat": "5th (live)",
-   "score": 66,
-   "who": [
-    2321301,
-    3344797
-   ],
-   "ts": "2026-12-05T15:07:36Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -14930,7 +14937,10 @@
   "d16:bought:106:0:1",
   "d16:onpitch:449",
   "d16:onpitch:453",
-  "z16:1036311:gold"
+  "z16:1036311:gold",
+  "d16:sold:453:1:0",
+  "l16:ret:453:1:0:bench",
+  "l16:red:82"
  ],
  "done": [
   "deadline:10",
@@ -15316,10 +15326,10 @@
    "82": [
     0,
     0,
+    -2,
+    0,
     1,
-    0,
-    0,
-    26,
+    30,
     0,
     0,
     0
@@ -15341,7 +15351,7 @@
     1,
     0,
     0,
-    26,
+    39,
     0,
     0,
     0
@@ -15352,7 +15362,7 @@
     1,
     0,
     0,
-    26,
+    39,
     0,
     0,
     0
@@ -15404,10 +15414,10 @@
    "106": [
     0,
     1,
-    6,
+    5,
     0,
     0,
-    26,
+    39,
     0,
     0,
     0
@@ -15700,11 +15710,11 @@
    ],
    "449": [
     0,
-    0,
     1,
+    4,
     0,
     0,
-    26,
+    39,
     0,
     0,
     0
@@ -15721,12 +15731,12 @@
     0
    ],
    "453": [
-    0,
-    0,
     1,
     0,
+    8,
     0,
-    26,
+    0,
+    39,
     0,
     0,
     0
@@ -15906,12 +15916,12 @@
   "ranks": {
    "3029346": 1,
    "2687116": 2,
-   "3344797": 3,
+   "3344797": 2,
    "735721": 4,
    "1036311": 5,
    "5474293": 6,
-   "5682768": 7,
-   "1655993": 8,
+   "1655993": 7,
+   "5682768": 8,
    "3350483": 9,
    "75778": 10,
    "1921902": 11,
@@ -15919,10 +15929,10 @@
    "3506595": 13,
    "2934546": 14,
    "2321301": 14,
-   "6892917": 16,
+   "6892917": 14,
    "4487775": 17,
-   "3072827": 18,
-   "865376": 19,
+   "865376": 18,
+   "3072827": 19,
    "4922092": 20,
    "3314780": 21,
    "6279027": 22,
@@ -15938,8 +15948,8 @@
    "735721": "gold",
    "1036311": "silver",
    "5474293": "silver",
-   "5682768": "silver",
    "1655993": "silver",
+   "5682768": "silver",
    "3350483": null,
    "75778": null,
    "1921902": null,
@@ -15949,8 +15959,8 @@
    "2321301": null,
    "6892917": null,
    "4487775": null,
-   "3072827": null,
    "865376": null,
+   "3072827": null,
    "4922092": null,
    "3314780": null,
    "6279027": "tinpot",
@@ -15960,7 +15970,7 @@
    "6051923": "tinpot"
   }
  },
- "updated": "2026-12-19T12:58:26Z",
+ "updated": "2026-12-19T13:10:12Z",
  "ai": {
   "briefings": {
    "3029346": "You sit top on 996 after a 74-point week, 29 clear of Rohan. Watch Rohan's 79 and guard the lead.",
@@ -15988,7 +15998,7 @@
    "5682768": "You are 9th on 914 after your Free Hit was undone by B.Fernandes's 3 on the armband. Watch Marcel 1 point behind."
   },
   "key": "16:live",
-  "ts": "2026-12-19T12:48:25Z",
+  "ts": "2026-12-19T13:10:12Z",
   "usage": {
    "10": {
     "in": 1741219,
@@ -18648,7 +18658,7 @@
     }
    },
    "16": {
-    "checked": 61,
+    "checked": 62,
     "failed": 11,
     "why": [
      "you:3350483: true: 8th to 7th isn't a real move (it was 8th to 8th) || If Szoboszlai and Vuskovic both haul, you could climb from 8th to 7th.",
@@ -18896,9 +18906,9 @@
    "16": {
     "calls": {
      "refresh|haiku": {
-      "n": 4,
-      "in": 71843,
-      "out": 6709,
+      "n": 5,
+      "in": 89677,
+      "out": 6924,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18906,9 +18916,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 3,
-      "in": 50242,
-      "out": 2203,
+      "n": 4,
+      "in": 66841,
+      "out": 3058,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18957,10 +18967,10 @@
      }
     },
     "runs": {
-     "refresh": 4,
+     "refresh": 5,
      "desk": 2
     },
-    "checks": 5
+    "checks": 6
    }
   },
   "desk_mem": {
@@ -19804,8 +19814,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · -2",
+      "pts": -2,
       "player": "Kelleher"
      },
      {
@@ -19909,8 +19919,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Barnes"
      },
      {
@@ -19969,14 +19979,14 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 8",
+      "pts": 8,
       "player": "Barnes"
      },
      {
       "state": "playing",
-      "label": "Playing · 1",
-      "pts": 1,
+      "label": "Playing · 4",
+      "pts": 4,
       "player": "Hall"
      }
     ]
@@ -20293,22 +20303,18 @@
   "ts": "2026-12-19T11:35:15Z"
  },
  "checks": {
-  "ts": "2026-12-19T12:58:26Z",
+  "ts": "2026-12-19T13:10:12Z",
   "issues": [
-   "desk written from older totals (3 managers changed since)"
+   "desk written from older totals (9 managers changed since)"
   ],
   "page": [],
   "wording": [
-   "wording (1 points): ...Neither Amit nor Vanessa has these ·  1 pts       Lew...",
+   "wording (1 points): ...Neither Amit nor Sunny has these ·  1 pts       Lew...",
    "wording (1 points): ...Neither Marcel nor Inesh has these ·  1 pts       Lew...",
-   "wording (1 points): ...Neither Ravin nor Hishaan has these ·  1 pts       Bar...",
-   "wording (1 points): ...Neither Nikhil nor Prem has these ·  1 pts       Bar...",
-   "wording (1 points): ...her Sunil nor Ravi Mahtani has these ·  1 pts       Hal...",
    "wording (1 points): ...Neither Bella nor Vinesh has these ·  1 pts       Lew...",
-   "wording (1 points): ...our 15     Vinesh doesn't have these ·  1 pts       Bar...",
    "wording (1 points): ...Who has players left     Ravin  11th · 1 pts so far...",
    "wording (1 points): ...ar   10 still to play      Sahil  6th · 1 pts so far...",
-   "wording (1 points): ...r   10 still to play      Inesh  12th · 1 pts so far..."
+   "wording (1 points): ...r   10 still to play      Rajiv  24th · 1 pts so far..."
   ]
  },
  "pwatch": {
@@ -21396,7 +21402,18 @@
  ],
  "moment_imgs": {
   "gw": 16,
-  "files": {}
+  "files": {
+   "p453": {
+    "key": "d16:sold:453:1:0",
+    "sig": "da993e41d2",
+    "file": "share/live/gw16-p453-da993e41d2.png"
+   },
+   "p82": {
+    "key": "l16:red:82",
+    "sig": "0cd0c87b55",
+    "file": "share/live/gw16-p82-0cd0c87b55.png"
+   }
+  }
  },
  "next_deadline": "2026-12-26T11:00:00Z",
  "league_card": {
