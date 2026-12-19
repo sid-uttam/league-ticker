@@ -2844,22 +2844,22 @@
   "start": 1,
   "managers": [
    {
-    "entry": 1322362,
-    "player_name": "jack arden",
-    "entry_name": "Valley of the Eagle",
-    "rank": 1,
-    "last_rank": 2,
-    "total": 992,
-    "event_total": 45
-   },
-   {
     "entry": 1697954,
     "player_name": "Fraser Le Tissier",
     "entry_name": "De Zerbi Ball",
-    "rank": 2,
+    "rank": 1,
     "last_rank": 1,
-    "total": 991,
-    "event_total": 31
+    "total": 993,
+    "event_total": 33
+   },
+   {
+    "entry": 1322362,
+    "player_name": "jack arden",
+    "entry_name": "Valley of the Eagle",
+    "rank": 2,
+    "last_rank": 2,
+    "total": 992,
+    "event_total": 45
    },
    {
     "entry": 422906,
@@ -2894,8 +2894,8 @@
     "entry_name": "Rak-Sakyiwillbegood",
     "rank": 6,
     "last_rank": 5,
-    "total": 928,
-    "event_total": 28
+    "total": 930,
+    "event_total": 30
    },
    {
     "entry": 3686348,
@@ -2921,8 +2921,8 @@
     "entry_name": "Stubbed Tonali",
     "rank": 9,
     "last_rank": 8,
-    "total": 880,
-    "event_total": 19
+    "total": 879,
+    "event_total": 18
    },
    {
     "entry": 2283156,
@@ -2957,8 +2957,8 @@
     "entry_name": "Hotel? Thiago",
     "rank": 13,
     "last_rank": 13,
-    "total": 861,
-    "event_total": 35
+    "total": 863,
+    "event_total": 37
    },
    {
     "entry": 1934269,
@@ -2975,8 +2975,8 @@
     "entry_name": "Funny name",
     "rank": 15,
     "last_rank": 15,
-    "total": 837,
-    "event_total": 46
+    "total": 839,
+    "event_total": 48
    },
    {
     "entry": 6848931,
@@ -11848,6 +11848,21 @@
  ],
  "stories": [
   {
+   "key": "l16:lead:1697954:993",
+   "kind": "live",
+   "tag": "Live",
+   "head": "Live: Fraser takes top spot",
+   "body": "1 point clear of Jack.",
+   "stat": "1st (live)",
+   "score": 93,
+   "who": [
+    1697954
+   ],
+   "ts": "2026-12-19T16:39:48Z",
+   "gw": 16,
+   "img": "share/live/gw16-lead-82b9fac4b1.png"
+  },
+  {
    "key": "z16:3853476:tin",
    "kind": "live",
    "tag": "Table",
@@ -12098,7 +12113,6 @@
    ],
    "ts": "2026-12-19T13:48:14Z",
    "gw": 16,
-   "img": "share/live/gw16-lead-9d47939842.png",
    "_tail": "Jack 987. Fraser 980. Andrew 975."
   },
   {
@@ -14224,21 +14238,6 @@
    ],
    "ts": "2026-12-05T17:10:27Z",
    "gw": 14
-  },
-  {
-   "key": "l14:shuffle:2026-12-05T17",
-   "kind": "live",
-   "tag": "Table",
-   "head": "Ben climbs 2 places to 18th",
-   "body": "Up: Ben 18th. Down: Ade 20th.",
-   "stat": "2 on the move",
-   "score": 30,
-   "who": [
-    3904109,
-    8678175
-   ],
-   "ts": "2026-12-05T17:10:27Z",
-   "gw": 14
   }
  ],
  "seen": [
@@ -14495,7 +14494,8 @@
   "l16:ret:411:1:0",
   "l16:cap-haul:411",
   "z16:3138956:tin",
-  "z16:3853476:tin"
+  "z16:3853476:tin",
+  "l16:lead:1697954:993"
  ],
  "done": [
   "deadline:12",
@@ -14602,10 +14602,10 @@
    "277": [
     0,
     0,
-    2,
+    1,
     0,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -14638,7 +14638,7 @@
     2,
     0,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -14770,7 +14770,7 @@
     15,
     1,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -14781,7 +14781,7 @@
     6,
     1,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -14803,7 +14803,7 @@
     11,
     1,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -14814,7 +14814,7 @@
     1,
     0,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -14847,7 +14847,7 @@
     3,
     1,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -14858,7 +14858,7 @@
     3,
     1,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -14866,10 +14866,10 @@
    "330": [
     0,
     0,
-    7,
+    9,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -14880,7 +14880,7 @@
     6,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -14932,10 +14932,10 @@
    "338": [
     0,
     0,
-    3,
+    2,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -14979,7 +14979,7 @@
     2,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -15053,10 +15053,10 @@
    "110": [
     0,
     0,
-    3,
+    4,
     0,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -15144,7 +15144,7 @@
     6,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -15199,7 +15199,7 @@
     3,
     1,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -15221,7 +15221,7 @@
     3,
     1,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -15243,7 +15243,7 @@
     8,
     1,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -15331,7 +15331,7 @@
     4,
     0,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -15342,7 +15342,7 @@
     2,
     0,
     0,
-    71,
+    81,
     0,
     0,
     0
@@ -15518,7 +15518,7 @@
     3,
     1,
     0,
-    64,
+    75,
     0,
     0,
     0
@@ -15581,10 +15581,10 @@
    "250": [
     0,
     0,
-    8,
+    10,
     1,
     0,
-    64,
+    73,
     0,
     0,
     0
@@ -15597,8 +15597,8 @@
    }
   },
   "ranks": {
-   "1322362": 1,
-   "1697954": 2,
+   "1697954": 1,
+   "1322362": 2,
    "422906": 3,
    "4933906": 4,
    "467107": 5,
@@ -15621,8 +15621,8 @@
    "4015596": 22
   },
   "zones": {
-   "1322362": "gold",
    "1697954": "gold",
+   "1322362": "gold",
    "422906": "gold",
    "4933906": "gold",
    "467107": "silver",
@@ -15645,7 +15645,7 @@
    "4015596": "tinpot"
   }
  },
- "updated": "2026-12-19T16:30:08Z",
+ "updated": "2026-12-19T16:39:48Z",
  "ai": {
   "briefings": {
    "1697954": "You lead the league on 960 with 57 points this week, 13 clear of Jack. Jack is the main threat after a 73 haul, so watch the gap closely. Check Calvert-Lewin and João Pedro's fitness before the deadline.",
@@ -15667,7 +15667,7 @@
    "592236": "You are 5th on 900 after 57 points, 40 behind Tom Preston. Your bench points were 16, so consider your lineup. Barnaby sits 13 behind you, so stay alert."
   },
   "key": "16:live",
-  "ts": "2026-12-19T16:19:52Z",
+  "ts": "2026-12-19T16:39:48Z",
   "usage": {
    "12": {
     "in": 346762,
@@ -17932,7 +17932,7 @@
     }
    },
    "16": {
-    "checked": 114,
+    "checked": 118,
     "failed": 10,
     "why": [
      "you:422906: true: 3rd to 2nd isn't a real move (it was 3rd to 3rd) || If Ødegaard and Silva both haul, you could climb from 3rd to 2nd.",
@@ -18179,9 +18179,9 @@
    "16": {
     "calls": {
      "refresh|haiku": {
-      "n": 7,
-      "in": 117590,
-      "out": 15242,
+      "n": 8,
+      "in": 134158,
+      "out": 17095,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18189,9 +18189,9 @@
       "big_out": 0
      },
      "refresh:check|haiku": {
-      "n": 7,
-      "in": 109769,
-      "out": 4626,
+      "n": 8,
+      "in": 125184,
+      "out": 5153,
       "cr": 0,
       "cw": 0,
       "big": 0,
@@ -18260,11 +18260,11 @@
      }
     },
     "runs": {
-     "refresh": 7,
+     "refresh": 8,
      "desk": 4,
      "plots": 1
     },
-    "checks": 9
+    "checks": 10
    }
   },
   "desk_mem": {
@@ -18897,9 +18897,9 @@
     "file": "share/live/gw16-p82-62f68466c2.png"
    },
    "lead": {
-    "key": "l16:lead:1322362:964",
-    "sig": "9d47939842",
-    "file": "share/live/gw16-lead-9d47939842.png"
+    "key": "l16:lead:1697954:993",
+    "sig": "82b9fac4b1",
+    "file": "share/live/gw16-lead-82b9fac4b1.png"
    },
    "p60": {
     "key": "d16:regret:60:0:1",
@@ -20096,7 +20096,7 @@
   ]
  },
  "checks": {
-  "ts": "2026-12-19T16:30:08Z",
+  "ts": "2026-12-19T16:39:48Z",
   "issues": [
    "desk written from older totals (22 managers changed since)"
   ],
@@ -20408,8 +20408,8 @@
      },
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "Bogle"
      }
     ]
@@ -20431,8 +20431,8 @@
     "status": [
      {
       "state": "playing",
-      "label": "Playing · 7",
-      "pts": 7,
+      "label": "Playing · 9",
+      "pts": 9,
       "player": "Bogle"
      },
      {
@@ -20769,6 +20769,6 @@
   "race": "share/link/gw15-race-c87f78c144.jpg",
   "race-pic": "share/link/gw15-race-pic-936d62d9ba.png",
   "reveal": "share/link/gw16-reveal-cc2a22f93c.jpg",
-  "live": "share/link/gw16-live-57ae02b473.jpg"
+  "live": "share/link/gw16-live-39383d84b7.jpg"
  }
 }
